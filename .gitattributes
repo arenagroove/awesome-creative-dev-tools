@@ -1,3 +1,4 @@
 # Generated files are compared byte for byte (build.py --check), so keep LF
 # everywhere regardless of the platform's core.autocrlf setting.
 * text=auto eol=lf
+*.png binary

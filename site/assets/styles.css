@@ -147,6 +147,8 @@ ol {
 /* ------------------------------------------------------------------ Elements */
 
 html {
+  /* A jump to an entry or section stops below the search bar (its height is set by app.js). */
+  scroll-padding-block-start: calc(var(--search-bar-height, 0px) + var(--gap-part));
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
@@ -314,14 +316,30 @@ button:focus-visible {
   row-gap: var(--gap-part);
 }
 
-/* The search field (components/_search.scss): a field on a hairline, the magnifier in front. Muted at
-   rest, the foreground colour when focused, always one line thick. At least 16px, so iOS doesn't zoom. */
+/* The search bar stays at the top of the screen while the catalogue scrolls under it. Its background
+   reaches the screen edges (a wide shadow, clipped to the bar's height), so nothing shows beside it. */
+.search-bar {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  padding-block-start: var(--gap-box);
+  background-color: var(--color-background);
+  box-shadow: 0 0 0 100vmax var(--color-background);
+  clip-path: inset(0 -100vmax);
+}
+
+/* The search field (components/_search.scss): a field on a hairline, the magnifier in front, the count
+   of matches at the end. Muted at rest, the foreground colour when focused, always one line thick. At
+   least 16px, so iOS doesn't zoom. The hairline is the bar's lower edge. */
 .search-field {
   display: flex;
   column-gap: var(--gap-box);
   align-items: center;
-  max-inline-size: 48rem;
   border-block-end: var(--border-width) solid var(--color-muted);
+}
+
+.search-field .filter-status {
+  flex: none;
 }
 
 .search-field:has(:focus-visible) {
@@ -577,24 +595,42 @@ button:focus-visible {
   }
 }
 
-/* Footer: the page edge is a line. */
+/* Footer (components/_site-footer.scss): the page edge is a line; small grey text, the name first,
+   then the links, side by side while they fit and stacked when not. */
 .site-footer {
   margin-block-start: auto;
   padding-block: var(--gap-chrome);
   border-block-start: var(--border-width) solid var(--color-border);
+  color: var(--color-muted);
   font-size: var(--text-small);
   line-height: var(--line-height-heading);
 }
 
 .site-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--gap-part) var(--gap-columns);
+}
+
+.site-footer-about {
   display: grid;
   row-gap: var(--gap-unit);
+}
+
+.site-footer-name {
+  color: var(--color-foreground);
 }
 
 .footer-links {
   display: flex;
   flex-wrap: wrap;
+  align-content: start;
   gap: var(--gap-unit) var(--gap-box);
+}
+
+.footer-links a {
+  text-box: trim-both cap alphabetic;
 }
 
 /* Icons (components/_icon.scss): one line drawing on a 20-unit grid in the text colour. */

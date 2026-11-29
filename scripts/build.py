@@ -9,6 +9,7 @@ git history, so --check can run in CI.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
 from datetime import date
@@ -203,6 +204,12 @@ def render_json_ld(archive: Archive) -> str:
     return json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/")
 
 
+def asset_url(name: str) -> str:
+    """assets/<name>?v=<content hash>: changes whenever the file does."""
+    digest = hashlib.sha256((SITE_ASSETS / name).read_bytes()).hexdigest()[:10]
+    return f"assets/{name}?v={digest}"
+
+
 def render_html(archive: Archive) -> str:
     m, c = archive.meta, counts(archive)
     title = f"{archive.title} — agent skills, MCP servers & creative coding tools"
@@ -285,8 +292,8 @@ def render_html(archive: Archive) -> str:
 <meta property="og:description" content="{h(m['description'])}">
 <meta property="og:url" content="{h(canonical)}">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="assets/styles.css">
-<script src="assets/app.js" defer></script>
+<link rel="stylesheet" href="{asset_url('styles.css')}">
+<script src="{asset_url('app.js')}" defer></script>
 <script type="application/ld+json">
 {render_json_ld(archive)}
 </script>
@@ -313,14 +320,15 @@ def render_html(archive: Archive) -> str:
 {toc}
 </ol>
 </nav>
-{recent_html}<form class="filters" id="filters" role="search" aria-label="Filter the catalogue" hidden>
-<div class="field field-search">
+{recent_html}<div class="search-bar" id="search_bar" role="search" hidden>
 <label class="visually-hidden" for="filter_query">Search the catalogue</label>
 <div class="search-field">
 <svg class="icon search-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="6"/><path d="M12.75 12.75 18.5 18.5"/></svg>
-<input class="search-input" id="filter_query" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search the catalogue">
+<input class="search-input" id="filter_query" type="search" autocomplete="off" spellcheck="false" placeholder="Search the catalogue">
+<p class="filter-status" id="filter_status" role="status"></p>
 </div>
 </div>
+<form class="filters" id="filters" aria-label="Filter the catalogue" hidden>
 <div class="filter-group" role="radiogroup" aria-labelledby="filter_category_label">
 <p class="label" id="filter_category_label">Category</p>
 <div class="chip-list">
@@ -339,7 +347,6 @@ def render_html(archive: Archive) -> str:
 {sort_chips}
 </div>
 </div>
-<p class="filter-status" id="filter_status" role="status"></p>
 </form>
 <main class="catalogue" id="catalogue" tabindex="-1">
 {chr(10).join(sections)}
@@ -354,8 +361,11 @@ def render_html(archive: Archive) -> str:
 </div>
 <footer class="site-footer">
 <div class="site-footer-inner">
+<div class="site-footer-about">
+<p class="site-footer-name">{h(archive.title)}</p>
 <p>{byline}</p>
-{license_line}<ul class="footer-links">
+{license_line}</div>
+<ul class="footer-links">
 <li><a href="{h(m['repository'])}">Repository</a></li>
 <li><a href="{h(raw_source_url(m))}">Canonical Markdown</a></li>
 <li><a href="resources.json">resources.json</a></li>

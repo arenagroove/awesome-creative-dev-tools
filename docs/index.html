@@ -16,8 +16,8 @@
 <meta property="og:description" content="A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.">
 <meta property="og:url" content="https://arenagroove.github.io/awesome-creative-dev-tools/">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="assets/styles.css">
-<script src="assets/app.js" defer></script>
+<link rel="stylesheet" href="assets/styles.css?v=aa2f9cf31f">
+<script src="assets/app.js?v=c2f4c04456" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -1030,14 +1030,15 @@
 <li><a href="#discovery-sources">Discovery Sources</a> <span class="count">11</span></li>
 </ol>
 </nav>
-<form class="filters" id="filters" role="search" aria-label="Filter the catalogue" hidden>
-<div class="field field-search">
+<div class="search-bar" id="search_bar" role="search" hidden>
 <label class="visually-hidden" for="filter_query">Search the catalogue</label>
 <div class="search-field">
 <svg class="icon search-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="6"/><path d="M12.75 12.75 18.5 18.5"/></svg>
-<input class="search-input" id="filter_query" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search the catalogue">
+<input class="search-input" id="filter_query" type="search" autocomplete="off" spellcheck="false" placeholder="Search the catalogue">
+<p class="filter-status" id="filter_status" role="status"></p>
 </div>
 </div>
+<form class="filters" id="filters" aria-label="Filter the catalogue" hidden>
 <div class="filter-group" role="radiogroup" aria-labelledby="filter_category_label">
 <p class="label" id="filter_category_label">Category</p>
 <div class="chip-list">
@@ -1080,7 +1081,6 @@
 <label class="chip filter-chip"><input class="visually-hidden" type="radio" name="sort" value="name">A–Z</label>
 </div>
 </div>
-<p class="filter-status" id="filter_status" role="status"></p>
 </form>
 <main class="catalogue" id="catalogue" tabindex="-1">
 <section class="category" id="video--motion-production" aria-labelledby="video--motion-production-title">
@@ -3195,8 +3195,11 @@
 </div>
 <footer class="site-footer">
 <div class="site-footer-inner">
+<div class="site-footer-about">
+<p class="site-footer-name">Development &amp; Creative Resources</p>
 <p>Curated by Luis Alberto Martinez Riancho · Technical Director &amp; Creative Coder · Less Rain GmbH</p>
 <p>Original editorial content: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Linked projects keep their own licences.</p>
+</div>
 <ul class="footer-links">
 <li><a href="https://github.com/arenagroove/awesome-creative-dev-tools">Repository</a></li>
 <li><a href="https://github.com/arenagroove/awesome-creative-dev-tools/blob/main/Development-Creative-Resources.md">Canonical Markdown</a></li>

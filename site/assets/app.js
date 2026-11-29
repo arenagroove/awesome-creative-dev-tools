@@ -20,6 +20,8 @@
   // DOM
 
   const dom = {
+    root: document.documentElement,
+    searchBar: document.getElementById("search_bar"),
     form: document.getElementById("filters"),
     query: document.getElementById("filter_query"),
     status: document.getElementById("filter_status"),
@@ -31,7 +33,7 @@
     flatList: document.getElementById("flat_list"),
   };
 
-  if (!dom.form) return;
+  if (!dom.form || !dom.searchBar) return;
 
   const entries = [...document.querySelectorAll(".entry")].map((el) => ({
     el,
@@ -175,11 +177,18 @@
 
   window.addEventListener("hashchange", () => revealTarget(false));
 
+  // The search bar's height, so jumps to an entry stop below it (scroll-padding in styles.css).
+  const setSearchBarHeight = () =>
+    dom.root.style.setProperty("--search-bar-height", `${Math.ceil(dom.searchBar.offsetHeight)}px`);
+  new ResizeObserver(setSearchBarHeight).observe(dom.searchBar);
+
   // Initialisation
 
   readUrl();
   syncControls();
+  dom.searchBar.hidden = false;
   dom.form.hidden = false;
+  setSearchBarHeight();
   placeEntries();
   render();
   revealTarget(false);

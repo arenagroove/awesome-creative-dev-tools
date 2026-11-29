@@ -101,7 +101,7 @@
         "Toolkit"
       ],
       "description": "Creates deterministic Canvas-based animated videos with visual style presets, storyboard approval, music synchronization, and local FFmpeg rendering without React or Remotion.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animate"
     },
     {
@@ -116,7 +116,7 @@
         "Skill"
       ],
       "description": "Animates existing SVG, Mermaid, and other diagram material into explanatory sequences; exports MP4, GIF, SVG, and interactive HTML with timeline scrubbing. Includes rendering scripts and worked examples.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animated-diagrams"
     },
     {
@@ -131,7 +131,7 @@
         "Skill"
       ],
       "description": "Makes 55–70-second vertical videos with 2D characters in 3D scenes, rendered locally with Three.js and Remotion.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animated-shorts"
     },
     {
@@ -147,7 +147,7 @@
         "Toolkit"
       ],
       "description": "Comparative library of 39 procedural animation styles with editable SVG and Canvas implementations of the same short scene, including printmaking, painting, paper, and generative techniques. Demonstrated examples are short and silent; complex storytelling remains unverified.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animation-styles"
     },
     {
@@ -164,7 +164,7 @@
         "Application"
       ],
       "description": "Open-source Rust motion-graphics and compositing application with editable JSON projects, scriptable effects and keyframes, headless rendering, and agent access to project structure and frames. Experimental; Windows support is less mature, and After Effects project files are not supported.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#effectcraft"
     },
     {
@@ -180,7 +180,7 @@
         "MCP server"
       ],
       "description": "Local, agent-operated video processing toolkit with 42 FFmpeg tools for cutting, joining, reframing, captions, audio, platform exports, and output verification; also exposes an MCP server.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ffmpeg-skill"
     },
     {
@@ -196,7 +196,7 @@
         "Plugin"
       ],
       "description": "Filmmaking workflow covering Blender spatial previsualization, shot planning, continuity, color matching, sound design, and ComfyUI-based shot inspection. Full generation pipeline requires external APIs and additional dependencies.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#film-director"
     },
     {
@@ -212,7 +212,7 @@
         "Framework"
       ],
       "description": "Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hyperframes"
     },
     {
@@ -227,7 +227,7 @@
         "Skill collection"
       ],
       "description": "Collection of 56 motion-design skills covering typography, data visualization, explainers, procedural graphics, WebGL, and video workflows. Evaluate individual skills rather than installing the complete collection.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#iart-motion-skills"
     },
     {
@@ -243,7 +243,7 @@
         "Toolkit"
       ],
       "description": "Library of 99 code-driven film styles across 15 categories, with demonstration films and style-specific instructions for procedural animation, Three.js, Canvas, WebGL, and Blender. Rendering can be computationally demanding; installer creates a shared directory outside individual projects.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#lemo-opuscar"
     },
     {
@@ -261,7 +261,7 @@
         "Application"
       ],
       "description": "Local non-destructive video editor with transcript-based editing, captions, silence and retake removal, reframing, and editable timeline exports for DaVinci Resolve, Premiere Pro, and Final Cut Pro. Uses FFmpeg and local Whisper.cpp transcription; requires Node.js 24+. Pre-1.0; export fidelity not independently tested.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#makemyclip-editor"
     },
     {
@@ -277,7 +277,7 @@
         "Toolkit"
       ],
       "description": "Generates short animated videos with music and local MP4 rendering without Remotion or a video-generation API; experimental alternative to existing motion-production workflows.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion-director"
     },
     {
@@ -292,7 +292,7 @@
         "Skill collection"
       ],
       "description": "Reconstructs motion-design video as editable looping SVG and GSAP animation, with source-frame comparison and loop validation. Evaluate alongside reanimate and HyperFrames.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion2code"
     },
     {
@@ -307,7 +307,7 @@
         "Application"
       ],
       "description": "Open-source, agent-assisted motion-design studio for turning reference videos into editable motion graphics and exporting finished videos.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openmotion"
     },
     {
@@ -323,7 +323,7 @@
         "Library"
       ],
       "description": "Collection of 33 editable Remotion motion-design components with a browser studio for customization, ZIP downloads, and MP4 export. Predominantly Chinese documentation; silent output by design, and third-party assets retain their own licensing conditions.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#orencut"
     },
     {
@@ -339,7 +339,7 @@
         "Toolkit"
       ],
       "description": "Creates music-synchronized miniature paper theatres on rotating vinyl records using Blender scene templates, timing instructions, and rendering scripts. Requires Blender, Python, and FFmpeg; early-stage, with predominantly Chinese documentation.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#paper-vinyl"
     },
     {
@@ -357,7 +357,7 @@
         "Toolkit"
       ],
       "description": "Rust/Bevy GPU rendering engine for video, motion graphics, 3D scenes, and games from React/TypeScript compositions, with editable source and agent-oriented visual feedback. Performance claims remain independently unverified; Windows and Linux support is unstable.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#raea"
     },
     {
@@ -372,7 +372,7 @@
         "Skill collection"
       ],
       "description": "Official agent skills for React-based video production, including compositions, animation, captions, audio, previews, and rendering.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#remotion-skills"
     },
     {
@@ -389,7 +389,7 @@
         "Application"
       ],
       "description": "Local 3D cinematic previsualization for scene composition and camera placement; exports depth maps, object masks, camera geometry, and animated control sequences for ComfyUI. Portable Windows x64 build available. Early experiments demonstrate composition adherence, not general video-quality improvements; does not generate video itself.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#shotdepth"
     },
     {
@@ -404,7 +404,7 @@
         "Skill"
       ],
       "description": "Creates stylized product-interface illustrations and animated feature demonstrations with reusable React-based compositions, cursor animation, examples, and recording tools.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stageshow"
     },
     {
@@ -420,7 +420,7 @@
         "Toolkit"
       ],
       "description": "Produces illustrated narrative and explanatory videos with storyboard approval, local code rendering, per-shot caching, targeted revisions, narration, and captions. Demonstrated workflows depend on image-generation and voice tools.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stickman-video-director"
     },
     {
@@ -436,7 +436,7 @@
         "Application"
       ],
       "description": "Version management for agent-produced videos, preserving prompts, source, assets, and rendered outputs with side-by-side comparisons and timestamped feedback. Requires Git and FFmpeg; native Windows support is not established. Online sharing is optional.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#v2"
     },
     {
@@ -452,7 +452,7 @@
         "Toolkit"
       ],
       "description": "Creates narrated explainer videos from documents, websites, and codebases using HyperFrames, motion, illustration, and Three.js rendering engines, frame-level review, and automated quality checks. Multi-agent review may be resource-intensive.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#video-explainer"
     },
     {
@@ -467,7 +467,7 @@
         "Skill"
       ],
       "description": "Guides creation of cinematic, editable Remotion product videos using shot recipes, motion previews, beat synchronization, and sound design.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#video-shotcraft"
     },
     {
@@ -483,7 +483,7 @@
         "Library"
       ],
       "description": "Produces instrumental music from structured JSON scores and editable synthesizer patches, with 24 instruments, eight musical styles, track effects, deterministic WAV rendering, and a local browser studio. No runtime npm dependencies; musical quality requires listening tests.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#audio-creator-skill"
     },
     {
@@ -501,7 +501,7 @@
         "Library"
       ],
       "description": "Procedural sound-effects engine with 180 CC0 sound recipes, a lightweight Web Audio player, offline WAV/OGG rendering, and audio-analysis utilities for loudness, clipping, duration, and frequency characteristics. No external generation API required.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#plinkfx"
     },
     {
@@ -516,7 +516,7 @@
         "Skill collection"
       ],
       "description": "Applies the twelve classical animation principles to code-driven motion, including anticipation, arcs, timing, weight, follow-through, and overlapping action. A motion-design critique reference rather than a rendering engine.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animation-principles"
     },
     {
@@ -531,7 +531,7 @@
         "Skill collection"
       ],
       "description": "Engine-specific and general game-development skills covering Three.js, Phaser, PixiJS, procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-gamedev-agent-skills"
     },
     {
@@ -546,7 +546,7 @@
         "Skill collection"
       ],
       "description": "Focused design-engineering guidance for reviewing, improving, removing, and choreographing animations, diagnosing animation performance, and handling gestures. Select framework-independent guidance where appropriate.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#emil-kowalski-design-engineering-skills"
     },
     {
@@ -562,7 +562,7 @@
         "Plugin"
       ],
       "description": "Creates standalone interactive HTML explainers using Anime.js and SVG, with playback and export workflows; documents 16 animation patterns, six with runnable reference implementations.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#explanatory-animations"
     },
     {
@@ -577,7 +577,7 @@
         "Skill collection"
       ],
       "description": "Official guidance for building JavaScript animations with GSAP, including timelines, easing, ScrollTrigger, and plugins.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#gsap-skills"
     },
     {
@@ -593,7 +593,7 @@
         "Toolkit"
       ],
       "description": "Creates isometric interactive environments with procedural terrain, tilemaps, sprite atlases, depth sorting, occlusion, pathfinding, and camera controls; includes a dependency-free renderer and tested grid utilities.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#isometric-game-agent-skills"
     },
     {
@@ -609,7 +609,7 @@
         "Library"
       ],
       "description": "Creates interactive SVG line-art scenes with procedural walking, pointer reactions, and day/night transitions; uses framework-independent TypeScript modules and includes deterministic frame capture. Example tooling requires Node.js 22.18+.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#line-art-animation"
     },
     {
@@ -626,7 +626,7 @@
         "Application"
       ],
       "description": "Local agent-assisted browser-game creation and testing environment with editable HTML5/Three.js templates, development handbooks, automated playtesting, and playable HTML exports. Requires Node.js 22.18+, Git, and Git LFS; some generative asset workflows require external API keys.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#opengame"
     },
     {
@@ -641,7 +641,7 @@
         "Skill"
       ],
       "description": "Adapts books or textbook material into animated, narrated, interactive web experiences.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#papermorph"
     },
     {
@@ -657,7 +657,7 @@
         "Toolkit"
       ],
       "description": "Reverse-engineers game rules and recorded behavior into specifications and reimplementations in JavaScript, Rust, or Godot, then compares internal state to identify mismatches. Demonstrated on relatively simple games.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#rea-games"
     },
     {
@@ -672,7 +672,7 @@
         "Skill"
       ],
       "description": "Records a browser animation, recreates its motion in code, and compares the result frame by frame.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#reanimate"
     },
     {
@@ -688,7 +688,7 @@
         "Toolkit"
       ],
       "description": "Guides development of playable games from visual references, with four runnable Three.js examples, source assets, and visual comparisons. Existing examples do not require generation credentials; new asset generation may require paid fal.ai services. Not automatic image-to-game conversion.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#reference-to-game"
     },
     {
@@ -704,7 +704,7 @@
         "Plugin"
       ],
       "description": "Creates scroll-driven web experiences with reusable vanilla JS/CSS techniques for pinned scenes, transitions, video scrubbing, and browser-based visual checks.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#scroll-craft"
     },
     {
@@ -720,7 +720,7 @@
         "Plugin"
       ],
       "description": "Converts video or image sequences into scroll-controlled web presentations with FFmpeg frame preparation, frame-count checks, and a vanilla JavaScript scrub engine.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#scroll-views"
     },
     {
@@ -735,7 +735,7 @@
         "Skill"
       ],
       "description": "D3.js visualization skill with 30 standalone HTML examples for interactive charts, force graphs, Sankey diagrams, Voronoi, and transitions; early-stage repository.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#snow-d3"
     },
     {
@@ -751,7 +751,7 @@
         "Library"
       ],
       "description": "Creates animated stick-figure illustrations for explaining processes and product features, using a lightweight Canvas and Web Components runtime with visibility-triggered playback and reduced-motion support.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stick-scene"
     },
     {
@@ -766,7 +766,7 @@
         "Library"
       ],
       "description": "Animates typography as handwritten strokes while retaining selectable text; supports custom fonts, Web Components, and a framework-independent JavaScript core.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tegaki"
     },
     {
@@ -782,7 +782,7 @@
         "CLI"
       ],
       "description": "Framework-independent browser automation via CLI, with accessibility-tree inspection, element interaction, screenshots, performance tracing, profiling, and accessibility audits.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agent-browser"
     },
     {
@@ -799,7 +799,7 @@
         "Toolkit"
       ],
       "description": "Chrome DevTools Protocol automation with reusable Python interaction helpers and domain-specific skills; the engine is now integrated into Browser Use. Use an isolated browser profile rather than unrestricted production-session access.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#browser-harness"
     },
     {
@@ -816,7 +816,7 @@
         "CLI"
       ],
       "description": "Browser-native Chrome debugging and automation with computed CSS inspection, network and console diagnostics, performance tracing, request mocking, and screenshots; complements Firefox MCP and Playwright MCP.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#chrome-devtools-mcp"
     },
     {
@@ -831,7 +831,7 @@
         "MCP server"
       ],
       "description": "Mozilla’s MCP server for controlling a local Firefox browser and inspecting live pages, including DOM, console, network activity, screenshots, and debugging workflows.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#firefox-mcp"
     },
     {
@@ -846,7 +846,7 @@
         "MCP server"
       ],
       "description": "Browser automation MCP server using Playwright; lets AI agents navigate, interact with, and inspect web pages through structured accessibility snapshots and screenshots.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#playwright-mcp"
     },
     {
@@ -862,7 +862,7 @@
         "CLI"
       ],
       "description": "Records reproducible browser journeys before and after frontend changes, producing comparison videos or GIFs for pull-request reviews; designed around a Git workflow.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pr-preview"
     },
     {
@@ -878,7 +878,7 @@
         "Toolkit"
       ],
       "description": "Agent-guided 3D visualization with 22 reusable scene kits, 37 runnable Three.js studies, Blender workflows, and captured verification examples.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#3dviz-pro-max"
     },
     {
@@ -893,7 +893,7 @@
         "Skill"
       ],
       "description": "Interactive isometric illustrations of machines and systems, with SVG, optional WebGL effects, and a beta 3D mode.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anatomy"
     },
     {
@@ -908,7 +908,7 @@
         "Skill collection"
       ],
       "description": "28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships Blender-tested scripts and can complement Blender MCP.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills"
     },
     {
@@ -923,7 +923,7 @@
         "MCP server"
       ],
       "description": "Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-mcp"
     },
     {
@@ -939,7 +939,7 @@
         "Toolkit"
       ],
       "description": "Agent-guided reconstruction of mechanical reference images as procedural Three.js geometry, with animated disassembly, still-image approval, reference comparisons, and video export. Does not guarantee accurate image-to-3D conversion.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cutaway"
     },
     {
@@ -955,7 +955,7 @@
         "Toolkit"
       ],
       "description": "Builds interactive, rotatable stylized 3D dioramas using reusable Three.js components, constrained palettes, motion recipes, and per-entity frame verification; no React required.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#diorama"
     },
     {
@@ -971,7 +971,7 @@
         "Toolkit"
       ],
       "description": "Creates interactive mechanical engineering illustrations with procedural geometry, ink outlines, cross-sections, particle flows, gauges, mathematically driven motion, and browser validation. Includes working engine and bicycle-pump examples; not a general-purpose physics simulator.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#inkworks"
     },
     {
@@ -989,7 +989,7 @@
         "Library"
       ],
       "description": "Procedural 3D asset production with editable geometry and material source, preview rendering, structural checks, and GLB export. Runs locally; requires Node.js 22 or 24. Individual asset collections have separate licensing conditions.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#kiln"
     },
     {
@@ -1005,7 +1005,7 @@
         "Toolkit"
       ],
       "description": "Creates standalone interactive mechanical simulations with procedural geometry, machine-specific mathematical models, controls, exploded views, and section cuts; physical accuracy must be independently validated.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#machine-skill"
     },
     {
@@ -1021,7 +1021,7 @@
         "Toolkit"
       ],
       "description": "Eight workflows for procedural Three.js scenes, scroll-controlled films, transparent video, cursor-reactive rigs, exploded views, motion assets, browser verification, and frame capture. Includes reusable implementation code and validation tools.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#open-3d-skills"
     },
     {
@@ -1037,7 +1037,7 @@
         "Toolkit"
       ],
       "description": "Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges. Beta; requires macOS or Linux and OpenSCAD. No native Windows workflow documented; does not validate structural strength or manufacturability.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openscad-cad-skills"
     },
     {
@@ -1053,7 +1053,7 @@
         "Toolkit"
       ],
       "description": "Extracts equipment, valves, sensors, and connections from piping and instrumentation diagrams into structured knowledge graphs. Separates AI interpretation from deterministic graph processing and retains source locations, confidence, and unresolved uncertainties. Engineering findings require human verification.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pid-to-knowledge-graph"
     },
     {
@@ -1069,7 +1069,7 @@
         "Toolkit"
       ],
       "description": "Creates interactive digital paper dioramas, games, and pop-up scenes with procedural geometry, folding elements, layered shadows, and paper textures; includes 2D and 3D templates. Not a physical dieline generator.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#papercraft"
     },
     {
@@ -1084,7 +1084,7 @@
         "Plugin"
       ],
       "description": "Designs and animates folding paper mechanisms for pop-up cards and books; exports layered SVG cut, fold, and assembly sheets. Requires Blender 5.0+.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pop-up-pro"
     },
     {
@@ -1099,7 +1099,7 @@
         "Library"
       ],
       "description": "Blender-based parametric modeling library for geometry, materials, articulated assemblies, and exports including GLB, URDF, USD, IFC, OBJ, and STL. Requires compatible Python and bpy versions; articulation does not establish physical accuracy.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sand3d"
     },
     {
@@ -1114,7 +1114,7 @@
         "Skill"
       ],
       "description": "Turns a plain-language description of your stack into an architecture diagram with official logos.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stack-diagram"
     },
     {
@@ -1129,7 +1129,7 @@
         "Skill"
       ],
       "description": "Generates an interactive isometric architecture map and SYSTEM.md from shared structured data, with inspectable data flows and progressive disclosure. Exports self-contained HTML; accuracy depends on the source architecture.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#system-atlas"
     },
     {
@@ -1144,7 +1144,7 @@
         "Skill"
       ],
       "description": "Builds a standalone interactive 3D page where you can disassemble and inspect a machine.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#teardown"
     },
     {
@@ -1160,7 +1160,7 @@
         "Toolkit"
       ],
       "description": "Creates interactive architectural miniatures with deterministic construction timelines, procedural materials, animated structural components, and camera controls. Starter uses Vite, React, and Three.js; no video export.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-architecture-effects"
     },
     {
@@ -1175,7 +1175,7 @@
         "Skill"
       ],
       "description": "Guidance and examples for Three.js WebGPU and TSL, including GPU compute, particles, node materials, post-processing, and GPU-based simulations. Check compatibility with the current Three.js version.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-threejs-tsl"
     },
     {
@@ -1191,7 +1191,7 @@
         "CLI"
       ],
       "description": "Design reference with 32 visual styles, 64 palettes, runnable HTML examples, CSS variable and JSON token exports, and contrast checks. Best used as a reference rather than a mandatory design system.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#32-ui-design-styles"
     },
     {
@@ -1207,7 +1207,7 @@
         "Toolkit"
       ],
       "description": "Generates code-driven illustrations, drawing timelapses, interactive artwork, and animated films with 32 documented visual styles, reusable drawing functions, and procedural audio.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anidoodle"
     },
     {
@@ -1223,7 +1223,7 @@
         "MCP server"
       ],
       "description": "Discovers award-winning website references, screenshots, motion recordings, and design characteristics for visual research. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awwwards-mcp"
     },
     {
@@ -1239,7 +1239,7 @@
         "CLI"
       ],
       "description": "Scans live websites to extract design tokens, typography, layouts, responsive behavior, and motion; exports DTCG tokens, Tailwind themes, and Figma variables, with accessibility and visual-diff checks via CLI or MCP.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#design-extract-designlang"
     },
     {
@@ -1255,7 +1255,7 @@
         "Toolkit"
       ],
       "description": "Creates bespoke SVG icon families matching existing project design tokens and visual identity, with sample approval, batch validation, SVG sprite, individual icons, CSS, JSON manifest, and HTML catalogue. Requires Python 3.8+ without third-party Python dependencies.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#generate-icons"
     },
     {
@@ -1271,7 +1271,7 @@
         "Toolkit"
       ],
       "description": "Animates existing SVG artwork through simple and articulated animation workflows, with joint-based movement, masking, loop validation, and Lottie, GIF, and video exports. Local engine requires Node.js and dependencies; no Icons8 account required for the animation engine. Complex reconstruction quality requires testing.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#icons8-illustration-animator"
     },
     {
@@ -1286,7 +1286,7 @@
         "Skill collection"
       ],
       "description": "Provides design vocabulary and critique workflows for coding agents to review, audit, and improve interface quality.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#impeccable"
     },
     {
@@ -1302,7 +1302,7 @@
         "Library"
       ],
       "description": "Animated icon library and custom icon creation workflow with object-specific motion, three illustration styles, native JavaScript and Web Components, SVG/PNG exports, and geometric consistency checks.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#kubai-icons"
     },
     {
@@ -1317,7 +1317,7 @@
         "Skill collection"
       ],
       "description": "Creative coding and design skills covering SVG illustration styles, reference artwork, palettes, visual verification, shader effects, and interactive graphics. Select relevant skills rather than adopting the entire frontend workflow.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#meng-to-skills"
     },
     {
@@ -1333,7 +1333,7 @@
         "Toolkit"
       ],
       "description": "Experimental local agent-operated vector design and animation environment using standalone .pica.svg files, CSS keyframes, Web Animations API, visual inspection, browser previews, and deterministic frame capture. Exports SVG, raster images, and MP4; requires Bun, resvg, Chromium, and FFmpeg.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pica"
     },
     {
@@ -1349,7 +1349,7 @@
         "Toolkit"
       ],
       "description": "244 code-driven pixel-art effects and a skill for creating custom effects and exporting sprite sheets.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelfx"
     },
     {
@@ -1364,7 +1364,7 @@
         "Application"
       ],
       "description": "Interactive optical-illusion playground with adjustable parameters and PNG, SVG, WebM, and shareable-URL exports.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sakushi-lab"
     },
     {
@@ -1379,7 +1379,7 @@
         "Application"
       ],
       "description": "Creates barrier-grid animations from images, GIFs, or text, with live previews and print-sized PNG or paired A4 PDF exports.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#scanimation-studio"
     },
     {
@@ -1394,7 +1394,7 @@
         "Skill"
       ],
       "description": "Produces editable SVG spot illustrations from 12 defined layouts, with a design specification, examples, and validation scripts for consistent illustration sets.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#spotkit"
     },
     {
@@ -1410,7 +1410,7 @@
         "Toolkit"
       ],
       "description": "Reconstructs rotatable pseudo-3D pixel-art objects from four orthographic views using voxel carving and stacked layers; includes an HTML viewer, lighting, shadows, normal maps, and directional sprite-sheet export. Requires Python, Pillow, and NumPy.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sprite-stacking"
     },
     {
@@ -1427,7 +1427,7 @@
         "Toolkit"
       ],
       "description": "Composable SVG animation primitives and builders for logos, mascots, loaders, illustrations, and animated README demos, with snapshot tests and GitHub SVG compatibility checks.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg-animation-studio"
     },
     {
@@ -1443,7 +1443,7 @@
         "Toolkit"
       ],
       "description": "Three skills for illustration planning, editable vector illustration, and image-to-SVG reconstruction, with rendering and validation scripts. Accurate reconstruction of complex photographs is not established; check the current installation layout.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg-skills"
     },
     {
@@ -1459,7 +1459,7 @@
         "Plugin"
       ],
       "description": "Audits generic AI-looking interfaces and guides targeted improvements to layout, typography, spacing, copy, and motion; supports plain HTML/CSS and can optionally use Playwright for visual capture.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#unslop"
     },
     {
@@ -1475,7 +1475,7 @@
         "Toolkit"
       ],
       "description": "Specialized procedural visual experiments including woven curtain physics, swimming fish, perspective illusions, animated SVG logo reconstruction, 3D Chladni patterns, and optical distortion. Some skills require separate repositories; check individual licenses before commercial use.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vibe-motion-skills"
     },
     {
@@ -1491,7 +1491,7 @@
         "CLI"
       ],
       "description": "Combines axe-core, HTML_CodeSniffer, and Lighthouse for multi-page accessibility scans, sitemap discovery, authenticated sessions, and JSON, Markdown, or HTML reports. Includes manual verification workflows; automated scans do not establish WCAG conformance.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#accessibility-audit-skill"
     },
     {
@@ -1506,7 +1506,7 @@
         "Skill collection"
       ],
       "description": "Collection of engineering skills for AI coding agents covering specifications, planning, implementation, testing, code review, and quality gates.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#addy-osmani-agent-skills"
     },
     {
@@ -1522,7 +1522,7 @@
         "Toolkit"
       ],
       "description": "Generates interactive architecture diagrams, animated walkthroughs, and source-linked diagnostics for circular dependencies, coupling, complexity, and architecture-rule violations; exports offline HTML. PHP is not among the documented analysis languages.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#archify"
     },
     {
@@ -1537,7 +1537,7 @@
         "CLI"
       ],
       "description": "Syntax-aware CLI tool for structural code search, custom lint rules, and precise code rewriting; useful for auditing and refactoring source code.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ast-grep"
     },
     {
@@ -1552,7 +1552,7 @@
         "Skill"
       ],
       "description": "Helps research, build, and test native macOS apps with Swift and SwiftUI.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bama"
     },
     {
@@ -1567,7 +1567,7 @@
         "Skill collection"
       ],
       "description": "Two focused skills for identifying unnecessary architectural complexity and low-value tests. Use as a review workflow with explicit approval before refactoring or deleting tests.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#caldo-skills"
     },
     {
@@ -1585,7 +1585,7 @@
         "Application"
       ],
       "description": "Static code indexing and dependency analysis for PHP, JavaScript, and WordPress hooks, with call graphs, change-impact analysis, test selection, SQLite indexing, and offline HTML reports. Core analysis needs no LLM; dynamic PHP resolution is limited. Writes a local cache; use a working copy of protected archives. FSL-1.1-MIT license.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#code-graph"
     },
     {
@@ -1601,7 +1601,7 @@
         "CLI"
       ],
       "description": "Maps codebase architecture, dependencies, routes, and components into compact agent-readable context; offers a local HTML report and MCP tools. Writes generated documentation, so run on a working copy for read-only archives.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#codesight"
     },
     {
@@ -1617,7 +1617,7 @@
         "Application"
       ],
       "description": "Provides browser-based review of coding-agent plans, code diffs, running web apps, and HTML, with inline comments that agents can use as precise feedback.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#crit"
     },
     {
@@ -1634,7 +1634,7 @@
         "CLI"
       ],
       "description": "Profiles computational bottlenecks, captures function inputs and outputs, selectively ports hot functions to Rust, and verifies equivalence and performance with replay benchmarks and fallback. JavaScript support targets server-side runtimes rather than browsers; PHP integration requires FFI.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#fast-anything"
     },
     {
@@ -1651,7 +1651,7 @@
         "Toolkit"
       ],
       "description": "Combines coding guidance with static scans, post-edit feedback, and CI checks for 72 programming pitfalls across eight languages, including JavaScript and TypeScript. PHP is not supported; heuristic findings and automatic hooks require review.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#footgun-guard"
     },
     {
@@ -1667,7 +1667,7 @@
         "Reference"
       ],
       "description": "Modern native CSS techniques with working browser examples, source code, explanations, and attribution. Prioritizes platform features over unnecessary JavaScript and breakpoint-based implementations.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#good-css"
     },
     {
@@ -1684,7 +1684,7 @@
         "CLI"
       ],
       "description": "Builds queryable knowledge graphs from source code, documentation, SQL schemas, and configuration, with an interactive HTML explorer and machine-readable reports. Writes generated files and may modify agent configuration during setup; use isolated copies for legacy projects.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#graphify"
     },
     {
@@ -1700,7 +1700,7 @@
         "Library"
       ],
       "description": "Early-stage framework-independent CSS/JavaScript design system for human-agent collaboration interfaces, including workflow states, approvals, progress indicators, tokens, themes, and agent-readable design guidance. Documentation primarily in Portuguese.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hedesign"
     },
     {
@@ -1715,7 +1715,7 @@
         "Skill collection"
       ],
       "description": "Web platform guidance for coding agents covering native CSS, browser APIs, responsive design, accessibility, performance, and compatibility, with browser-based evaluations.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#modern-web-guidance"
     },
     {
@@ -1730,7 +1730,7 @@
         "Skill collection"
       ],
       "description": "Specialized PHP engineering skills for custom Rector rules, PHPStan extensions, Composer dependency upgrades, type safety, and GritQL structural transformations. Select individual skills; adoption is relatively limited.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#peter-fox-agent-skills"
     },
     {
@@ -1746,7 +1746,7 @@
         "Toolkit"
       ],
       "description": "Guides PHP 8.0–8.5 modernization through project inspection, static analysis, dry-run refactoring, and verification using PHPStan, Rector, PHP-CS-Fixer, PHPat, and Composer auditing. Adapt generic PHP conventions to WordPress projects; use working copies for legacy archives.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#php-modernization-skill"
     },
     {
@@ -1761,7 +1761,7 @@
         "Skill"
       ],
       "description": "Coding-agent skill for minimal, complete changes that reuse existing code and platform features, avoid unnecessary dependencies, and retain security checks and tests; includes code review and repository auditing workflows.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ponytail"
     },
     {
@@ -1776,7 +1776,7 @@
         "Skill"
       ],
       "description": "A workflow for studying an app, rebuilding its functionality, and testing the result.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#replica"
     },
     {
@@ -1793,7 +1793,7 @@
         "CLI"
       ],
       "description": "Rust-based source and configuration security scanner covering PHP, JavaScript, agent settings, exposed credentials, and dependency vulnerabilities, with baseline comparisons and JSON/SARIF reports. Pattern-based findings need review; OSV.dev checks require network access unless offline mode is selected.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#safe-anything"
     },
     {
@@ -1809,7 +1809,7 @@
         "Toolkit"
       ],
       "description": "Audits implementation integrity for false success, placeholders, silent capability downgrades, weakened tests, undocumented limits, scope reductions, and performance regressions. Includes standalone scanners, diff analysis, and synthetic fixtures; Python 3.8+ without third-party dependencies. Findings require manual verification and do not establish intent.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sandbagging-audit-skill"
     },
     {
@@ -1826,7 +1826,7 @@
         "Library"
       ],
       "description": "Framework-independent design system with reusable HTML/CSS components, page blocks, themes, a small JavaScript runtime, agent-readable documentation, and CLI markup validation. React integration is optional; early-stage adoption.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tray-ui"
     },
     {
@@ -1841,7 +1841,7 @@
         "Skill collection"
       ],
       "description": "Vercel’s agent skills for React/Next.js performance, component design, UI quality, accessibility, and web interface best practices.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vercel-agent-skills"
     },
     {
@@ -1856,7 +1856,7 @@
         "Skill collection"
       ],
       "description": "Addy Osmani’s framework-independent collection for web performance, Core Web Vitals, accessibility, SEO, and browser-based quality diagnostics. Distinct from the general Addy Osmani Agent Skills collection.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#web-quality-skills"
     },
     {
@@ -1871,7 +1871,7 @@
         "Skill"
       ],
       "description": "Official WordPress skill for registering machine-readable abilities, defining input schemas and permissions, and exposing capabilities through REST endpoints.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-api"
     },
     {
@@ -1886,7 +1886,7 @@
         "Skill"
       ],
       "description": "Builds or updates Gutenberg blocks, including block.json, rendering, and deprecations.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-block-development"
     },
     {
@@ -1901,7 +1901,7 @@
         "Skill"
       ],
       "description": "Official backend-focused WordPress performance workflow for WP-CLI profiling, query analysis, autoloaded options, object caching, cron, and before/after verification; targets WordPress 7.0+.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-performance"
     },
     {
@@ -1916,7 +1916,7 @@
         "Skill"
       ],
       "description": "Guides WordPress-aware PHP static analysis. Useful for reviewing a legacy plugin in a working copy.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-phpstan"
     },
     {
@@ -1931,7 +1931,7 @@
         "Skill"
       ],
       "description": "Runs WordPress in isolation so you can test one plugin behavior end to end.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-playground"
     },
     {
@@ -1946,7 +1946,7 @@
         "Skill"
       ],
       "description": "Guides PHP plugin development, including architecture, hooks, settings, and security checks.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-plugin-development"
     },
     {
@@ -1961,7 +1961,7 @@
         "Skill"
       ],
       "description": "Official WordPress skill for inspecting project architecture, tooling, test infrastructure, and version requirements; generates a structured JSON report before development.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-project-triage"
     },
     {
@@ -1976,7 +1976,7 @@
         "Skill"
       ],
       "description": "Guides custom WordPress REST endpoints, including schemas, authentication, and permissions.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-rest-api"
     },
     {
@@ -1991,7 +1991,7 @@
         "Skill"
       ],
       "description": "Official WordPress operational workflows for WP-CLI migrations, database inspection, search-and-replace, cron, cache management, multisite, and plugin maintenance, with environment checks and dry-run safeguards.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-wpcli-and-ops"
     },
     {
@@ -2006,7 +2006,7 @@
         "Skill collection"
       ],
       "description": "Skills covering context degradation, compression, memory, evaluation, and agent-system design; useful for diagnosing context and workflow failures.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agent-skills-for-context-engineering"
     },
     {
@@ -2022,7 +2022,7 @@
         "Plugin"
       ],
       "description": "Audits coding-agent instructions and project harness configuration (AGENTS.md, CLAUDE.md, hooks, CI) for broken references, conflicting guidance, and security or quality issues; core checks run locally without AI.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agentlint"
     },
     {
@@ -2038,7 +2038,7 @@
         "Application"
       ],
       "description": "Audits local coding-agent session logs across Claude Code, Codex, and other agents to examine tokens, estimated costs, latency, retries, failures, and slow tasks; produces diagnostic reports. Complements TokBurn with cross-agent session analysis.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agenttrace"
     },
     {
@@ -2054,7 +2054,7 @@
         "Plugin"
       ],
       "description": "Reduces agent verbosity, implementation complexity, and repetitive terminal or MCP output; publishes benchmarks and raw transcripts, including regressions. Windows support documented. Output compression may omit debugging context; token reductions do not guarantee equivalent subscription usage savings.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#chisle"
     },
     {
@@ -2070,7 +2070,7 @@
         "Toolkit"
       ],
       "description": "Inspects repositories before proposing project-specific CLAUDE.md instructions, path-specific rules, permissions, and optional hooks, with approval before writing configuration. Review generated permissions and hooks manually; Bash installation and Git assumptions limit native Windows applicability.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#claude-ready"
     },
     {
@@ -2087,7 +2087,7 @@
         "Framework"
       ],
       "description": "Evaluates agent skills through static validation, redundancy detection, and live comparisons of agent performance with and without skills. Static checks can run without an LLM; semantic and live evaluation require model access, and live evaluation normally requires Docker. Additional costs may apply.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#nvidia-skillevaluator"
     },
     {
@@ -2102,7 +2102,7 @@
         "CLI"
       ],
       "description": "Scans agent skills for prompt injection, unsafe code, excessive permissions, dependency risks, and MCP tool poisoning; exports Markdown, JSON, and SARIF reports. Static checks need no LLM; optional semantic analysis requires model access and live vulnerability checks contact OSV.dev. A clean scan is not a safety guarantee.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#nvidia-skillspector"
     },
     {
@@ -2117,7 +2117,7 @@
         "CLI"
       ],
       "description": "Cross-agent installer and loader for SKILL.md packages, supporting agents that use AGENTS.md and shared skill directories.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openskills"
     },
     {
@@ -2133,7 +2133,7 @@
         "Toolkit"
       ],
       "description": "Extracts successful agent sessions into reusable skills, using isolated execution trials, screenshot comparisons, evaluation records, and human approval. Experimental; requires tmux, another configured model, and repeated execution.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skill-distill"
     },
     {
@@ -2148,7 +2148,7 @@
         "Framework"
       ],
       "description": "Versioned skill evolution using isolated trials, regression checks, holdout tasks, instruction pruning, and rollback. Initial mock-runner CSV benchmark demonstrates evaluation infrastructure, not proven gains with production coding agents. Documented workflow requires Python 3.11+ and Linux Docker.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skill-dgm"
     },
     {
@@ -2163,7 +2163,7 @@
         "CLI"
       ],
       "description": "Static security scanner for agent skill files that flags suspicious commands, exposed secrets, and other risky patterns; not a safety guarantee.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skillcheck"
     },
     {
@@ -2179,7 +2179,7 @@
         "Application"
       ],
       "description": "Analyzes local Claude Code session logs to visualize token usage, API-equivalent costs, repeated file reads, costly sessions, and other potential inefficiencies; estimates are not subscription charges.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tokburn"
     },
     {
@@ -2194,7 +2194,7 @@
         "CLI"
       ],
       "description": "Generates and evaluates reusable agent skills from tasks or execution traces, with repeatable benchmarking of their effectiveness.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#upskill"
     },
     {
@@ -2209,7 +2209,7 @@
         "Skill"
       ],
       "description": "Turns a complex answer into one HTML page. Useful for technical reviews with screenshots and before-and-after comparisons.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#answer-me-with-html"
     },
     {
@@ -2224,7 +2224,7 @@
         "Skill"
       ],
       "description": "Creates editorial and technical diagrams using 52 diagram types, including architecture, decision trees, timelines, and service blueprints. Produces standalone HTML with inline SVG and brand-specific typography and colors, without a JavaScript runtime or build step.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#diagram-design"
     },
     {
@@ -2240,7 +2240,7 @@
         "Plugin"
       ],
       "description": "Three skills for generating standalone interactive HTML explainers from topics, documents, or codebases, including source checking and fact-verification workflows.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#explain-this"
     },
     {
@@ -2255,7 +2255,7 @@
         "Skill"
       ],
       "description": "Pressure-tests business ideas with simulated advisers and buyers.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#founder"
     },
     {
@@ -2271,7 +2271,7 @@
         "Toolkit"
       ],
       "description": "Researches recent developments across GitHub, Reddit, Hacker News, YouTube, X, and other sources using engagement signals and source material. Some sources require API credentials or authenticated browser sessions; popularity does not establish technical quality.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#last30days"
     },
     {
@@ -2286,7 +2286,7 @@
         "Skill"
       ],
       "description": "Uses Socratic questioning to help developers reconstruct and understand design decisions in existing or AI-generated codebases, supporting technical understanding and ownership.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#rederive"
     },
     {
@@ -2302,7 +2302,7 @@
         "Toolkit"
       ],
       "description": "Reconstructs presentation visual styles from reference slides, PDFs, or screenshots using HTML previews, visual review, editable PPTX export via PPT Master, and final comparison. Requires Python 3.12+, Node.js, and Playwright; complex slide fidelity and editability remain unverified.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ref-to-pptx"
     },
     {
@@ -2317,7 +2317,7 @@
         "Skill"
       ],
       "description": "Teaches one question at a time, with diagnostic placement, levels 0–5, spaced review, and a final assessment.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#socratic-tutor"
     },
     {
@@ -2333,7 +2333,7 @@
         "MCP server"
       ],
       "description": "Creates structured HTML technical reports and presentations with responsive navigation, automatic diagram layouts, numbered figures, cross-references, and visual validation. Local MCP server supports a restricted output directory and does not itself require an LLM API.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#visual-explainer"
     },
     {
@@ -2348,7 +2348,7 @@
         "Skill collection"
       ],
       "description": "Anthropic’s reference collection of agent skills, examples, templates, and document workflows for PDF, DOCX, PPTX, and XLSX.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anthropic-skills"
     },
     {
@@ -2363,7 +2363,7 @@
         "Reference"
       ],
       "description": "Anthropic developer-relations experiments with CLAUDE.md configurations, hooks, reusable skills, settings, and workflows, including implementation notes and limitations. Unsupported experiments rather than official best practices.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#claude-code-playground"
     },
     {
@@ -2378,7 +2378,7 @@
         "Skill collection"
       ],
       "description": "Collection of agent skills for web design, motion graphics, image generation, knowledge retrieval, and article presentation.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#garden-skills"
     },
     {
@@ -2393,7 +2393,7 @@
         "Application"
       ],
       "description": "Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#opencreator"
     },
     {
@@ -2408,7 +2408,7 @@
         "Directory"
       ],
       "description": "Reference collection for Blender, Three.js, CAD, procedural modeling, and agent-assisted 3D asset production.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-3d-skills"
     },
     {
@@ -2423,7 +2423,7 @@
         "Directory"
       ],
       "description": "Broad GitHub catalogue of agent skills and coding-agent workflows.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-agent-skills"
     },
     {
@@ -2438,7 +2438,7 @@
         "Directory"
       ],
       "description": "Catalogue of video, motion-graphics, and editing skills with maintainer-reported comparative execution tests and rendered examples; tests do not establish artistic quality.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-claude-video-skills"
     },
     {
@@ -2453,7 +2453,7 @@
         "Directory"
       ],
       "description": "Motion-specific catalogue covering web animation, video, Lottie, Rive, and motion QA.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-motion-design-agent-skills"
     },
     {
@@ -2468,7 +2468,7 @@
         "Directory"
       ],
       "description": "Indexes recent skill, plugin, and framework releases for agent harnesses.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#harness-hub"
     },
     {
@@ -2483,7 +2483,7 @@
         "Directory"
       ],
       "description": "Tracks emerging agent skills using repository growth signals; rankings are not quality or security endorsements.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hotskills"
     },
     {
@@ -2499,7 +2499,7 @@
         "Reference"
       ],
       "description": "Motion-production workflows, tool references, example skills, and quality checks across several rendering ecosystems.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion-tools-and-skills"
     },
     {
@@ -2514,7 +2514,7 @@
         "Directory"
       ],
       "description": "Tracks recently created agent-skill repositories and adoption signals; useful for discovering emerging resources. Rankings are not quality or security endorsements.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#the-skill-leaderboard"
     },
     {
@@ -2529,7 +2529,7 @@
         "Directory"
       ],
       "description": "Trending agent skills with time-range filters and rankings based on developer discussion; useful for discovering emerging repositories.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skilld-trending-skills"
     },
     {
@@ -2544,7 +2544,7 @@
         "Directory"
       ],
       "description": "Daily index of newly created GitHub repositories classified by technical purpose; useful for finding emerging specialized projects. Editorial assessments require independent verification.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tierlisttech"
     },
     {
@@ -2559,7 +2559,7 @@
         "Directory"
       ],
       "description": "Tracks hourly GitHub trending activity, including an agent-skills topic feed.",
-      "listed": null,
+      "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#upstar"
     }
   ]

@@ -1,0 +1,2566 @@
+{
+  "title": "Development & Creative Resources",
+  "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
+  "updated": "2026-11-29",
+  "language": "en",
+  "curator": {
+    "name": "Luis Alberto Martinez Riancho",
+    "role": "Technical Director & Creative Coder"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "site_url": "https://arenagroove.github.io/awesome-creative-dev-tools/",
+  "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
+  "source": "Development-Creative-Resources.md",
+  "counts": {
+    "resources": 147,
+    "categories": 11,
+    "discovery_sources": 11
+  },
+  "fields": {
+    "listed": "Date the entry's URL first appeared in the public repository's git history; null if not yet committed.",
+    "type": "The curator's verbatim type label.",
+    "facets": "Normalised types derived from the type label for filtering."
+  },
+  "categories": [
+    {
+      "id": "video--motion-production",
+      "name": "Video & Motion Production",
+      "count": 24
+    },
+    {
+      "id": "audio--sound-design",
+      "name": "Audio & Sound Design",
+      "count": 2
+    },
+    {
+      "id": "web-animation--interactive-experiences",
+      "name": "Web Animation & Interactive Experiences",
+      "count": 17
+    },
+    {
+      "id": "browser-inspection--automation",
+      "name": "Browser Inspection & Automation",
+      "count": 6
+    },
+    {
+      "id": "3d--technical-visualization",
+      "name": "3D & Technical Visualization",
+      "count": 20
+    },
+    {
+      "id": "design--visual-effects",
+      "name": "Design & Visual Effects",
+      "count": 19
+    },
+    {
+      "id": "software-development--code-quality",
+      "name": "Software Development & Code Quality",
+      "count": 24
+    },
+    {
+      "id": "wordpress-development",
+      "name": "WordPress Development",
+      "count": 9
+    },
+    {
+      "id": "agent-systems--skill-management",
+      "name": "Agent Systems & Skill Management",
+      "count": 13
+    },
+    {
+      "id": "research-learning--communication",
+      "name": "Research, Learning & Communication",
+      "count": 9
+    },
+    {
+      "id": "skill-collections--creative-workspaces",
+      "name": "Skill Collections & Creative Workspaces",
+      "count": 4
+    },
+    {
+      "id": "discovery-sources",
+      "name": "Discovery Sources",
+      "count": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "animate",
+      "name": "Animate",
+      "url": "https://github.com/cth9191/animate",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + Canvas rendering toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Creates deterministic Canvas-based animated videos with visual style presets, storyboard approval, music synchronization, and local FFmpeg rendering without React or Remotion.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animate"
+    },
+    {
+      "id": "animated-diagrams",
+      "name": "Animated Diagrams",
+      "url": "https://github.com/omkamal/animated-diagrams-skill",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Animates existing SVG, Mermaid, and other diagram material into explanatory sequences; exports MP4, GIF, SVG, and interactive HTML with timeline scrubbing. Includes rendering scripts and worked examples.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animated-diagrams"
+    },
+    {
+      "id": "animated-shorts",
+      "name": "Animated Shorts",
+      "url": "https://github.com/mromidev/claude-animated-shorts",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Makes 55–70-second vertical videos with 2D characters in 3D scenes, rendered locally with Three.js and Remotion.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animated-shorts"
+    },
+    {
+      "id": "animation-styles",
+      "name": "Animation Styles",
+      "url": "https://github.com/deenukhan/animation-styles",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + Remotion toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Comparative library of 39 procedural animation styles with editable SVG and Canvas implementations of the same short scene, including printmaking, painting, paper, and generative techniques. Demonstrated examples are short and silent; complex storytelling remains unverified.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animation-styles"
+    },
+    {
+      "id": "effectcraft",
+      "name": "EffectCraft",
+      "url": "https://github.com/storytold/effectcraft",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Application + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "description": "Open-source Rust motion-graphics and compositing application with editable JSON projects, scriptable effects and keyframes, headless rendering, and agent access to project structure and frames. Experimental; Windows support is less mature, and After Effects project files are not supported.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#effectcraft"
+    },
+    {
+      "id": "ffmpeg-skill",
+      "name": "FFmpeg Skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + MCP server",
+      "facets": [
+        "Skill",
+        "MCP server"
+      ],
+      "description": "Local, agent-operated video processing toolkit with 42 FFmpeg tools for cutting, joining, reframing, captions, audio, platform exports, and output verification; also exposes an MCP server.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ffmpeg-skill"
+    },
+    {
+      "id": "film-director",
+      "name": "Film Director",
+      "url": "https://github.com/memoryoffish/film-director-skill-plugin",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + Claude plugin",
+      "facets": [
+        "Skill",
+        "Plugin"
+      ],
+      "description": "Filmmaking workflow covering Blender spatial previsualization, shot planning, continuity, color matching, sound design, and ComfyUI-based shot inspection. Full generation pipeline requires external APIs and additional dependencies.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#film-director"
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Framework + skill collection",
+      "facets": [
+        "Skill collection",
+        "Framework"
+      ],
+      "description": "Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hyperframes"
+    },
+    {
+      "id": "iart-motion-skills",
+      "name": "iart Motion Skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Collection of 56 motion-design skills covering typography, data visualization, explainers, procedural graphics, WebGL, and video workflows. Evaluate individual skills rather than installing the complete collection.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#iart-motion-skills"
+    },
+    {
+      "id": "lemo-opuscar",
+      "name": "Lemo-Opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + procedural filmmaking toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Library of 99 code-driven film styles across 15 categories, with demonstration films and style-specific instructions for procedural animation, Three.js, Canvas, WebGL, and Blender. Rendering can be computationally demanding; installer creates a shared directory outside individual projects.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#lemo-opuscar"
+    },
+    {
+      "id": "makemyclip-editor",
+      "name": "MakeMyClip Editor",
+      "url": "https://github.com/MakeMyClip/editor",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Application + skill + CLI + MCP server",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "description": "Local non-destructive video editor with transcript-based editing, captions, silence and retake removal, reframing, and editable timeline exports for DaVinci Resolve, Premiere Pro, and Final Cut Pro. Uses FFmpeg and local Whisper.cpp transcription; requires Node.js 24+. Pre-1.0; export fidelity not independently tested.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#makemyclip-editor"
+    },
+    {
+      "id": "motion-director",
+      "name": "Motion Director",
+      "url": "https://github.com/hideewsj-maker/motion-skills",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + rendering engine",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Generates short animated videos with music and local MP4 rendering without Remotion or a video-generation API; experimental alternative to existing motion-production workflows.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion-director"
+    },
+    {
+      "id": "motion2code",
+      "name": "Motion2Code",
+      "url": "https://github.com/lovisdotio/motion2code",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Reconstructs motion-design video as editable looping SVG and GSAP animation, with source-frame comparison and loop validation. Evaluate alongside reanimate and HyperFrames.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion2code"
+    },
+    {
+      "id": "openmotion",
+      "name": "OpenMotion",
+      "url": "https://github.com/nexu-io/openmotion",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Application",
+      "facets": [
+        "Application"
+      ],
+      "description": "Open-source, agent-assisted motion-design studio for turning reference videos into editable motion graphics and exporting finished videos.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openmotion"
+    },
+    {
+      "id": "orencut",
+      "name": "OrenCut",
+      "url": "https://github.com/OrenFang/orencut",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Motion component library + skill",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "description": "Collection of 33 editable Remotion motion-design components with a browser studio for customization, ZIP downloads, and MP4 export. Predominantly Chinese documentation; silent output by design, and third-party assets retain their own licensing conditions.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#orencut"
+    },
+    {
+      "id": "paper-vinyl",
+      "name": "Paper Vinyl",
+      "url": "https://github.com/Rain-dust/paper-vinyl",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + Blender rendering templates",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Creates music-synchronized miniature paper theatres on rotating vinyl records using Blender scene templates, timing instructions, and rendering scripts. Requires Blender, Python, and FFmpeg; early-stage, with predominantly Chinese documentation.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#paper-vinyl"
+    },
+    {
+      "id": "raea",
+      "name": "raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Rendering engine + desktop application + CLI + skill collection",
+      "facets": [
+        "Skill collection",
+        "CLI",
+        "Application",
+        "Toolkit"
+      ],
+      "description": "Rust/Bevy GPU rendering engine for video, motion graphics, 3D scenes, and games from React/TypeScript compositions, with editable source and agent-oriented visual feedback. Performance claims remain independently unverified; Windows and Linux support is unstable.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#raea"
+    },
+    {
+      "id": "remotion-skills",
+      "name": "Remotion Skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Official agent skills for React-based video production, including compositions, animation, captions, audio, previews, and rendering.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#remotion-skills"
+    },
+    {
+      "id": "shotdepth",
+      "name": "ShotDepth",
+      "url": "https://github.com/MlTt-Z/ShotDepth",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "3D application + Python CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "description": "Local 3D cinematic previsualization for scene composition and camera placement; exports depth maps, object masks, camera geometry, and animated control sequences for ComfyUI. Portable Windows x64 build available. Early experiments demonstrate composition adherence, not general video-quality improvements; does not generate video itself.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#shotdepth"
+    },
+    {
+      "id": "stageshow",
+      "name": "Stageshow",
+      "url": "https://github.com/benjitaylor/skills",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Creates stylized product-interface illustrations and animated feature demonstrations with reusable React-based compositions, cursor animation, examples, and recording tools.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stageshow"
+    },
+    {
+      "id": "stickman-video-director",
+      "name": "Stickman Video Director",
+      "url": "https://github.com/kaomei/stickman-video-director",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + rendering toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Produces illustrated narrative and explanatory videos with storyboard approval, local code rendering, per-shot caching, targeted revisions, narration, and captions. Demonstrated workflows depend on image-generation and voice tools.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stickman-video-director"
+    },
+    {
+      "id": "v2",
+      "name": "v2",
+      "url": "https://github.com/agentnativeinc/v2",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "CLI + local video review interface",
+      "facets": [
+        "CLI",
+        "Application"
+      ],
+      "description": "Version management for agent-produced videos, preserving prompts, source, assets, and rendered outputs with side-by-side comparisons and timestamped feedback. Requires Git and FFmpeg; native Windows support is not established. Online sharing is optional.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#v2"
+    },
+    {
+      "id": "video-explainer",
+      "name": "Video Explainer",
+      "url": "https://github.com/petergyang/video-explainer",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + rendering pipeline",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Creates narrated explainer videos from documents, websites, and codebases using HyperFrames, motion, illustration, and Three.js rendering engines, frame-level review, and automated quality checks. Multi-agent review may be resource-intensive.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#video-explainer"
+    },
+    {
+      "id": "video-shotcraft",
+      "name": "Video Shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Guides creation of cinematic, editable Remotion product videos using shot recipes, motion previews, beat synchronization, and sound design.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#video-shotcraft"
+    },
+    {
+      "id": "audio-creator-skill",
+      "name": "Audio Creator Skill",
+      "url": "https://github.com/hec-ovi/audio-creator-skill",
+      "kind": "resource",
+      "category": "Audio & Sound Design",
+      "category_id": "audio--sound-design",
+      "type": "Skill + JavaScript synthesizer",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "description": "Produces instrumental music from structured JSON scores and editable synthesizer patches, with 24 instruments, eight musical styles, track effects, deterministic WAV rendering, and a local browser studio. No runtime npm dependencies; musical quality requires listening tests.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#audio-creator-skill"
+    },
+    {
+      "id": "plinkfx",
+      "name": "plinkfx",
+      "url": "https://github.com/maximilianfeix/plinkfx",
+      "kind": "resource",
+      "category": "Audio & Sound Design",
+      "category_id": "audio--sound-design",
+      "type": "Skill + JavaScript library + CLI + MCP server",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Library"
+      ],
+      "description": "Procedural sound-effects engine with 180 CC0 sound recipes, a lightweight Web Audio player, offline WAV/OGG rendering, and audio-analysis utilities for loudness, clipping, duration, and frequency characteristics. No external generation API required.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#plinkfx"
+    },
+    {
+      "id": "animation-principles",
+      "name": "Animation Principles",
+      "url": "https://github.com/dylantarre/animation-principles",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Applies the twelve classical animation principles to code-driven motion, including anticipation, arcs, timing, weight, follow-through, and overlapping action. A motion-design critique reference rather than a rendering engine.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animation-principles"
+    },
+    {
+      "id": "awesome-gamedev-agent-skills",
+      "name": "Awesome Gamedev Agent Skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Engine-specific and general game-development skills covering Three.js, Phaser, PixiJS, procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-gamedev-agent-skills"
+    },
+    {
+      "id": "emil-kowalski-design-engineering-skills",
+      "name": "Emil Kowalski Design Engineering Skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Focused design-engineering guidance for reviewing, improving, removing, and choreographing animations, diagnosing animation performance, and handling gestures. Select framework-independent guidance where appropriate.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#emil-kowalski-design-engineering-skills"
+    },
+    {
+      "id": "explanatory-animations",
+      "name": "Explanatory Animations",
+      "url": "https://github.com/NightZpy/explanatory-animations-skill",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill + Claude plugin",
+      "facets": [
+        "Skill",
+        "Plugin"
+      ],
+      "description": "Creates standalone interactive HTML explainers using Anime.js and SVG, with playback and export workflows; documents 16 animation patterns, six with runnable reference implementations.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#explanatory-animations"
+    },
+    {
+      "id": "gsap-skills",
+      "name": "GSAP Skills",
+      "url": "https://github.com/greensock/gsap-skills",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Official guidance for building JavaScript animations with GSAP, including timelines, easing, ScrollTrigger, and plugins.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#gsap-skills"
+    },
+    {
+      "id": "isometric-game-agent-skills",
+      "name": "Isometric Game Agent Skills",
+      "url": "https://github.com/0xheycat/isometric-game-skills",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill collection + Canvas2D toolkit",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "description": "Creates isometric interactive environments with procedural terrain, tilemaps, sprite atlases, depth sorting, occlusion, pathfinding, and camera controls; includes a dependency-free renderer and tested grid utilities.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#isometric-game-agent-skills"
+    },
+    {
+      "id": "line-art-animation",
+      "name": "Line Art Animation",
+      "url": "https://github.com/JDhruv14/line-art-animation",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill + TypeScript library",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "description": "Creates interactive SVG line-art scenes with procedural walking, pointer reactions, and day/night transitions; uses framework-independent TypeScript modules and includes deterministic frame capture. Example tooling requires Node.js 22.18+.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#line-art-animation"
+    },
+    {
+      "id": "opengame",
+      "name": "OpenGame",
+      "url": "https://github.com/nexu-io/opengame",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Application + skill collection + MCP server",
+      "facets": [
+        "Skill collection",
+        "MCP server",
+        "Application"
+      ],
+      "description": "Local agent-assisted browser-game creation and testing environment with editable HTML5/Three.js templates, development handbooks, automated playtesting, and playable HTML exports. Requires Node.js 22.18+, Git, and Git LFS; some generative asset workflows require external API keys.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#opengame"
+    },
+    {
+      "id": "papermorph",
+      "name": "Papermorph",
+      "url": "https://github.com/DozenTwelve/Papermorph",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Adapts books or textbook material into animated, narrated, interactive web experiences.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#papermorph"
+    },
+    {
+      "id": "rea-games",
+      "name": "REA Games",
+      "url": "https://github.com/erkamyaman/rea-games",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill + behavioral verification toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Reverse-engineers game rules and recorded behavior into specifications and reimplementations in JavaScript, Rust, or Godot, then compares internal state to identify mismatches. Demonstrated on relatively simple games.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#rea-games"
+    },
+    {
+      "id": "reanimate",
+      "name": "reanimate",
+      "url": "https://github.com/NiazMorshed2007/reanimate",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Records a browser animation, recreates its motion in code, and compares the result frame by frame.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#reanimate"
+    },
+    {
+      "id": "reference-to-game",
+      "name": "Reference to Game",
+      "url": "https://github.com/gokayfem/reference-to-game",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill + Python toolkit + Three.js examples",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Guides development of playable games from visual references, with four runnable Three.js examples, source assets, and visual comparisons. Existing examples do not require generation credentials; new asset generation may require paid fal.ai services. Not automatic image-to-game conversion.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#reference-to-game"
+    },
+    {
+      "id": "scroll-craft",
+      "name": "Scroll Craft",
+      "url": "https://github.com/nateherkai/scroll-craft",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill + Claude plugin",
+      "facets": [
+        "Skill",
+        "Plugin"
+      ],
+      "description": "Creates scroll-driven web experiences with reusable vanilla JS/CSS techniques for pinned scenes, transitions, video scrubbing, and browser-based visual checks.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#scroll-craft"
+    },
+    {
+      "id": "scroll-views",
+      "name": "Scroll Views",
+      "url": "https://github.com/0x0pharaoh/scroll-view-skill",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill + Claude plugin",
+      "facets": [
+        "Skill",
+        "Plugin"
+      ],
+      "description": "Converts video or image sequences into scroll-controlled web presentations with FFmpeg frame preparation, frame-count checks, and a vanilla JavaScript scrub engine.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#scroll-views"
+    },
+    {
+      "id": "snow-d3",
+      "name": "Snow D3",
+      "url": "https://github.com/jiannanya/snow-d3",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "D3.js visualization skill with 30 standalone HTML examples for interactive charts, force graphs, Sankey diagrams, Voronoi, and transitions; early-stage repository.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#snow-d3"
+    },
+    {
+      "id": "stick-scene",
+      "name": "Stick Scene",
+      "url": "https://github.com/nilbuild/stick-scene",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill + JavaScript runtime",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "description": "Creates animated stick-figure illustrations for explaining processes and product features, using a lightweight Canvas and Web Components runtime with visibility-triggered playback and reduced-motion support.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stick-scene"
+    },
+    {
+      "id": "tegaki",
+      "name": "Tegaki",
+      "url": "https://github.com/gkurt/tegaki",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "JavaScript library",
+      "facets": [
+        "Library"
+      ],
+      "description": "Animates typography as handwritten strokes while retaining selectable text; supports custom fonts, Web Components, and a framework-independent JavaScript core.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tegaki"
+    },
+    {
+      "id": "agent-browser",
+      "name": "Agent Browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "CLI tool + agent skills",
+      "facets": [
+        "Skill collection",
+        "CLI"
+      ],
+      "description": "Framework-independent browser automation via CLI, with accessibility-tree inspection, element interaction, screenshots, performance tracing, profiling, and accessibility audits.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agent-browser"
+    },
+    {
+      "id": "browser-harness",
+      "name": "Browser Harness",
+      "url": "https://github.com/browser-use/browser-harness",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "CLI + skill + browser automation engine",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Toolkit"
+      ],
+      "description": "Chrome DevTools Protocol automation with reusable Python interaction helpers and domain-specific skills; the engine is now integrated into Browser Use. Use an isolated browser profile rather than unrestricted production-session access.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#browser-harness"
+    },
+    {
+      "id": "chrome-devtools-mcp",
+      "name": "Chrome DevTools MCP",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "MCP server + CLI + agent skills",
+      "facets": [
+        "Skill collection",
+        "MCP server",
+        "CLI"
+      ],
+      "description": "Browser-native Chrome debugging and automation with computed CSS inspection, network and console diagnostics, performance tracing, request mocking, and screenshots; complements Firefox MCP and Playwright MCP.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#chrome-devtools-mcp"
+    },
+    {
+      "id": "firefox-mcp",
+      "name": "Firefox MCP",
+      "url": "https://github.com/mozilla/firefox-mcp",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "MCP server",
+      "facets": [
+        "MCP server"
+      ],
+      "description": "Mozilla’s MCP server for controlling a local Firefox browser and inspecting live pages, including DOM, console, network activity, screenshots, and debugging workflows.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#firefox-mcp"
+    },
+    {
+      "id": "playwright-mcp",
+      "name": "Playwright MCP",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "MCP server",
+      "facets": [
+        "MCP server"
+      ],
+      "description": "Browser automation MCP server using Playwright; lets AI agents navigate, interact with, and inspect web pages through structured accessibility snapshots and screenshots.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#playwright-mcp"
+    },
+    {
+      "id": "pr-preview",
+      "name": "PR Preview",
+      "url": "https://github.com/QwertyBit-Ventures/pr-preview",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "CLI tool + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI"
+      ],
+      "description": "Records reproducible browser journeys before and after frontend changes, producing comparison videos or GIFs for pull-request reviews; designed around a Git workflow.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pr-preview"
+    },
+    {
+      "id": "3dviz-pro-max",
+      "name": "3Dviz Pro Max",
+      "url": "https://github.com/viettranx/3dviz-pro-max",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Agent-guided 3D visualization with 22 reusable scene kits, 37 runnable Three.js studies, Blender workflows, and captured verification examples.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#3dviz-pro-max"
+    },
+    {
+      "id": "anatomy",
+      "name": "Anatomy",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Interactive isometric illustrations of machines and systems, with SVG, optional WebGL effects, and a beta 3D mode.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anatomy"
+    },
+    {
+      "id": "blender-agent-skills",
+      "name": "Blender Agent Skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships Blender-tested scripts and can complement Blender MCP.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills"
+    },
+    {
+      "id": "blender-mcp",
+      "name": "Blender MCP",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "MCP server",
+      "facets": [
+        "MCP server"
+      ],
+      "description": "Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-mcp"
+    },
+    {
+      "id": "cutaway",
+      "name": "Cutaway",
+      "url": "https://github.com/Nyxera0x/cutaway",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Agent-guided reconstruction of mechanical reference images as procedural Three.js geometry, with animated disassembly, still-image approval, reference comparisons, and video export. Does not guarantee accurate image-to-3D conversion.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cutaway"
+    },
+    {
+      "id": "diorama",
+      "name": "Diorama",
+      "url": "https://github.com/sloemo01/diorama",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Builds interactive, rotatable stylized 3D dioramas using reusable Three.js components, constrained palettes, motion recipes, and per-entity frame verification; no React required.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#diorama"
+    },
+    {
+      "id": "inkworks",
+      "name": "Inkworks",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Creates interactive mechanical engineering illustrations with procedural geometry, ink outlines, cross-sections, particle flows, gauges, mathematically driven motion, and browser validation. Includes working engine and bicycle-pump examples; not a general-purpose physics simulator.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#inkworks"
+    },
+    {
+      "id": "kiln",
+      "name": "Kiln",
+      "url": "https://github.com/instruktlabs/kiln",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + CLI + MCP server + JavaScript/TypeScript SDK",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Library"
+      ],
+      "description": "Procedural 3D asset production with editable geometry and material source, preview rendering, structural checks, and GLB export. Runs locally; requires Node.js 22 or 24. Individual asset collections have separate licensing conditions.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#kiln"
+    },
+    {
+      "id": "machine-skill",
+      "name": "Machine Skill",
+      "url": "https://github.com/AirsupHQ/machine-skill",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Creates standalone interactive mechanical simulations with procedural geometry, machine-specific mathematical models, controls, exploded views, and section cuts; physical accuracy must be independently validated.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#machine-skill"
+    },
+    {
+      "id": "open-3d-skills",
+      "name": "Open 3D Skills",
+      "url": "https://github.com/Moh4696/open-3d-skills",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill collection + JavaScript toolkit",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "description": "Eight workflows for procedural Three.js scenes, scroll-controlled films, transparent video, cursor-reactive rigs, exploded views, motion assets, browser verification, and frame capture. Includes reusable implementation code and validation tools.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#open-3d-skills"
+    },
+    {
+      "id": "openscad-cad-skills",
+      "name": "OpenSCAD CAD Skills",
+      "url": "https://github.com/Altern92/openscad-cad-skills",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill collection + validation toolkit",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "description": "Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges. Beta; requires macOS or Linux and OpenSCAD. No native Windows workflow documented; does not validate structural strength or manufacturability.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openscad-cad-skills"
+    },
+    {
+      "id": "pid-to-knowledge-graph",
+      "name": "P&ID to Knowledge Graph",
+      "url": "https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Python processing toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Extracts equipment, valves, sensors, and connections from piping and instrumentation diagrams into structured knowledge graphs. Separates AI interpretation from deterministic graph processing and retains source locations, confidence, and unresolved uncertainties. Engineering findings require human verification.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pid-to-knowledge-graph"
+    },
+    {
+      "id": "papercraft",
+      "name": "Papercraft",
+      "url": "https://github.com/xikhar/papercraft",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + creative coding templates",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Creates interactive digital paper dioramas, games, and pop-up scenes with procedural geometry, folding elements, layered shadows, and paper textures; includes 2D and 3D templates. Not a physical dieline generator.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#papercraft"
+    },
+    {
+      "id": "pop-up-pro",
+      "name": "Pop-Up Pro",
+      "url": "https://github.com/Liatach/Pop-UpPro",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Blender add-on",
+      "facets": [
+        "Plugin"
+      ],
+      "description": "Designs and animates folding paper mechanisms for pop-up cards and books; exports layered SVG cut, fold, and assembly sheets. Requires Blender 5.0+.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pop-up-pro"
+    },
+    {
+      "id": "sand3d",
+      "name": "Sand3D",
+      "url": "https://github.com/Sandflow-ai/sand3d",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Python library",
+      "facets": [
+        "Library"
+      ],
+      "description": "Blender-based parametric modeling library for geometry, materials, articulated assemblies, and exports including GLB, URDF, USD, IFC, OBJ, and STL. Requires compatible Python and bpy versions; articulation does not establish physical accuracy.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sand3d"
+    },
+    {
+      "id": "stack-diagram",
+      "name": "stack-diagram",
+      "url": "https://github.com/caru-ini/stack-diagram",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Turns a plain-language description of your stack into an architecture diagram with official logos.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stack-diagram"
+    },
+    {
+      "id": "system-atlas",
+      "name": "System Atlas",
+      "url": "https://github.com/inkboard/system-atlas",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Generates an interactive isometric architecture map and SYSTEM.md from shared structured data, with inspectable data flows and progressive disclosure. Exports self-contained HTML; accuracy depends on the source architecture.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#system-atlas"
+    },
+    {
+      "id": "teardown",
+      "name": "teardown",
+      "url": "https://github.com/elvarofficial/teardown",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Builds a standalone interactive 3D page where you can disassemble and inspect a machine.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#teardown"
+    },
+    {
+      "id": "threejs-architecture-effects",
+      "name": "Three.js Architecture Effects",
+      "url": "https://github.com/lhlGitHub/threejs-architecture-effects",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + interactive 3D starter",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Creates interactive architectural miniatures with deterministic construction timelines, procedural materials, animated structural components, and camera controls. Starter uses Vite, React, and Three.js; no video export.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-architecture-effects"
+    },
+    {
+      "id": "webgpu-threejs-tsl",
+      "name": "WebGPU Three.js TSL",
+      "url": "https://github.com/dgreenheck/webgpu-claude-skill",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Guidance and examples for Three.js WebGPU and TSL, including GPU compute, particles, node materials, post-processing, and GPU-based simulations. Check compatibility with the current Three.js version.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-threejs-tsl"
+    },
+    {
+      "id": "32-ui-design-styles",
+      "name": "32 UI Design Styles",
+      "url": "https://github.com/Spikesix/32-ui-design-styles",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + offline Python CLI",
+      "facets": [
+        "Skill",
+        "CLI"
+      ],
+      "description": "Design reference with 32 visual styles, 64 palettes, runnable HTML examples, CSS variable and JSON token exports, and contrast checks. Best used as a reference rather than a mandatory design system.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#32-ui-design-styles"
+    },
+    {
+      "id": "anidoodle",
+      "name": "anidoodle",
+      "url": "https://github.com/alexgreensh/anidoodle",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + procedural rendering engine",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Generates code-driven illustrations, drawing timelapses, interactive artwork, and animated films with 32 documented visual styles, reusable drawing functions, and procedural audio.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anidoodle"
+    },
+    {
+      "id": "awwwards-mcp",
+      "name": "Awwwards MCP",
+      "url": "https://github.com/INSANE0777/Awwwards-mcp",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "MCP server + agent skills",
+      "facets": [
+        "Skill collection",
+        "MCP server"
+      ],
+      "description": "Discovers award-winning website references, screenshots, motion recordings, and design characteristics for visual research. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awwwards-mcp"
+    },
+    {
+      "id": "design-extract-designlang",
+      "name": "Design Extract (designlang)",
+      "url": "https://github.com/Manavarya09/design-extract",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI"
+      ],
+      "description": "Scans live websites to extract design tokens, typography, layouts, responsive behavior, and motion; exports DTCG tokens, Tailwind themes, and Figma variables, with accessibility and visual-diff checks via CLI or MCP.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#design-extract-designlang"
+    },
+    {
+      "id": "generate-icons",
+      "name": "Generate Icons",
+      "url": "https://github.com/sergiobanhos/generate-icons",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Python utilities",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Creates bespoke SVG icon families matching existing project design tokens and visual identity, with sample approval, batch validation, SVG sprite, individual icons, CSS, JSON manifest, and HTML catalogue. Requires Python 3.8+ without third-party Python dependencies.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#generate-icons"
+    },
+    {
+      "id": "icons8-illustration-animator",
+      "name": "Icons8 Illustration Animator",
+      "url": "https://github.com/icons8/agent-skills",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill collection + local animation engine",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "description": "Animates existing SVG artwork through simple and articulated animation workflows, with joint-based movement, masking, loop validation, and Lottie, GIF, and video exports. Local engine requires Node.js and dependencies; no Icons8 account required for the animation engine. Complex reconstruction quality requires testing.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#icons8-illustration-animator"
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Provides design vocabulary and critique workflows for coding agents to review, audit, and improve interface quality.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#impeccable"
+    },
+    {
+      "id": "kubai-icons",
+      "name": "Kubai Icons",
+      "url": "https://github.com/kubai087/kubai-icons",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + SVG library + Web Components",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "description": "Animated icon library and custom icon creation workflow with object-specific motion, three illustration styles, native JavaScript and Web Components, SVG/PNG exports, and geometric consistency checks.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#kubai-icons"
+    },
+    {
+      "id": "meng-to-skills",
+      "name": "Meng To Skills",
+      "url": "https://github.com/MengTo/skills",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Creative coding and design skills covering SVG illustration styles, reference artwork, palettes, visual verification, shader effects, and interactive graphics. Select relevant skills rather than adopting the entire frontend workflow.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#meng-to-skills"
+    },
+    {
+      "id": "pica",
+      "name": "Pica",
+      "url": "https://github.com/nadeeshafdo/pica",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "MCP server + SVG animation engine",
+      "facets": [
+        "MCP server",
+        "Toolkit"
+      ],
+      "description": "Experimental local agent-operated vector design and animation environment using standalone .pica.svg files, CSS keyframes, Web Animations API, visual inspection, browser previews, and deterministic frame capture. Exports SVG, raster images, and MP4; requires Bun, resvg, Chromium, and FFmpeg.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pica"
+    },
+    {
+      "id": "pixelfx",
+      "name": "pixelfx",
+      "url": "https://github.com/patch-gg/pixelfx",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Toolkit + skill",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "244 code-driven pixel-art effects and a skill for creating custom effects and exporting sprite sheets.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelfx"
+    },
+    {
+      "id": "sakushi-lab",
+      "name": "Sakushi Lab",
+      "url": "https://github.com/piccoripico/sakushi-lab",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Application",
+      "facets": [
+        "Application"
+      ],
+      "description": "Interactive optical-illusion playground with adjustable parameters and PNG, SVG, WebM, and shareable-URL exports.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sakushi-lab"
+    },
+    {
+      "id": "scanimation-studio",
+      "name": "Scanimation Studio",
+      "url": "https://github.com/Labiless/scanimation",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Application",
+      "facets": [
+        "Application"
+      ],
+      "description": "Creates barrier-grid animations from images, GIFs, or text, with live previews and print-sized PNG or paired A4 PDF exports.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#scanimation-studio"
+    },
+    {
+      "id": "spotkit",
+      "name": "Spotkit",
+      "url": "https://github.com/Devesh-Shirsath/spotkit",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Produces editable SVG spot illustrations from 12 defined layouts, with a design specification, examples, and validation scripts for consistent illustration sets.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#spotkit"
+    },
+    {
+      "id": "sprite-stacking",
+      "name": "Sprite Stacking",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Python toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Reconstructs rotatable pseudo-3D pixel-art objects from four orthographic views using voxel carving and stacked layers; includes an HTML viewer, lighting, shadows, normal maps, and directional sprite-sheet export. Requires Python, Pillow, and NumPy.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sprite-stacking"
+    },
+    {
+      "id": "svg-animation-studio",
+      "name": "SVG Animation Studio",
+      "url": "https://github.com/ChanMeng666/chanmeng-svg-animation-studio",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill collection + SVG toolkit + Claude plugin",
+      "facets": [
+        "Skill collection",
+        "Plugin",
+        "Toolkit"
+      ],
+      "description": "Composable SVG animation primitives and builders for logos, mascots, loaders, illustrations, and animated README demos, with snapshot tests and GitHub SVG compatibility checks.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg-animation-studio"
+    },
+    {
+      "id": "svg-skills",
+      "name": "SVG Skills",
+      "url": "https://github.com/syi0808/svg-skills",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill collection + Python utilities",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "description": "Three skills for illustration planning, editable vector illustration, and image-to-SVG reconstruction, with rendering and validation scripts. Accurate reconstruction of complex photographs is not established; check the current installation layout.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg-skills"
+    },
+    {
+      "id": "unslop",
+      "name": "Unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Claude plugin",
+      "facets": [
+        "Skill",
+        "Plugin"
+      ],
+      "description": "Audits generic AI-looking interfaces and guides targeted improvements to layout, typography, spacing, copy, and motion; supports plain HTML/CSS and can optionally use Playwright for visual capture.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#unslop"
+    },
+    {
+      "id": "vibe-motion-skills",
+      "name": "Vibe Motion Skills",
+      "url": "https://github.com/vibe-motion/skills",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill collection + creative coding implementations",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "description": "Specialized procedural visual experiments including woven curtain physics, swimming fish, perspective illusions, animated SVG logo reconstruction, 3D Chladni patterns, and optical distortion. Some skills require separate repositories; check individual licenses before commercial use.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vibe-motion-skills"
+    },
+    {
+      "id": "accessibility-audit-skill",
+      "name": "Accessibility Audit Skill",
+      "url": "https://github.com/bezzamedia/a11y-audit-skill",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + CLI tool",
+      "facets": [
+        "Skill",
+        "CLI"
+      ],
+      "description": "Combines axe-core, HTML_CodeSniffer, and Lighthouse for multi-page accessibility scans, sitemap discovery, authenticated sessions, and JSON, Markdown, or HTML reports. Includes manual verification workflows; automated scans do not establish WCAG conformance.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#accessibility-audit-skill"
+    },
+    {
+      "id": "addy-osmani-agent-skills",
+      "name": "Addy Osmani Agent Skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Collection of engineering skills for AI coding agents covering specifications, planning, implementation, testing, code review, and quality gates.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#addy-osmani-agent-skills"
+    },
+    {
+      "id": "archify",
+      "name": "Archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + architecture visualization toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Generates interactive architecture diagrams, animated walkthroughs, and source-linked diagnostics for circular dependencies, coupling, complexity, and architecture-rule violations; exports offline HTML. PHP is not among the documented analysis languages.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#archify"
+    },
+    {
+      "id": "ast-grep",
+      "name": "ast-grep",
+      "url": "https://github.com/ast-grep/ast-grep",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI tool",
+      "facets": [
+        "CLI"
+      ],
+      "description": "Syntax-aware CLI tool for structural code search, custom lint rules, and precise code rewriting; useful for auditing and refactoring source code.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ast-grep"
+    },
+    {
+      "id": "bama",
+      "name": "BAMA",
+      "url": "https://github.com/daveebbelaar/bama",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Helps research, build, and test native macOS apps with Swift and SwiftUI.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bama"
+    },
+    {
+      "id": "caldo-skills",
+      "name": "Caldo Skills",
+      "url": "https://github.com/caldoai/skills",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Two focused skills for identifying unnecessary architectural complexity and low-value tests. Use as a review workflow with explicit approval before refactoring or deleting tests.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#caldo-skills"
+    },
+    {
+      "id": "code-graph",
+      "name": "code-graph",
+      "url": "https://github.com/dagoSte/code-graph",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI + MCP server + skill + local dashboard",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "description": "Static code indexing and dependency analysis for PHP, JavaScript, and WordPress hooks, with call graphs, change-impact analysis, test selection, SQLite indexing, and offline HTML reports. Core analysis needs no LLM; dynamic PHP resolution is limited. Writes a local cache; use a working copy of protected archives. FSL-1.1-MIT license.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#code-graph"
+    },
+    {
+      "id": "codesight",
+      "name": "CodeSight",
+      "url": "https://github.com/Houseofmvps/codesight",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI tool + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI"
+      ],
+      "description": "Maps codebase architecture, dependencies, routes, and components into compact agent-readable context; offers a local HTML report and MCP tools. Writes generated documentation, so run on a working copy for read-only archives.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#codesight"
+    },
+    {
+      "id": "crit",
+      "name": "Crit",
+      "url": "https://github.com/tomasz-tomczyk/crit",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI + local review application",
+      "facets": [
+        "CLI",
+        "Application"
+      ],
+      "description": "Provides browser-based review of coding-agent plans, code diffs, running web apps, and HTML, with inline comments that agents can use as precise feedback.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#crit"
+    },
+    {
+      "id": "fast-anything",
+      "name": "fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + CLI + MCP server",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI"
+      ],
+      "description": "Profiles computational bottlenecks, captures function inputs and outputs, selectively ports hot functions to Rust, and verifies equivalence and performance with replay benchmarks and fallback. JavaScript support targets server-side runtimes rather than browsers; PHP integration requires FFI.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#fast-anything"
+    },
+    {
+      "id": "footgun-guard",
+      "name": "Footgun Guard",
+      "url": "https://github.com/PenglinChina/footgun-guard",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + CLI + hooks",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Toolkit"
+      ],
+      "description": "Combines coding guidance with static scans, post-edit feedback, and CI checks for 72 programming pitfalls across eight languages, including JavaScript and TypeScript. PHP is not supported; heuristic findings and automatic hooks require review.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#footgun-guard"
+    },
+    {
+      "id": "good-css",
+      "name": "good-css",
+      "url": "https://github.com/vojtaholik/good-css",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + interactive CSS reference",
+      "facets": [
+        "Skill",
+        "Reference"
+      ],
+      "description": "Modern native CSS techniques with working browser examples, source code, explanations, and attribution. Prioritizes platform features over unnecessary JavaScript and breakpoint-based implementations.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#good-css"
+    },
+    {
+      "id": "graphify",
+      "name": "Graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + CLI tool + MCP server",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI"
+      ],
+      "description": "Builds queryable knowledge graphs from source code, documentation, SQL schemas, and configuration, with an interactive HTML explorer and machine-readable reports. Writes generated files and may modify agent configuration during setup; use isolated copies for legacy projects.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#graphify"
+    },
+    {
+      "id": "hedesign",
+      "name": "Hedesign",
+      "url": "https://github.com/pycodebr/hedesign",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Design system + skill collection",
+      "facets": [
+        "Skill collection",
+        "Library"
+      ],
+      "description": "Early-stage framework-independent CSS/JavaScript design system for human-agent collaboration interfaces, including workflow states, approvals, progress indicators, tokens, themes, and agent-readable design guidance. Documentation primarily in Portuguese.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hedesign"
+    },
+    {
+      "id": "modern-web-guidance",
+      "name": "Modern Web Guidance",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Web platform guidance for coding agents covering native CSS, browser APIs, responsive design, accessibility, performance, and compatibility, with browser-based evaluations.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#modern-web-guidance"
+    },
+    {
+      "id": "peter-fox-agent-skills",
+      "name": "Peter Fox Agent Skills",
+      "url": "https://github.com/peterfox/agent-skills",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Specialized PHP engineering skills for custom Rector rules, PHPStan extensions, Composer dependency upgrades, type safety, and GritQL structural transformations. Select individual skills; adoption is relatively limited.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#peter-fox-agent-skills"
+    },
+    {
+      "id": "php-modernization-skill",
+      "name": "PHP Modernization Skill",
+      "url": "https://github.com/netresearch/php-modernization-skill",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + verification scripts",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Guides PHP 8.0–8.5 modernization through project inspection, static analysis, dry-run refactoring, and verification using PHPStan, Rector, PHP-CS-Fixer, PHPat, and Composer auditing. Adapt generic PHP conventions to WordPress projects; use working copies for legacy archives.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#php-modernization-skill"
+    },
+    {
+      "id": "ponytail",
+      "name": "Ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Coding-agent skill for minimal, complete changes that reuse existing code and platform features, avoid unnecessary dependencies, and retain security checks and tests; includes code review and repository auditing workflows.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ponytail"
+    },
+    {
+      "id": "replica",
+      "name": "Replica",
+      "url": "https://github.com/Jakeschincariol/replica-skill",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "A workflow for studying an app, rebuilding its functionality, and testing the result.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#replica"
+    },
+    {
+      "id": "safe-anything",
+      "name": "safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI + MCP server + skill",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI"
+      ],
+      "description": "Rust-based source and configuration security scanner covering PHP, JavaScript, agent settings, exposed credentials, and dependency vulnerabilities, with baseline comparisons and JSON/SARIF reports. Pattern-based findings need review; OSV.dev checks require network access unless offline mode is selected.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#safe-anything"
+    },
+    {
+      "id": "sandbagging-audit-skill",
+      "name": "Sandbagging Audit Skill",
+      "url": "https://github.com/edsmashd/sandbagging-audit-skill",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + Python static-analysis tools",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Audits implementation integrity for false success, placeholders, silent capability downgrades, weakened tests, undocumented limits, scope reductions, and performance regressions. Includes standalone scanners, diff analysis, and synthetic fixtures; Python 3.8+ without third-party dependencies. Findings require manual verification and do not establish intent.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sandbagging-audit-skill"
+    },
+    {
+      "id": "tray-ui",
+      "name": "Tray UI",
+      "url": "https://github.com/VladislavKorzh/trayui",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Design system + CLI + skill",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Library"
+      ],
+      "description": "Framework-independent design system with reusable HTML/CSS components, page blocks, themes, a small JavaScript runtime, agent-readable documentation, and CLI markup validation. React integration is optional; early-stage adoption.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tray-ui"
+    },
+    {
+      "id": "vercel-agent-skills",
+      "name": "Vercel Agent Skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Vercel’s agent skills for React/Next.js performance, component design, UI quality, accessibility, and web interface best practices.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vercel-agent-skills"
+    },
+    {
+      "id": "web-quality-skills",
+      "name": "Web Quality Skills",
+      "url": "https://github.com/addyosmani/web-quality-skills",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Addy Osmani’s framework-independent collection for web performance, Core Web Vitals, accessibility, SEO, and browser-based quality diagnostics. Distinct from the general Addy Osmani Agent Skills collection.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#web-quality-skills"
+    },
+    {
+      "id": "wp-abilities-api",
+      "name": "wp-abilities-api",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-api/SKILL.md",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Official WordPress skill for registering machine-readable abilities, defining input schemas and permissions, and exposing capabilities through REST endpoints.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-api"
+    },
+    {
+      "id": "wp-block-development",
+      "name": "wp-block-development",
+      "url": "https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-block-development",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Builds or updates Gutenberg blocks, including block.json, rendering, and deprecations.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-block-development"
+    },
+    {
+      "id": "wp-performance",
+      "name": "wp-performance",
+      "url": "https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-performance",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Official backend-focused WordPress performance workflow for WP-CLI profiling, query analysis, autoloaded options, object caching, cron, and before/after verification; targets WordPress 7.0+.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-performance"
+    },
+    {
+      "id": "wp-phpstan",
+      "name": "wp-phpstan",
+      "url": "https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-phpstan",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Guides WordPress-aware PHP static analysis. Useful for reviewing a legacy plugin in a working copy.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-phpstan"
+    },
+    {
+      "id": "wp-playground",
+      "name": "wp-playground",
+      "url": "https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-playground",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Runs WordPress in isolation so you can test one plugin behavior end to end.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-playground"
+    },
+    {
+      "id": "wp-plugin-development",
+      "name": "wp-plugin-development",
+      "url": "https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-plugin-development",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Guides PHP plugin development, including architecture, hooks, settings, and security checks.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-plugin-development"
+    },
+    {
+      "id": "wp-project-triage",
+      "name": "wp-project-triage",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-project-triage/SKILL.md",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Official WordPress skill for inspecting project architecture, tooling, test infrastructure, and version requirements; generates a structured JSON report before development.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-project-triage"
+    },
+    {
+      "id": "wp-rest-api",
+      "name": "wp-rest-api",
+      "url": "https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-rest-api",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Guides custom WordPress REST endpoints, including schemas, authentication, and permissions.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-rest-api"
+    },
+    {
+      "id": "wp-wpcli-and-ops",
+      "name": "wp-wpcli-and-ops",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-wpcli-and-ops/SKILL.md",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Official WordPress operational workflows for WP-CLI migrations, database inspection, search-and-replace, cron, cache management, multisite, and plugin maintenance, with environment checks and dry-run safeguards.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-wpcli-and-ops"
+    },
+    {
+      "id": "agent-skills-for-context-engineering",
+      "name": "Agent Skills for Context Engineering",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Skills covering context degradation, compression, memory, evaluation, and agent-system design; useful for diagnosing context and workflow failures.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agent-skills-for-context-engineering"
+    },
+    {
+      "id": "agentlint",
+      "name": "AgentLint",
+      "url": "https://github.com/0xmariowu/AgentLint",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "CLI tool + optional plugin",
+      "facets": [
+        "CLI",
+        "Plugin"
+      ],
+      "description": "Audits coding-agent instructions and project harness configuration (AGENTS.md, CLAUDE.md, hooks, CI) for broken references, conflicting guidance, and security or quality issues; core checks run locally without AI.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agentlint"
+    },
+    {
+      "id": "agenttrace",
+      "name": "AgentTrace",
+      "url": "https://github.com/luoyuctl/agenttrace",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "CLI tool + local TUI",
+      "facets": [
+        "CLI",
+        "Application"
+      ],
+      "description": "Audits local coding-agent session logs across Claude Code, Codex, and other agents to examine tokens, estimated costs, latency, retries, failures, and slow tasks; produces diagnostic reports. Complements TokBurn with cross-agent session analysis.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agenttrace"
+    },
+    {
+      "id": "chisle",
+      "name": "Chisle",
+      "url": "https://github.com/JayPokale/Chisle",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "Agent plugin + CLI",
+      "facets": [
+        "CLI",
+        "Plugin"
+      ],
+      "description": "Reduces agent verbosity, implementation complexity, and repetitive terminal or MCP output; publishes benchmarks and raw transcripts, including regressions. Windows support documented. Output compression may omit debugging context; token reductions do not guarantee equivalent subscription usage savings.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#chisle"
+    },
+    {
+      "id": "claude-ready",
+      "name": "Claude Ready",
+      "url": "https://github.com/shifulegend/claude-ready",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "Skill + configuration toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Inspects repositories before proposing project-specific CLAUDE.md instructions, path-specific rules, permissions, and optional hooks, with approval before writing configuration. Review generated permissions and hooks manually; Bash installation and Git assumptions limit native Windows applicability.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#claude-ready"
+    },
+    {
+      "id": "nvidia-skillevaluator",
+      "name": "NVIDIA SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "Evaluation framework + CLI + skill",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Framework"
+      ],
+      "description": "Evaluates agent skills through static validation, redundancy detection, and live comparisons of agent performance with and without skills. Static checks can run without an LLM; semantic and live evaluation require model access, and live evaluation normally requires Docker. Additional costs may apply.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#nvidia-skillevaluator"
+    },
+    {
+      "id": "nvidia-skillspector",
+      "name": "NVIDIA SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "Security scanner + CLI",
+      "facets": [
+        "CLI"
+      ],
+      "description": "Scans agent skills for prompt injection, unsafe code, excessive permissions, dependency risks, and MCP tool poisoning; exports Markdown, JSON, and SARIF reports. Static checks need no LLM; optional semantic analysis requires model access and live vulnerability checks contact OSV.dev. A clean scan is not a safety guarantee.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#nvidia-skillspector"
+    },
+    {
+      "id": "openskills",
+      "name": "OpenSkills",
+      "url": "https://github.com/numman-ali/openskills",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "CLI tool",
+      "facets": [
+        "CLI"
+      ],
+      "description": "Cross-agent installer and loader for SKILL.md packages, supporting agents that use AGENTS.md and shared skill directories.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openskills"
+    },
+    {
+      "id": "skill-distill",
+      "name": "Skill Distill",
+      "url": "https://github.com/sybil-solutions/skill-distill",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "Skill + Python evaluation toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Extracts successful agent sessions into reusable skills, using isolated execution trials, screenshot comparisons, evaluation records, and human approval. Experimental; requires tmux, another configured model, and repeated execution.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skill-distill"
+    },
+    {
+      "id": "skill-dgm",
+      "name": "Skill-DGM",
+      "url": "https://github.com/JoeJiang-927117/Skill-DGM",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "Experimental skill evaluation framework",
+      "facets": [
+        "Framework"
+      ],
+      "description": "Versioned skill evolution using isolated trials, regression checks, holdout tasks, instruction pruning, and rollback. Initial mock-runner CSV benchmark demonstrates evaluation infrastructure, not proven gains with production coding agents. Documented workflow requires Python 3.11+ and Linux Docker.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skill-dgm"
+    },
+    {
+      "id": "skillcheck",
+      "name": "SkillCheck",
+      "url": "https://github.com/agentigy/skillcheck",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "CLI tool",
+      "facets": [
+        "CLI"
+      ],
+      "description": "Static security scanner for agent skill files that flags suspicious commands, exposed secrets, and other risky patterns; not a safety guarantee.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skillcheck"
+    },
+    {
+      "id": "tokburn",
+      "name": "TokBurn",
+      "url": "https://github.com/lsvishaal/tokburn",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "CLI + local dashboard",
+      "facets": [
+        "CLI",
+        "Application"
+      ],
+      "description": "Analyzes local Claude Code session logs to visualize token usage, API-equivalent costs, repeated file reads, costly sessions, and other potential inefficiencies; estimates are not subscription charges.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tokburn"
+    },
+    {
+      "id": "upskill",
+      "name": "UPskill",
+      "url": "https://github.com/huggingface/upskill",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "CLI tool",
+      "facets": [
+        "CLI"
+      ],
+      "description": "Generates and evaluates reusable agent skills from tasks or execution traces, with repeatable benchmarking of their effectiveness.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#upskill"
+    },
+    {
+      "id": "answer-me-with-html",
+      "name": "Answer Me With HTML",
+      "url": "https://github.com/QingYunA/answer-me-with-html",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Turns a complex answer into one HTML page. Useful for technical reviews with screenshots and before-and-after comparisons.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#answer-me-with-html"
+    },
+    {
+      "id": "diagram-design",
+      "name": "Diagram Design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Creates editorial and technical diagrams using 52 diagram types, including architecture, decision trees, timelines, and service blueprints. Produces standalone HTML with inline SVG and brand-specific typography and colors, without a JavaScript runtime or build step.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#diagram-design"
+    },
+    {
+      "id": "explain-this",
+      "name": "Explain This",
+      "url": "https://github.com/analyticalmonk/explain-this",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Claude plugin + skill collection",
+      "facets": [
+        "Skill collection",
+        "Plugin"
+      ],
+      "description": "Three skills for generating standalone interactive HTML explainers from topics, documents, or codebases, including source checking and fact-verification workflows.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#explain-this"
+    },
+    {
+      "id": "founder",
+      "name": "Founder",
+      "url": "https://github.com/Jakeschincariol/founder-skill",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Pressure-tests business ideas with simulated advisers and buyers.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#founder"
+    },
+    {
+      "id": "last30days",
+      "name": "Last30Days",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + multi-source research toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Researches recent developments across GitHub, Reddit, Hacker News, YouTube, X, and other sources using engagement signals and source material. Some sources require API credentials or authenticated browser sessions; popularity does not establish technical quality.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#last30days"
+    },
+    {
+      "id": "rederive",
+      "name": "ReDerive",
+      "url": "https://github.com/EricJujianZou/rederive",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Uses Socratic questioning to help developers reconstruct and understand design decisions in existing or AI-generated codebases, supporting technical understanding and ownership.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#rederive"
+    },
+    {
+      "id": "ref-to-pptx",
+      "name": "Ref-to-PPTX",
+      "url": "https://github.com/forguse/ref-to-pptx-skill",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + HTML rendering and PowerPoint export toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Reconstructs presentation visual styles from reference slides, PDFs, or screenshots using HTML previews, visual review, editable PPTX export via PPT Master, and final comparison. Requires Python 3.12+, Node.js, and Playwright; complex slide fidelity and editability remain unverified.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ref-to-pptx"
+    },
+    {
+      "id": "socratic-tutor",
+      "name": "Socratic Tutor",
+      "url": "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Teaches one question at a time, with diagnostic placement, levels 0–5, spaced review, and a final assessment.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#socratic-tutor"
+    },
+    {
+      "id": "visual-explainer",
+      "name": "Visual Explainer",
+      "url": "https://github.com/nicobailon/visual-explainer",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + local MCP server",
+      "facets": [
+        "Skill",
+        "MCP server"
+      ],
+      "description": "Creates structured HTML technical reports and presentations with responsive navigation, automatic diagram layouts, numbered figures, cross-references, and visual validation. Local MCP server supports a restricted output directory and does not itself require an LLM API.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#visual-explainer"
+    },
+    {
+      "id": "anthropic-skills",
+      "name": "Anthropic Skills",
+      "url": "https://github.com/anthropics/skills",
+      "kind": "resource",
+      "category": "Skill Collections & Creative Workspaces",
+      "category_id": "skill-collections--creative-workspaces",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Anthropic’s reference collection of agent skills, examples, templates, and document workflows for PDF, DOCX, PPTX, and XLSX.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anthropic-skills"
+    },
+    {
+      "id": "claude-code-playground",
+      "name": "Claude Code Playground",
+      "url": "https://github.com/anthropics/claude-code-playground",
+      "kind": "resource",
+      "category": "Skill Collections & Creative Workspaces",
+      "category_id": "skill-collections--creative-workspaces",
+      "type": "Experimental reference collection",
+      "facets": [
+        "Reference"
+      ],
+      "description": "Anthropic developer-relations experiments with CLAUDE.md configurations, hooks, reusable skills, settings, and workflows, including implementation notes and limitations. Unsupported experiments rather than official best practices.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#claude-code-playground"
+    },
+    {
+      "id": "garden-skills",
+      "name": "Garden Skills",
+      "url": "https://github.com/ConardLi/garden-skills",
+      "kind": "resource",
+      "category": "Skill Collections & Creative Workspaces",
+      "category_id": "skill-collections--creative-workspaces",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "description": "Collection of agent skills for web design, motion graphics, image generation, knowledge retrieval, and article presentation.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#garden-skills"
+    },
+    {
+      "id": "opencreator",
+      "name": "OpenCreator",
+      "url": "https://github.com/krillinai/OpenCreator",
+      "kind": "resource",
+      "category": "Skill Collections & Creative Workspaces",
+      "category_id": "skill-collections--creative-workspaces",
+      "type": "Application",
+      "facets": [
+        "Application"
+      ],
+      "description": "Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#opencreator"
+    },
+    {
+      "id": "awesome-3d-skills",
+      "name": "Awesome 3D Skills",
+      "url": "https://github.com/zhuyansen/awesome-3d-skills",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Curated directory",
+      "facets": [
+        "Directory"
+      ],
+      "description": "Reference collection for Blender, Three.js, CAD, procedural modeling, and agent-assisted 3D asset production.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-3d-skills"
+    },
+    {
+      "id": "awesome-agent-skills",
+      "name": "Awesome Agent Skills",
+      "url": "https://github.com/jqueryscript/awesome-agent-skills",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Curated directory",
+      "facets": [
+        "Directory"
+      ],
+      "description": "Broad GitHub catalogue of agent skills and coding-agent workflows.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-agent-skills"
+    },
+    {
+      "id": "awesome-claude-video-skills",
+      "name": "Awesome Claude Video Skills",
+      "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Curated directory + comparative tests",
+      "facets": [
+        "Directory"
+      ],
+      "description": "Catalogue of video, motion-graphics, and editing skills with maintainer-reported comparative execution tests and rendered examples; tests do not establish artistic quality.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-claude-video-skills"
+    },
+    {
+      "id": "awesome-motion-design-agent-skills",
+      "name": "Awesome Motion Design Agent Skills",
+      "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Curated directory",
+      "facets": [
+        "Directory"
+      ],
+      "description": "Motion-specific catalogue covering web animation, video, Lottie, Rive, and motion QA.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-motion-design-agent-skills"
+    },
+    {
+      "id": "harness-hub",
+      "name": "Harness Hub",
+      "url": "https://www.harness-hub.org/new?type=skill",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Discovery index",
+      "facets": [
+        "Directory"
+      ],
+      "description": "Indexes recent skill, plugin, and framework releases for agent harnesses.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#harness-hub"
+    },
+    {
+      "id": "hotskills",
+      "name": "HotSkills",
+      "url": "https://hotskills.dev/",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Discovery index",
+      "facets": [
+        "Directory"
+      ],
+      "description": "Tracks emerging agent skills using repository growth signals; rankings are not quality or security endorsements.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hotskills"
+    },
+    {
+      "id": "motion-tools-and-skills",
+      "name": "Motion Tools and Skills",
+      "url": "https://github.com/VisualxIntelligence/motion-tools-and-skills",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Reference collection + skills",
+      "facets": [
+        "Skill collection",
+        "Reference"
+      ],
+      "description": "Motion-production workflows, tool references, example skills, and quality checks across several rendering ecosystems.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion-tools-and-skills"
+    },
+    {
+      "id": "the-skill-leaderboard",
+      "name": "The Skill Leaderboard",
+      "url": "https://www.skillleaderboard.com/new",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Discovery index",
+      "facets": [
+        "Directory"
+      ],
+      "description": "Tracks recently created agent-skill repositories and adoption signals; useful for discovering emerging resources. Rankings are not quality or security endorsements.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#the-skill-leaderboard"
+    },
+    {
+      "id": "skilld-trending-skills",
+      "name": "skilld Trending Skills",
+      "url": "https://skilld.dev/skills/trending",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Discovery index",
+      "facets": [
+        "Directory"
+      ],
+      "description": "Trending agent skills with time-range filters and rankings based on developer discussion; useful for discovering emerging repositories.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skilld-trending-skills"
+    },
+    {
+      "id": "tierlisttech",
+      "name": "Tierlist.tech",
+      "url": "https://tierlist.tech/daily/",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Discovery index",
+      "facets": [
+        "Directory"
+      ],
+      "description": "Daily index of newly created GitHub repositories classified by technical purpose; useful for finding emerging specialized projects. Editorial assessments require independent verification.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tierlisttech"
+    },
+    {
+      "id": "upstar",
+      "name": "Upstar",
+      "url": "https://upstar.dev/t/agent-skills?p=day",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Discovery index",
+      "facets": [
+        "Directory"
+      ],
+      "description": "Tracks hourly GitHub trending activity, including an agent-skills topic feed.",
+      "listed": null,
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#upstar"
+    }
+  ]
+}

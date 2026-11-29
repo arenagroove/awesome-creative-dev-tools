@@ -1,0 +1,729 @@
+---
+title: "Development & Creative Resources"
+description: "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references."
+curator: "Luis Alberto Martinez Riancho"
+curator_family_names: "Martinez Riancho"
+curator_role: "Technical Director & Creative Coder"
+repository: "https://github.com/arenagroove/awesome-creative-dev-tools"
+site_url: "https://arenagroove.github.io/awesome-creative-dev-tools/"
+license: "CC BY 4.0"
+license_spdx: "CC-BY-4.0"
+license_url: "https://creativecommons.org/licenses/by/4.0/"
+review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
+updated: "2026-11-29"
+language: "en"
+tags:
+  - agent-skills
+  - claude-code
+  - codex
+  - mcp
+  - ai-assisted-development
+  - creative-coding
+  - web-development
+  - javascript
+  - css
+  - php
+  - wordpress
+  - threejs
+  - webgl
+  - webgpu
+  - svg
+  - motion-design
+  - procedural-audio
+  - sound-design
+  - web-audio
+  - generative-graphics
+  - technical-visualization
+  - browser-automation
+  - developer-productivity
+---
+
+# Development & Creative Resources
+
+**Curated by:** Luis Alberto Martinez Riancho  
+**Last updated:** 29 November 2026
+
+## Contents
+
+- [Video & Motion Production](#video--motion-production)
+- [Audio & Sound Design](#audio--sound-design)
+- [Web Animation & Interactive Experiences](#web-animation--interactive-experiences)
+- [Browser Inspection & Automation](#browser-inspection--automation)
+- [3D & Technical Visualization](#3d--technical-visualization)
+- [Design & Visual Effects](#design--visual-effects)
+- [Software Development & Code Quality](#software-development--code-quality)
+- [WordPress Development](#wordpress-development)
+- [Agent Systems & Skill Management](#agent-systems--skill-management)
+- [Research, Learning & Communication](#research-learning--communication)
+- [Skill Collections & Creative Workspaces](#skill-collections--creative-workspaces)
+- [Discovery Sources](#discovery-sources)
+
+## Video & Motion Production
+
+**Animate** · `Skill + Canvas rendering toolkit`  
+Creates deterministic Canvas-based animated videos with visual style presets, storyboard approval, music synchronization, and local FFmpeg rendering without React or Remotion.  
+GitHub: <https://github.com/cth9191/animate>
+
+**Animated Diagrams** · `Skill`  
+Animates existing SVG, Mermaid, and other diagram material into explanatory sequences; exports MP4, GIF, SVG, and interactive HTML with timeline scrubbing. Includes rendering scripts and worked examples.  
+GitHub: <https://github.com/omkamal/animated-diagrams-skill>
+
+**Animated Shorts** · `Skill`  
+Makes 55–70-second vertical videos with 2D characters in 3D scenes, rendered locally with Three.js and Remotion.  
+GitHub: <https://github.com/mromidev/claude-animated-shorts>
+
+**Animation Styles** · `Skill + Remotion toolkit`  
+Comparative library of 39 procedural animation styles with editable SVG and Canvas implementations of the same short scene, including printmaking, painting, paper, and generative techniques. Demonstrated examples are short and silent; complex storytelling remains unverified.  
+GitHub: <https://github.com/deenukhan/animation-styles>
+
+**EffectCraft** · `Application + CLI + MCP server`  
+Open-source Rust motion-graphics and compositing application with editable JSON projects, scriptable effects and keyframes, headless rendering, and agent access to project structure and frames. Experimental; Windows support is less mature, and After Effects project files are not supported.  
+GitHub: <https://github.com/storytold/effectcraft>
+
+**FFmpeg Skill** · `Skill + MCP server`  
+Local, agent-operated video processing toolkit with 42 FFmpeg tools for cutting, joining, reframing, captions, audio, platform exports, and output verification; also exposes an MCP server.  
+GitHub: <https://github.com/kajisho5/ffmpeg-skill>
+
+**Film Director** · `Skill + Claude plugin`  
+Filmmaking workflow covering Blender spatial previsualization, shot planning, continuity, color matching, sound design, and ComfyUI-based shot inspection. Full generation pipeline requires external APIs and additional dependencies.  
+GitHub: <https://github.com/memoryoffish/film-director-skill-plugin>
+
+**HyperFrames** · `Framework + skill collection`  
+Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison.  
+GitHub: <https://github.com/heygen-com/hyperframes>
+
+**iart Motion Skills** · `Skill collection`  
+Collection of 56 motion-design skills covering typography, data visualization, explainers, procedural graphics, WebGL, and video workflows. Evaluate individual skills rather than installing the complete collection.  
+GitHub: <https://github.com/iart-ai/motion-skills>
+
+**Lemo-Opuscar** · `Skill + procedural filmmaking toolkit`  
+Library of 99 code-driven film styles across 15 categories, with demonstration films and style-specific instructions for procedural animation, Three.js, Canvas, WebGL, and Blender. Rendering can be computationally demanding; installer creates a shared directory outside individual projects.  
+GitHub: <https://github.com/lemomo-ai/lemo-opuscar>
+
+**MakeMyClip Editor** · `Application + skill + CLI + MCP server`  
+Local non-destructive video editor with transcript-based editing, captions, silence and retake removal, reframing, and editable timeline exports for DaVinci Resolve, Premiere Pro, and Final Cut Pro. Uses FFmpeg and local Whisper.cpp transcription; requires Node.js 24+. Pre-1.0; export fidelity not independently tested.  
+GitHub: <https://github.com/MakeMyClip/editor>
+
+**Motion Director** · `Skill + rendering engine`  
+Generates short animated videos with music and local MP4 rendering without Remotion or a video-generation API; experimental alternative to existing motion-production workflows.  
+GitHub: <https://github.com/hideewsj-maker/motion-skills>
+
+**Motion2Code** · `Skill collection`  
+Reconstructs motion-design video as editable looping SVG and GSAP animation, with source-frame comparison and loop validation. Evaluate alongside reanimate and HyperFrames.  
+GitHub: <https://github.com/lovisdotio/motion2code>
+
+**OpenMotion** · `Application`  
+Open-source, agent-assisted motion-design studio for turning reference videos into editable motion graphics and exporting finished videos.  
+GitHub: <https://github.com/nexu-io/openmotion>
+
+**OrenCut** · `Motion component library + skill`  
+Collection of 33 editable Remotion motion-design components with a browser studio for customization, ZIP downloads, and MP4 export. Predominantly Chinese documentation; silent output by design, and third-party assets retain their own licensing conditions.  
+GitHub: <https://github.com/OrenFang/orencut>
+
+**Paper Vinyl** · `Skill + Blender rendering templates`  
+Creates music-synchronized miniature paper theatres on rotating vinyl records using Blender scene templates, timing instructions, and rendering scripts. Requires Blender, Python, and FFmpeg; early-stage, with predominantly Chinese documentation.  
+GitHub: <https://github.com/Rain-dust/paper-vinyl>
+
+**raea** · `Rendering engine + desktop application + CLI + skill collection`  
+Rust/Bevy GPU rendering engine for video, motion graphics, 3D scenes, and games from React/TypeScript compositions, with editable source and agent-oriented visual feedback. Performance claims remain independently unverified; Windows and Linux support is unstable.  
+GitHub: <https://github.com/shinyobjectz/raea>
+
+**Remotion Skills** · `Skill collection`  
+Official agent skills for React-based video production, including compositions, animation, captions, audio, previews, and rendering.  
+GitHub: <https://github.com/remotion-dev/skills>
+
+**ShotDepth** · `3D application + Python CLI + MCP server`  
+Local 3D cinematic previsualization for scene composition and camera placement; exports depth maps, object masks, camera geometry, and animated control sequences for ComfyUI. Portable Windows x64 build available. Early experiments demonstrate composition adherence, not general video-quality improvements; does not generate video itself.  
+GitHub: <https://github.com/MlTt-Z/ShotDepth>
+
+**Stageshow** · `Skill`  
+Creates stylized product-interface illustrations and animated feature demonstrations with reusable React-based compositions, cursor animation, examples, and recording tools.  
+GitHub: <https://github.com/benjitaylor/skills>
+
+**Stickman Video Director** · `Skill + rendering toolkit`  
+Produces illustrated narrative and explanatory videos with storyboard approval, local code rendering, per-shot caching, targeted revisions, narration, and captions. Demonstrated workflows depend on image-generation and voice tools.  
+GitHub: <https://github.com/kaomei/stickman-video-director>
+
+**v2** · `CLI + local video review interface`  
+Version management for agent-produced videos, preserving prompts, source, assets, and rendered outputs with side-by-side comparisons and timestamped feedback. Requires Git and FFmpeg; native Windows support is not established. Online sharing is optional.  
+GitHub: <https://github.com/agentnativeinc/v2>
+
+**Video Explainer** · `Skill + rendering pipeline`  
+Creates narrated explainer videos from documents, websites, and codebases using HyperFrames, motion, illustration, and Three.js rendering engines, frame-level review, and automated quality checks. Multi-agent review may be resource-intensive.  
+GitHub: <https://github.com/petergyang/video-explainer>
+
+**Video Shotcraft** · `Skill`  
+Guides creation of cinematic, editable Remotion product videos using shot recipes, motion previews, beat synchronization, and sound design.  
+GitHub: <https://github.com/Vincentwei1021/video-shotcraft>
+
+
+## Audio & Sound Design
+
+**Audio Creator Skill** · `Skill + JavaScript synthesizer`  
+Produces instrumental music from structured JSON scores and editable synthesizer patches, with 24 instruments, eight musical styles, track effects, deterministic WAV rendering, and a local browser studio. No runtime npm dependencies; musical quality requires listening tests.  
+GitHub: <https://github.com/hec-ovi/audio-creator-skill>
+
+**plinkfx** · `Skill + JavaScript library + CLI + MCP server`  
+Procedural sound-effects engine with 180 CC0 sound recipes, a lightweight Web Audio player, offline WAV/OGG rendering, and audio-analysis utilities for loudness, clipping, duration, and frequency characteristics. No external generation API required.  
+GitHub: <https://github.com/maximilianfeix/plinkfx>
+
+
+## Web Animation & Interactive Experiences
+
+**Animation Principles** · `Skill collection`  
+Applies the twelve classical animation principles to code-driven motion, including anticipation, arcs, timing, weight, follow-through, and overlapping action. A motion-design critique reference rather than a rendering engine.  
+GitHub: <https://github.com/dylantarre/animation-principles>
+
+**Awesome Gamedev Agent Skills** · `Skill collection`  
+Engine-specific and general game-development skills covering Three.js, Phaser, PixiJS, procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.  
+GitHub: <https://github.com/gamedev-skills/awesome-gamedev-agent-skills>
+
+**Emil Kowalski Design Engineering Skills** · `Skill collection`  
+Focused design-engineering guidance for reviewing, improving, removing, and choreographing animations, diagnosing animation performance, and handling gestures. Select framework-independent guidance where appropriate.  
+GitHub: <https://github.com/emilkowalski/skills>
+
+**Explanatory Animations** · `Skill + Claude plugin`  
+Creates standalone interactive HTML explainers using Anime.js and SVG, with playback and export workflows; documents 16 animation patterns, six with runnable reference implementations.  
+GitHub: <https://github.com/NightZpy/explanatory-animations-skill>
+
+**GSAP Skills** · `Skill collection`  
+Official guidance for building JavaScript animations with GSAP, including timelines, easing, ScrollTrigger, and plugins.  
+GitHub: <https://github.com/greensock/gsap-skills>
+
+**Isometric Game Agent Skills** · `Skill collection + Canvas2D toolkit`  
+Creates isometric interactive environments with procedural terrain, tilemaps, sprite atlases, depth sorting, occlusion, pathfinding, and camera controls; includes a dependency-free renderer and tested grid utilities.  
+GitHub: <https://github.com/0xheycat/isometric-game-skills>
+
+**Line Art Animation** · `Skill + TypeScript library`  
+Creates interactive SVG line-art scenes with procedural walking, pointer reactions, and day/night transitions; uses framework-independent TypeScript modules and includes deterministic frame capture. Example tooling requires Node.js 22.18+.  
+GitHub: <https://github.com/JDhruv14/line-art-animation>
+
+**OpenGame** · `Application + skill collection + MCP server`  
+Local agent-assisted browser-game creation and testing environment with editable HTML5/Three.js templates, development handbooks, automated playtesting, and playable HTML exports. Requires Node.js 22.18+, Git, and Git LFS; some generative asset workflows require external API keys.  
+GitHub: <https://github.com/nexu-io/opengame>
+
+**Papermorph** · `Skill`  
+Adapts books or textbook material into animated, narrated, interactive web experiences.  
+GitHub: <https://github.com/DozenTwelve/Papermorph>
+
+**REA Games** · `Skill + behavioral verification toolkit`  
+Reverse-engineers game rules and recorded behavior into specifications and reimplementations in JavaScript, Rust, or Godot, then compares internal state to identify mismatches. Demonstrated on relatively simple games.  
+GitHub: <https://github.com/erkamyaman/rea-games>
+
+**reanimate** · `Skill`  
+Records a browser animation, recreates its motion in code, and compares the result frame by frame.  
+GitHub: <https://github.com/NiazMorshed2007/reanimate>
+
+**Reference to Game** · `Skill + Python toolkit + Three.js examples`  
+Guides development of playable games from visual references, with four runnable Three.js examples, source assets, and visual comparisons. Existing examples do not require generation credentials; new asset generation may require paid fal.ai services. Not automatic image-to-game conversion.  
+GitHub: <https://github.com/gokayfem/reference-to-game>
+
+**Scroll Craft** · `Skill + Claude plugin`  
+Creates scroll-driven web experiences with reusable vanilla JS/CSS techniques for pinned scenes, transitions, video scrubbing, and browser-based visual checks.  
+GitHub: <https://github.com/nateherkai/scroll-craft>
+
+**Scroll Views** · `Skill + Claude plugin`  
+Converts video or image sequences into scroll-controlled web presentations with FFmpeg frame preparation, frame-count checks, and a vanilla JavaScript scrub engine.  
+GitHub: <https://github.com/0x0pharaoh/scroll-view-skill>
+
+**Snow D3** · `Skill`  
+D3.js visualization skill with 30 standalone HTML examples for interactive charts, force graphs, Sankey diagrams, Voronoi, and transitions; early-stage repository.  
+GitHub: <https://github.com/jiannanya/snow-d3>
+
+**Stick Scene** · `Skill + JavaScript runtime`  
+Creates animated stick-figure illustrations for explaining processes and product features, using a lightweight Canvas and Web Components runtime with visibility-triggered playback and reduced-motion support.  
+GitHub: <https://github.com/nilbuild/stick-scene>
+
+**Tegaki** · `JavaScript library`  
+Animates typography as handwritten strokes while retaining selectable text; supports custom fonts, Web Components, and a framework-independent JavaScript core.  
+GitHub: <https://github.com/gkurt/tegaki>
+
+
+## Browser Inspection & Automation
+
+**Agent Browser** · `CLI tool + agent skills`  
+Framework-independent browser automation via CLI, with accessibility-tree inspection, element interaction, screenshots, performance tracing, profiling, and accessibility audits.  
+GitHub: <https://github.com/vercel-labs/agent-browser>
+
+**Browser Harness** · `CLI + skill + browser automation engine`  
+Chrome DevTools Protocol automation with reusable Python interaction helpers and domain-specific skills; the engine is now integrated into Browser Use. Use an isolated browser profile rather than unrestricted production-session access.  
+GitHub: <https://github.com/browser-use/browser-harness>
+
+**Chrome DevTools MCP** · `MCP server + CLI + agent skills`  
+Browser-native Chrome debugging and automation with computed CSS inspection, network and console diagnostics, performance tracing, request mocking, and screenshots; complements Firefox MCP and Playwright MCP.  
+GitHub: <https://github.com/ChromeDevTools/chrome-devtools-mcp>
+
+**Firefox MCP** · `MCP server`  
+Mozilla’s MCP server for controlling a local Firefox browser and inspecting live pages, including DOM, console, network activity, screenshots, and debugging workflows.  
+GitHub: <https://github.com/mozilla/firefox-mcp>
+
+**Playwright MCP** · `MCP server`  
+Browser automation MCP server using Playwright; lets AI agents navigate, interact with, and inspect web pages through structured accessibility snapshots and screenshots.  
+GitHub: <https://github.com/microsoft/playwright-mcp>
+
+**PR Preview** · `CLI tool + MCP server`  
+Records reproducible browser journeys before and after frontend changes, producing comparison videos or GIFs for pull-request reviews; designed around a Git workflow.  
+GitHub: <https://github.com/QwertyBit-Ventures/pr-preview>
+
+
+## 3D & Technical Visualization
+
+**3Dviz Pro Max** · `Skill + Three.js toolkit`  
+Agent-guided 3D visualization with 22 reusable scene kits, 37 runnable Three.js studies, Blender workflows, and captured verification examples.  
+GitHub: <https://github.com/viettranx/3dviz-pro-max>
+
+**Anatomy** · `Skill`  
+Interactive isometric illustrations of machines and systems, with SVG, optional WebGL effects, and a beta 3D mode.  
+GitHub: <https://github.com/wheresryan22/anatomy>
+
+**Blender Agent Skills** · `Skill collection`  
+28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships Blender-tested scripts and can complement Blender MCP.  
+GitHub: <https://github.com/EL4CTEO/blender-skills>
+
+**Blender MCP** · `MCP server`  
+Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering.  
+GitHub: <https://github.com/ahujasid/mcp-for-blender>
+
+**Cutaway** · `Skill + Three.js toolkit`  
+Agent-guided reconstruction of mechanical reference images as procedural Three.js geometry, with animated disassembly, still-image approval, reference comparisons, and video export. Does not guarantee accurate image-to-3D conversion.  
+GitHub: <https://github.com/Nyxera0x/cutaway>
+
+**Diorama** · `Skill + Three.js toolkit`  
+Builds interactive, rotatable stylized 3D dioramas using reusable Three.js components, constrained palettes, motion recipes, and per-entity frame verification; no React required.  
+GitHub: <https://github.com/sloemo01/diorama>
+
+**Inkworks** · `Skill + Three.js toolkit`  
+Creates interactive mechanical engineering illustrations with procedural geometry, ink outlines, cross-sections, particle flows, gauges, mathematically driven motion, and browser validation. Includes working engine and bicycle-pump examples; not a general-purpose physics simulator.  
+GitHub: <https://github.com/Moh4696/inkworks-skill>
+
+**Kiln** · `Skill + CLI + MCP server + JavaScript/TypeScript SDK`  
+Procedural 3D asset production with editable geometry and material source, preview rendering, structural checks, and GLB export. Runs locally; requires Node.js 22 or 24. Individual asset collections have separate licensing conditions.  
+GitHub: <https://github.com/instruktlabs/kiln>
+
+**Machine Skill** · `Skill + Three.js toolkit`  
+Creates standalone interactive mechanical simulations with procedural geometry, machine-specific mathematical models, controls, exploded views, and section cuts; physical accuracy must be independently validated.  
+GitHub: <https://github.com/AirsupHQ/machine-skill>
+
+**Open 3D Skills** · `Skill collection + JavaScript toolkit`  
+Eight workflows for procedural Three.js scenes, scroll-controlled films, transparent video, cursor-reactive rigs, exploded views, motion assets, browser verification, and frame capture. Includes reusable implementation code and validation tools.  
+GitHub: <https://github.com/Moh4696/open-3d-skills>
+
+**OpenSCAD CAD Skills** · `Skill collection + validation toolkit`  
+Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges. Beta; requires macOS or Linux and OpenSCAD. No native Windows workflow documented; does not validate structural strength or manufacturability.  
+GitHub: <https://github.com/Altern92/openscad-cad-skills>
+
+**P&ID to Knowledge Graph** · `Skill + Python processing toolkit`  
+Extracts equipment, valves, sensors, and connections from piping and instrumentation diagrams into structured knowledge graphs. Separates AI interpretation from deterministic graph processing and retains source locations, confidence, and unresolved uncertainties. Engineering findings require human verification.  
+GitHub: <https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph>
+
+**Papercraft** · `Skill + creative coding templates`  
+Creates interactive digital paper dioramas, games, and pop-up scenes with procedural geometry, folding elements, layered shadows, and paper textures; includes 2D and 3D templates. Not a physical dieline generator.  
+GitHub: <https://github.com/xikhar/papercraft>
+
+**Pop-Up Pro** · `Blender add-on`  
+Designs and animates folding paper mechanisms for pop-up cards and books; exports layered SVG cut, fold, and assembly sheets. Requires Blender 5.0+.  
+GitHub: <https://github.com/Liatach/Pop-UpPro>
+
+**Sand3D** · `Python library`  
+Blender-based parametric modeling library for geometry, materials, articulated assemblies, and exports including GLB, URDF, USD, IFC, OBJ, and STL. Requires compatible Python and bpy versions; articulation does not establish physical accuracy.  
+GitHub: <https://github.com/Sandflow-ai/sand3d>
+
+**stack-diagram** · `Skill`  
+Turns a plain-language description of your stack into an architecture diagram with official logos.  
+GitHub: <https://github.com/caru-ini/stack-diagram>
+
+**System Atlas** · `Skill`  
+Generates an interactive isometric architecture map and SYSTEM.md from shared structured data, with inspectable data flows and progressive disclosure. Exports self-contained HTML; accuracy depends on the source architecture.  
+GitHub: <https://github.com/inkboard/system-atlas>
+
+**teardown** · `Skill`  
+Builds a standalone interactive 3D page where you can disassemble and inspect a machine.  
+GitHub: <https://github.com/elvarofficial/teardown>
+
+
+**Three.js Architecture Effects** · `Skill + interactive 3D starter`  
+Creates interactive architectural miniatures with deterministic construction timelines, procedural materials, animated structural components, and camera controls. Starter uses Vite, React, and Three.js; no video export.  
+GitHub: <https://github.com/lhlGitHub/threejs-architecture-effects>
+
+**WebGPU Three.js TSL** · `Skill`  
+Guidance and examples for Three.js WebGPU and TSL, including GPU compute, particles, node materials, post-processing, and GPU-based simulations. Check compatibility with the current Three.js version.  
+GitHub: <https://github.com/dgreenheck/webgpu-claude-skill>
+
+## Design & Visual Effects
+
+**32 UI Design Styles** · `Skill + offline Python CLI`  
+Design reference with 32 visual styles, 64 palettes, runnable HTML examples, CSS variable and JSON token exports, and contrast checks. Best used as a reference rather than a mandatory design system.  
+GitHub: <https://github.com/Spikesix/32-ui-design-styles>
+
+**anidoodle** · `Skill + procedural rendering engine`  
+Generates code-driven illustrations, drawing timelapses, interactive artwork, and animated films with 32 documented visual styles, reusable drawing functions, and procedural audio.  
+GitHub: <https://github.com/alexgreensh/anidoodle>
+
+**Awwwards MCP** · `MCP server + agent skills`  
+Discovers award-winning website references, screenshots, motion recordings, and design characteristics for visual research. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.  
+GitHub: <https://github.com/INSANE0777/Awwwards-mcp>
+
+**Design Extract (designlang)** · `CLI + MCP server`  
+Scans live websites to extract design tokens, typography, layouts, responsive behavior, and motion; exports DTCG tokens, Tailwind themes, and Figma variables, with accessibility and visual-diff checks via CLI or MCP.  
+GitHub: <https://github.com/Manavarya09/design-extract>
+
+**Generate Icons** · `Skill + Python utilities`  
+Creates bespoke SVG icon families matching existing project design tokens and visual identity, with sample approval, batch validation, SVG sprite, individual icons, CSS, JSON manifest, and HTML catalogue. Requires Python 3.8+ without third-party Python dependencies.  
+GitHub: <https://github.com/sergiobanhos/generate-icons>
+
+**Icons8 Illustration Animator** · `Skill collection + local animation engine`  
+Animates existing SVG artwork through simple and articulated animation workflows, with joint-based movement, masking, loop validation, and Lottie, GIF, and video exports. Local engine requires Node.js and dependencies; no Icons8 account required for the animation engine. Complex reconstruction quality requires testing.  
+GitHub: <https://github.com/icons8/agent-skills>
+
+**Impeccable** · `Skill collection`  
+Provides design vocabulary and critique workflows for coding agents to review, audit, and improve interface quality.  
+GitHub: <https://github.com/pbakaus/impeccable>
+
+**Kubai Icons** · `Skill + SVG library + Web Components`  
+Animated icon library and custom icon creation workflow with object-specific motion, three illustration styles, native JavaScript and Web Components, SVG/PNG exports, and geometric consistency checks.  
+GitHub: <https://github.com/kubai087/kubai-icons>
+
+**Meng To Skills** · `Skill collection`  
+Creative coding and design skills covering SVG illustration styles, reference artwork, palettes, visual verification, shader effects, and interactive graphics. Select relevant skills rather than adopting the entire frontend workflow.  
+GitHub: <https://github.com/MengTo/skills>
+
+**Pica** · `MCP server + SVG animation engine`  
+Experimental local agent-operated vector design and animation environment using standalone .pica.svg files, CSS keyframes, Web Animations API, visual inspection, browser previews, and deterministic frame capture. Exports SVG, raster images, and MP4; requires Bun, resvg, Chromium, and FFmpeg.  
+GitHub: <https://github.com/nadeeshafdo/pica>
+
+**pixelfx** · `Toolkit + skill`  
+244 code-driven pixel-art effects and a skill for creating custom effects and exporting sprite sheets.  
+GitHub: <https://github.com/patch-gg/pixelfx>
+
+**Sakushi Lab** · `Application`  
+Interactive optical-illusion playground with adjustable parameters and PNG, SVG, WebM, and shareable-URL exports.  
+GitHub: <https://github.com/piccoripico/sakushi-lab>
+
+**Scanimation Studio** · `Application`  
+Creates barrier-grid animations from images, GIFs, or text, with live previews and print-sized PNG or paired A4 PDF exports.  
+GitHub: <https://github.com/Labiless/scanimation>
+
+**Spotkit** · `Skill`  
+Produces editable SVG spot illustrations from 12 defined layouts, with a design specification, examples, and validation scripts for consistent illustration sets.  
+GitHub: <https://github.com/Devesh-Shirsath/spotkit>
+
+**Sprite Stacking** · `Skill + Python toolkit`  
+Reconstructs rotatable pseudo-3D pixel-art objects from four orthographic views using voxel carving and stacked layers; includes an HTML viewer, lighting, shadows, normal maps, and directional sprite-sheet export. Requires Python, Pillow, and NumPy.  
+GitHub: <https://github.com/danielwh2/sprite-stacking>
+
+**SVG Animation Studio** · `Skill collection + SVG toolkit + Claude plugin`  
+Composable SVG animation primitives and builders for logos, mascots, loaders, illustrations, and animated README demos, with snapshot tests and GitHub SVG compatibility checks.  
+GitHub: <https://github.com/ChanMeng666/chanmeng-svg-animation-studio>
+
+**SVG Skills** · `Skill collection + Python utilities`  
+Three skills for illustration planning, editable vector illustration, and image-to-SVG reconstruction, with rendering and validation scripts. Accurate reconstruction of complex photographs is not established; check the current installation layout.  
+GitHub: <https://github.com/syi0808/svg-skills>
+
+**Unslop** · `Skill + Claude plugin`  
+Audits generic AI-looking interfaces and guides targeted improvements to layout, typography, spacing, copy, and motion; supports plain HTML/CSS and can optionally use Playwright for visual capture.  
+GitHub: <https://github.com/heydamir/unslop>
+
+**Vibe Motion Skills** · `Skill collection + creative coding implementations`  
+Specialized procedural visual experiments including woven curtain physics, swimming fish, perspective illusions, animated SVG logo reconstruction, 3D Chladni patterns, and optical distortion. Some skills require separate repositories; check individual licenses before commercial use.  
+GitHub: <https://github.com/vibe-motion/skills>
+
+
+## Software Development & Code Quality
+
+**Accessibility Audit Skill** · `Skill + CLI tool`  
+Combines axe-core, HTML_CodeSniffer, and Lighthouse for multi-page accessibility scans, sitemap discovery, authenticated sessions, and JSON, Markdown, or HTML reports. Includes manual verification workflows; automated scans do not establish WCAG conformance.  
+GitHub: <https://github.com/bezzamedia/a11y-audit-skill>
+
+**Addy Osmani Agent Skills** · `Skill collection`  
+Collection of engineering skills for AI coding agents covering specifications, planning, implementation, testing, code review, and quality gates.  
+GitHub: <https://github.com/addyosmani/agent-skills>
+
+**Archify** · `Skill + architecture visualization toolkit`  
+Generates interactive architecture diagrams, animated walkthroughs, and source-linked diagnostics for circular dependencies, coupling, complexity, and architecture-rule violations; exports offline HTML. PHP is not among the documented analysis languages.  
+GitHub: <https://github.com/tt-a1i/archify>
+
+**ast-grep** · `CLI tool`  
+Syntax-aware CLI tool for structural code search, custom lint rules, and precise code rewriting; useful for auditing and refactoring source code.  
+GitHub: <https://github.com/ast-grep/ast-grep>
+
+**BAMA** · `Skill`  
+Helps research, build, and test native macOS apps with Swift and SwiftUI.  
+GitHub: <https://github.com/daveebbelaar/bama>
+
+**Caldo Skills** · `Skill collection`  
+Two focused skills for identifying unnecessary architectural complexity and low-value tests. Use as a review workflow with explicit approval before refactoring or deleting tests.  
+GitHub: <https://github.com/caldoai/skills>
+
+**code-graph** · `CLI + MCP server + skill + local dashboard`  
+Static code indexing and dependency analysis for PHP, JavaScript, and WordPress hooks, with call graphs, change-impact analysis, test selection, SQLite indexing, and offline HTML reports. Core analysis needs no LLM; dynamic PHP resolution is limited. Writes a local cache; use a working copy of protected archives. FSL-1.1-MIT license.  
+GitHub: <https://github.com/dagoSte/code-graph>
+
+**CodeSight** · `CLI tool + MCP server`  
+Maps codebase architecture, dependencies, routes, and components into compact agent-readable context; offers a local HTML report and MCP tools. Writes generated documentation, so run on a working copy for read-only archives.  
+GitHub: <https://github.com/Houseofmvps/codesight>
+
+**Crit** · `CLI + local review application`  
+Provides browser-based review of coding-agent plans, code diffs, running web apps, and HTML, with inline comments that agents can use as precise feedback.  
+GitHub: <https://github.com/tomasz-tomczyk/crit>
+
+**fast-anything** · `Skill + CLI + MCP server`  
+Profiles computational bottlenecks, captures function inputs and outputs, selectively ports hot functions to Rust, and verifies equivalence and performance with replay benchmarks and fallback. JavaScript support targets server-side runtimes rather than browsers; PHP integration requires FFI.  
+GitHub: <https://github.com/EL4CTEO/fast-anything>
+
+**Footgun Guard** · `Skill + CLI + hooks`  
+Combines coding guidance with static scans, post-edit feedback, and CI checks for 72 programming pitfalls across eight languages, including JavaScript and TypeScript. PHP is not supported; heuristic findings and automatic hooks require review.  
+GitHub: <https://github.com/PenglinChina/footgun-guard>
+
+**good-css** · `Skill + interactive CSS reference`  
+Modern native CSS techniques with working browser examples, source code, explanations, and attribution. Prioritizes platform features over unnecessary JavaScript and breakpoint-based implementations.  
+GitHub: <https://github.com/vojtaholik/good-css>
+
+**Graphify** · `Skill + CLI tool + MCP server`  
+Builds queryable knowledge graphs from source code, documentation, SQL schemas, and configuration, with an interactive HTML explorer and machine-readable reports. Writes generated files and may modify agent configuration during setup; use isolated copies for legacy projects.  
+GitHub: <https://github.com/Graphify-Labs/graphify>
+
+**Hedesign** · `Design system + skill collection`  
+Early-stage framework-independent CSS/JavaScript design system for human-agent collaboration interfaces, including workflow states, approvals, progress indicators, tokens, themes, and agent-readable design guidance. Documentation primarily in Portuguese.  
+GitHub: <https://github.com/pycodebr/hedesign>
+
+**Modern Web Guidance** · `Skill collection`  
+Web platform guidance for coding agents covering native CSS, browser APIs, responsive design, accessibility, performance, and compatibility, with browser-based evaluations.  
+GitHub: <https://github.com/GoogleChrome/modern-web-guidance>
+
+**Peter Fox Agent Skills** · `Skill collection`  
+Specialized PHP engineering skills for custom Rector rules, PHPStan extensions, Composer dependency upgrades, type safety, and GritQL structural transformations. Select individual skills; adoption is relatively limited.  
+GitHub: <https://github.com/peterfox/agent-skills>
+
+**PHP Modernization Skill** · `Skill + verification scripts`  
+Guides PHP 8.0–8.5 modernization through project inspection, static analysis, dry-run refactoring, and verification using PHPStan, Rector, PHP-CS-Fixer, PHPat, and Composer auditing. Adapt generic PHP conventions to WordPress projects; use working copies for legacy archives.  
+GitHub: <https://github.com/netresearch/php-modernization-skill>
+
+**Ponytail** · `Skill`  
+Coding-agent skill for minimal, complete changes that reuse existing code and platform features, avoid unnecessary dependencies, and retain security checks and tests; includes code review and repository auditing workflows.  
+GitHub: <https://github.com/DietrichGebert/ponytail>
+
+**Replica** · `Skill`  
+A workflow for studying an app, rebuilding its functionality, and testing the result.  
+GitHub: <https://github.com/Jakeschincariol/replica-skill>
+
+**safe-anything** · `CLI + MCP server + skill`  
+Rust-based source and configuration security scanner covering PHP, JavaScript, agent settings, exposed credentials, and dependency vulnerabilities, with baseline comparisons and JSON/SARIF reports. Pattern-based findings need review; OSV.dev checks require network access unless offline mode is selected.  
+GitHub: <https://github.com/erkamyaman/safe-anything>
+
+**Sandbagging Audit Skill** · `Skill + Python static-analysis tools`  
+Audits implementation integrity for false success, placeholders, silent capability downgrades, weakened tests, undocumented limits, scope reductions, and performance regressions. Includes standalone scanners, diff analysis, and synthetic fixtures; Python 3.8+ without third-party dependencies. Findings require manual verification and do not establish intent.  
+GitHub: <https://github.com/edsmashd/sandbagging-audit-skill>
+
+**Tray UI** · `Design system + CLI + skill`  
+Framework-independent design system with reusable HTML/CSS components, page blocks, themes, a small JavaScript runtime, agent-readable documentation, and CLI markup validation. React integration is optional; early-stage adoption.  
+GitHub: <https://github.com/VladislavKorzh/trayui>
+
+**Vercel Agent Skills** · `Skill collection`  
+Vercel’s agent skills for React/Next.js performance, component design, UI quality, accessibility, and web interface best practices.  
+GitHub: <https://github.com/vercel-labs/agent-skills>
+
+**Web Quality Skills** · `Skill collection`  
+Addy Osmani’s framework-independent collection for web performance, Core Web Vitals, accessibility, SEO, and browser-based quality diagnostics. Distinct from the general Addy Osmani Agent Skills collection.  
+GitHub: <https://github.com/addyosmani/web-quality-skills>
+
+
+## WordPress Development
+
+**wp-abilities-api** · `Skill`  
+Official WordPress skill for registering machine-readable abilities, defining input schemas and permissions, and exposing capabilities through REST endpoints.  
+GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-api/SKILL.md>
+
+**wp-block-development** · `Skill`  
+Builds or updates Gutenberg blocks, including block.json, rendering, and deprecations.  
+GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-block-development>
+
+**wp-performance** · `Skill`  
+Official backend-focused WordPress performance workflow for WP-CLI profiling, query analysis, autoloaded options, object caching, cron, and before/after verification; targets WordPress 7.0+.  
+GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-performance>
+
+**wp-phpstan** · `Skill`  
+Guides WordPress-aware PHP static analysis. Useful for reviewing a legacy plugin in a working copy.  
+GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-phpstan>
+
+**wp-playground** · `Skill`  
+Runs WordPress in isolation so you can test one plugin behavior end to end.  
+GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-playground>
+
+**wp-plugin-development** · `Skill`  
+Guides PHP plugin development, including architecture, hooks, settings, and security checks.  
+GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-plugin-development>
+
+**wp-project-triage** · `Skill`  
+Official WordPress skill for inspecting project architecture, tooling, test infrastructure, and version requirements; generates a structured JSON report before development.  
+GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-project-triage/SKILL.md>
+
+**wp-rest-api** · `Skill`  
+Guides custom WordPress REST endpoints, including schemas, authentication, and permissions.  
+GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-rest-api>
+
+**wp-wpcli-and-ops** · `Skill`  
+Official WordPress operational workflows for WP-CLI migrations, database inspection, search-and-replace, cron, cache management, multisite, and plugin maintenance, with environment checks and dry-run safeguards.  
+GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-wpcli-and-ops/SKILL.md>
+
+
+## Agent Systems & Skill Management
+
+**Agent Skills for Context Engineering** · `Skill collection`  
+Skills covering context degradation, compression, memory, evaluation, and agent-system design; useful for diagnosing context and workflow failures.  
+GitHub: <https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering>
+
+**AgentLint** · `CLI tool + optional plugin`  
+Audits coding-agent instructions and project harness configuration (AGENTS.md, CLAUDE.md, hooks, CI) for broken references, conflicting guidance, and security or quality issues; core checks run locally without AI.  
+GitHub: <https://github.com/0xmariowu/AgentLint>
+
+**AgentTrace** · `CLI tool + local TUI`  
+Audits local coding-agent session logs across Claude Code, Codex, and other agents to examine tokens, estimated costs, latency, retries, failures, and slow tasks; produces diagnostic reports. Complements TokBurn with cross-agent session analysis.  
+GitHub: <https://github.com/luoyuctl/agenttrace>
+
+**Chisle** · `Agent plugin + CLI`  
+Reduces agent verbosity, implementation complexity, and repetitive terminal or MCP output; publishes benchmarks and raw transcripts, including regressions. Windows support documented. Output compression may omit debugging context; token reductions do not guarantee equivalent subscription usage savings.  
+GitHub: <https://github.com/JayPokale/Chisle>
+
+**Claude Ready** · `Skill + configuration toolkit`  
+Inspects repositories before proposing project-specific CLAUDE.md instructions, path-specific rules, permissions, and optional hooks, with approval before writing configuration. Review generated permissions and hooks manually; Bash installation and Git assumptions limit native Windows applicability.  
+GitHub: <https://github.com/shifulegend/claude-ready>
+
+**NVIDIA SkillEvaluator** · `Evaluation framework + CLI + skill`  
+Evaluates agent skills through static validation, redundancy detection, and live comparisons of agent performance with and without skills. Static checks can run without an LLM; semantic and live evaluation require model access, and live evaluation normally requires Docker. Additional costs may apply.  
+GitHub: <https://github.com/NVIDIA/SkillEvaluator>
+
+**NVIDIA SkillSpector** · `Security scanner + CLI`  
+Scans agent skills for prompt injection, unsafe code, excessive permissions, dependency risks, and MCP tool poisoning; exports Markdown, JSON, and SARIF reports. Static checks need no LLM; optional semantic analysis requires model access and live vulnerability checks contact OSV.dev. A clean scan is not a safety guarantee.  
+GitHub: <https://github.com/NVIDIA/SkillSpector>
+
+**OpenSkills** · `CLI tool`  
+Cross-agent installer and loader for SKILL.md packages, supporting agents that use AGENTS.md and shared skill directories.  
+GitHub: <https://github.com/numman-ali/openskills>
+
+**Skill Distill** · `Skill + Python evaluation toolkit`  
+Extracts successful agent sessions into reusable skills, using isolated execution trials, screenshot comparisons, evaluation records, and human approval. Experimental; requires tmux, another configured model, and repeated execution.  
+GitHub: <https://github.com/sybil-solutions/skill-distill>
+
+**Skill-DGM** · `Experimental skill evaluation framework`  
+Versioned skill evolution using isolated trials, regression checks, holdout tasks, instruction pruning, and rollback. Initial mock-runner CSV benchmark demonstrates evaluation infrastructure, not proven gains with production coding agents. Documented workflow requires Python 3.11+ and Linux Docker.  
+GitHub: <https://github.com/JoeJiang-927117/Skill-DGM>
+
+**SkillCheck** · `CLI tool`  
+Static security scanner for agent skill files that flags suspicious commands, exposed secrets, and other risky patterns; not a safety guarantee.  
+GitHub: <https://github.com/agentigy/skillcheck>
+
+**TokBurn** · `CLI + local dashboard`  
+Analyzes local Claude Code session logs to visualize token usage, API-equivalent costs, repeated file reads, costly sessions, and other potential inefficiencies; estimates are not subscription charges.  
+GitHub: <https://github.com/lsvishaal/tokburn>
+
+**UPskill** · `CLI tool`  
+Generates and evaluates reusable agent skills from tasks or execution traces, with repeatable benchmarking of their effectiveness.  
+GitHub: <https://github.com/huggingface/upskill>
+
+
+## Research, Learning & Communication
+
+**Answer Me With HTML** · `Skill`  
+Turns a complex answer into one HTML page. Useful for technical reviews with screenshots and before-and-after comparisons.  
+GitHub: <https://github.com/QingYunA/answer-me-with-html>
+
+**Diagram Design** · `Skill`  
+Creates editorial and technical diagrams using 52 diagram types, including architecture, decision trees, timelines, and service blueprints. Produces standalone HTML with inline SVG and brand-specific typography and colors, without a JavaScript runtime or build step.  
+GitHub: <https://github.com/cathrynlavery/diagram-design>
+
+**Explain This** · `Claude plugin + skill collection`  
+Three skills for generating standalone interactive HTML explainers from topics, documents, or codebases, including source checking and fact-verification workflows.  
+GitHub: <https://github.com/analyticalmonk/explain-this>
+
+**Founder** · `Skill`  
+Pressure-tests business ideas with simulated advisers and buyers.  
+GitHub: <https://github.com/Jakeschincariol/founder-skill>
+
+**Last30Days** · `Skill + multi-source research toolkit`  
+Researches recent developments across GitHub, Reddit, Hacker News, YouTube, X, and other sources using engagement signals and source material. Some sources require API credentials or authenticated browser sessions; popularity does not establish technical quality.  
+GitHub: <https://github.com/mvanhorn/last30days-skill>
+
+**ReDerive** · `Skill`  
+Uses Socratic questioning to help developers reconstruct and understand design decisions in existing or AI-generated codebases, supporting technical understanding and ownership.  
+GitHub: <https://github.com/EricJujianZou/rederive>
+
+**Ref-to-PPTX** · `Skill + HTML rendering and PowerPoint export toolkit`  
+Reconstructs presentation visual styles from reference slides, PDFs, or screenshots using HTML previews, visual review, editable PPTX export via PPT Master, and final comparison. Requires Python 3.12+, Node.js, and Playwright; complex slide fidelity and editability remain unverified.  
+GitHub: <https://github.com/forguse/ref-to-pptx-skill>
+
+**Socratic Tutor** · `Skill`  
+Teaches one question at a time, with diagnostic placement, levels 0–5, spaced review, and a final assessment.  
+GitHub: <https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md>
+
+**Visual Explainer** · `Skill + local MCP server`  
+Creates structured HTML technical reports and presentations with responsive navigation, automatic diagram layouts, numbered figures, cross-references, and visual validation. Local MCP server supports a restricted output directory and does not itself require an LLM API.  
+GitHub: <https://github.com/nicobailon/visual-explainer>
+
+
+## Skill Collections & Creative Workspaces
+
+**Anthropic Skills** · `Skill collection`  
+Anthropic’s reference collection of agent skills, examples, templates, and document workflows for PDF, DOCX, PPTX, and XLSX.  
+GitHub: <https://github.com/anthropics/skills>
+
+**Claude Code Playground** · `Experimental reference collection`  
+Anthropic developer-relations experiments with CLAUDE.md configurations, hooks, reusable skills, settings, and workflows, including implementation notes and limitations. Unsupported experiments rather than official best practices.  
+GitHub: <https://github.com/anthropics/claude-code-playground>
+
+**Garden Skills** · `Skill collection`  
+Collection of agent skills for web design, motion graphics, image generation, knowledge retrieval, and article presentation.  
+GitHub: <https://github.com/ConardLi/garden-skills>
+
+**OpenCreator** · `Application`  
+Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing.  
+GitHub: <https://github.com/krillinai/OpenCreator>
+
+
+## Discovery Sources
+
+Directories and reference collections for finding new resources; inclusion here does not endorse every listed skill.
+
+**Awesome 3D Skills** · `Curated directory`  
+Reference collection for Blender, Three.js, CAD, procedural modeling, and agent-assisted 3D asset production.  
+GitHub: <https://github.com/zhuyansen/awesome-3d-skills>
+
+**Awesome Agent Skills** · `Curated directory`  
+Broad GitHub catalogue of agent skills and coding-agent workflows.  
+GitHub: <https://github.com/jqueryscript/awesome-agent-skills>
+
+**Awesome Claude Video Skills** · `Curated directory + comparative tests`  
+Catalogue of video, motion-graphics, and editing skills with maintainer-reported comparative execution tests and rendered examples; tests do not establish artistic quality.  
+GitHub: <https://github.com/zhuyansen/awesome-claude-video-skills>
+
+**Awesome Motion Design Agent Skills** · `Curated directory`  
+Motion-specific catalogue covering web animation, video, Lottie, Rive, and motion QA.  
+GitHub: <https://github.com/frankxai/awesome-motion-design-agent-skills>
+
+**Harness Hub** · `Discovery index`  
+Indexes recent skill, plugin, and framework releases for agent harnesses.  
+Website: <https://www.harness-hub.org/new?type=skill>
+
+**HotSkills** · `Discovery index`  
+Tracks emerging agent skills using repository growth signals; rankings are not quality or security endorsements.  
+Website: <https://hotskills.dev/>
+
+**Motion Tools and Skills** · `Reference collection + skills`  
+Motion-production workflows, tool references, example skills, and quality checks across several rendering ecosystems.  
+GitHub: <https://github.com/VisualxIntelligence/motion-tools-and-skills>
+
+**The Skill Leaderboard** · `Discovery index`  
+Tracks recently created agent-skill repositories and adoption signals; useful for discovering emerging resources. Rankings are not quality or security endorsements.  
+Website: <https://www.skillleaderboard.com/new>
+
+**skilld Trending Skills** · `Discovery index`  
+Trending agent skills with time-range filters and rankings based on developer discussion; useful for discovering emerging repositories.  
+Website: <https://skilld.dev/skills/trending>
+
+**Tierlist.tech** · `Discovery index`  
+Daily index of newly created GitHub repositories classified by technical purpose; useful for finding emerging specialized projects. Editorial assessments require independent verification.  
+Website: <https://tierlist.tech/daily/>
+
+**Upstar** · `Discovery index`  
+Tracks hourly GitHub trending activity, including an agent-skills topic feed.  
+Website: <https://upstar.dev/t/agent-skills?p=day>
+

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
+<title>Development &amp; Creative Resources</title>
+<subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
+<updated>2026-11-29T00:00:00Z</updated>
+<link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
+<author><name>Luis Alberto Martinez Riancho</name></author>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-11-29</id>
+<title>Catalogue updated 29 November 2026</title>
+<updated>2026-11-29T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
+<summary>147 resources in 11 categories, plus 11 discovery sources.</summary>
+</entry>
+</feed>

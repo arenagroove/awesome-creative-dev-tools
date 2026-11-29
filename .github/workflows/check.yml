@@ -1,0 +1,25 @@
+name: Check archive
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Full history: listing dates come from git log.
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Validate the canonical Markdown
+        run: python scripts/validate.py
+      - name: Generated files are up to date
+        run: python scripts/build.py --check

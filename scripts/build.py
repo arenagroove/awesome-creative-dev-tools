@@ -293,7 +293,7 @@ def json_ld_item(e) -> dict:
 
 def render_html(archive: Archive) -> str:
     m, c = archive.meta, counts(archive)
-    title = "Agent Skills, MCP Servers & Creative Coding Tools — Curated Archive"
+    title = "Agent Skills, MCP Servers & Creative Coding Tools"  # under the ~60 characters results show
     canonical = site(m)
 
     toc = "\n".join(

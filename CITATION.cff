@@ -7,6 +7,7 @@ abstract: "A curated archive of agent skills, MCP servers, developer tools, crea
 authors:
   - family-names: "Martinez Riancho"
     given-names: "Luis Alberto"
+    affiliation: "Less Rain GmbH"
 repository-code: "https://github.com/arenagroove/awesome-creative-dev-tools"
 url: "https://arenagroove.github.io/awesome-creative-dev-tools/"
 date-released: "2026-11-29"

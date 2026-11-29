@@ -4,7 +4,7 @@
 
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
-Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder.  
+Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder · Less Rain GmbH.  
 **147 resources · 11 categories · 11 discovery sources · updated 29 November 2026**
 
 [Searchable catalogue](https://arenagroove.github.io/awesome-creative-dev-tools/) · [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json) · [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml) · [Canonical source](Development-Creative-Resources.md)

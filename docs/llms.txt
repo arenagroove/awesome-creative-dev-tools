@@ -2,7 +2,7 @@
 
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
-Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder). 147 resources in 11 categories and 11 discovery sources, updated 2026-11-29.
+Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 147 resources in 11 categories and 11 discovery sources, updated 2026-11-29.
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 

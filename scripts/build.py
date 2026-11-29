@@ -14,7 +14,7 @@ import sys
 from datetime import date
 from html import escape
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import catalogue  # noqa: E402
@@ -130,17 +130,44 @@ def render_readme(archive: Archive) -> str:
 
 # ---------------------------------------------------------------- HTML
 
+def type_chips(e: Entry) -> str:
+    """The curator's type label as chips; a chip that maps to a facet filters by it."""
+    chips = []
+    for token in e.type.split(" + "):
+        facet = catalogue.facet_for(token)
+        if facet:
+            chips.append(f'<li class="chip"><a class="chip-link" href="?type={quote(facet)}#catalogue" '
+                         f'data-type="{h(facet)}">{h(token)}</a></li>')
+        else:
+            chips.append(f'<li class="chip">{h(token)}</li>')
+    return "\n".join(chips)
+
+
+def filter_chips(name: str, options: list, checked: str) -> str:
+    out = []
+    for value, label, count in options:
+        number = f' <span class="chip-count">{count}</span>' if count is not None else ""
+        state = " checked" if value == checked else ""
+        out.append(f'<label class="chip filter-chip"><input class="visually-hidden" type="radio" '
+                   f'name="{name}" value="{h(value)}"{state}>{h(label)}{number}</label>')
+    return "\n".join(out)
+
+
 def render_entry(e: Entry) -> str:
-    host = urlsplit(e.url).netloc.removeprefix("www.")
-    path = urlsplit(e.url).path.rstrip("/")
-    shown = host + path
+    parts = urlsplit(e.url)
+    shown = parts.netloc.removeprefix("www.") + parts.path.rstrip("/")
     listed = f' data-listed="{h(e.listed)}"' if e.listed else ""
-    return f"""\
-<li class="entry" id="{h(e.id)}" data-category="{h(e.section_id)}" data-facets="{h('|'.join(e.facets))}"{listed}>
-<h3 class="entry-name"><a href="{h(e.url)}">{h(e.name)}</a></h3>
-<p class="entry-type">{h(e.type)}</p>
+    return f"""<li class="entry" id="{h(e.id)}" data-category="{h(e.section_id)}" data-facets="{h('|'.join(e.facets))}"{listed}>
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="{h(e.url)}">{h(e.name)}</a></h3>
+<ul class="chip-list" aria-label="Type">
+{type_chips(e)}
+</ul>
+</div>
+<div class="entry-body">
 <p class="entry-description">{h(e.description)}</p>
-<p class="entry-link"><span class="visually-hidden">{h(e.link_label)}: </span><a href="{h(e.url)}">{h(shown)}</a> <a class="permalink" href="#{h(e.id)}" aria-label="Permalink to {h(e.name)}">#</a></p>
+<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-permalink" href="#{h(e.id)}">Permalink<span class="visually-hidden"> to {h(e.name)}</span></a></p>
+</div>
 </li>"""
 
 
@@ -192,8 +219,11 @@ def render_html(archive: Archive) -> str:
         entries = "\n".join(render_entry(e) for e in s.entries)
         sections.append(f"""\
 <section class="category" id="{h(s.id)}" aria-labelledby="{h(s.id)}-title">
-<h2 class="category-title" id="{h(s.id)}-title">{h(s.name)} <span class="count">{len(s.entries)}</span></h2>
-{note}<ol class="entries">
+<div class="category-heading">
+<h2 class="category-title" id="{h(s.id)}-title">{h(s.name)}</h2>
+<p class="count">{len(s.entries)} {"entry" if len(s.entries) == 1 else "entries"}</p>
+{note}</div>
+<ol class="entries">
 {entries}
 </ol>
 </section>""")
@@ -208,34 +238,33 @@ def render_html(archive: Archive) -> str:
         )
         recent_html = f"""\
 <section class="recent" aria-labelledby="recent_title">
-<h2 class="section-label" id="recent_title">Recently added</h2>
+<h2 class="label" id="recent_title">Recently added</h2>
 <ol class="recent-list">
 {items}
 </ol>
 </section>
 """
 
-    facet_options = "\n".join(
-        f'<option value="{h(f)}">{h(f)}</option>'
-        for f in catalogue.FACET_ORDER
-        if any(f in e.facets for e in archive.entries)
-    )
-    category_options = "\n".join(
-        f'<option value="{h(s.id)}">{h(s.name)}</option>' for s in archive.sections
-    )
+    entries = archive.entries
+    category_chips = filter_chips("category", [("", "All", len(entries))] + [
+        (sec.id, sec.name, len(sec.entries)) for sec in archive.sections], "")
+    type_filter_chips = filter_chips("type", [("", "All", len(entries))] + [
+        (f, f, sum(f in e.facets for e in entries))
+        for f in catalogue.FACET_ORDER if any(f in e.facets for e in entries)], "")
+    sort_chips = filter_chips("sort", [("category", "By category", None), ("name", "A–Z", None)],
+                              "category")
 
-    byline = f'Curated by <span class="curator">{h(m["curator"])}</span>'
+    byline = f'Curated by {h(m["curator"])}'
     if curator_line(m):
         byline += f" · {h(curator_line(m))}"
 
-    review = f'<p class="review-note">{h(m["review_note"])}</p>\n' if m.get("review_note") else ""
+    review = f'<p class="masthead-note">{h(m["review_note"])}</p>\n' if m.get("review_note") else ""
     contact = (f'<li><a href="mailto:{h(m["contact"])}">{h(m["contact"])}</a></li>\n'
                if m.get("contact") else "")
     licence_name = (f'<a href="{h(m["license_url"])}" rel="license">{h(m["license"])}</a>'
                     if m.get("license_url") else h(m.get("license", "")))
     license_line = (f"<p>Original editorial content: {licence_name}. "
                     "Linked projects keep their own licences.</p>\n" if m.get("license") else "")
-    kicker = f'{h(m["organization"])} / Resources' if m.get("organization") else "Resources"
 
     return f"""\
 <!doctype html>
@@ -264,67 +293,76 @@ def render_html(archive: Archive) -> str:
 </head>
 <body>
 <a class="skip-link" href="#catalogue">Skip to the catalogue</a>
+<div class="page">
 <header class="masthead">
-<p class="kicker">{kicker}</p>
-<h1>{h(archive.title)}</h1>
-<p class="lede">{h(m['description'])}</p>
+<h1 class="page-title">{h(archive.title)}</h1>
+<p class="lead">{h(m['description'])}</p>
 <dl class="stats">
 <div><dt>Resources</dt><dd>{c['resources']}</dd></div>
 <div><dt>Categories</dt><dd>{c['categories']}</dd></div>
 <div><dt>Discovery sources</dt><dd>{c['discovery_sources']}</dd></div>
 </dl>
-<p class="byline">{byline}<br>Updated <time datetime="{h(m['updated'])}">{h(long_date(m['updated']))}</time></p>
+<div class="masthead-meta">
+<p>{byline}</p>
+<p>Updated <time datetime="{h(m['updated'])}">{h(long_date(m['updated']))}</time></p>
+</div>
 {review}</header>
 <nav class="toc" aria-labelledby="toc_title">
-<h2 class="section-label" id="toc_title">Contents</h2>
-<ol>
+<h2 class="label" id="toc_title">Contents</h2>
+<ol class="toc-list">
 {toc}
 </ol>
 </nav>
 {recent_html}<form class="filters" id="filters" role="search" aria-label="Filter the catalogue" hidden>
 <div class="field field-search">
-<label for="filter_query">Search <kbd>/</kbd></label>
-<input id="filter_query" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Names, technologies, capabilities…">
+<label class="visually-hidden" for="filter_query">Search the catalogue</label>
+<div class="search-field">
+<svg class="icon search-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="6"/><path d="M12.75 12.75 18.5 18.5"/></svg>
+<input class="search-input" id="filter_query" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search the catalogue">
 </div>
-<div class="field">
-<label for="filter_category">Category</label>
-<select id="filter_category" name="category">
-<option value="">All categories</option>
-{category_options}
-</select>
 </div>
-<div class="field">
-<label for="filter_type">Type</label>
-<select id="filter_type" name="type">
-<option value="">All types</option>
-{facet_options}
-</select>
+<div class="filter-group" role="radiogroup" aria-labelledby="filter_category_label">
+<p class="label" id="filter_category_label">Category</p>
+<div class="chip-list">
+{category_chips}
 </div>
-<div class="field">
-<label for="filter_sort">Order</label>
-<select id="filter_sort" name="sort">
-<option value="category">By category</option>
-<option value="name">A–Z</option>
-</select>
+</div>
+<div class="filter-group" role="radiogroup" aria-labelledby="filter_type_label">
+<p class="label" id="filter_type_label">Type</p>
+<div class="chip-list">
+{type_filter_chips}
+</div>
+</div>
+<div class="filter-group" role="radiogroup" aria-labelledby="filter_sort_label">
+<p class="label" id="filter_sort_label">Order</p>
+<div class="chip-list">
+{sort_chips}
+</div>
 </div>
 <p class="filter-status" id="filter_status" role="status"></p>
 </form>
-<main id="catalogue" tabindex="-1">
+<main class="catalogue" id="catalogue" tabindex="-1">
 {chr(10).join(sections)}
 <section class="category" id="flat_results" aria-label="All matching entries, A–Z" hidden>
 <ol class="entries" id="flat_list"></ol>
 </section>
-<p class="empty-state" id="empty_state" hidden>No entries match. <button type="button" id="filter_reset">Clear filters</button></p>
+<div class="empty-state" id="empty_state" hidden>
+<p>No entries match.</p>
+<button class="button" type="button" id="filter_reset">Clear Filters</button>
+</div>
 </main>
-<footer class="colophon">
+</div>
+<footer class="site-footer">
+<div class="site-footer-inner">
 <p>{byline}</p>
-{license_line}<ul>
+{license_line}<ul class="footer-links">
 <li><a href="{h(m['repository'])}">Repository</a></li>
 <li><a href="{h(raw_source_url(m))}">Canonical Markdown</a></li>
 <li><a href="resources.json">resources.json</a></li>
 <li><a href="feed.xml">Atom feed</a></li>
 <li><a href="llms.txt">llms.txt</a></li>
 {contact}</ul>
+</div>
 </footer>
 </body>
 </html>

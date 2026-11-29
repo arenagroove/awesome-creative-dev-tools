@@ -5,7 +5,7 @@ Maintainer notes for the first public release. Nothing here has been done yet.
 ## Decisions to make first
 
 - [x] **Account.** Personal account `arenagroove`.
-- [x] **Branding.** Personal project; no Less Rain branding.
+- [x] **Branding.** Personal project. Less Rain GmbH appears only as the curator's affiliation (byline, citation, structured data).
 - [x] **Licence.** CC BY 4.0 for the editorial content, MIT for the code. See `LICENSE`.
 - [ ] **Public contact.** None set. Add `contact: "…"` to the front matter to show an email on the website, README and JSON dataset.
 - [x] **Review note.** Confirmed accurate.

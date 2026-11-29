@@ -4,6 +4,7 @@ description: "A curated archive of agent skills, MCP servers, developer tools, c
 curator: "Luis Alberto Martinez Riancho"
 curator_family_names: "Martinez Riancho"
 curator_role: "Technical Director & Creative Coder"
+organization: "Less Rain GmbH"
 repository: "https://github.com/arenagroove/awesome-creative-dev-tools"
 site_url: "https://arenagroove.github.io/awesome-creative-dev-tools/"
 license: "CC BY 4.0"

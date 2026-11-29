@@ -10,6 +10,7 @@ Descriptions are based on each project's published documentation and source. The
 
 - [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json): every entry with category, type, description and URL
 - [Canonical Markdown](https://github.com/arenagroove/awesome-creative-dev-tools/blob/main/Development-Creative-Resources.md): the curated source file
+- [About this archive](https://github.com/arenagroove/awesome-creative-dev-tools/blob/main/ABOUT.md): how resources are chosen and what a description tells you
 - [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml): catalogue updates and new entries
 
 ## Categories

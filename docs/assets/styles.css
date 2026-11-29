@@ -558,6 +558,47 @@ button:focus-visible {
   }
 }
 
+/* About this archive: built like a category, each part laid out like an entry. */
+.about {
+  display: grid;
+  row-gap: var(--gap-items);
+}
+
+.about-title {
+  font-size: var(--text-block-title);
+  line-height: var(--line-height-display);
+}
+
+.about-part {
+  display: grid;
+  gap: var(--gap-part) var(--gap-columns);
+  align-items: start;
+}
+
+.about-heading {
+  font-size: var(--text-item-title);
+  line-height: var(--line-height-heading);
+}
+
+.about-body {
+  display: grid;
+  row-gap: var(--gap-part);  /* paragraphs: clearly more than the space between lines */
+  max-inline-size: 65ch;
+}
+
+.about-list {
+  display: grid;
+  row-gap: var(--gap-unit);
+  padding-inline-start: 1.25em;
+  list-style: disc;
+}
+
+@media (min-width: 48em) {
+  .about-part {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+}
+
 /* Nothing matches */
 .empty-state {
   display: grid;

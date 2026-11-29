@@ -86,7 +86,8 @@ def render_readme(archive: Archive) -> str:
         f"{c['discovery_sources']} discovery sources · updated {long_date(m['updated'])}**",
         "",
         f"[Searchable catalogue]({site(m)}) · [resources.json]({site(m, 'resources.json')}) · "
-        f"[Atom feed]({site(m, 'feed.xml')}) · [Canonical source]({SOURCE_NAME})",
+        f"[Atom feed]({site(m, 'feed.xml')}) · [Canonical source]({SOURCE_NAME})"
+        + (" · [How resources are chosen](ABOUT.md)" if ABOUT.exists() else ""),
         "",
     ]
     if m.get("review_note"):

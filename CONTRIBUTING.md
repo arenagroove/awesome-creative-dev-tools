@@ -19,7 +19,7 @@ Open an issue or a pull request that names the entry and the source showing the 
 
 ## Editing the archive
 
-Edit only `Development-Creative-Resources.md`. Everything else (README, website, JSON dataset, feed, sitemap, citation file) is generated from it.
+Edit only `Development-Creative-Resources.md`. Everything else (README, website, JSON dataset, feed, sitemap, llms.txt files, citation file) is generated from it.
 
 Each entry is three or four lines followed by a blank line. Every line but the last ends with two spaces:
 

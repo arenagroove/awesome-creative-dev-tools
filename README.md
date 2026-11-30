@@ -253,6 +253,6 @@ Directories and reference collections for finding new resources; inclusion here 
 
 ## About this archive
 
-Every entry lives in [`Development-Creative-Resources.md`](Development-Creative-Resources.md). This README, the website, the JSON dataset, the feed and the sitemap are generated from it by `python scripts/build.py`. [ABOUT.md](ABOUT.md) explains how resources are chosen and what a description tells you. See [CONTRIBUTING.md](CONTRIBUTING.md) to suggest a resource or a correction, [CHANGELOG.md](CHANGELOG.md) for the research history and [CITATION.cff](CITATION.cff) to cite the archive.
+Every entry lives in [`Development-Creative-Resources.md`](Development-Creative-Resources.md). This README, the website, the JSON dataset, the feed, the sitemap and the llms.txt files are generated from it by `python scripts/build.py`. [ABOUT.md](ABOUT.md) explains how resources are chosen and what a description tells you. See [CONTRIBUTING.md](CONTRIBUTING.md) to suggest a resource or a correction, [CHANGELOG.md](CHANGELOG.md) for the research history and [CITATION.cff](CITATION.cff) to cite the archive.
 
 Original editorial content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the build scripts under MIT. See [LICENSE](LICENSE). Linked projects keep their own licences.

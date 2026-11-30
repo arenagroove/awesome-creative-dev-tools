@@ -18,9 +18,11 @@ Each description says what the project does, then its limits:
 
 Descriptions are based on each project's published documentation and source. Unless an entry says otherwise, a project has not been installed or run for this archive, and inclusion is not a security review.
 
-## Types and categories
+## Types, categories and tags
 
 Each entry sits in one category and carries a type label in the curator's own words, such as "Skill + MCP server". On the website, the Type filter groups these labels into broader types.
+
+Most resources also carry tags from a fixed list: the languages and tools they work with, the techniques they use and what they make, such as "SVG, Animation, Explainers". The Tag filter finds every resource with a tag, across categories.
 
 Discovery sources are directories and indexes that are useful starting points. Listing one does not endorse every project it lists.
 

@@ -117,7 +117,7 @@ def render_readme(archive: Archive) -> str:
         "## About this archive",
         "",
         f"Every entry lives in [`{SOURCE_NAME}`]({SOURCE_NAME}). This README, the website, "
-        "the JSON dataset, the feed and the sitemap are generated from it by `python scripts/build.py`. "
+        "the JSON dataset, the feed, the sitemap and the llms.txt files are generated from it by `python scripts/build.py`. "
         "[ABOUT.md](ABOUT.md) explains how resources are chosen and what a description tells you. "
         "See [CONTRIBUTING.md](CONTRIBUTING.md) to suggest a resource or a correction, "
         "[CHANGELOG.md](CHANGELOG.md) for the research history and "
@@ -161,7 +161,7 @@ def render_entry(e: Entry) -> str:
 </div>
 <div class="entry-body">
 <p class="entry-description">{h(e.description)}</p>
-{tags}<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy link</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
+{tags}<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
 </div>
 </li>"""
 
@@ -413,7 +413,7 @@ def render_html(archive: Archive) -> str:
 </div>
 </div>
 <div class="filter-group" role="group" aria-labelledby="filter_tag_label">
-<p class="label" id="filter_tag_label">Tags</p>
+<p class="label" id="filter_tag_label">Tag</p>
 <div class="chip-list">
 {tag_filter_chips}
 </div>
@@ -437,7 +437,7 @@ def render_html(archive: Archive) -> str:
 </section>
 <div class="empty-state" id="empty_state" hidden>
 <p>No entries match.</p>
-<button class="button" type="button" id="filter_reset">Clear Filters</button>
+<button class="button" type="button" id="filter_reset">Clear search and filters</button>
 </div>
 </main>
 {render_about(archive)}</div>

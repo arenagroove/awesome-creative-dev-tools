@@ -12,12 +12,13 @@ Research history of the archive. Dates are when changes were published to this r
 - Website filters: choose several categories, types and tags. Several in one group show entries of any of them; the groups combine. Each chip counts the entries it would show, chips that would show none are greyed, and Clear all resets them. Filters are kept in the address, so a filtered view can be shared.
 - Website on narrow screens: the filters fold away behind a Filters button that shows how many are on, so results start right under the search; Show results folds them and moves to the results. On phones the keyboard shows a Search key that closes it and jumps to the results. While filtering, each category shows how many of its entries match.
 - Website contents: the category list flows in even columns, and each count stays beside its name.
-- Website entries: Permalink is now Copy link, which copies the address of that entry. It is still a link, so it also works without the clipboard.
+- Website entries: Permalink is now Copy permalink, which copies the address of that entry. It is still a link, so it also works without the clipboard.
+- Website wording: the button shown when nothing matches says Clear search and filters, which is what it does. About this archive explains tags.
 - `llms-full.txt`: every entry as plain text under its category, linked from `llms.txt`, which stays a short index.
 - New entries are dated the day they are built, so they reach the feed in the same commit that adds them.
 - Recently added is gone from the README and the website: with many entries a day it showed only part of the latest one. New entries are in the Atom feed, which now keeps the newest 50, and each entry's date is in `resources.json`.
 - Tags: 163 resources carry tags from a fixed list of 47 (languages, web graphics, motion and video tools, applications, creative techniques, what a resource makes, development, agent workflows), written in the canonical Markdown and checked by `validate.py`. Entries show them under the description; the website filters by them, search matches them, and they are in `resources.json`, `llms-full.txt` and the structured data. Discovery sources are not tagged. The list and its rules are in [CONTRIBUTING.md](CONTRIBUTING.md#tags).
-- Website entries: the type is plain text under the name, as written in the source, instead of chips that filtered by a broader type. The filters are the one place to filter. Search matches what an entry shows, not screen-reader labels or Copy link.
+- Website entries: the type is plain text under the name, as written in the source, instead of chips that filtered by a broader type. The filters are the one place to filter. Search matches what an entry shows, not screen-reader labels or Copy permalink.
 
 ## 29 November 2026
 

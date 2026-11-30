@@ -48,7 +48,7 @@
   if (!dom.form || !dom.searchBar) return;
 
   // Search reads what an entry shows: name, type, description, tags and address. Not the words only
-  // screen readers hear ("Type:", "Tags:", "GitHub:"), nor Copy link, which every entry has.
+  // screen readers hear ("Type:", "Tags:", "GitHub:"), nor Copy permalink, which every entry has.
   const searchText = (el) => {
     const copy = el.cloneNode(true);
     copy.querySelectorAll(".visually-hidden, .entry-copy").forEach((node) => node.remove());
@@ -346,7 +346,7 @@
     });
   }
 
-  // Copy link on an entry: copies the entry's address on this page (without the filters), says
+  // Copy permalink on an entry: copies the entry's address on this page (without the filters), says
   // "Copied" for a moment, and tells screen readers. It is a link to the entry, so without this
   // script, or where the clipboard is refused, it goes to the entry and the address bar holds it.
   const copyStatus = Object.assign(document.createElement("p"), { className: "visually-hidden" });
@@ -364,10 +364,10 @@
       () => {
         const text = link.querySelector(".entry-copy-text");
         text.textContent = "Copied";
-        copyStatus.textContent = "Link copied";
+        copyStatus.textContent = "Permalink copied";
         clearTimeout(copyTimers.get(link));
         copyTimers.set(link, setTimeout(() => {
-          text.textContent = "Copy link";
+          text.textContent = "Copy permalink";
           copyStatus.textContent = "";
         }, 2000));
       },

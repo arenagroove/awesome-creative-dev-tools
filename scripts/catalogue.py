@@ -46,6 +46,26 @@ FACET_ORDER = [
     "Application", "Library", "Framework", "Toolkit", "Reference", "Directory",
 ]
 
+# Tags: the controlled vocabulary for an entry's optional "Tags:" line, by group.
+# Definitions and inclusion rules are in CONTRIBUTING.md; validate.py rejects any
+# tag not listed here. Discovery sources are not tagged.
+TAG_GROUPS: dict[str, list[str]] = {
+    "Languages": ["JavaScript", "TypeScript", "Python", "PHP", "CSS", "HTML"],
+    "Web graphics": ["SVG", "Canvas", "Web Components", "Three.js", "WebGL", "WebGPU", "Shaders"],
+    "Motion and video tools": ["GSAP", "Remotion", "HyperFrames", "FFmpeg"],
+    "Applications and platforms": ["Blender", "WordPress", "React"],
+    "Creative techniques": ["Animation", "Illustration", "Typography", "Procedural Generation",
+                            "Generative Art", "Pixel Art", "Visual Effects", "Isometric",
+                            "Physics", "Audio"],
+    "What it makes": ["Games", "Diagrams", "Data Visualization", "Explainers",
+                      "Interface Design", "Design Systems", "Reference Reconstruction"],
+    "Development": ["Performance", "Accessibility", "Security", "Testing", "Debugging",
+                    "Code Quality", "Documentation"],
+    "Agent workflows": ["Context Engineering", "Skill Evaluation", "Agent Efficiency"],
+}
+TAG_ORDER = [tag for tags in TAG_GROUPS.values() for tag in tags]
+TAGS_RE = re.compile(r"^Tags:\s*(?P<tags>.*?)\s*$")
+
 
 @dataclass
 class Entry:
@@ -57,7 +77,13 @@ class Entry:
     section: str
     line: int
     raw_lines: list[str] = field(default_factory=list)
+    raw_tags: list[str] = field(default_factory=list)  # as written on the Tags line
     listed: str | None = None  # first date the URL appears in git history
+
+    @property
+    def tags(self) -> list[str]:
+        """Known tags, once each, in vocabulary order (validate.py reports the rest)."""
+        return [tag for tag in TAG_ORDER if tag in self.raw_tags]
 
     @property
     def id(self) -> str:
@@ -216,12 +242,18 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
                 problems: list[tuple[int, str]]) -> Entry:
     url = label = ""
     description_lines = []
+    raw_tags: list[str] = []
     for offset, text in enumerate(block[1:], start=1):
         link = LINK_RE.match(text.strip())
+        tags = TAGS_RE.match(text.strip())
         if link:
             url, label = link.group("url"), link.group("label")
             if offset != len(block) - 1:
                 problems.append((line + offset, "Link line is not the last line of the entry"))
+        elif tags:
+            raw_tags = [t.strip() for t in tags.group("tags").split(",") if t.strip()]
+            if offset != len(block) - 2:
+                problems.append((line + offset, "Tags line is not just before the link line"))
         else:
             description_lines.append(text.strip())
     return Entry(
@@ -233,6 +265,7 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
         section=section,
         line=line,
         raw_lines=block,
+        raw_tags=raw_tags,
     )
 
 

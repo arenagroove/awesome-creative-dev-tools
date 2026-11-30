@@ -152,14 +152,16 @@ def render_entry(e: Entry) -> str:
     parts = urlsplit(e.url)
     shown = parts.netloc.removeprefix("www.") + parts.path.rstrip("/")
     listed = f' data-listed="{h(e.listed)}"' if e.listed else ""
-    return f"""<li class="entry" id="{h(e.id)}" data-category="{h(e.section_id)}" data-facets="{h('|'.join(e.facets))}"{listed}>
+    tags = (f'<p class="entry-tags"><span class="visually-hidden">Tags: </span>'
+            f'{h(", ".join(e.tags))}</p>\n' if e.tags else "")
+    return f"""<li class="entry" id="{h(e.id)}" data-category="{h(e.section_id)}" data-facets="{h('|'.join(e.facets))}" data-tags="{h('|'.join(e.tags))}"{listed}>
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="{h(e.url)}">{h(e.name)}</a></h3>
 <p class="entry-type"><span class="visually-hidden">Type: </span>{h(e.type)}</p>
 </div>
 <div class="entry-body">
 <p class="entry-description">{h(e.description)}</p>
-<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy link</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
+{tags}<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy link</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
 </div>
 </li>"""
 
@@ -270,7 +272,7 @@ def json_ld_item(e) -> dict:
         "name": e.name,
         "description": e.description,
         "url": e.url,
-        "keywords": e.type,
+        "keywords": ", ".join([e.type, *e.tags]),
     }
     if item["@type"] == "SoftwareSourceCode":
         # The repository itself, also when the entry links to a folder or file inside it.
@@ -311,6 +313,9 @@ def render_html(archive: Archive) -> str:
     type_filter_chips = filter_chips("type", [
         (f, f, sum(f in e.facets for e in entries))
         for f in catalogue.FACET_ORDER if any(f in e.facets for e in entries)])
+    tag_filter_chips = filter_chips("tag", [
+        (t, t, sum(t in e.tags for e in entries))
+        for t in sorted(catalogue.TAG_ORDER, key=str.casefold) if any(t in e.tags for e in entries)])
     sort_chips = filter_chips("sort", [("category", "By category", None), ("name", "A–Z", None)],
                               "category")
 
@@ -407,6 +412,12 @@ def render_html(archive: Archive) -> str:
 {type_filter_chips}
 </div>
 </div>
+<div class="filter-group" role="group" aria-labelledby="filter_tag_label">
+<p class="label" id="filter_tag_label">Tags</p>
+<div class="chip-list">
+{tag_filter_chips}
+</div>
+</div>
 <div class="filter-group" role="radiogroup" aria-labelledby="filter_sort_label">
 <p class="label" id="filter_sort_label">Order</p>
 <div class="chip-list">
@@ -474,6 +485,8 @@ def render_json(archive: Archive) -> str:
                       "history.",
             "type": "The curator's verbatim type label.",
             "facets": "Normalised types derived from the type label for filtering.",
+            "tags": "Curator-assigned tags from a controlled vocabulary; resources only, "
+                    "and possibly empty.",
         },
         "categories": [{"id": s.id, "name": s.name, "count": len(s.entries)}
                        for s in archive.sections],
@@ -487,6 +500,7 @@ def render_json(archive: Archive) -> str:
                 "category_id": e.section_id,
                 "type": e.type,
                 "facets": e.facets,
+                "tags": e.tags,
                 "description": e.description,
                 "listed": e.listed,
                 "permalink": site(m, f"#{e.id}"),
@@ -586,7 +600,8 @@ def render_llms(archive: Archive) -> str:
 
 
 def render_llms_full(archive: Archive) -> str:
-    """llms.txt with every entry in it: name, link, type and description, under its category."""
+    """llms.txt with every entry in it: name, link, type, description and tags, under its
+    category."""
     m, c = archive.meta, counts(archive)
     out = [
         f"# {archive.title}",
@@ -601,7 +616,8 @@ def render_llms_full(archive: Archive) -> str:
         out += ["", m["review_note"]]
     for sec in archive.sections:
         out += ["", f"## {sec.name}", ""]
-        out += [f"- [{e.name}]({e.url}) ({e.type}): {e.description}" for e in sec.entries]
+        out += [f"- [{e.name}]({e.url}) ({e.type}): {e.description}"
+                + (f" Tags: {', '.join(e.tags)}." if e.tags else "") for e in sec.entries]
     return "\n".join(out) + "\n"
 
 

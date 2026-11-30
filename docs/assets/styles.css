@@ -222,10 +222,11 @@ button:focus-visible {
 
 /* ------------------------------------------------------------------ Components */
 
-/* A label: small and grey. Also the counts beside titles and links, and an entry's type. */
+/* A label: small and grey. Also the counts beside titles and links, and an entry's type and tags. */
 .label,
 .count,
 .entry-type,
+.entry-tags,
 .filter-status {
   font-size: var(--text-small);
   font-weight: 400;

@@ -101,6 +101,24 @@ def main(argv: list[str]) -> int:
         if e.description and not e.description.endswith("."):
             warnings.append(f"{where}: description does not end with a full stop")
 
+        # Tags: controlled vocabulary (catalogue.TAG_GROUPS), resources only.
+        if e.is_discovery and e.raw_tags:
+            errors.append(f"{where}: discovery sources are not tagged")
+        for tag in sorted(set(e.raw_tags) - set(catalogue.TAG_ORDER)):
+            errors.append(f"{where}: unknown tag '{tag}'; use a tag from catalogue.TAG_GROUPS "
+                          "or add it there and to CONTRIBUTING.md")
+        for tag, n in Counter(e.raw_tags).items():
+            if n > 1:
+                errors.append(f"{where}: tag '{tag}' listed {n}x")
+        known = [t for t in e.raw_tags if t in catalogue.TAG_ORDER]
+        if known != sorted(set(known), key=catalogue.TAG_ORDER.index):
+            warnings.append(f"{where}: tags are not in vocabulary order ({', '.join(e.tags)})")
+        if not e.is_discovery and not e.raw_tags:
+            mentioned = [t for t in catalogue.TAG_ORDER
+                         if re.search(rf"(?<![\w.]){re.escape(t)}(?![\w])", e.description, re.I)]
+            hint = f"; the description mentions {', '.join(mentioned)}" if mentioned else ""
+            info.append(f"{where}: no tags{hint}")
+
     for label, values in (("URL", [e.url.rstrip("/").lower() for e in archive.entries]),
                           ("name", [e.name.lower() for e in archive.entries]),
                           ("anchor", [e.id for e in archive.entries] + section_ids)):

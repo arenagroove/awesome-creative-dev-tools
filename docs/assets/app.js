@@ -1,14 +1,14 @@
 // Progressive enhancement for the pre-rendered catalogue: search, filter chips and A–Z ordering.
 // Without this script the page is a complete, static document.
 //
-// The usual faceted search: the search narrows the entries; within Category or Type, choosing
-// several shows entries of any of them; across the two, entries must match both. Each chip counts
+// The usual faceted search: the search narrows the entries; within Category, Type or Tags, choosing
+// several shows entries of any of them; across groups, entries must match each. Each chip counts
 // the entries it would show with everything else as it is.
 
 (() => {
   "use strict";
 
-  const FILTERS = ["category", "type"];         // checkboxes: choose any number
+  const FILTERS = ["category", "type", "tag"];  // checkboxes: choose any number
   const DEFAULT_SORT = "category";              // radios: By category or A–Z
 
   // Helpers
@@ -20,7 +20,7 @@
 
   // State: the search, the chosen chips of each filter, the order.
 
-  const emptyState = () => ({ query: "", category: [], type: [], sort: DEFAULT_SORT });
+  const emptyState = () => ({ query: "", category: [], type: [], tag: [], sort: DEFAULT_SORT });
   const state = emptyState();
 
   // DOM
@@ -47,8 +47,8 @@
 
   if (!dom.form || !dom.searchBar) return;
 
-  // Search reads what an entry shows: name, type, description and address. Not the words only screen
-  // readers hear ("Type:", "GitHub:"), nor Copy link, which every entry has.
+  // Search reads what an entry shows: name, type, description, tags and address. Not the words only
+  // screen readers hear ("Type:", "Tags:", "GitHub:"), nor Copy link, which every entry has.
   const searchText = (el) => {
     const copy = el.cloneNode(true);
     copy.querySelectorAll(".visually-hidden, .entry-copy").forEach((node) => node.remove());
@@ -62,6 +62,7 @@
     text: normalise(searchText(el)),
     category: el.dataset.category,
     facets: el.dataset.facets.split("|"),
+    tags: (el.dataset.tags ?? "").split("|").filter(Boolean),
   }));
   const byName = [...entries].sort((a, b) => a.name.localeCompare(b.name));
   const total = entries.length;
@@ -84,21 +85,20 @@
   const searchTerms = () => normalise(state.query).split(/\s+/).filter(Boolean);
   const matchesSearch = (entry, terms) => terms.every((term) => entry.text.includes(term));
 
-  // An entry's value for a filter: its category, or its types.
-  const passes = (entry, name, chosen) => {
-    if (!chosen.length) return true;
-    return name === "category"
-      ? chosen.includes(entry.category)
-      : chosen.some((type) => entry.facets.includes(type));
-  };
+  // An entry's values for a filter: its category, its types or its tags.
+  const valuesOf = (entry, name) =>
+    name === "category" ? [entry.category] : name === "type" ? entry.facets : entry.tags;
+
+  const passes = (entry, name, chosen) =>
+    !chosen.length || chosen.some((value) => valuesOf(entry, name).includes(value));
 
   const matches = (entry, terms) =>
     matchesSearch(entry, terms) && FILTERS.every((name) => passes(entry, name, state[name]));
 
-  const activeCount = () => state.category.length + state.type.length;
+  const activeCount = () => FILTERS.reduce((sum, name) => sum + state[name].length, 0);
 
   // Highlighting: each search word is marked where a shown entry shows it (name, type, description,
-  // address), with the CSS Custom Highlight API, so the page's HTML is not changed. Browsers without
+  // tags, address), with the CSS Custom Highlight API, so the page's HTML is not changed. Browsers without
   // it show no marks; the search works the same. Matching ignores case and accents, as the search
   // does, so each text is indexed character by character to find the original positions.
   const canHighlight = typeof Highlight === "function" && "highlights" in CSS;
@@ -107,7 +107,7 @@
   const indexEntry = (el) => {
     if (textIndex.has(el)) return textIndex.get(el);
     const indexed = [];
-    for (const part of el.querySelectorAll(".entry-title, .entry-type, .entry-description, .entry-links a:not(.entry-copy)")) {
+    for (const part of el.querySelectorAll(".entry-title, .entry-type, .entry-description, .entry-tags, .entry-links a:not(.entry-copy)")) {
       const walker = document.createTreeWalker(part, NodeFilter.SHOW_TEXT);
       for (let node = walker.nextNode(); node; node = walker.nextNode()) {
         if (node.parentElement.closest(".visually-hidden")) continue;
@@ -154,7 +154,7 @@
     CSS.highlights.set("search", new Highlight(...ranges));
   };
 
-  // URL: ?q=…&category=a&category=b&type=…&sort=name. Values that no longer exist are dropped.
+  // URL: ?q=…&category=a&category=b&type=…&tag=…&sort=name. Values that no longer exist are dropped.
   const readUrl = () => {
     const params = new URLSearchParams(location.search);
     Object.assign(state, emptyState());
@@ -210,12 +210,11 @@
     dom.flat.hidden = !flat || visible === 0;
     dom.empty.hidden = visible > 0;
 
-    // Each chip: the entries it would show with the search and the other filter as they are.
+    // Each chip: the entries it would show with the search and the other filters as they are.
     for (const chip of chips) {
-      const other = FILTERS.find((name) => name !== chip.name);
       const n = entries.filter((entry) =>
         matchesSearch(entry, terms) &&
-        passes(entry, other, state[other]) &&
+        FILTERS.every((name) => name === chip.name || passes(entry, name, state[name])) &&
         passes(entry, chip.name, [chip.input.value]),
       ).length;
       chip.count.textContent = n;
@@ -310,7 +309,7 @@
   // Clear all: the filters, not the search or the order. Focus goes to the first chip, as the
   // button itself disappears.
   dom.clear?.addEventListener("click", () => {
-    update({ category: [], type: [] });
+    update(Object.fromEntries(FILTERS.map((name) => [name, []])));
     syncControls();
     inputsOf(FILTERS[0])[0]?.focus();
   });

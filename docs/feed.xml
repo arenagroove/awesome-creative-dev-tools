@@ -12,7 +12,7 @@
 <title>Catalogue updated 30 November 2026</title>
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>157 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>166 resources in 11 categories, plus 11 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#actions-speedup</id>
@@ -20,6 +20,20 @@
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#actions-speedup"/>
 <summary>Skill + Python diagnostic scripts. Analyzes GitHub Actions execution history, logs, test durations, and workflow configuration to identify bottlenecks without weakening verification or test coverage. Read-only by default; history analysis requires GitHub API access. Published evaluations include cases where a simple prompt outperforms the skill.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#asciify-engine</id>
+<title>Asciify Engine — Design &amp; Visual Effects</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#asciify-engine"/>
+<summary>JavaScript engine + CLI + skill. GPU-based ASCII rendering engine for images, video, interactive graphics, and interface elements, with configurable character sets, color modes, reduced-motion support, offscreen pausing, and screenshot regression tests. Core engine is framework-independent; performance claims are maintainer-reported.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#audio-as-code</id>
+<title>Audio as Code — Audio &amp; Sound Design</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#audio-as-code"/>
+<summary>Python framework + CLI + skill. Local programmable music synthesis with structured scores, 70 instrument entries, and WAV, MIDI, and JSON exports. Supports project-local Python environments on Windows; procedural instrument models do not establish realistic acoustic reproduction.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#aura-clash-ui</id>
@@ -36,11 +50,25 @@
 <summary>Skill + procedural modeling templates. Parametric vehicle and mechanical modeling workflow using Blender Python, with project scaffolding, reference research, subsystem documentation, geometry checks, control renders, and smoke tests. Not an automatic vehicle generator; documentation predominantly in Russian.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#delineate</id>
+<title>Delineate — Design &amp; Visual Effects</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#delineate"/>
+<summary>Skill collection + creative coding examples. Interactive illustration and creative coding experiments with eleven reusable skills and source implementations, including layered SVG, procedural gardens, raymarched glass, WebGL2 optical effects, embroidery, and spring-driven micro-interactions.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#framework-first</id>
 <title>Framework First — Software Development &amp; Code Quality</title>
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#framework-first"/>
 <summary>Skill. Evidence-based audit of redundant abstractions, wrappers, and custom implementations of existing framework functionality. Initial review is read-only; implementation requires approval. Potentially applicable to WordPress core and native browser APIs, but these uses have not been validated.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#globestudio</id>
+<title>Globestudio — 3D &amp; Technical Visualization</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#globestudio"/>
+<summary>Application + Web Component + MCP server + skill. Design studio for stylized maps and animated globes with 21 visual styles, geographic selections, GeoJSON overlays, network connections, and flat-to-sphere transitions. Exports SVG, GLB, PNG, video, GIF, and JSON; framework-independent embedding is available, but SVG/GLB cannot preserve every shader or animation.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#img2threejs</id>
@@ -71,11 +99,46 @@
 <summary>Skill + local Python video-analysis toolkit. Analyzes short videos through shot-boundary detection, editing rhythm, caption and speech timing, audio measurements, and visual and narrative interpretation. Requires Python 3.9+ and FFmpeg 7+; optional local faster-whisper for transcription. Distinguish measured properties from subjective interpretation.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#siljangnim</id>
+<title>Siljangnim — Skill Collections &amp; Creative Workspaces</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#siljangnim"/>
+<summary>Creative coding studio + desktop application + MCP server. Agent-operated generative graphics studio with WebGL2/WebGPU shaders, audio and camera inputs, MIDI/OSC, parameter controls, timelines, visual mixing, and media exports. Windows and macOS builds are documented, but installers are unsigned; additional runtimes may be downloaded, and Claude Max compatibility remains untested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#style-atlas</id>
+<title>Style Atlas — Design &amp; Visual Effects</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#style-atlas"/>
+<summary>Skill + interactive visual reference library. Comparative visual design library with reusable rendering functions, HTML examples, design specifications, and screenshot comparisons covering printmaking, typography, illustration, photography, and other styles. Documentation predominantly Chinese; screenshot validation requires Chrome and Node.js 22+.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-emilio-domínguez</id>
+<title>Three.js Skills (Emilio Domínguez) — 3D &amp; Technical Visualization</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-emilio-domínguez"/>
+<summary>Skill collection + diagnostics toolkit. Inspects, profiles, renders, and optimizes Three.js scenes and models using executable Node.js tools, including Scene Doctor, model inspection, visual comparisons, and asset licensing records. Supports vanilla Three.js and React Three Fiber; references target r186, and optional model generation requires external services.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-wolffe</id>
+<title>Three.js Skills (Wolffe) — 3D &amp; Technical Visualization</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-wolffe"/>
+<summary>Skill collection + JavaScript toolkit. 29 skills targeting Three.js r187, WebGPU, and TSL, with procedural geometry, environments, lighting, character controls, materials, and Jolt WASM physics. Includes reusable JavaScript implementations; no WebGL fallback is documented.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#ui-perspective-shots</id>
 <title>UI Perspective Shots — Video &amp; Motion Production</title>
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ui-perspective-shots"/>
 <summary>Skill + JavaScript rendering toolkit. Creates cinematic stills and videos from existing web interfaces using their HTML, CSS, and fonts, with perspective transforms, camera motion, lighting, depth of field, and deterministic rendering. Includes reference-motion measurement and H.264 export; requires Node.js 18+, Chrome, Playwright, Python, and FFmpeg. Avoid capturing sensitive client data.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#video-talkcraft</id>
+<title>Video Talkcraft — Video &amp; Motion Production</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#video-talkcraft"/>
+<summary>Skill + Remotion toolkit + timeline editor. Narration-driven explanatory video production with motion recipes, word-level audio synchronization, camera choreography, selective shot rendering, frozen-frame detection, and contact sheets. Requires Node.js, Python, FFmpeg, and speech-alignment dependencies.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-mcp-adapter</id>

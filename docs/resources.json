@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 157,
+    "resources": 166,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -30,12 +30,12 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 26
+      "count": 27
     },
     {
       "id": "audio--sound-design",
       "name": "Audio & Sound Design",
-      "count": 2
+      "count": 3
     },
     {
       "id": "web-animation--interactive-experiences",
@@ -50,12 +50,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 22
+      "count": 25
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 19
+      "count": 22
     },
     {
       "id": "software-development--code-quality",
@@ -80,7 +80,7 @@
     {
       "id": "skill-collections--creative-workspaces",
       "name": "Skill Collections & Creative Workspaces",
-      "count": 5
+      "count": 6
     },
     {
       "id": "discovery-sources",
@@ -502,6 +502,39 @@
       "description": "Guides creation of cinematic, editable Remotion product videos using shot recipes, motion previews, beat synchronization, and sound design.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#video-shotcraft"
+    },
+    {
+      "id": "video-talkcraft",
+      "name": "Video Talkcraft",
+      "url": "https://github.com/Vincentwei1021/video-talkcraft",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + Remotion toolkit + timeline editor",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Narration-driven explanatory video production with motion recipes, word-level audio synchronization, camera choreography, selective shot rendering, frozen-frame detection, and contact sheets. Requires Node.js, Python, FFmpeg, and speech-alignment dependencies.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#video-talkcraft"
+    },
+    {
+      "id": "audio-as-code",
+      "name": "Audio as Code",
+      "url": "https://github.com/joaoCarvalho1000/audio-as-code",
+      "kind": "resource",
+      "category": "Audio & Sound Design",
+      "category_id": "audio--sound-design",
+      "type": "Python framework + CLI + skill",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Framework"
+      ],
+      "description": "Local programmable music synthesis with structured scores, 70 instrument entries, and WAV, MIDI, and JSON exports. Supports project-local Python environments on Windows; procedural instrument models do not establish realistic acoustic reproduction.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#audio-as-code"
     },
     {
       "id": "audio-creator-skill",
@@ -1023,6 +1056,24 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#diorama"
     },
     {
+      "id": "globestudio",
+      "name": "Globestudio",
+      "url": "https://github.com/alevizio/globestudio",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Application + Web Component + MCP server + skill",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "Application",
+        "Library"
+      ],
+      "description": "Design studio for stylized maps and animated globes with 21 visual styles, geographic selections, GeoJSON overlays, network connections, and flat-to-sphere transitions. Exports SVG, GLB, PNG, video, GIF, and JSON; framework-independent embedding is available, but SVG/GLB cannot preserve every shader or animation.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#globestudio"
+    },
+    {
       "id": "img2threejs",
       "name": "img2threejs",
       "url": "https://github.com/img2threejs/img2threejs",
@@ -1244,6 +1295,38 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-architecture-effects"
     },
     {
+      "id": "threejs-skills-emilio-domínguez",
+      "name": "Three.js Skills (Emilio Domínguez)",
+      "url": "https://github.com/emiliodominguez/threejs-skills",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill collection + diagnostics toolkit",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "description": "Inspects, profiles, renders, and optimizes Three.js scenes and models using executable Node.js tools, including Scene Doctor, model inspection, visual comparisons, and asset licensing records. Supports vanilla Three.js and React Three Fiber; references target r186, and optional model generation requires external services.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-emilio-domínguez"
+    },
+    {
+      "id": "threejs-skills-wolffe",
+      "name": "Three.js Skills (Wolffe)",
+      "url": "https://github.com/wolffe/three.js-skills",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill collection + JavaScript toolkit",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "description": "29 skills targeting Three.js r187, WebGPU, and TSL, with procedural geometry, environments, lighting, character controls, materials, and Jolt WASM physics. Includes reusable JavaScript implementations; no WebGL fallback is documented.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-wolffe"
+    },
+    {
       "id": "webgpu-threejs-tsl",
       "name": "WebGPU Three.js TSL",
       "url": "https://github.com/dgreenheck/webgpu-claude-skill",
@@ -1291,6 +1374,23 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anidoodle"
     },
     {
+      "id": "asciify-engine",
+      "name": "Asciify Engine",
+      "url": "https://github.com/ayangabryl/asciify-engine",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "JavaScript engine + CLI + skill",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Toolkit"
+      ],
+      "description": "GPU-based ASCII rendering engine for images, video, interactive graphics, and interface elements, with configurable character sets, color modes, reduced-motion support, offscreen pausing, and screenshot regression tests. Core engine is framework-independent; performance claims are maintainer-reported.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#asciify-engine"
+    },
+    {
       "id": "awwwards-mcp",
       "name": "Awwwards MCP",
       "url": "https://github.com/INSANE0777/Awwwards-mcp",
@@ -1305,6 +1405,22 @@
       "description": "Discovers award-winning website references, screenshots, motion recordings, and design characteristics for visual research. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awwwards-mcp"
+    },
+    {
+      "id": "delineate",
+      "name": "Delineate",
+      "url": "https://github.com/appautomaton/delineate",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill collection + creative coding examples",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "description": "Interactive illustration and creative coding experiments with eleven reusable skills and source implementations, including layered SVG, procedural gardens, raymarched glass, WebGL2 optical effects, embroidery, and spring-driven micro-interactions.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#delineate"
     },
     {
       "id": "design-extract-designlang",
@@ -1492,6 +1608,22 @@
       "description": "Reconstructs rotatable pseudo-3D pixel-art objects from four orthographic views using voxel carving and stacked layers; includes an HTML viewer, lighting, shadows, normal maps, and directional sprite-sheet export. Requires Python, Pillow, and NumPy.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sprite-stacking"
+    },
+    {
+      "id": "style-atlas",
+      "name": "Style Atlas",
+      "url": "https://github.com/wailii/style-atlas",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + interactive visual reference library",
+      "facets": [
+        "Skill",
+        "Reference"
+      ],
+      "description": "Comparative visual design library with reusable rendering functions, HTML examples, design specifications, and screenshot comparisons covering printmaking, typography, illustration, photography, and other styles. Documentation predominantly Chinese; screenshot validation requires Chrome and Node.js 22+.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#style-atlas"
     },
     {
       "id": "svg-animation-studio",
@@ -2557,6 +2689,22 @@
       "description": "Agent-assisted creative workspace for HTML prototypes, design systems, presentations, images, and HyperFrames motion graphics, with reusable templates and coding-agent integrations. Some image-generation and cloud workflows require external services; subscription-only Claude Max compatibility remains unverified.",
       "listed": "2026-11-30",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#opendesign"
+    },
+    {
+      "id": "siljangnim",
+      "name": "Siljangnim",
+      "url": "https://github.com/okdalto/siljangnim",
+      "kind": "resource",
+      "category": "Skill Collections & Creative Workspaces",
+      "category_id": "skill-collections--creative-workspaces",
+      "type": "Creative coding studio + desktop application + MCP server",
+      "facets": [
+        "MCP server",
+        "Application"
+      ],
+      "description": "Agent-operated generative graphics studio with WebGL2/WebGPU shaders, audio and camera inputs, MIDI/OSC, parameter controls, timelines, visual mixing, and media exports. Windows and macOS builds are documented, but installers are unsigned; additional runtimes may be downloaded, and Claude Max compatibility remains untested.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#siljangnim"
     },
     {
       "id": "awesome-3d-skills",

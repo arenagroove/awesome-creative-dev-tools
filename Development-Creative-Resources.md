@@ -165,8 +165,16 @@ GitHub: <https://github.com/petergyang/video-explainer>
 Guides creation of cinematic, editable Remotion product videos using shot recipes, motion previews, beat synchronization, and sound design.  
 GitHub: <https://github.com/Vincentwei1021/video-shotcraft>
 
+**Video Talkcraft** · `Skill + Remotion toolkit + timeline editor`  
+Narration-driven explanatory video production with motion recipes, word-level audio synchronization, camera choreography, selective shot rendering, frozen-frame detection, and contact sheets. Requires Node.js, Python, FFmpeg, and speech-alignment dependencies.  
+GitHub: <https://github.com/Vincentwei1021/video-talkcraft>
+
 
 ## Audio & Sound Design
+
+**Audio as Code** · `Python framework + CLI + skill`  
+Local programmable music synthesis with structured scores, 70 instrument entries, and WAV, MIDI, and JSON exports. Supports project-local Python environments on Windows; procedural instrument models do not establish realistic acoustic reproduction.  
+GitHub: <https://github.com/joaoCarvalho1000/audio-as-code>
 
 **Audio Creator Skill** · `Skill + JavaScript synthesizer`  
 Produces instrumental music from structured JSON scores and editable synthesizer patches, with 24 instruments, eight musical styles, track effects, deterministic WAV rendering, and a local browser studio. No runtime npm dependencies; musical quality requires listening tests.  
@@ -309,6 +317,10 @@ GitHub: <https://github.com/Nyxera0x/cutaway>
 Builds interactive, rotatable stylized 3D dioramas using reusable Three.js components, constrained palettes, motion recipes, and per-entity frame verification; no React required.  
 GitHub: <https://github.com/sloemo01/diorama>
 
+**Globestudio** · `Application + Web Component + MCP server + skill`  
+Design studio for stylized maps and animated globes with 21 visual styles, geographic selections, GeoJSON overlays, network connections, and flat-to-sphere transitions. Exports SVG, GLB, PNG, video, GIF, and JSON; framework-independent embedding is available, but SVG/GLB cannot preserve every shader or animation.  
+GitHub: <https://github.com/alevizio/globestudio>
+
 **img2threejs** · `Skill + procedural Three.js reconstruction toolkit`  
 Agent-guided reconstruction of reference images into procedural Three.js geometry, materials, shaders, and animation hierarchies, with multi-view silhouette analysis, render comparisons, and confidence reporting. Generates TypeScript factories; not automatic photogrammetry, and hidden geometry cannot be reliably inferred from a single image. Complex models may require substantial agent usage.  
 GitHub: <https://github.com/img2threejs/img2threejs>
@@ -366,6 +378,14 @@ GitHub: <https://github.com/elvarofficial/teardown>
 Creates interactive architectural miniatures with deterministic construction timelines, procedural materials, animated structural components, and camera controls. Starter uses Vite, React, and Three.js; no video export.  
 GitHub: <https://github.com/lhlGitHub/threejs-architecture-effects>
 
+**Three.js Skills (Emilio Domínguez)** · `Skill collection + diagnostics toolkit`  
+Inspects, profiles, renders, and optimizes Three.js scenes and models using executable Node.js tools, including Scene Doctor, model inspection, visual comparisons, and asset licensing records. Supports vanilla Three.js and React Three Fiber; references target r186, and optional model generation requires external services.  
+GitHub: <https://github.com/emiliodominguez/threejs-skills>
+
+**Three.js Skills (Wolffe)** · `Skill collection + JavaScript toolkit`  
+29 skills targeting Three.js r187, WebGPU, and TSL, with procedural geometry, environments, lighting, character controls, materials, and Jolt WASM physics. Includes reusable JavaScript implementations; no WebGL fallback is documented.  
+GitHub: <https://github.com/wolffe/three.js-skills>
+
 **WebGPU Three.js TSL** · `Skill`  
 Guidance and examples for Three.js WebGPU and TSL, including GPU compute, particles, node materials, post-processing, and GPU-based simulations. Check compatibility with the current Three.js version.  
 GitHub: <https://github.com/dgreenheck/webgpu-claude-skill>
@@ -380,9 +400,17 @@ GitHub: <https://github.com/Spikesix/32-ui-design-styles>
 Generates code-driven illustrations, drawing timelapses, interactive artwork, and animated films with 32 documented visual styles, reusable drawing functions, and procedural audio.  
 GitHub: <https://github.com/alexgreensh/anidoodle>
 
+**Asciify Engine** · `JavaScript engine + CLI + skill`  
+GPU-based ASCII rendering engine for images, video, interactive graphics, and interface elements, with configurable character sets, color modes, reduced-motion support, offscreen pausing, and screenshot regression tests. Core engine is framework-independent; performance claims are maintainer-reported.  
+GitHub: <https://github.com/ayangabryl/asciify-engine>
+
 **Awwwards MCP** · `MCP server + agent skills`  
 Discovers award-winning website references, screenshots, motion recordings, and design characteristics for visual research. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.  
 GitHub: <https://github.com/INSANE0777/Awwwards-mcp>
+
+**Delineate** · `Skill collection + creative coding examples`  
+Interactive illustration and creative coding experiments with eleven reusable skills and source implementations, including layered SVG, procedural gardens, raymarched glass, WebGL2 optical effects, embroidery, and spring-driven micro-interactions.  
+GitHub: <https://github.com/appautomaton/delineate>
 
 **Design Extract (designlang)** · `CLI + MCP server`  
 Scans live websites to extract design tokens, typography, layouts, responsive behavior, and motion; exports DTCG tokens, Tailwind themes, and Figma variables, with accessibility and visual-diff checks via CLI or MCP.  
@@ -431,6 +459,10 @@ GitHub: <https://github.com/Devesh-Shirsath/spotkit>
 **Sprite Stacking** · `Skill + Python toolkit`  
 Reconstructs rotatable pseudo-3D pixel-art objects from four orthographic views using voxel carving and stacked layers; includes an HTML viewer, lighting, shadows, normal maps, and directional sprite-sheet export. Requires Python, Pillow, and NumPy.  
 GitHub: <https://github.com/danielwh2/sprite-stacking>
+
+**Style Atlas** · `Skill + interactive visual reference library`  
+Comparative visual design library with reusable rendering functions, HTML examples, design specifications, and screenshot comparisons covering printmaking, typography, illustration, photography, and other styles. Documentation predominantly Chinese; screenshot validation requires Chrome and Node.js 22+.  
+GitHub: <https://github.com/wailii/style-atlas>
 
 **SVG Animation Studio** · `Skill collection + SVG toolkit + Claude plugin`  
 Composable SVG animation primitives and builders for logos, mascots, loaders, illustrations, and animated README demos, with snapshot tests and GitHub SVG compatibility checks.  
@@ -719,6 +751,10 @@ GitHub: <https://github.com/krillinai/OpenCreator>
 Agent-assisted creative workspace for HTML prototypes, design systems, presentations, images, and HyperFrames motion graphics, with reusable templates and coding-agent integrations. Some image-generation and cloud workflows require external services; subscription-only Claude Max compatibility remains unverified.  
 GitHub: <https://github.com/nexu-io/open-design>
 
+**Siljangnim** · `Creative coding studio + desktop application + MCP server`  
+Agent-operated generative graphics studio with WebGL2/WebGPU shaders, audio and camera inputs, MIDI/OSC, parameter controls, timelines, visual mixing, and media exports. Windows and macOS builds are documented, but installers are unsigned; additional runtimes may be downloaded, and Claude Max compatibility remains untested.  
+GitHub: <https://github.com/okdalto/siljangnim>
+
 
 ## Discovery Sources
 
@@ -767,4 +803,3 @@ Website: <https://tierlist.tech/daily/>
 **Upstar** · `Discovery index`  
 Tracks hourly GitHub trending activity, including an agent-skills topic feed.  
 Website: <https://upstar.dev/t/agent-skills?p=day>
-

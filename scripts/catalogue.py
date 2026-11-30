@@ -36,7 +36,7 @@ FACET_RULES: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"\bcli\b|scanner", re.I), "CLI"),
     (re.compile(r"plugin|add-on", re.I), "Plugin"),
     (re.compile(r"application|interface|dashboard|\btui\b", re.I), "Application"),
-    (re.compile(r"library|\bsdk\b|runtime|design system|synthesizer|web components", re.I), "Library"),
+    (re.compile(r"library|\bsdk\b|runtime|design system|synthesizer|web components?", re.I), "Library"),
     (re.compile(r"toolkit|engine|templates|starter|examples|utilities|scripts|"
                 r"pipeline|implementations|tools|hooks", re.I), "Toolkit"),
 ]

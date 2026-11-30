@@ -12,7 +12,7 @@
 <title>Catalogue updated 30 November 2026</title>
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>166 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>175 resources in 11 categories, plus 11 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#actions-speedup</id>
@@ -50,6 +50,20 @@
 <summary>Skill + procedural modeling templates. Parametric vehicle and mechanical modeling workflow using Blender Python, with project scaffolding, reference research, subsystem documentation, geometry checks, control renders, and smoke tests. Not an automatic vehicle generator; documentation predominantly in Russian.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#blender-skills-arjun</id>
+<title>Blender Skills (Arjun) — 3D &amp; Technical Visualization</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blender-skills-arjun"/>
+<summary>Skill collection. Collection of 94 Blender skills with particular emphasis on art direction, reference-image matching, composition, cinematography, lighting, architectural visualization, and material consistency. Reference comparisons separate camera, geometry, materials, and lighting. Execution workflow requires Blender MCP; select individual skills rather than installing the entire collection.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#craft</id>
+<title>Craft — Design &amp; Visual Effects</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#craft"/>
+<summary>Skill collection. Design workflow covering project-specific design direction, missing interface states, structural alternatives, design-system consistency, design-to-implementation synchronization, and rendered-interface critique. Supports HTML and design-tool workflows including Figma and Penpot; the full process may be excessive for small changes.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#delineate</id>
 <title>Delineate — Design &amp; Visual Effects</title>
 <updated>2026-11-30T00:00:00Z</updated>
@@ -71,6 +85,13 @@
 <summary>Application + Web Component + MCP server + skill. Design studio for stylized maps and animated globes with 21 visual styles, geographic selections, GeoJSON overlays, network connections, and flat-to-sphere transitions. Exports SVG, GLB, PNG, video, GIF, and JSON; framework-independent embedding is available, but SVG/GLB cannot preserve every shader or animation.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#hairline</id>
+<title>Hairline — Design &amp; Visual Effects</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#hairline"/>
+<summary>JavaScript library + skill collection. Creates minimalist interactive isometric illustrations with consistent line weights, geometric shapes, pointer-responsive spring motion, and CSS customization. Two accompanying skills cover original figures and reinterpretation of existing SVG illustrations or logos. Supports standalone HTML; React is optional.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#img2threejs</id>
 <title>img2threejs — 3D &amp; Technical Visualization</title>
 <updated>2026-11-30T00:00:00Z</updated>
@@ -85,11 +106,25 @@
 <summary>Application + CLI + MCP server + skill collection. Agent-assisted creative workspace for HTML prototypes, design systems, presentations, images, and HyperFrames motion graphics, with reusable templates and coding-agent integrations. Some image-generation and cloud workflows require external services; subscription-only Claude Max compatibility remains unverified.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#opus-video-skills</id>
+<title>Opus Video Skills — Video &amp; Motion Production</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#opus-video-skills"/>
+<summary>Skill collection + procedural video rendering engines. Two code-driven video workflows for painted watercolour and ink animation using p5.js and p5.brush, and kinetic typography, particles, Three.js scenes, and procedural audio. Includes reusable renderers, storyboards, examples, and frame checks. Requires Node.js, Chrome, and FFmpeg; painted rendering can be slow without GPU acceleration.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#plannotator</id>
 <title>Plannotator — Software Development &amp; Code Quality</title>
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#plannotator"/>
 <summary>Application + CLI + agent plugins. Local browser-based review of agent plans, documentation, code diffs, and running applications, with inline annotations and structured feedback to coding agents. Supports Claude Code, Codex, and others; Windows support documented, with some hook integrations experimental. Review sharing settings before using confidential material.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ratchet</id>
+<title>Ratchet — Agent Systems &amp; Skill Management</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ratchet"/>
+<summary>CLI + agent hooks. Rust-based instruction linting and deterministic enforcement for agent configuration, including protected paths, prohibited commands, dry runs, shadow mode, and rule fixtures. Core checks need no model API. Installation modifies agent hook configuration; native Windows binaries are not documented, and hook enforcement is not a security sandbox.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#riffsheet</id>
@@ -99,6 +134,13 @@
 <summary>Skill + local Python video-analysis toolkit. Analyzes short videos through shot-boundary detection, editing rhythm, caption and speech timing, audio measurements, and visual and narrative interpretation. Requires Python 3.9+ and FFmpeg 7+; optional local faster-whisper for transcription. Distinguish measured properties from subjective interpretation.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#service-blueprint-brainstorm</id>
+<title>Service Blueprint Brainstorm — Research, Learning &amp; Communication</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#service-blueprint-brainstorm"/>
+<summary>Skill + standalone HTML template. Creates interactive service blueprints with service layers, actor filtering, stage inspection, alternative process branches, bottleneck analysis, and inventory mapping. Includes a standalone HTML implementation without CDN dependencies; operational timings and bottlenecks require supporting project data.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#siljangnim</id>
 <title>Siljangnim — Skill Collections &amp; Creative Workspaces</title>
 <updated>2026-11-30T00:00:00Z</updated>
@@ -106,11 +148,32 @@
 <summary>Creative coding studio + desktop application + MCP server. Agent-operated generative graphics studio with WebGL2/WebGPU shaders, audio and camera inputs, MIDI/OSC, parameter controls, timelines, visual mixing, and media exports. Windows and macOS builds are documented, but installers are unsigned; additional runtimes may be downloaded, and Claude Max compatibility remains untested.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#skillland-validator</id>
+<title>Skillland Validator — Agent Systems &amp; Skill Management</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#skillland-validator"/>
+<summary>JavaScript library + CLI + companion skills. Static validation of agent skill metadata, descriptions, file references, scripts, instruction structure, and potential security issues, with rules linked to official documentation. Its scoring methodology is maintainer-defined; a high score does not establish effectiveness or security.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#standalone-document-skill</id>
+<title>Standalone Document Skill — Research, Learning &amp; Communication</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#standalone-document-skill"/>
+<summary>Skill. Reviews technical documents for missing definitions, unexplained decisions, unavailable file references, and incomplete instructions, then reconstructs context from supplied sources. Markdown-only workflow with optional context-isolated review; without an isolated agent, reports only a self-check.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#style-atlas</id>
 <title>Style Atlas — Design &amp; Visual Effects</title>
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#style-atlas"/>
 <summary>Skill + interactive visual reference library. Comparative visual design library with reusable rendering functions, HTML examples, design specifications, and screenshot comparisons covering printmaking, typography, illustration, photography, and other styles. Documentation predominantly Chinese; screenshot validation requires Chrome and Node.js 22+.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-game-skills</id>
+<title>Three.js Game Skills — 3D &amp; Technical Visualization</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-game-skills"/>
+<summary>Skill collection + TypeScript graphics toolkit. Ten browser-game skills including reusable procedural textures, lightning, trails, debris, shader effects, post-processing, deterministic animation timelines, and GPU diagnostics. Visual-effects toolkit uses preallocated geometry buffers and explicit time inputs. Optional asset-generation workflows require external APIs.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-emilio-domínguez</id>

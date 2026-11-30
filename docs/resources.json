@@ -22,7 +22,7 @@
     "discovery_sources": 11
   },
   "fields": {
-    "listed": "Date the entry's URL first appeared in the public repository's git history; null if not yet committed.",
+    "listed": "Date the entry's URL first appeared in the public repository's git history.",
     "type": "The curator's verbatim type label.",
     "facets": "Normalised types derived from the type label for filtering."
   },

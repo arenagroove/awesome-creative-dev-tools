@@ -1,21 +1,27 @@
 // Progressive enhancement for the pre-rendered catalogue: search, filter chips and A–Z ordering.
 // Without this script the page is a complete, static document.
+//
+// The usual faceted search: the search narrows the entries; within Category or Type, choosing
+// several shows entries of any of them; across the two, entries must match both. Each chip counts
+// the entries it would show with everything else as it is.
 
 (() => {
   "use strict";
 
-  const PARAMS = { query: "q", category: "category", type: "type", sort: "sort" };
-  const DEFAULT_STATE = { query: "", category: "", type: "", sort: "category" };
-  const RADIO_GROUPS = ["category", "type", "sort"];
+  const FILTERS = ["category", "type"];         // checkboxes: choose any number
+  const DEFAULT_SORT = "category";              // radios: By category or A–Z
 
   // Helpers
 
   const normalise = (text) =>
     text.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
-  // State
+  const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
-  const state = { ...DEFAULT_STATE };
+  // State: the search, the chosen chips of each filter, the order.
+
+  const emptyState = () => ({ query: "", category: [], type: [], sort: DEFAULT_SORT });
+  const state = emptyState();
 
   // DOM
 
@@ -25,6 +31,12 @@
     form: document.getElementById("filters"),
     query: document.getElementById("filter_query"),
     status: document.getElementById("filter_status"),
+    toggle: document.getElementById("filters_toggle"),
+    active: document.getElementById("filters_active"),
+    groups: document.getElementById("filter_groups"),
+    actions: document.getElementById("filter_actions"),
+    done: document.getElementById("filters_done"),
+    clear: document.getElementById("filters_clear"),
     reset: document.getElementById("filter_reset"),
     empty: document.getElementById("empty_state"),
     catalogue: document.getElementById("catalogue"),
@@ -45,34 +57,56 @@
   }));
   const byName = [...entries].sort((a, b) => a.name.localeCompare(b.name));
   const total = entries.length;
-  const totalLabel = `${total} ${total === 1 ? "entry" : "entries"}`;
 
-  // A radio group's values, to ignore URL values that no longer exist.
-  const optionsOf = (group) =>
-    [...dom.form.elements[group]].map((input) => input.value);
+  const inputsOf = (name) => [...dom.form.querySelectorAll(`input[name="${name}"]`)];
+  const chips = FILTERS.flatMap((name) =>
+    inputsOf(name).map((input) => ({
+      name,
+      input,
+      label: input.closest(".filter-chip"),
+      count: input.closest(".filter-chip").querySelector(".chip-count"),
+    })),
+  );
+
+  const narrowScreen = matchMedia("(max-width: 47.99em)");
+  const touchScreen = matchMedia("(pointer: coarse)");
 
   // Feature logic
 
-  const matches = (entry, terms) =>
-    (!state.category || entry.category === state.category) &&
-    (!state.type || entry.facets.includes(state.type)) &&
-    terms.every((term) => entry.text.includes(term));
+  const searchTerms = () => normalise(state.query).split(/\s+/).filter(Boolean);
+  const matchesSearch = (entry, terms) => terms.every((term) => entry.text.includes(term));
 
+  // An entry's value for a filter: its category, or its types.
+  const passes = (entry, name, chosen) => {
+    if (!chosen.length) return true;
+    return name === "category"
+      ? chosen.includes(entry.category)
+      : chosen.some((type) => entry.facets.includes(type));
+  };
+
+  const matches = (entry, terms) =>
+    matchesSearch(entry, terms) && FILTERS.every((name) => passes(entry, name, state[name]));
+
+  const activeCount = () => state.category.length + state.type.length;
+
+  // URL: ?q=…&category=a&category=b&type=…&sort=name. Values that no longer exist are dropped.
   const readUrl = () => {
     const params = new URLSearchParams(location.search);
-    for (const [key, param] of Object.entries(PARAMS)) {
-      state[key] = params.get(param) ?? DEFAULT_STATE[key];
+    Object.assign(state, emptyState());
+    state.query = params.get("q") ?? "";
+    for (const name of FILTERS) {
+      const known = inputsOf(name).map((input) => input.value);
+      state[name] = [...new Set(params.getAll(name))].filter((value) => known.includes(value));
     }
-    for (const group of RADIO_GROUPS) {
-      if (!optionsOf(group).includes(state[group])) state[group] = DEFAULT_STATE[group];
-    }
+    const sort = params.get("sort");
+    if (inputsOf("sort").some((input) => input.value === sort)) state.sort = sort;
   };
 
   const writeUrl = () => {
     const params = new URLSearchParams();
-    for (const [key, param] of Object.entries(PARAMS)) {
-      if (state[key] !== DEFAULT_STATE[key]) params.set(param, state[key]);
-    }
+    if (state.query) params.set("q", state.query);
+    for (const name of FILTERS) for (const value of state[name]) params.append(name, value);
+    if (state.sort !== DEFAULT_SORT) params.set("sort", state.sort);
     const search = params.toString();
     history.replaceState(null, "", `${location.pathname}${search ? `?${search}` : ""}${location.hash}`);
   };
@@ -80,8 +114,7 @@
   // Rendering
 
   const placeEntries = () => {
-    const flat = state.sort === "name";
-    if (flat) {
+    if (state.sort === "name") {
       dom.flatList.append(...byName.map((entry) => entry.el));
     } else {
       // Restore source order; appending in document order rebuilds each list.
@@ -90,7 +123,7 @@
   };
 
   const render = () => {
-    const terms = normalise(state.query).split(/\s+/).filter(Boolean);
+    const terms = searchTerms();
     let visible = 0;
 
     for (const entry of entries) {
@@ -99,20 +132,59 @@
       if (show) visible += 1;
     }
 
+    // Categories: hidden when nothing in them matches; the count under the title says how many do.
     const flat = state.sort === "name";
     for (const section of dom.sections) {
-      section.hidden = flat || !section.querySelector(".entry:not([hidden])");
+      const all = section.querySelectorAll(".entry").length;
+      const shown = section.querySelectorAll(".entry:not([hidden])").length;
+      section.hidden = flat || shown === 0;
+      const count = section.querySelector(".category-heading .count");
+      if (count) count.textContent = shown === all ? plural(all, "entry", "entries") : `${shown} of ${all} entries`;
     }
     dom.flat.hidden = !flat || visible === 0;
     dom.empty.hidden = visible > 0;
 
-    const filtered = terms.length || state.category || state.type;
-    dom.status.textContent = filtered ? `Showing ${visible} of ${totalLabel}` : totalLabel;
+    // Each chip: the entries it would show with the search and the other filter as they are.
+    for (const chip of chips) {
+      const other = FILTERS.find((name) => name !== chip.name);
+      const n = entries.filter((entry) =>
+        matchesSearch(entry, terms) &&
+        passes(entry, other, state[other]) &&
+        passes(entry, chip.name, [chip.input.value]),
+      ).length;
+      chip.count.textContent = n;
+      chip.label.classList.toggle("is-empty", n === 0 && !chip.input.checked);
+    }
+
+    // Filters button (narrow screens), Show results and Clear all.
+    const active = activeCount();
+    if (dom.toggle) {
+      dom.active.textContent = active || "";
+      dom.toggle.setAttribute("aria-label", active ? `Filters, ${active} active` : "Filters");
+      dom.done.textContent = `Show ${plural(visible, "result", "results")}`;
+      dom.clear.hidden = active === 0;
+      dom.actions.hidden = !narrowScreen.matches && active === 0;
+    }
+
+    // "Showing 9 of 158 entries"; narrow screens show "9 of 158" (styles.css), the words stay for
+    // screen readers.
+    if (terms.length || active) {
+      const words = (text) => Object.assign(document.createElement("span"), {
+        className: "filter-status-words",
+        textContent: text,
+      });
+      dom.status.replaceChildren(words("Showing "), `${visible} of ${total}`, words(` ${total === 1 ? "entry" : "entries"}`));
+    } else {
+      dom.status.textContent = plural(total, "entry", "entries");
+    }
   };
 
   const syncControls = () => {
     dom.query.value = state.query;
-    for (const group of RADIO_GROUPS) dom.form.elements[group].value = state[group];
+    for (const name of FILTERS) {
+      for (const input of inputsOf(name)) input.checked = state[name].includes(input.value);
+    }
+    for (const input of inputsOf("sort")) input.checked = input.value === state.sort;
   };
 
   const update = (changes) => {
@@ -125,46 +197,137 @@
 
   // A permalink or contents link to something the filters hide: clear them so it is reachable.
   const revealTarget = (scroll) => {
-    const id = decodeURIComponent(location.hash.slice(1));
+    let id = "";
+    try {
+      id = decodeURIComponent(location.hash.slice(1));
+    } catch {
+      return;
+    }
     const target = id && document.getElementById(id);
     if (!target || target === dom.catalogue) return;
     if (target.hidden || target.closest("[hidden]")) {
       const isEntry = target.classList.contains("entry");
-      update({ ...DEFAULT_STATE, sort: isEntry ? state.sort : "category" });
+      update({ ...emptyState(), sort: isEntry ? state.sort : DEFAULT_SORT });
       syncControls();
       scroll = true;
     }
     if (scroll) target.scrollIntoView();
   };
 
+  // The Filters button of narrow screens (styles.css): aria-expanded is its state, which CSS reads.
+  const setOpen = (open) => dom.toggle.setAttribute("aria-expanded", String(open));
+  const isOpen = () => dom.toggle.getAttribute("aria-expanded") === "true";
+
   // Event wiring
 
   dom.form.addEventListener("submit", (event) => event.preventDefault());
+
+  // Enter, or the Search key of a phone's keyboard: show the results. On a touch screen this also
+  // closes the on-screen keyboard; with a real keyboard the field keeps focus, to go on typing.
+  dom.searchBar.addEventListener("submit", (event) => {
+    event.preventDefault();
+    update({ query: dom.query.value });
+    if (touchScreen.matches) dom.query.blur();
+    dom.catalogue.scrollIntoView({ block: "start" });
+  });
   dom.query.addEventListener("input", () => update({ query: dom.query.value }));
 
   dom.form.addEventListener("change", (event) => {
     const { name, value } = event.target;
-    if (RADIO_GROUPS.includes(name)) update({ [name]: value });
+    if (FILTERS.includes(name)) {
+      update({ [name]: inputsOf(name).filter((input) => input.checked).map((input) => input.value) });
+    } else if (name === "sort") {
+      update({ sort: value });
+    }
   });
 
+  // Clear all: the filters, not the search or the order. Focus goes to the first chip, as the
+  // button itself disappears.
+  dom.clear?.addEventListener("click", () => {
+    update({ category: [], type: [] });
+    syncControls();
+    inputsOf(FILTERS[0])[0]?.focus();
+  });
+
+  // No results: clear the search and the filters.
   dom.reset.addEventListener("click", () => {
-    update({ ...DEFAULT_STATE, sort: state.sort });
+    update({ ...emptyState(), sort: state.sort });
     syncControls();
     dom.query.focus();
   });
 
-  // A type chip on an entry filters by that type, then brings the filters into view.
+  if (dom.toggle) {
+    dom.toggle.addEventListener("click", () => setOpen(!isOpen()));
+
+    // Fold the filters, then go to the results; focus moves there too, as the button disappears.
+    dom.done.addEventListener("click", () => {
+      setOpen(false);
+      dom.catalogue.focus({ preventScroll: true });
+      dom.catalogue.scrollIntoView({ block: "start" });
+    });
+
+    // Escape inside the open filters folds them and returns to the button.
+    dom.groups.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !narrowScreen.matches || !isOpen()) return;
+      setOpen(false);
+      dom.toggle.focus();
+    });
+
+    // Crossing the breakpoint: the actions row depends on it; and a window made narrow while focus
+    // is in the filters keeps them open rather than folding them away from under the focus.
+    narrowScreen.addEventListener("change", (event) => {
+      if (event.matches && dom.groups.contains(document.activeElement)) setOpen(true);
+      render();
+    });
+  }
+
+  // A type on an entry links to ?type=…: it shows that type alone, like opening the link would.
+  // Modified clicks (new tab, new window) are left to the browser.
   dom.catalogue.addEventListener("click", (event) => {
     const link = event.target.closest(".chip-link[data-type]");
-    if (!link) return;
+    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    update({ type: link.dataset.type });
+    update({ ...emptyState(), type: [link.dataset.type], sort: state.sort });
     syncControls();
     dom.form.scrollIntoView({ block: "start" });
   });
 
+  // Copy link on an entry: copies the entry's address on this page (without the filters), says
+  // "Copied" for a moment, and tells screen readers. It is a link to the entry, so without this
+  // script, or where the clipboard is refused, it goes to the entry and the address bar holds it.
+  const copyStatus = Object.assign(document.createElement("p"), { className: "visually-hidden" });
+  copyStatus.setAttribute("role", "status");
+  document.body.append(copyStatus);
+  const copyTimers = new WeakMap();
+
+  dom.catalogue.addEventListener("click", (event) => {
+    const link = event.target.closest(".entry-copy");
+    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (!navigator.clipboard?.writeText) return;  // the link's own jump
+    event.preventDefault();
+    const address = `${location.origin}${location.pathname}${link.hash}`;
+    navigator.clipboard.writeText(address).then(
+      () => {
+        const text = link.querySelector(".entry-copy-text");
+        text.textContent = "Copied";
+        copyStatus.textContent = "Link copied";
+        clearTimeout(copyTimers.get(link));
+        copyTimers.set(link, setTimeout(() => {
+          text.textContent = "Copy link";
+          copyStatus.textContent = "";
+        }, 2000));
+      },
+      () => {
+        location.hash = link.hash;
+      },
+    );
+  });
+
   document.addEventListener("keydown", (event) => {
-    const typing = event.target.closest("input, textarea, [contenteditable]");
+    const typing = event.target.closest(
+      'textarea, select, [contenteditable]:not([contenteditable="false"]), ' +
+      'input:not([type="radio"], [type="checkbox"], [type="button"], [type="submit"], [type="reset"])',
+    );
     if (event.key === "/" && !typing && !event.metaKey && !event.ctrlKey && !event.altKey) {
       event.preventDefault();
       dom.query.focus();
@@ -180,7 +343,7 @@
   // The search bar's height, so jumps to an entry stop below it (scroll-padding in styles.css).
   const setSearchBarHeight = () =>
     dom.root.style.setProperty("--search-bar-height", `${Math.ceil(dom.searchBar.offsetHeight)}px`);
-  new ResizeObserver(setSearchBarHeight).observe(dom.searchBar);
+  if ("ResizeObserver" in window) new ResizeObserver(setSearchBarHeight).observe(dom.searchBar);
 
   // Initialisation
 
@@ -191,5 +354,6 @@
   setSearchBarHeight();
   placeEntries();
   render();
+  writeUrl();  // drops values from the address that no longer exist
   revealTarget(false);
 })();

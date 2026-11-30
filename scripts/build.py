@@ -56,7 +56,10 @@ def recent(archive: Archive) -> list[Entry]:
     if not archive.baseline:
         return []
     later = [e for e in archive.entries if e.listed and e.listed > archive.baseline]
-    return sorted(later, key=lambda e: (e.listed, e.name.lower()), reverse=True)[:RECENT_LIMIT]
+    # Newest day first; within a day, A–Z (two stable sorts: name, then date descending).
+    later.sort(key=lambda e: e.name.lower())
+    later.sort(key=lambda e: e.listed, reverse=True)
+    return later[:RECENT_LIMIT]
 
 
 def counts(archive: Archive) -> dict:
@@ -150,12 +153,15 @@ def type_chips(e: Entry) -> str:
     return "\n".join(chips)
 
 
-def filter_chips(name: str, options: list, checked: str) -> str:
+def filter_chips(name: str, options: list, checked: str | None = None) -> str:
+    """Chips over hidden inputs: checkboxes (choose any number) unless one value is checked by
+    default, which makes them radios (choose one)."""
+    kind = "radio" if checked is not None else "checkbox"
     out = []
     for value, label, count in options:
         number = f' <span class="chip-count">{count}</span>' if count is not None else ""
         state = " checked" if value == checked else ""
-        out.append(f'<label class="chip filter-chip"><input class="visually-hidden" type="radio" '
+        out.append(f'<label class="chip filter-chip"><input class="visually-hidden" type="{kind}" '
                    f'name="{name}" value="{h(value)}"{state}>{h(label)}{number}</label>')
     return "\n".join(out)
 
@@ -173,7 +179,7 @@ def render_entry(e: Entry) -> str:
 </div>
 <div class="entry-body">
 <p class="entry-description">{h(e.description)}</p>
-<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-permalink" href="#{h(e.id)}">Permalink<span class="visually-hidden"> to {h(e.name)}</span></a></p>
+<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy link</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
 </div>
 </li>"""
 
@@ -297,7 +303,8 @@ def render_html(archive: Archive) -> str:
     canonical = site(m)
 
     toc = "\n".join(
-        f'<li><a href="#{h(s.id)}">{h(s.name)}</a> <span class="count">{len(s.entries)}</span></li>'
+        # No space before the count, so it never wraps onto a line of its own (styles.css spaces it).
+        f'<li><a href="#{h(s.id)}">{h(s.name)}</a><span class="count">{len(s.entries)}</span></li>'
         for s in archive.sections
     )
 
@@ -334,11 +341,11 @@ def render_html(archive: Archive) -> str:
 """
 
     entries = archive.entries
-    category_chips = filter_chips("category", [("", "All", len(entries))] + [
-        (sec.id, sec.name, len(sec.entries)) for sec in archive.sections], "")
-    type_filter_chips = filter_chips("type", [("", "All", len(entries))] + [
+    category_chips = filter_chips("category", [
+        (sec.id, sec.name, len(sec.entries)) for sec in archive.sections])
+    type_filter_chips = filter_chips("type", [
         (f, f, sum(f in e.facets for e in entries))
-        for f in catalogue.FACET_ORDER if any(f in e.facets for e in entries)], "")
+        for f in catalogue.FACET_ORDER if any(f in e.facets for e in entries)])
     sort_chips = filter_chips("sort", [("category", "By category", None), ("name", "A–Z", None)],
                               "category")
 
@@ -412,22 +419,24 @@ def render_html(archive: Archive) -> str:
 {toc}
 </ol>
 </nav>
-{recent_html}<div class="search-bar" id="search_bar" role="search" hidden>
+{recent_html}<form class="search-bar" id="search_bar" role="search" hidden>
 <label class="visually-hidden" for="filter_query">Search the catalogue</label>
 <div class="search-field">
 <svg class="icon search-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="6"/><path d="M12.75 12.75 18.5 18.5"/></svg>
-<input class="search-input" id="filter_query" type="search" autocomplete="off" spellcheck="false" placeholder="Search the catalogue">
+<input class="search-input" id="filter_query" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="Search the catalogue">
 <p class="filter-status" id="filter_status" role="status"></p>
 </div>
-</div>
+</form>
 <form class="filters" id="filters" aria-label="Filter the catalogue" hidden>
-<div class="filter-group" role="radiogroup" aria-labelledby="filter_category_label">
+<button class="button filters-toggle" id="filters_toggle" type="button" aria-expanded="false" aria-controls="filter_groups">Filters<span class="chip-count" id="filters_active"></span><svg class="icon filters-toggle-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3.5 7 10 13.5 16.5 7"/></svg></button>
+<div class="filter-groups" id="filter_groups">
+<div class="filter-group" role="group" aria-labelledby="filter_category_label">
 <p class="label" id="filter_category_label">Category</p>
 <div class="chip-list">
 {category_chips}
 </div>
 </div>
-<div class="filter-group" role="radiogroup" aria-labelledby="filter_type_label">
+<div class="filter-group" role="group" aria-labelledby="filter_type_label">
 <p class="label" id="filter_type_label">Type</p>
 <div class="chip-list">
 {type_filter_chips}
@@ -437,6 +446,11 @@ def render_html(archive: Archive) -> str:
 <p class="label" id="filter_sort_label">Order</p>
 <div class="chip-list">
 {sort_chips}
+</div>
+</div>
+<div class="filter-actions" id="filter_actions">
+<button class="button filters-done" id="filters_done" type="button">Show results</button>
+<button class="text-button" id="filters_clear" type="button" hidden>Clear all</button>
 </div>
 </div>
 </form>
@@ -463,6 +477,7 @@ def render_html(archive: Archive) -> str:
 <li><a href="resources.json">resources.json</a></li>
 <li><a href="feed.xml">Atom feed</a></li>
 <li><a href="llms.txt">llms.txt</a></li>
+<li><a href="llms-full.txt">llms-full.txt</a></li>
 {contact}</ul>
 </div>
 </footer>
@@ -491,7 +506,7 @@ def render_json(archive: Archive) -> str:
         "counts": counts(archive),
         "fields": {
             "listed": "Date the entry's URL first appeared in the public repository's git "
-                      "history; null if not yet committed.",
+                      "history.",
             "type": "The curator's verbatim type label.",
             "facets": "Normalised types derived from the type label for filtering.",
         },
@@ -595,12 +610,33 @@ def render_llms(archive: Archive) -> str:
         f"- [Canonical Markdown]({raw_source_url(m)}): the curated source file",
         f"- [About this archive]({m['repository'].rstrip('/')}/blob/main/ABOUT.md): how resources "
         "are chosen and what a description tells you",
+        f"- [llms-full.txt]({site(m, 'llms-full.txt')}): every entry as text, by category",
         f"- [Atom feed]({site(m, 'feed.xml')}): catalogue updates and new entries",
         "",
         "## Categories",
         "",
     ]
     out += [f"- [{s.name}]({site(m, '#' + s.id)}): {len(s.entries)} entries" for s in archive.sections]
+    return "\n".join(out) + "\n"
+
+
+def render_llms_full(archive: Archive) -> str:
+    """llms.txt with every entry in it: name, link, type and description, under its category."""
+    m, c = archive.meta, counts(archive)
+    out = [
+        f"# {archive.title}",
+        "",
+        f"> {m['description']}",
+        "",
+        f"Curated by {m['curator']} ({curator_line(m)}). {c['resources']} resources in "
+        f"{c['categories']} categories and {c['discovery_sources']} discovery sources, "
+        f"updated {m['updated']}. Source: {raw_source_url(m)}",
+    ]
+    if m.get("review_note"):
+        out += ["", m["review_note"]]
+    for sec in archive.sections:
+        out += ["", f"## {sec.name}", ""]
+        out += [f"- [{e.name}]({e.url}) ({e.type}): {e.description}" for e in sec.entries]
     return "\n".join(out) + "\n"
 
 
@@ -652,6 +688,7 @@ def outputs(archive: Archive) -> dict[Path, str | bytes]:
         DOCS / "sitemap.xml": render_sitemap(archive),
         DOCS / "robots.txt": render_robots(archive),
         DOCS / "llms.txt": render_llms(archive),
+        DOCS / "llms-full.txt": render_llms_full(archive),
         DOCS / ".nojekyll": "",
     }
     for asset in sorted(SITE_ASSETS.glob("*")):

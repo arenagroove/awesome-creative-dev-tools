@@ -8,6 +8,7 @@ derived values (anchors, type facets, listing dates) are computed on read.
 
 from __future__ import annotations
 
+import datetime
 import re
 import subprocess
 from dataclasses import dataclass, field
@@ -238,8 +239,13 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
 def apply_listing_dates(archive: Archive, path: Path) -> None:
     """Set Entry.listed to the date each URL first appeared in git history.
 
-    No history (not a repository, or the file is uncommitted) leaves every date
-    as None. Dates are never guessed.
+    A URL not in the history yet (added but not committed) takes today's date: the
+    day it is built is the day it is committed and published, so the generated
+    files built before the commit still match a rebuild after it (CI runs
+    build.py --check). Build and commit on the same day.
+
+    No history at all (not a repository, or the file never committed) leaves every
+    date as None.
     """
     try:
         output = subprocess.run(
@@ -260,5 +266,8 @@ def apply_listing_dates(archive: Archive, path: Path) -> None:
             for url in re.findall(r"<(https?://[^>]+)>", line):
                 first_seen.setdefault(url, date)
 
+    if not archive.baseline:
+        return
+    today = datetime.date.today().isoformat()
     for entry in archive.entries:
-        entry.listed = first_seen.get(entry.url)
+        entry.listed = first_seen.get(entry.url, today)

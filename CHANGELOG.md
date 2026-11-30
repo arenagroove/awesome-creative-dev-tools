@@ -2,6 +2,15 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 30 November 2026
+
+- Website filters: choose several categories and types. Several in one group show entries of any of them; the two groups combine. Each chip counts the entries it would show, chips that would show none are greyed, and Clear all resets them. Filters are kept in the address, so a filtered view can be shared.
+- Website on narrow screens: the filters fold away behind a Filters button that shows how many are on, so results start right under the search; Show results folds them and moves to the results. On phones the keyboard shows a Search key that closes it and jumps to the results. While filtering, each category shows how many of its entries match.
+- Website contents: the category list flows in even columns, and each count stays beside its name.
+- Website entries: Permalink is now Copy link, which copies the address of that entry. It is still a link, so it also works without the clipboard.
+- `llms-full.txt`: every entry as plain text under its category, linked from `llms.txt`, which stays a short index.
+- New entries are dated the day they are built, so they reach the feed and Recently added in the same commit that adds them. Recently added lists each day's entries A–Z.
+
 ## 29 November 2026
 
 - First public release: 147 resources in 11 categories and 11 discovery sources.

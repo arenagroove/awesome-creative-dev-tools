@@ -215,6 +215,7 @@ button:focus-visible {
 
 .page {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);  /* never wider than the screen, whatever the content */
   row-gap: var(--gap-blocks);
   padding-block: var(--gap-blocks);
 }
@@ -238,6 +239,7 @@ button:focus-visible {
 }
 
 .page-title {
+  overflow-wrap: anywhere;  /* on a screen under ~280px "Development" is wider than the page */
   font-size: var(--text-page-title);
   line-height: var(--line-height-display);
 }
@@ -261,6 +263,7 @@ button:focus-visible {
 }
 
 .stats dt {
+  overflow-wrap: anywhere;  /* "Discovery" outgrows its column only on a screen under ~260px */
   font-size: var(--text-small);
   line-height: var(--line-height-heading);
   color: var(--color-muted);
@@ -294,14 +297,33 @@ button:focus-visible {
   row-gap: var(--gap-part);
 }
 
-.toc-list,
+/* Contents: columns read top to bottom, like an index, each name at its own height. (A grid's rows
+   would take the height of their tallest name, and leave gaps under the short ones.) */
+.toc-list {
+  columns: 18rem;
+  column-gap: var(--gap-columns);
+}
+
+.toc-list li {
+  break-inside: avoid;
+  line-height: var(--line-height-heading);
+}
+
+.toc-list li + li {
+  margin-block-start: var(--gap-unit);
+}
+
+/* No space before the count in the markup, so it stays on the line of the name's last word. */
+.toc-list .count {
+  margin-inline-start: var(--gap-tight);
+}
+
 .recent-list {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
   gap: var(--gap-unit) var(--gap-columns);
 }
 
-.toc-list li,
 .recent-list li {
   display: flex;
   flex-wrap: wrap;
@@ -314,6 +336,84 @@ button:focus-visible {
 .filters {
   display: grid;
   row-gap: var(--gap-part);
+}
+
+.filter-groups {
+  display: grid;
+  row-gap: var(--gap-part);
+}
+
+/* After the groups: Clear all once a filter is on and, on narrow screens, Show results. */
+.filter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-tight) var(--gap-box);
+  align-items: center;
+}
+
+/* A button that reads as a link: an action in a line of text, such as Clear all. */
+.text-button {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  font: inherit;
+  font-size: var(--text-small);
+  line-height: var(--line-height-heading);
+  color: var(--color-foreground);
+  text-decoration-line: underline;
+  text-decoration-thickness: from-font;
+  text-underline-offset: 0.15em;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+/* Narrow screens, touch or not: the groups fold away behind a Filters button, so the results start
+   right under the search; the button says how many filters are on, and its arrow points up while
+   the groups are open. Show results folds them and moves to the results. Wide screens always show
+   the groups and neither button. */
+.filters-toggle,
+.filters-done {
+  display: none;
+}
+
+@media (max-width: 47.99em) {
+  .filters-toggle {
+    display: inline-flex;
+    column-gap: var(--gap-tight);
+    align-items: center;
+    justify-self: start;
+  }
+
+  .filters-toggle .chip-count:empty {
+    display: none;
+  }
+
+  /* Small and thin, like the arrow of lr-foundation's select: a 20-unit drawing at 0.75em, so its
+     line is about 1px beside 14px text. Two classes, to beat .icon further down. */
+  .filters-toggle .filters-toggle-icon {
+    inline-size: 0.75em;
+    block-size: 0.75em;
+  }
+
+  .filters-toggle[aria-expanded="true"] .filters-toggle-icon {
+    rotate: 180deg;
+  }
+
+  /* A sibling selector rather than :has(), so browsers without :has() still fold the groups. */
+  .filters-toggle[aria-expanded="false"] + .filter-groups {
+    display: none;
+  }
+
+  .filters-done {
+    display: inline-block;
+  }
+}
+
+@media (max-width: 47.99em) and (prefers-reduced-motion: no-preference) {
+  .filters-toggle-icon {
+    transition: rotate var(--motion-hover-out-duration) var(--ease-spring);
+  }
 }
 
 /* The search bar stays at the top of the screen while the catalogue scrolls under it. Its background
@@ -340,6 +440,19 @@ button:focus-visible {
 
 .search-field .filter-status {
   flex: none;
+}
+
+/* On narrow screens the count of matches drops its words ("21 of 158"), so the field keeps its room.
+   Screen readers still hear the whole sentence. */
+@media (max-width: 47.99em) {
+  .filter-status-words {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
 
 .search-field:has(:focus-visible) {
@@ -419,8 +532,17 @@ button:focus-visible {
   touch-action: manipulation;
 }
 
-.filter-chip:hover {
-  border-color: var(--color-foreground);
+@media (hover: hover) {
+  .filter-chip:hover {
+    border-color: var(--color-foreground);
+  }
+}
+
+/* A chip that would show nothing with the other choices: faint text and a dashed edge, so it reads
+   as unavailable at a glance (and in contrast themes, which drop the colour). Still selectable. */
+.filter-chip.is-empty {
+  border-style: dashed;
+  color: color-mix(in oklch, var(--color-foreground) 35%, var(--color-background));
 }
 
 /* Same specificity as :hover, so this rule stays after it. */
@@ -721,6 +843,14 @@ button:focus-visible {
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
+}
+
+@media print {
+  .search-bar,
+  .filters,
+  .skip-link {
+    display: none !important;
+  }
 }
 
 /* Last, so it beats every display value above. */

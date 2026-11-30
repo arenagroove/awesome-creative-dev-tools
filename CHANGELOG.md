@@ -10,7 +10,9 @@ Research history of the archive. Dates are when changes were published to this r
 - Website contents: the category list flows in even columns, and each count stays beside its name.
 - Website entries: Permalink is now Copy link, which copies the address of that entry. It is still a link, so it also works without the clipboard.
 - `llms-full.txt`: every entry as plain text under its category, linked from `llms.txt`, which stays a short index.
-- New entries are dated the day they are built, so they reach the feed and Recently added in the same commit that adds them. Recently added lists each day's entries A–Z.
+- New entries are dated the day they are built, so they reach the feed in the same commit that adds them.
+- Recently added is gone from the README and the website: with many entries a day it showed only part of the latest one. New entries are in the Atom feed, which now keeps the newest 50, and each entry's date is in `resources.json`.
+- Website entries: the type is plain text under the name, as written in the source, instead of chips that filtered by a broader type. The filters are the one place to filter. Search matches what an entry shows, not screen-reader labels or Copy link.
 
 ## 29 November 2026
 

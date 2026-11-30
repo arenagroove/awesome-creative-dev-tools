@@ -47,11 +47,19 @@
 
   if (!dom.form || !dom.searchBar) return;
 
+  // Search reads what an entry shows: name, type, description and address. Not the words only screen
+  // readers hear ("Type:", "GitHub:"), nor Copy link, which every entry has.
+  const searchText = (el) => {
+    const copy = el.cloneNode(true);
+    copy.querySelectorAll(".visually-hidden, .entry-copy").forEach((node) => node.remove());
+    return copy.textContent;
+  };
+
   const entries = [...document.querySelectorAll(".entry")].map((el) => ({
     el,
     home: el.parentElement,
     name: normalise(el.querySelector(".entry-title").textContent),
-    text: normalise(el.textContent),
+    text: normalise(searchText(el)),
     category: el.dataset.category,
     facets: el.dataset.facets.split("|"),
   }));
@@ -280,17 +288,6 @@
       render();
     });
   }
-
-  // A type on an entry links to ?type=…: it shows that type alone, like opening the link would.
-  // Modified clicks (new tab, new window) are left to the browser.
-  dom.catalogue.addEventListener("click", (event) => {
-    const link = event.target.closest(".chip-link[data-type]");
-    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    update({ ...emptyState(), type: [link.dataset.type], sort: state.sort });
-    syncControls();
-    dom.form.scrollIntoView({ block: "start" });
-  });
 
   // Copy link on an entry: copies the entry's address on this page (without the filters), says
   // "Copied" for a moment, and tells screen readers. It is a link to the entry, so without this

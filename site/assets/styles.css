@@ -222,9 +222,10 @@ button:focus-visible {
 
 /* ------------------------------------------------------------------ Components */
 
-/* A label: small and grey. Also the counts beside titles and links. */
+/* A label: small and grey. Also the counts beside titles and links, and an entry's type. */
 .label,
 .count,
+.entry-type,
 .filter-status {
   font-size: var(--text-small);
   font-weight: 400;
@@ -290,9 +291,8 @@ button:focus-visible {
   line-height: var(--line-height-body);
 }
 
-/* Contents and Recently added: a label above rows of links. */
-.toc,
-.recent {
+/* Contents: a label above columns of links. */
+.toc {
   display: grid;
   row-gap: var(--gap-part);
 }
@@ -316,20 +316,6 @@ button:focus-visible {
 /* No space before the count in the markup, so it stays on the line of the name's last word. */
 .toc-list .count {
   margin-inline-start: var(--gap-tight);
-}
-
-.recent-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
-  gap: var(--gap-unit) var(--gap-columns);
-}
-
-.recent-list li {
-  display: flex;
-  flex-wrap: wrap;
-  column-gap: var(--gap-tight);
-  align-items: baseline;
-  line-height: var(--line-height-heading);
 }
 
 /* Filters */
@@ -561,36 +547,6 @@ button:focus-visible {
 .chip-count {
   opacity: 0.7;
   font-variant-numeric: tabular-nums;
-}
-
-/* A chip with a link is the link as a whole: hover and focus mark the chip. */
-.chip:has(.chip-link) {
-  position: relative;
-}
-
-.chip-link {
-  text-decoration-line: none;
-}
-
-.chip-link::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-}
-
-.chip:has(.chip-link:hover) {
-  border-color: var(--color-foreground);
-}
-
-.chip-link:focus-visible {
-  outline: none;
-  box-shadow: none;
-}
-
-.chip:has(.chip-link:focus-visible) {
-  outline: var(--focus-ring);
-  outline-offset: 2px;
-  box-shadow: var(--focus-halo);
 }
 
 /* Catalogue */

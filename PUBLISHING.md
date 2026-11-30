@@ -25,5 +25,5 @@ Maintainer notes for the first public release. Nothing here has been done yet.
 
 ## After launch
 
-- Entries added after the first commit get a real `listed` date from git history and appear under "Recently added" and in the feed. Entries present at launch have the launch date. A new entry is dated the day it is built, so build and commit on the same day; otherwise the CI check finds the generated files out of date, and `python scripts/build.py` before a new commit fixes it.
+- Entries added after the first commit get a real `listed` date from git history and appear in the feed (the newest 50). Entries present at launch have the launch date. A new entry is dated the day it is built, so build and commit on the same day; otherwise the CI check finds the generated files out of date, and `python scripts/build.py` before a new commit fixes it.
 - Run a link check before each release. GitHub returns 404 for deleted or private repositories and redirects for renamed ones.

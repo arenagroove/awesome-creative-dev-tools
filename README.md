@@ -27,19 +27,6 @@ Descriptions are based on each project's published documentation and source. The
 - [Discovery Sources](#discovery-sources) (11)
 - [About this archive](#about-this-archive)
 
-## Recently added
-
-- [Actions Speedup](https://github.com/yuwen-cool/actions-speedup) — Software Development & Code Quality, 30 November 2026
-- [Aura Clash UI](https://github.com/finktheartist/aura-clash-ui) — Web Animation & Interactive Experiences, 30 November 2026
-- [Blender Cars](https://github.com/MrGipso/blender-cars) — 3D & Technical Visualization, 30 November 2026
-- [Framework First](https://github.com/finnvle/framework-first) — Software Development & Code Quality, 30 November 2026
-- [img2threejs](https://github.com/img2threejs/img2threejs) — 3D & Technical Visualization, 30 November 2026
-- [OpenDesign](https://github.com/nexu-io/open-design) — Skill Collections & Creative Workspaces, 30 November 2026
-- [Plannotator](https://github.com/backnotprop/plannotator) — Software Development & Code Quality, 30 November 2026
-- [Riffsheet](https://github.com/riffkit/riffsheet) — Video & Motion Production, 30 November 2026
-- [UI Perspective Shots](https://github.com/pritamux/ui-perspective-shots) — Video & Motion Production, 30 November 2026
-- [WordPress MCP Adapter](https://github.com/WordPress/mcp-adapter) — WordPress Development, 30 November 2026
-
 ## Video & Motion Production
 
 - [Animate](https://github.com/cth9191/animate) `Skill + Canvas rendering toolkit` — Creates deterministic Canvas-based animated videos with visual style presets, storyboard approval, music synchronization, and local FFmpeg rendering without React or Remotion.

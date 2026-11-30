@@ -4,6 +4,7 @@ Research history of the archive. Dates are when changes were published to this r
 
 ## 30 November 2026
 
+- 10 new resources, now 157 in 11 categories and 11 discovery sources: Actions Speedup, Aura Clash UI, Blender Cars, Framework First, img2threejs, OpenDesign, Plannotator, Riffsheet, UI Perspective Shots and WordPress MCP Adapter.
 - Website filters: choose several categories and types. Several in one group show entries of any of them; the two groups combine. Each chip counts the entries it would show, chips that would show none are greyed, and Clear all resets them. Filters are kept in the address, so a filtered view can be shared.
 - Website on narrow screens: the filters fold away behind a Filters button that shows how many are on, so results start right under the search; Show results folds them and moves to the results. On phones the keyboard shows a Search key that closes it and jumps to the results. While filtering, each category shows how many of its entries match.
 - Website contents: the category list flows in even columns, and each count stays beside its name.

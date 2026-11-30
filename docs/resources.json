@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 147,
+    "resources": 157,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -30,7 +30,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 24
+      "count": 26
     },
     {
       "id": "audio--sound-design",
@@ -40,7 +40,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 17
+      "count": 18
     },
     {
       "id": "browser-inspection--automation",
@@ -50,7 +50,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 20
+      "count": 22
     },
     {
       "id": "design--visual-effects",
@@ -60,12 +60,12 @@
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 24
+      "count": 27
     },
     {
       "id": "wordpress-development",
       "name": "WordPress Development",
-      "count": 9
+      "count": 10
     },
     {
       "id": "agent-systems--skill-management",
@@ -80,7 +80,7 @@
     {
       "id": "skill-collections--creative-workspaces",
       "name": "Skill Collections & Creative Workspaces",
-      "count": 4
+      "count": 5
     },
     {
       "id": "discovery-sources",
@@ -377,6 +377,22 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#remotion-skills"
     },
     {
+      "id": "riffsheet",
+      "name": "Riffsheet",
+      "url": "https://github.com/riffkit/riffsheet",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + local Python video-analysis toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Analyzes short videos through shot-boundary detection, editing rhythm, caption and speech timing, audio measurements, and visual and narrative interpretation. Requires Python 3.9+ and FFmpeg 7+; optional local faster-whisper for transcription. Distinguish measured properties from subjective interpretation.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#riffsheet"
+    },
+    {
       "id": "shotdepth",
       "name": "ShotDepth",
       "url": "https://github.com/MlTt-Z/ShotDepth",
@@ -423,6 +439,22 @@
       "description": "Produces illustrated narrative and explanatory videos with storyboard approval, local code rendering, per-shot caching, targeted revisions, narration, and captions. Demonstrated workflows depend on image-generation and voice tools.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stickman-video-director"
+    },
+    {
+      "id": "ui-perspective-shots",
+      "name": "UI Perspective Shots",
+      "url": "https://github.com/pritamux/ui-perspective-shots",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + JavaScript rendering toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Creates cinematic stills and videos from existing web interfaces using their HTML, CSS, and fonts, with perspective transforms, camera motion, lighting, depth of field, and deterministic rendering. Includes reference-motion measurement and H.264 export; requires Node.js 18+, Chrome, Playwright, Python, and FFmpeg. Avoid capturing sensitive client data.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ui-perspective-shots"
     },
     {
       "id": "v2",
@@ -519,6 +551,21 @@
       "description": "Applies the twelve classical animation principles to code-driven motion, including anticipation, arcs, timing, weight, follow-through, and overlapping action. A motion-design critique reference rather than a rendering engine.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animation-principles"
+    },
+    {
+      "id": "aura-clash-ui",
+      "name": "Aura Clash UI",
+      "url": "https://github.com/finktheartist/aura-clash-ui",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "JavaScript library + Web Components",
+      "facets": [
+        "Library"
+      ],
+      "description": "Twelve native Web Components with real-time WebGL2 shader and particle effects inspired by fighting games, distributed as individual ES modules without runtime dependencies or a mandatory build process. GPU performance and accessibility require testing.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#aura-clash-ui"
     },
     {
       "id": "awesome-gamedev-agent-skills",
@@ -913,6 +960,22 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills"
     },
     {
+      "id": "blender-cars",
+      "name": "Blender Cars",
+      "url": "https://github.com/MrGipso/blender-cars",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + procedural modeling templates",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Parametric vehicle and mechanical modeling workflow using Blender Python, with project scaffolding, reference research, subsystem documentation, geometry checks, control renders, and smoke tests. Not an automatic vehicle generator; documentation predominantly in Russian.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-cars"
+    },
+    {
       "id": "blender-mcp",
       "name": "Blender MCP",
       "url": "https://github.com/ahujasid/mcp-for-blender",
@@ -958,6 +1021,22 @@
       "description": "Builds interactive, rotatable stylized 3D dioramas using reusable Three.js components, constrained palettes, motion recipes, and per-entity frame verification; no React required.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#diorama"
+    },
+    {
+      "id": "img2threejs",
+      "name": "img2threejs",
+      "url": "https://github.com/img2threejs/img2threejs",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + procedural Three.js reconstruction toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Agent-guided reconstruction of reference images into procedural Three.js geometry, materials, shaders, and animation hierarchies, with multi-view silhouette analysis, render comparisons, and confidence reporting. Generates TypeScript factories; not automatic photogrammetry, and hidden geometry cannot be reliably inferred from a single image. Complex models may require substantial agent usage.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#img2threejs"
     },
     {
       "id": "inkworks",
@@ -1496,6 +1575,22 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#accessibility-audit-skill"
     },
     {
+      "id": "actions-speedup",
+      "name": "Actions Speedup",
+      "url": "https://github.com/yuwen-cool/actions-speedup",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + Python diagnostic scripts",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "description": "Analyzes GitHub Actions execution history, logs, test durations, and workflow configuration to identify bottlenecks without weakening verification or test coverage. Read-only by default; history analysis requires GitHub API access. Published evaluations include cases where a simple prompt outperforms the skill.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#actions-speedup"
+    },
+    {
       "id": "addy-osmani-agent-skills",
       "name": "Addy Osmani Agent Skills",
       "url": "https://github.com/addyosmani/agent-skills",
@@ -1656,6 +1751,21 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#footgun-guard"
     },
     {
+      "id": "framework-first",
+      "name": "Framework First",
+      "url": "https://github.com/finnvle/framework-first",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "description": "Evidence-based audit of redundant abstractions, wrappers, and custom implementations of existing framework functionality. Initial review is read-only; implementation requires approval. Potentially applicable to WordPress core and native browser APIs, but these uses have not been validated.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#framework-first"
+    },
+    {
       "id": "good-css",
       "name": "good-css",
       "url": "https://github.com/vojtaholik/good-css",
@@ -1749,6 +1859,23 @@
       "description": "Guides PHP 8.0–8.5 modernization through project inspection, static analysis, dry-run refactoring, and verification using PHPStan, Rector, PHP-CS-Fixer, PHPat, and Composer auditing. Adapt generic PHP conventions to WordPress projects; use working copies for legacy archives.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#php-modernization-skill"
+    },
+    {
+      "id": "plannotator",
+      "name": "Plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Application + CLI + agent plugins",
+      "facets": [
+        "CLI",
+        "Plugin",
+        "Application"
+      ],
+      "description": "Local browser-based review of agent plans, documentation, code diffs, and running applications, with inline annotations and structured feedback to coding agents. Supports Claude Code, Codex, and others; Windows support documented, with some hook integrations experimental. Review sharing settings before using confidential material.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#plannotator"
     },
     {
       "id": "ponytail",
@@ -1859,6 +1986,22 @@
       "description": "Addy Osmani’s framework-independent collection for web performance, Core Web Vitals, accessibility, SEO, and browser-based quality diagnostics. Distinct from the general Addy Osmani Agent Skills collection.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#web-quality-skills"
+    },
+    {
+      "id": "wordpress-mcp-adapter",
+      "name": "WordPress MCP Adapter",
+      "url": "https://github.com/WordPress/mcp-adapter",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "WordPress plugin + PHP library",
+      "facets": [
+        "Plugin",
+        "Library"
+      ],
+      "description": "Official implementation bridging the WordPress Abilities API with MCP tools, resources, and prompts, using HTTP or STDIO via WP-CLI, with authentication, permission checks, logging, and extensible transports. Abilities require explicit exposure; production integrations need a separate security review.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-mcp-adapter"
     },
     {
       "id": "wp-abilities-api",
@@ -2396,6 +2539,24 @@
       "description": "Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#opencreator"
+    },
+    {
+      "id": "opendesign",
+      "name": "OpenDesign",
+      "url": "https://github.com/nexu-io/open-design",
+      "kind": "resource",
+      "category": "Skill Collections & Creative Workspaces",
+      "category_id": "skill-collections--creative-workspaces",
+      "type": "Application + CLI + MCP server + skill collection",
+      "facets": [
+        "Skill collection",
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "description": "Agent-assisted creative workspace for HTML prototypes, design systems, presentations, images, and HyperFrames motion graphics, with reusable templates and coding-agent integrations. Some image-generation and cloud workflows require external services; subscription-only Claude Max compatibility remains unverified.",
+      "listed": "2026-11-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#opendesign"
     },
     {
       "id": "awesome-3d-skills",

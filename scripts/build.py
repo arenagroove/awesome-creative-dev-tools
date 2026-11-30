@@ -273,7 +273,9 @@ def json_ld_item(e) -> dict:
         "keywords": e.type,
     }
     if item["@type"] == "SoftwareSourceCode":
-        item["codeRepository"] = e.url
+        # The repository itself, also when the entry links to a folder or file inside it.
+        owner_repo = urlsplit(e.url).path.strip("/").split("/")[:2]
+        item["codeRepository"] = "https://github.com/" + "/".join(owner_repo)
     return item
 
 

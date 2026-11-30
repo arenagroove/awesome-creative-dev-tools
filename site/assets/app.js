@@ -97,6 +97,63 @@
 
   const activeCount = () => state.category.length + state.type.length;
 
+  // Highlighting: each search word is marked where a shown entry shows it (name, type, description,
+  // address), with the CSS Custom Highlight API, so the page's HTML is not changed. Browsers without
+  // it show no marks; the search works the same. Matching ignores case and accents, as the search
+  // does, so each text is indexed character by character to find the original positions.
+  const canHighlight = typeof Highlight === "function" && "highlights" in CSS;
+  const textIndex = new Map();  // entry element -> [{ node, norm, starts, ends }]
+
+  const indexEntry = (el) => {
+    if (textIndex.has(el)) return textIndex.get(el);
+    const indexed = [];
+    for (const part of el.querySelectorAll(".entry-title, .entry-type, .entry-description, .entry-links a:not(.entry-copy)")) {
+      const walker = document.createTreeWalker(part, NodeFilter.SHOW_TEXT);
+      for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+        if (node.parentElement.closest(".visually-hidden")) continue;
+        let norm = "";
+        const starts = [];
+        const ends = [];
+        let offset = 0;
+        for (const char of node.data) {
+          const folded = normalise(char);
+          for (let k = 0; k < folded.length; k += 1) {
+            starts.push(offset);
+            ends.push(offset + char.length);
+          }
+          norm += folded;
+          offset += char.length;
+        }
+        if (norm.trim()) indexed.push({ node, norm, starts, ends });
+      }
+    }
+    textIndex.set(el, indexed);
+    return indexed;
+  };
+
+  const highlightTerms = (terms) => {
+    if (!canHighlight) return;
+    if (!terms.length) {
+      CSS.highlights.delete("search");
+      return;
+    }
+    const ranges = [];
+    for (const entry of entries) {
+      if (entry.el.hidden) continue;
+      for (const { node, norm, starts, ends } of indexEntry(entry.el)) {
+        for (const term of terms) {
+          for (let at = norm.indexOf(term); at !== -1; at = norm.indexOf(term, at + term.length)) {
+            const range = new Range();
+            range.setStart(node, starts[at]);
+            range.setEnd(node, ends[at + term.length - 1]);
+            ranges.push(range);
+          }
+        }
+      }
+    }
+    CSS.highlights.set("search", new Highlight(...ranges));
+  };
+
   // URL: ?q=…&category=a&category=b&type=…&sort=name. Values that no longer exist are dropped.
   const readUrl = () => {
     const params = new URLSearchParams(location.search);
@@ -139,6 +196,7 @@
       entry.el.hidden = !show;
       if (show) visible += 1;
     }
+    highlightTerms(terms);
 
     // Categories: hidden when nothing in them matches; the count under the title says how many do.
     const flat = state.sort === "name";

@@ -621,6 +621,13 @@ button:focus-visible {
   max-inline-size: 65ch;
 }
 
+/* The search words where an entry shows them (app.js, CSS Custom Highlight API): the grey of the
+   borders behind the text, which keeps full contrast. */
+::highlight(search) {
+  color: var(--color-foreground);
+  background-color: var(--color-border);
+}
+
 .entry-links {
   display: flex;
   flex-wrap: wrap;
@@ -826,6 +833,11 @@ button:focus-visible {
   .search-field:has(:focus-visible) {
     outline: 2px solid Highlight;
     outline-offset: 2px;
+  }
+
+  ::highlight(search) {
+    color: MarkText;
+    background-color: Mark;
   }
 }
 

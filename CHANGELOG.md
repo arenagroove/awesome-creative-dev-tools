@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 1 December 2026
+
+- 7 new resources, now 182 in 11 categories and 11 discovery sources, all tagged from the existing vocabulary: Brad Frost Skills, CAD to 3D, Earshot, Maneki VFX, Pixel2Motion, Text-to-Lottie and Workflow Verification Skills.
+
 ## 30 November 2026
 
 - 10 new resources, now 157 in 11 categories and 11 discovery sources: Actions Speedup, Aura Clash UI, Blender Cars, Framework First, img2threejs, OpenDesign, Plannotator, Riffsheet, UI Perspective Shots and WordPress MCP Adapter.

@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 175,
+    "resources": 182,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -36,12 +36,12 @@
     {
       "id": "audio--sound-design",
       "name": "Audio & Sound Design",
-      "count": 3
+      "count": 4
     },
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 18
+      "count": 19
     },
     {
       "id": "browser-inspection--automation",
@@ -51,17 +51,17 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 27
+      "count": 28
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 24
+      "count": 26
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 27
+      "count": 29
     },
     {
       "id": "wordpress-development",
@@ -725,6 +725,27 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#audio-creator-skill"
     },
     {
+      "id": "earshot",
+      "name": "Earshot",
+      "url": "https://github.com/Leonxlnx/earshot",
+      "kind": "resource",
+      "category": "Audio & Sound Design",
+      "category_id": "audio--sound-design",
+      "type": "CLI + agent skills + Claude plugin",
+      "facets": [
+        "Skill collection",
+        "CLI",
+        "Plugin"
+      ],
+      "tags": [
+        "Procedural Generation",
+        "Audio"
+      ],
+      "description": "Local sound-design and audio-analysis toolkit combining procedural synthesis with sound designs derived from public-domain recordings, including acoustic measurements, classification, texture synthesis, soundtrack assembly, and mastering. Finite sound catalogue; does not generate speech, singing, or complete melodies. Complex mixes and subjective quality require listening tests.",
+      "listed": "2026-12-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#earshot"
+    },
+    {
       "id": "plinkfx",
       "name": "plinkfx",
       "url": "https://github.com/maximilianfeix/plinkfx",
@@ -916,6 +937,30 @@
       "description": "Creates interactive SVG line-art scenes with procedural walking, pointer reactions, and day/night transitions; uses framework-independent TypeScript modules and includes deterministic frame capture. Example tooling requires Node.js 22.18+.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#line-art-animation"
+    },
+    {
+      "id": "maneki-vfx",
+      "name": "Maneki VFX",
+      "url": "https://github.com/francosae/maneki-vfx",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Godot add-on + agent skill + procedural graphics engine",
+      "facets": [
+        "Skill",
+        "Plugin",
+        "Toolkit"
+      ],
+      "tags": [
+        "Shaders",
+        "Animation",
+        "Procedural Generation",
+        "Visual Effects",
+        "Games"
+      ],
+      "description": "Procedural visual-effects toolkit for Godot with JSON-defined effect layers, timelines, and material nodes compiled into shaders. Includes 63 examples and 12 visual styles for particles, smoke, fire, lightning, and environmental effects. Requires Godot 4.7+, a GPU, and a POSIX-compatible shell; effects are not directly portable to Three.js.",
+      "listed": "2026-12-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#maneki-vfx"
     },
     {
       "id": "opengame",
@@ -1360,6 +1405,29 @@
       "description": "Collection of 94 Blender skills with particular emphasis on art direction, reference-image matching, composition, cinematography, lighting, architectural visualization, and material consistency. Reference comparisons separate camera, geometry, materials, and lighting. Execution workflow requires Blender MCP; select individual skills rather than installing the entire collection.",
       "listed": "2026-11-30",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-skills-arjun"
+    },
+    {
+      "id": "cad-to-3d",
+      "name": "CAD to 3D",
+      "url": "https://github.com/Wangtielong/cad-to-3d",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "Three.js",
+        "Procedural Generation",
+        "Reference Reconstruction"
+      ],
+      "description": "Converts architectural CAD floor plans into interactive monochromatic Three.js building models using vector extraction from PDF/DXF, geometry reconstruction, multistorey layouts, 1:1 floor-plan comparisons, and verification screenshots. Requires appropriately prepared drawings; accuracy for arbitrary plans is unverified. Documentation predominantly Chinese.",
+      "listed": "2026-12-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cad-to-3d"
     },
     {
       "id": "cutaway",
@@ -2108,6 +2176,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pica"
     },
     {
+      "id": "pixel2motion",
+      "name": "Pixel2Motion",
+      "url": "https://github.com/nolangz/pixel2motion",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Python verification toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "CSS",
+        "HTML",
+        "SVG",
+        "Animation",
+        "Reference Reconstruction"
+      ],
+      "description": "Reconstructs raster logos as editable SVG and creates animated brand identities, separating static vector reconstruction from motion choreography. Includes geometric overlay comparisons, Bézier inspection, deterministic frame capture, and continuity checks; exports HTML, SVG, and CSS. Complex logo fitting is agent-guided, not guaranteed automatic vectorization. Requires Python 3.10+, Pillow, NumPy, and Chromium with Playwright for verification.",
+      "listed": "2026-12-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixel2motion"
+    },
+    {
       "id": "pixelfx",
       "name": "pixelfx",
       "url": "https://github.com/patch-gg/pixelfx",
@@ -2269,6 +2360,26 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg-skills"
     },
     {
+      "id": "text-to-lottie",
+      "name": "Text-to-Lottie",
+      "url": "https://github.com/diffusionstudio/lottie",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + animation framework + preview studio",
+      "facets": [
+        "Skill",
+        "Framework"
+      ],
+      "tags": [
+        "SVG",
+        "Animation"
+      ],
+      "description": "Creates editable Lottie JSON animations through coding agents, with a local live-preview studio, timeline scrubbing, SVG-based source material, customization controls, and HTML embedding. Animation quality depends on the implementation and source material; complex effects are limited by Lottie rendering capabilities.",
+      "listed": "2026-12-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-lottie"
+    },
+    {
       "id": "unslop",
       "name": "Unslop",
       "url": "https://github.com/heydamir/unslop",
@@ -2427,6 +2538,27 @@
       "description": "Helps research, build, and test native macOS apps with Swift and SwiftUI.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bama"
+    },
+    {
+      "id": "brad-frost-skills",
+      "name": "Brad Frost Skills",
+      "url": "https://github.com/bradfrost/skills",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "tags": [
+        "Interface Design",
+        "Design Systems",
+        "Accessibility",
+        "Code Quality"
+      ],
+      "description": "Design-system engineering skills for auditing existing systems, agent constraints, design-token architecture, component adoption, interface reconstruction, and usability, accessibility, and performance reviews. Separates advisory instructions from enforceable checks; some workflows assume Storybook. Select framework-independent skills where appropriate.",
+      "listed": "2026-12-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#brad-frost-skills"
     },
     {
       "id": "caldo-skills",
@@ -2850,6 +2982,26 @@
       "description": "Addy Osmani’s framework-independent collection for web performance, Core Web Vitals, accessibility, SEO, and browser-based quality diagnostics. Distinct from the general Addy Osmani Agent Skills collection.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#web-quality-skills"
+    },
+    {
+      "id": "workflow-verification-skills",
+      "name": "Workflow Verification Skills",
+      "url": "https://github.com/vxxqv/workflow-verification-skills",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill collection + Python verification scripts",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "tags": [
+        "Testing",
+        "Code Quality"
+      ],
+      "description": "Five deterministic verification workflows covering artifact drift with SHA-256 receipts, CLI output and exit-code contracts, GitHub Actions cache restoration, source-archive comparison with exact Git commits, and scientific data handoffs. Includes executable scripts and test fixtures; requires Python 3.11+.",
+      "listed": "2026-12-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#workflow-verification-skills"
     },
     {
       "id": "wordpress-mcp-adapter",

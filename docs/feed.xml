@@ -3,16 +3,65 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-01T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-11-30</id>
-<title>Catalogue updated 30 November 2026</title>
-<updated>2026-11-30T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-01</id>
+<title>Catalogue updated 1 December 2026</title>
+<updated>2026-12-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>175 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>182 resources in 11 categories, plus 11 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#brad-frost-skills</id>
+<title>Brad Frost Skills — Software Development &amp; Code Quality</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#brad-frost-skills"/>
+<summary>Skill collection. Design-system engineering skills for auditing existing systems, agent constraints, design-token architecture, component adoption, interface reconstruction, and usability, accessibility, and performance reviews. Separates advisory instructions from enforceable checks; some workflows assume Storybook. Select framework-independent skills where appropriate.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cad-to-3d</id>
+<title>CAD to 3D — 3D &amp; Technical Visualization</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cad-to-3d"/>
+<summary>Skill + Three.js toolkit. Converts architectural CAD floor plans into interactive monochromatic Three.js building models using vector extraction from PDF/DXF, geometry reconstruction, multistorey layouts, 1:1 floor-plan comparisons, and verification screenshots. Requires appropriately prepared drawings; accuracy for arbitrary plans is unverified. Documentation predominantly Chinese.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#earshot</id>
+<title>Earshot — Audio &amp; Sound Design</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#earshot"/>
+<summary>CLI + agent skills + Claude plugin. Local sound-design and audio-analysis toolkit combining procedural synthesis with sound designs derived from public-domain recordings, including acoustic measurements, classification, texture synthesis, soundtrack assembly, and mastering. Finite sound catalogue; does not generate speech, singing, or complete melodies. Complex mixes and subjective quality require listening tests.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#maneki-vfx</id>
+<title>Maneki VFX — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#maneki-vfx"/>
+<summary>Godot add-on + agent skill + procedural graphics engine. Procedural visual-effects toolkit for Godot with JSON-defined effect layers, timelines, and material nodes compiled into shaders. Includes 63 examples and 12 visual styles for particles, smoke, fire, lightning, and environmental effects. Requires Godot 4.7+, a GPU, and a POSIX-compatible shell; effects are not directly portable to Three.js.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixel2motion</id>
+<title>Pixel2Motion — Design &amp; Visual Effects</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixel2motion"/>
+<summary>Skill + Python verification toolkit. Reconstructs raster logos as editable SVG and creates animated brand identities, separating static vector reconstruction from motion choreography. Includes geometric overlay comparisons, Bézier inspection, deterministic frame capture, and continuity checks; exports HTML, SVG, and CSS. Complex logo fitting is agent-guided, not guaranteed automatic vectorization. Requires Python 3.10+, Pillow, NumPy, and Chromium with Playwright for verification.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-lottie</id>
+<title>Text-to-Lottie — Design &amp; Visual Effects</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-lottie"/>
+<summary>Skill + animation framework + preview studio. Creates editable Lottie JSON animations through coding agents, with a local live-preview studio, timeline scrubbing, SVG-based source material, customization controls, and HTML embedding. Animation quality depends on the implementation and source material; complex effects are limited by Lottie rendering capabilities.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#workflow-verification-skills</id>
+<title>Workflow Verification Skills — Software Development &amp; Code Quality</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#workflow-verification-skills"/>
+<summary>Skill collection + Python verification scripts. Five deterministic verification workflows covering artifact drift with SHA-256 receipts, CLI output and exit-code contracts, GitHub Actions cache restoration, source-archive comparison with exact Git commits, and scientific data handoffs. Includes executable scripts and test fixtures; requires Python 3.11+.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#actions-speedup</id>

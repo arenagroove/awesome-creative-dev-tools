@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-11-30"
+updated: "2026-12-01"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 30 November 2026
+**Last updated:** 1 December 2026
 
 ## Contents
 
@@ -212,6 +212,11 @@ Produces instrumental music from structured JSON scores and editable synthesizer
 Tags: JavaScript, Procedural Generation, Audio  
 GitHub: <https://github.com/hec-ovi/audio-creator-skill>
 
+**Earshot** · `CLI + agent skills + Claude plugin`  
+Local sound-design and audio-analysis toolkit combining procedural synthesis with sound designs derived from public-domain recordings, including acoustic measurements, classification, texture synthesis, soundtrack assembly, and mastering. Finite sound catalogue; does not generate speech, singing, or complete melodies. Complex mixes and subjective quality require listening tests.  
+Tags: Procedural Generation, Audio  
+GitHub: <https://github.com/Leonxlnx/earshot>
+
 **plinkfx** · `Skill + JavaScript library + CLI + MCP server`  
 Procedural sound-effects engine with 180 CC0 sound recipes, a lightweight Web Audio player, offline WAV/OGG rendering, and audio-analysis utilities for loudness, clipping, duration, and frequency characteristics. No external generation API required.  
 Tags: JavaScript, Procedural Generation, Audio  
@@ -259,6 +264,11 @@ GitHub: <https://github.com/0xheycat/isometric-game-skills>
 Creates interactive SVG line-art scenes with procedural walking, pointer reactions, and day/night transitions; uses framework-independent TypeScript modules and includes deterministic frame capture. Example tooling requires Node.js 22.18+.  
 Tags: TypeScript, SVG, Animation, Illustration, Procedural Generation  
 GitHub: <https://github.com/JDhruv14/line-art-animation>
+
+**Maneki VFX** · `Godot add-on + agent skill + procedural graphics engine`  
+Procedural visual-effects toolkit for Godot with JSON-defined effect layers, timelines, and material nodes compiled into shaders. Includes 63 examples and 12 visual styles for particles, smoke, fire, lightning, and environmental effects. Requires Godot 4.7+, a GPU, and a POSIX-compatible shell; effects are not directly portable to Three.js.  
+Tags: Shaders, Animation, Procedural Generation, Visual Effects, Games  
+GitHub: <https://github.com/francosae/maneki-vfx>
 
 **OpenGame** · `Application + skill collection + MCP server`  
 Local agent-assisted browser-game creation and testing environment with editable HTML5/Three.js templates, development handbooks, automated playtesting, and playable HTML exports. Requires Node.js 22.18+, Git, and Git LFS; some generative asset workflows require external API keys.  
@@ -374,6 +384,11 @@ GitHub: <https://github.com/ahujasid/mcp-for-blender>
 Collection of 94 Blender skills with particular emphasis on art direction, reference-image matching, composition, cinematography, lighting, architectural visualization, and material consistency. Reference comparisons separate camera, geometry, materials, and lighting. Execution workflow requires Blender MCP; select individual skills rather than installing the entire collection.  
 Tags: Blender, Reference Reconstruction  
 GitHub: <https://github.com/arjun988/blender-skills>
+
+**CAD to 3D** · `Skill + Three.js toolkit`  
+Converts architectural CAD floor plans into interactive monochromatic Three.js building models using vector extraction from PDF/DXF, geometry reconstruction, multistorey layouts, 1:1 floor-plan comparisons, and verification screenshots. Requires appropriately prepared drawings; accuracy for arbitrary plans is unverified. Documentation predominantly Chinese.  
+Tags: JavaScript, HTML, Three.js, Procedural Generation, Reference Reconstruction  
+GitHub: <https://github.com/Wangtielong/cad-to-3d>
 
 **Cutaway** · `Skill + Three.js toolkit`  
 Agent-guided reconstruction of mechanical reference images as procedural Three.js geometry, with animated disassembly, still-image approval, reference comparisons, and video export. Does not guarantee accurate image-to-3D conversion.  
@@ -552,6 +567,11 @@ Experimental local agent-operated vector design and animation environment using 
 Tags: CSS, SVG, Animation  
 GitHub: <https://github.com/nadeeshafdo/pica>
 
+**Pixel2Motion** · `Skill + Python verification toolkit`  
+Reconstructs raster logos as editable SVG and creates animated brand identities, separating static vector reconstruction from motion choreography. Includes geometric overlay comparisons, Bézier inspection, deterministic frame capture, and continuity checks; exports HTML, SVG, and CSS. Complex logo fitting is agent-guided, not guaranteed automatic vectorization. Requires Python 3.10+, Pillow, NumPy, and Chromium with Playwright for verification.  
+Tags: CSS, HTML, SVG, Animation, Reference Reconstruction  
+GitHub: <https://github.com/nolangz/pixel2motion>
+
 **pixelfx** · `Toolkit + skill`  
 244 code-driven pixel-art effects and a skill for creating custom effects and exporting sprite sheets.  
 Tags: Pixel Art, Visual Effects  
@@ -591,6 +611,11 @@ GitHub: <https://github.com/ChanMeng666/chanmeng-svg-animation-studio>
 Three skills for illustration planning, editable vector illustration, and image-to-SVG reconstruction, with rendering and validation scripts. Accurate reconstruction of complex photographs is not established; check the current installation layout.  
 Tags: Python, SVG, Illustration, Reference Reconstruction  
 GitHub: <https://github.com/syi0808/svg-skills>
+
+**Text-to-Lottie** · `Skill + animation framework + preview studio`  
+Creates editable Lottie JSON animations through coding agents, with a local live-preview studio, timeline scrubbing, SVG-based source material, customization controls, and HTML embedding. Animation quality depends on the implementation and source material; complex effects are limited by Lottie rendering capabilities.  
+Tags: SVG, Animation  
+GitHub: <https://github.com/diffusionstudio/lottie>
 
 **Unslop** · `Skill + Claude plugin`  
 Audits generic AI-looking interfaces and guides targeted improvements to layout, typography, spacing, copy, and motion; supports plain HTML/CSS and can optionally use Playwright for visual capture.  
@@ -634,6 +659,11 @@ GitHub: <https://github.com/ast-grep/ast-grep>
 Helps research, build, and test native macOS apps with Swift and SwiftUI.  
 Tags: Testing  
 GitHub: <https://github.com/daveebbelaar/bama>
+
+**Brad Frost Skills** · `Skill collection`  
+Design-system engineering skills for auditing existing systems, agent constraints, design-token architecture, component adoption, interface reconstruction, and usability, accessibility, and performance reviews. Separates advisory instructions from enforceable checks; some workflows assume Storybook. Select framework-independent skills where appropriate.  
+Tags: Interface Design, Design Systems, Accessibility, Code Quality  
+GitHub: <https://github.com/bradfrost/skills>
 
 **Caldo Skills** · `Skill collection`  
 Two focused skills for identifying unnecessary architectural complexity and low-value tests. Use as a review workflow with explicit approval before refactoring or deleting tests.  
@@ -740,6 +770,11 @@ Addy Osmani’s framework-independent collection for web performance, Core Web V
 Tags: Performance, Accessibility  
 GitHub: <https://github.com/addyosmani/web-quality-skills>
 
+
+**Workflow Verification Skills** · `Skill collection + Python verification scripts`  
+Five deterministic verification workflows covering artifact drift with SHA-256 receipts, CLI output and exit-code contracts, GitHub Actions cache restoration, source-archive comparison with exact Git commits, and scientific data handoffs. Includes executable scripts and test fixtures; requires Python 3.11+.  
+Tags: Testing, Code Quality  
+GitHub: <https://github.com/vxxqv/workflow-verification-skills>
 
 ## WordPress Development
 

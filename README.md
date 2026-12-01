@@ -5,7 +5,7 @@
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
 Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder · Less Rain GmbH.  
-**187 resources · 11 categories · 11 discovery sources · updated 1 December 2026**
+**191 resources · 11 categories · 11 discovery sources · updated 1 December 2026**
 
 [Searchable catalogue](https://arenagroove.github.io/awesome-creative-dev-tools/) · [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json) · [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml) · [Canonical source](Development-Creative-Resources.md) · [How resources are chosen](ABOUT.md)
 
@@ -13,14 +13,14 @@ Descriptions are based on each project's published documentation and source. The
 
 ## Contents
 
-- [Video & Motion Production](#video--motion-production) (29)
+- [Video & Motion Production](#video--motion-production) (30)
 - [Audio & Sound Design](#audio--sound-design) (4)
 - [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (19)
-- [Browser Inspection & Automation](#browser-inspection--automation) (6)
-- [3D & Technical Visualization](#3d--technical-visualization) (28)
+- [Browser Inspection & Automation](#browser-inspection--automation) (7)
+- [3D & Technical Visualization](#3d--technical-visualization) (29)
 - [Design & Visual Effects](#design--visual-effects) (27)
 - [Software Development & Code Quality](#software-development--code-quality) (30)
-- [WordPress Development](#wordpress-development) (12)
+- [WordPress Development](#wordpress-development) (13)
 - [Agent Systems & Skill Management](#agent-systems--skill-management) (15)
 - [Research, Learning & Communication](#research-learning--communication) (11)
 - [Skill Collections & Creative Workspaces](#skill-collections--creative-workspaces) (6)
@@ -54,6 +54,7 @@ Descriptions are based on each project's published documentation and source. The
 - [Stageshow](https://github.com/benjitaylor/skills) `Skill` — Creates stylized product-interface illustrations and animated feature demonstrations with reusable React-based compositions, cursor animation, examples, and recording tools.
 - [Stickman Video Director](https://github.com/kaomei/stickman-video-director) `Skill + rendering toolkit` — Produces illustrated narrative and explanatory videos with storyboard approval, local code rendering, per-shot caching, targeted revisions, narration, and captions. Demonstrated workflows depend on image-generation and voice tools.
 - [UI Perspective Shots](https://github.com/pritamux/ui-perspective-shots) `Skill + JavaScript rendering toolkit` — Creates cinematic stills and videos from existing web interfaces using their HTML, CSS, and fonts, with perspective transforms, camera motion, lighting, depth of field, and deterministic rendering. Includes reference-motion measurement and H.264 export; requires Node.js 18+, Chrome, Playwright, Python, and FFmpeg. Avoid capturing sensitive client data.
+- [ultrafast](https://github.com/ultrafastmov/ultrafast) `GPU rendering engine + CLI + MCP server + skill` — Local code-driven video engine compiling editable JSON scene documents into Metal or Vulkan GPU operations without a browser renderer. Supports shaders, 3D geometry, animated typography, footage, compositing, and frame inspection. Requires a compatible GPU; native installation is documented for Apple silicon and Linux, and published rendering benchmarks are hardware-specific.
 - [v2](https://github.com/agentnativeinc/v2) `CLI + local video review interface` — Version management for agent-produced videos, preserving prompts, source, assets, and rendered outputs with side-by-side comparisons and timestamped feedback. Requires Git and FFmpeg; native Windows support is not established. Online sharing is optional.
 - [Video Explainer](https://github.com/petergyang/video-explainer) `Skill + rendering pipeline` — Creates narrated explainer videos from documents, websites, and codebases using HyperFrames, motion, illustration, and Three.js rendering engines, frame-level review, and automated quality checks. Multi-agent review may be resource-intensive.
 - [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) `Skill` — Guides creation of cinematic, editable Remotion product videos using shot recipes, motion previews, beat synchronization, and sound design.
@@ -96,10 +97,12 @@ Descriptions are based on each project's published documentation and source. The
 - [Firefox MCP](https://github.com/mozilla/firefox-mcp) `MCP server` — Mozilla’s MCP server for controlling a local Firefox browser and inspecting live pages, including DOM, console, network activity, screenshots, and debugging workflows.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) `MCP server` — Browser automation MCP server using Playwright; lets AI agents navigate, interact with, and inspect web pages through structured accessibility snapshots and screenshots.
 - [PR Preview](https://github.com/QwertyBit-Ventures/pr-preview) `CLI tool + MCP server` — Records reproducible browser journeys before and after frontend changes, producing comparison videos or GIFs for pull-request reviews; designed around a Git workflow.
+- [Public Browser](https://github.com/silbercue/public-browser) `MCP server + Node.js library + Python automation client` — Direct Chromium automation through the Chrome DevTools Protocol, with compact accessibility snapshots, stable element references, incremental DOM updates, and batched interactions. Requires Node.js 20+ and a Chromium browser. Reported token and time savings come from a maintainer-designed September 2026 benchmark against Agent Browser 0.38.1; broader efficiency gains and subscription savings are unverified.
 
 ## 3D & Technical Visualization
 
 - [3Dviz Pro Max](https://github.com/viettranx/3dviz-pro-max) `Skill + Three.js toolkit` — Agent-guided 3D visualization with 22 reusable scene kits, 37 runnable Three.js studies, Blender workflows, and captured verification examples.
+- [agentcad](https://github.com/jdilla1277/agentcad) `CLI + MCP server + skill` — Local parametric CAD workflow using Python and build123d, with editable modeling scripts, STEP and mesh exports, geometric measurements, version comparisons, validation, and browser previews. Python 3.12 recommended; geometric validation does not establish structural strength or manufacturability. Published effectiveness results are limited to specific model and release configurations.
 - [Anatomy](https://github.com/wheresryan22/anatomy) `Skill` — Interactive isometric illustrations of machines and systems, with SVG, optional WebGL effects, and a beta 3D mode.
 - [Blender Agent Skills](https://github.com/EL4CTEO/blender-skills) `Skill collection` — 28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships Blender-tested scripts and can complement Blender MCP.
 - [Blender Cars](https://github.com/MrGipso/blender-cars) `Skill + procedural modeling templates` — Parametric vehicle and mechanical modeling workflow using Blender Python, with project scaffolding, reference research, subsystem documentation, geometry checks, control renders, and smoke tests. Not an automatic vehicle generator; documentation predominantly in Russian.
@@ -202,6 +205,7 @@ Descriptions are based on each project's published documentation and source. The
 - [wp-phpstan](https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-phpstan) `Skill` — Guides WordPress-aware PHP static analysis. Useful for reviewing a legacy plugin in a working copy.
 - [wp-playground](https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-playground) `Skill` — Runs WordPress in isolation so you can test one plugin behavior end to end.
 - [wp-plugin-development](https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-plugin-development) `Skill` — Guides PHP plugin development, including architecture, hooks, settings, and security checks.
+- [wp-plugin-directory-guidelines](https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-plugin-directory-guidelines/SKILL.md) `Skill` — Official WordPress skill for reviewing plugins against WordPress.org directory guidelines, including GPL compatibility, bundled libraries, plugin naming, trademarks, freemium restrictions, and evidence-based Plugin Check validation. Targets WordPress 7.0+; automated checks require a local WordPress environment, WP-CLI, and Plugin Check. Directory compliance does not establish application security.
 - [wp-project-triage](https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-project-triage/SKILL.md) `Skill` — Official WordPress skill for inspecting project architecture, tooling, test infrastructure, and version requirements; generates a structured JSON report before development.
 - [wp-rest-api](https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-rest-api) `Skill` — Guides custom WordPress REST endpoints, including schemas, authentication, and permissions.
 - [wp-wpcli-and-ops](https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-wpcli-and-ops/SKILL.md) `Skill` — Official WordPress operational workflows for WP-CLI migrations, database inspection, search-and-replace, cron, cache management, multisite, and plugin maintenance, with environment checks and dry-run safeguards.

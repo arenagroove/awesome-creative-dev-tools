@@ -12,7 +12,14 @@
 <title>Catalogue updated 1 December 2026</title>
 <updated>2026-12-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>187 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>191 resources in 11 categories, plus 11 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#agentcad</id>
+<title>agentcad — 3D &amp; Technical Visualization</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#agentcad"/>
+<summary>CLI + MCP server + skill. Local parametric CAD workflow using Python and build123d, with editable modeling scripts, STEP and mesh exports, geometric measurements, version comparisons, validation, and browser previews. Python 3.12 recommended; geometric validation does not establish structural strength or manufacturability. Published effectiveness results are limited to specific model and release configurations.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#brad-frost-skills</id>
@@ -71,11 +78,25 @@
 <summary>Skill collection + Python rendering and painting engines. Code-driven landscape and painting workflows with procedural terrain, spectral pigment mixing, bristle strokes, watercolor washes, paper texture, and temporally coherent animated paintings. Includes Python implementations and rendered examples without image-generation models; physical fidelity and rendering performance remain unverified.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#public-browser</id>
+<title>Public Browser — Browser Inspection &amp; Automation</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#public-browser"/>
+<summary>MCP server + Node.js library + Python automation client. Direct Chromium automation through the Chrome DevTools Protocol, with compact accessibility snapshots, stable element references, incremental DOM updates, and batched interactions. Requires Node.js 20+ and a Chromium browser. Reported token and time savings come from a maintainer-designed September 2026 benchmark against Agent Browser 0.38.1; broader efficiency gains and subscription savings are unverified.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-lottie</id>
 <title>Text-to-Lottie — Design &amp; Visual Effects</title>
 <updated>2026-12-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-lottie"/>
 <summary>Skill + animation framework + preview studio. Creates editable Lottie JSON animations through coding agents, with a local live-preview studio, timeline scrubbing, SVG-based source material, customization controls, and HTML embedding. Animation quality depends on the implementation and source material; complex effects are limited by Lottie rendering capabilities.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ultrafast</id>
+<title>ultrafast — Video &amp; Motion Production</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ultrafast"/>
+<summary>GPU rendering engine + CLI + MCP server + skill. Local code-driven video engine compiling editable JSON scene documents into Metal or Vulkan GPU operations without a browser renderer. Supports shaders, 3D geometry, animated typography, footage, compositing, and frame inspection. Requires a compatible GPU; native installation is documented for Apple silicon and Linux, and published rendering benchmarks are hardware-specific.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#workflow-verification-skills</id>
@@ -97,6 +118,13 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-verify"/>
 <summary>Skill. Official WordPress skill for static and runtime verification of ability annotations, schemas, permissions, side effects, and repeated invocation behavior. Static checks alone cannot establish absence of side effects; execute runtime checks only in isolated development installations.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-plugin-directory-guidelines</id>
+<title>wp-plugin-directory-guidelines — WordPress Development</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-plugin-directory-guidelines"/>
+<summary>Skill. Official WordPress skill for reviewing plugins against WordPress.org directory guidelines, including GPL compatibility, bundled libraries, plugin naming, trademarks, freemium restrictions, and evidence-based Plugin Check validation. Targets WordPress 7.0+; automated checks require a local WordPress environment, WP-CLI, and Plugin Check. Directory compliance does not establish application security.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#actions-speedup</id>

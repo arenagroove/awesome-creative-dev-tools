@@ -185,6 +185,11 @@ Creates cinematic stills and videos from existing web interfaces using their HTM
 Tags: CSS, HTML, Animation, Visual Effects  
 GitHub: <https://github.com/pritamux/ui-perspective-shots>
 
+**ultrafast** · `GPU rendering engine + CLI + MCP server + skill`  
+Local code-driven video engine compiling editable JSON scene documents into Metal or Vulkan GPU operations without a browser renderer. Supports shaders, 3D geometry, animated typography, footage, compositing, and frame inspection. Requires a compatible GPU; native installation is documented for Apple silicon and Linux, and published rendering benchmarks are hardware-specific.  
+Tags: Shaders, Animation, Typography, Visual Effects  
+GitHub: <https://github.com/ultrafastmov/ultrafast>
+
 **v2** · `CLI + local video review interface`  
 Version management for agent-produced videos, preserving prompts, source, assets, and rendered outputs with side-by-side comparisons and timestamped feedback. Requires Git and FFmpeg; native Windows support is not established. Online sharing is optional.  
 GitHub: <https://github.com/agentnativeinc/v2>
@@ -358,12 +363,22 @@ Tags: Testing
 GitHub: <https://github.com/QwertyBit-Ventures/pr-preview>
 
 
+**Public Browser** · `MCP server + Node.js library + Python automation client`  
+Direct Chromium automation through the Chrome DevTools Protocol, with compact accessibility snapshots, stable element references, incremental DOM updates, and batched interactions. Requires Node.js 20+ and a Chromium browser. Reported token and time savings come from a maintainer-designed September 2026 benchmark against Agent Browser 0.38.1; broader efficiency gains and subscription savings are unverified.  
+Tags: Agent Efficiency  
+GitHub: <https://github.com/silbercue/public-browser>
+
 ## 3D & Technical Visualization
 
 **3Dviz Pro Max** · `Skill + Three.js toolkit`  
 Agent-guided 3D visualization with 22 reusable scene kits, 37 runnable Three.js studies, Blender workflows, and captured verification examples.  
 Tags: Three.js, Blender  
 GitHub: <https://github.com/viettranx/3dviz-pro-max>
+
+**agentcad** · `CLI + MCP server + skill`  
+Local parametric CAD workflow using Python and build123d, with editable modeling scripts, STEP and mesh exports, geometric measurements, version comparisons, validation, and browser previews. Python 3.12 recommended; geometric validation does not establish structural strength or manufacturability. Published effectiveness results are limited to specific model and release configurations.  
+Tags: Python, Procedural Generation, CAD  
+GitHub: <https://github.com/jdilla1277/agentcad>
 
 **Anatomy** · `Skill`  
 Interactive isometric illustrations of machines and systems, with SVG, optional WebGL effects, and a beta 3D mode.  
@@ -392,7 +407,7 @@ GitHub: <https://github.com/arjun988/blender-skills>
 
 **CAD to 3D** · `Skill + Three.js toolkit`  
 Converts architectural CAD floor plans into interactive monochromatic Three.js building models using vector extraction from PDF/DXF, geometry reconstruction, multistorey layouts, 1:1 floor-plan comparisons, and verification screenshots. Requires appropriately prepared drawings; accuracy for arbitrary plans is unverified. Documentation predominantly Chinese.  
-Tags: JavaScript, HTML, Three.js, Procedural Generation, Reference Reconstruction  
+Tags: JavaScript, HTML, Three.js, Procedural Generation, Reference Reconstruction, CAD  
 GitHub: <https://github.com/Wangtielong/cad-to-3d>
 
 **Cutaway** · `Skill + Three.js toolkit`  
@@ -437,7 +452,7 @@ GitHub: <https://github.com/Moh4696/open-3d-skills>
 
 **OpenSCAD CAD Skills** · `Skill collection + validation toolkit`  
 Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges. Beta; requires macOS or Linux and OpenSCAD. No native Windows workflow documented; does not validate structural strength or manufacturability.  
-Tags: Procedural Generation  
+Tags: Procedural Generation, CAD  
 GitHub: <https://github.com/Altern92/openscad-cad-skills>
 
 **P&ID to Knowledge Graph** · `Skill + Python processing toolkit`  
@@ -457,7 +472,7 @@ GitHub: <https://github.com/Liatach/Pop-UpPro>
 
 **Sand3D** · `Python library`  
 Blender-based parametric modeling library for geometry, materials, articulated assemblies, and exports including GLB, URDF, USD, IFC, OBJ, and STL. Requires compatible Python and bpy versions; articulation does not establish physical accuracy.  
-Tags: Python, Blender, Procedural Generation  
+Tags: Python, Blender, Procedural Generation, CAD  
 GitHub: <https://github.com/Sandflow-ai/sand3d>
 
 **stack-diagram** · `Skill`  
@@ -837,6 +852,11 @@ GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-playgrou
 Guides PHP plugin development, including architecture, hooks, settings, and security checks.  
 Tags: PHP, WordPress, Security  
 GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-plugin-development>
+
+**wp-plugin-directory-guidelines** · `Skill`  
+Official WordPress skill for reviewing plugins against WordPress.org directory guidelines, including GPL compatibility, bundled libraries, plugin naming, trademarks, freemium restrictions, and evidence-based Plugin Check validation. Targets WordPress 7.0+; automated checks require a local WordPress environment, WP-CLI, and Plugin Check. Directory compliance does not establish application security.  
+Tags: PHP, WordPress, Code Quality  
+GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-plugin-directory-guidelines/SKILL.md>
 
 **wp-project-triage** · `Skill`  
 Official WordPress skill for inspecting project architecture, tooling, test infrastructure, and version requirements; generates a structured JSON report before development.  

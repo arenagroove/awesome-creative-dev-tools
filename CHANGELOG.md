@@ -6,6 +6,8 @@ Research history of the archive. Dates are when changes were published to this r
 
 - 7 new resources, now 182 in 11 categories and 11 discovery sources, all tagged from the existing vocabulary: Brad Frost Skills, CAD to 3D, Earshot, Maneki VFX, Pixel2Motion, Text-to-Lottie and Workflow Verification Skills.
 - 5 more resources, now 187 (12 added today): leanrea, Make the Film, Procedural Art, wp-abilities-audit and wp-abilities-verify.
+- 4 more resources, now 191 (16 added today): agentcad, Public Browser, ultrafast and wp-plugin-directory-guidelines.
+- New tag, CAD (creates, processes or validates computer-aided design geometry and technical drawings), now 48 tags: agentcad, CAD to 3D, OpenSCAD CAD Skills and Sand3D.
 
 ## 30 November 2026
 

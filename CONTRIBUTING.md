@@ -104,6 +104,7 @@ Tags say what a resource works with, makes or is for, so readers can find it by 
 - **Interface Design**: Designs, reviews or improves user interfaces.
 - **Design Systems**: Builds, extracts or keeps a design system: tokens, components, consistency.
 - **Reference Reconstruction**: Rebuilds something from a reference: an image, video, animation, app, slides or game recreated and compared.
+- **CAD**: Creates, processes or validates computer-aided design geometry and technical drawings.
 
 **Development**
 

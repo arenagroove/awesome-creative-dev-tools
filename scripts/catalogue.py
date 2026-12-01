@@ -58,7 +58,7 @@ TAG_GROUPS: dict[str, list[str]] = {
                             "Generative Art", "Pixel Art", "Visual Effects", "Isometric",
                             "Physics", "Audio"],
     "What it makes": ["Games", "Diagrams", "Data Visualization", "Explainers",
-                      "Interface Design", "Design Systems", "Reference Reconstruction"],
+                      "Interface Design", "Design Systems", "Reference Reconstruction", "CAD"],
     "Development": ["Performance", "Accessibility", "Security", "Testing", "Debugging",
                     "Code Quality", "Documentation"],
     "Agent workflows": ["Context Engineering", "Skill Evaluation", "Agent Efficiency"],

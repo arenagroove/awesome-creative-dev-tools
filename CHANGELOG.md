@@ -8,6 +8,7 @@ Research history of the archive. Dates are when changes were published to this r
 - 5 more resources, now 187 (12 added today): leanrea, Make the Film, Procedural Art, wp-abilities-audit and wp-abilities-verify.
 - 4 more resources, now 191 (16 added today): agentcad, Public Browser, ultrafast and wp-plugin-directory-guidelines.
 - New tag, CAD (creates, processes or validates computer-aided design geometry and technical drawings), now 48 tags: agentcad, CAD to 3D, OpenSCAD CAD Skills and Sand3D.
+- Tags: Brad Frost Skills adds Performance, which its performance reviews cover; wp-abilities-audit lists its tags in vocabulary order.
 
 ## 30 November 2026
 

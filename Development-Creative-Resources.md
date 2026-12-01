@@ -687,7 +687,7 @@ GitHub: <https://github.com/daveebbelaar/bama>
 
 **Brad Frost Skills** · `Skill collection`  
 Design-system engineering skills for auditing existing systems, agent constraints, design-token architecture, component adoption, interface reconstruction, and usability, accessibility, and performance reviews. Separates advisory instructions from enforceable checks; some workflows assume Storybook. Select framework-independent skills where appropriate.  
-Tags: Interface Design, Design Systems, Accessibility, Code Quality  
+Tags: Interface Design, Design Systems, Performance, Accessibility, Code Quality  
 GitHub: <https://github.com/bradfrost/skills>
 
 **Caldo Skills** · `Skill collection`  
@@ -820,7 +820,7 @@ GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilitie
 
 **wp-abilities-audit** · `Skill`  
 Official WordPress skill for auditing existing plugin REST controllers, routes, callbacks, and permissions before proposing Abilities API exposure, with source references and structured Markdown planning output. Requires preliminary wp-project-triage and an existing plugin with REST controllers; targets WordPress 7.0+.  
-Tags: PHP, WordPress, Documentation, Code Quality  
+Tags: PHP, WordPress, Code Quality, Documentation  
 GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-audit/SKILL.md>
 
 **wp-abilities-verify** · `Skill`  

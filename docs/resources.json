@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 182,
+    "resources": 187,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -31,7 +31,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 28
+      "count": 29
     },
     {
       "id": "audio--sound-design",
@@ -56,17 +56,17 @@
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 26
+      "count": 27
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 29
+      "count": 30
     },
     {
       "id": "wordpress-development",
       "name": "WordPress Development",
-      "count": 10
+      "count": 12
     },
     {
       "id": "agent-systems--skill-management",
@@ -306,6 +306,26 @@
       "description": "Library of 99 code-driven film styles across 15 categories, with demonstration films and style-specific instructions for procedural animation, Three.js, Canvas, WebGL, and Blender. Rendering can be computationally demanding; installer creates a shared directory outside individual projects.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#lemo-opuscar"
+    },
+    {
+      "id": "make-the-film",
+      "name": "Make the Film",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Animation",
+        "Audio"
+      ],
+      "description": "Renderer-independent filmmaking workflow emphasizing early tests of uncertain visual effects, a complete low-resolution workprint with synchronized sound, motion and continuity inspection, and final video checks for decoding, duration, audio synchronization, and loudness. Requires FFmpeg and FFprobe; provides production guidance rather than a rendering engine.",
+      "listed": "2026-12-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#make-the-film"
     },
     {
       "id": "makemyclip-editor",
@@ -2219,6 +2239,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelfx"
     },
     {
+      "id": "procedural-art",
+      "name": "Procedural Art",
+      "url": "https://github.com/dogum/procedural-art",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill collection + Python rendering and painting engines",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Animation",
+        "Illustration",
+        "Procedural Generation",
+        "Generative Art"
+      ],
+      "description": "Code-driven landscape and painting workflows with procedural terrain, spectral pigment mixing, bristle strokes, watercolor washes, paper texture, and temporally coherent animated paintings. Includes Python implementations and rendered examples without image-generation models; physical fidelity and rendering performance remain unverified.",
+      "listed": "2026-12-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#procedural-art"
+    },
+    {
       "id": "sakushi-lab",
       "name": "Sakushi Lab",
       "url": "https://github.com/piccoripico/sakushi-lab",
@@ -2764,6 +2807,25 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hedesign"
     },
     {
+      "id": "leanrea",
+      "name": "leanrea",
+      "url": "https://github.com/aicodeking/leanrea",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + comparative benchmarks",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "Code Quality",
+        "Agent Efficiency"
+      ],
+      "description": "Evidence-based reverse-engineering workflow using existing command-line tools for minified JavaScript, source maps, Electron applications, WebAssembly, native binaries, SQLite, and browser runtime inspection. Distinguishes observed evidence from inference and recommends working on copies. Maintainer-reported benchmarks cover four tasks on one model and macOS machine; broader efficiency gains remain unverified.",
+      "listed": "2026-12-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#leanrea"
+    },
+    {
       "id": "modern-web-guidance",
       "name": "Modern Web Guidance",
       "url": "https://github.com/GoogleChrome/modern-web-guidance",
@@ -3040,6 +3102,49 @@
       "description": "Official WordPress skill for registering machine-readable abilities, defining input schemas and permissions, and exposing capabilities through REST endpoints.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-api"
+    },
+    {
+      "id": "wp-abilities-audit",
+      "name": "wp-abilities-audit",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-audit/SKILL.md",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "PHP",
+        "WordPress",
+        "Code Quality",
+        "Documentation"
+      ],
+      "description": "Official WordPress skill for auditing existing plugin REST controllers, routes, callbacks, and permissions before proposing Abilities API exposure, with source references and structured Markdown planning output. Requires preliminary wp-project-triage and an existing plugin with REST controllers; targets WordPress 7.0+.",
+      "listed": "2026-12-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-audit"
+    },
+    {
+      "id": "wp-abilities-verify",
+      "name": "wp-abilities-verify",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-verify/SKILL.md",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "PHP",
+        "WordPress",
+        "Security",
+        "Testing",
+        "Code Quality"
+      ],
+      "description": "Official WordPress skill for static and runtime verification of ability annotations, schemas, permissions, side effects, and repeated invocation behavior. Static checks alone cannot establish absence of side effects; execute runtime checks only in isolated development installations.",
+      "listed": "2026-12-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-verify"
     },
     {
       "id": "wp-block-development",

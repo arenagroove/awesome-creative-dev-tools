@@ -5,7 +5,7 @@
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
 Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder · Less Rain GmbH.  
-**182 resources · 11 categories · 11 discovery sources · updated 1 December 2026**
+**187 resources · 11 categories · 11 discovery sources · updated 1 December 2026**
 
 [Searchable catalogue](https://arenagroove.github.io/awesome-creative-dev-tools/) · [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json) · [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml) · [Canonical source](Development-Creative-Resources.md) · [How resources are chosen](ABOUT.md)
 
@@ -13,14 +13,14 @@ Descriptions are based on each project's published documentation and source. The
 
 ## Contents
 
-- [Video & Motion Production](#video--motion-production) (28)
+- [Video & Motion Production](#video--motion-production) (29)
 - [Audio & Sound Design](#audio--sound-design) (4)
 - [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (19)
 - [Browser Inspection & Automation](#browser-inspection--automation) (6)
 - [3D & Technical Visualization](#3d--technical-visualization) (28)
-- [Design & Visual Effects](#design--visual-effects) (26)
-- [Software Development & Code Quality](#software-development--code-quality) (29)
-- [WordPress Development](#wordpress-development) (10)
+- [Design & Visual Effects](#design--visual-effects) (27)
+- [Software Development & Code Quality](#software-development--code-quality) (30)
+- [WordPress Development](#wordpress-development) (12)
 - [Agent Systems & Skill Management](#agent-systems--skill-management) (15)
 - [Research, Learning & Communication](#research-learning--communication) (11)
 - [Skill Collections & Creative Workspaces](#skill-collections--creative-workspaces) (6)
@@ -39,6 +39,7 @@ Descriptions are based on each project's published documentation and source. The
 - [HyperFrames](https://github.com/heygen-com/hyperframes) `Framework + skill collection` — Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison.
 - [iart Motion Skills](https://github.com/iart-ai/motion-skills) `Skill collection` — Collection of 56 motion-design skills covering typography, data visualization, explainers, procedural graphics, WebGL, and video workflows. Evaluate individual skills rather than installing the complete collection.
 - [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) `Skill + procedural filmmaking toolkit` — Library of 99 code-driven film styles across 15 categories, with demonstration films and style-specific instructions for procedural animation, Three.js, Canvas, WebGL, and Blender. Rendering can be computationally demanding; installer creates a shared directory outside individual projects.
+- [Make the Film](https://github.com/JamesDimachkie/make-the-film) `Skill` — Renderer-independent filmmaking workflow emphasizing early tests of uncertain visual effects, a complete low-resolution workprint with synchronized sound, motion and continuity inspection, and final video checks for decoding, duration, audio synchronization, and loudness. Requires FFmpeg and FFprobe; provides production guidance rather than a rendering engine.
 - [MakeMyClip Editor](https://github.com/MakeMyClip/editor) `Application + skill + CLI + MCP server` — Local non-destructive video editor with transcript-based editing, captions, silence and retake removal, reframing, and editable timeline exports for DaVinci Resolve, Premiere Pro, and Final Cut Pro. Uses FFmpeg and local Whisper.cpp transcription; requires Node.js 24+. Pre-1.0; export fidelity not independently tested.
 - [Motion Director](https://github.com/hideewsj-maker/motion-skills) `Skill + rendering engine` — Generates short animated videos with music and local MP4 rendering without Remotion or a video-generation API; experimental alternative to existing motion-production workflows.
 - [Motion2Code](https://github.com/lovisdotio/motion2code) `Skill collection` — Reconstructs motion-design video as editable looping SVG and GSAP animation, with source-frame comparison and loop validation. Evaluate alongside reanimate and HyperFrames.
@@ -145,6 +146,7 @@ Descriptions are based on each project's published documentation and source. The
 - [Pica](https://github.com/nadeeshafdo/pica) `MCP server + SVG animation engine` — Experimental local agent-operated vector design and animation environment using standalone .pica.svg files, CSS keyframes, Web Animations API, visual inspection, browser previews, and deterministic frame capture. Exports SVG, raster images, and MP4; requires Bun, resvg, Chromium, and FFmpeg.
 - [Pixel2Motion](https://github.com/nolangz/pixel2motion) `Skill + Python verification toolkit` — Reconstructs raster logos as editable SVG and creates animated brand identities, separating static vector reconstruction from motion choreography. Includes geometric overlay comparisons, Bézier inspection, deterministic frame capture, and continuity checks; exports HTML, SVG, and CSS. Complex logo fitting is agent-guided, not guaranteed automatic vectorization. Requires Python 3.10+, Pillow, NumPy, and Chromium with Playwright for verification.
 - [pixelfx](https://github.com/patch-gg/pixelfx) `Toolkit + skill` — 244 code-driven pixel-art effects and a skill for creating custom effects and exporting sprite sheets.
+- [Procedural Art](https://github.com/dogum/procedural-art) `Skill collection + Python rendering and painting engines` — Code-driven landscape and painting workflows with procedural terrain, spectral pigment mixing, bristle strokes, watercolor washes, paper texture, and temporally coherent animated paintings. Includes Python implementations and rendered examples without image-generation models; physical fidelity and rendering performance remain unverified.
 - [Sakushi Lab](https://github.com/piccoripico/sakushi-lab) `Application` — Interactive optical-illusion playground with adjustable parameters and PNG, SVG, WebM, and shareable-URL exports.
 - [Scanimation Studio](https://github.com/Labiless/scanimation) `Application` — Creates barrier-grid animations from images, GIFs, or text, with live previews and print-sized PNG or paired A4 PDF exports.
 - [Spotkit](https://github.com/Devesh-Shirsath/spotkit) `Skill` — Produces editable SVG spot illustrations from 12 defined layouts, with a design specification, examples, and validation scripts for consistent illustration sets.
@@ -175,6 +177,7 @@ Descriptions are based on each project's published documentation and source. The
 - [good-css](https://github.com/vojtaholik/good-css) `Skill + interactive CSS reference` — Modern native CSS techniques with working browser examples, source code, explanations, and attribution. Prioritizes platform features over unnecessary JavaScript and breakpoint-based implementations.
 - [Graphify](https://github.com/Graphify-Labs/graphify) `Skill + CLI tool + MCP server` — Builds queryable knowledge graphs from source code, documentation, SQL schemas, and configuration, with an interactive HTML explorer and machine-readable reports. Writes generated files and may modify agent configuration during setup; use isolated copies for legacy projects.
 - [Hedesign](https://github.com/pycodebr/hedesign) `Design system + skill collection` — Early-stage framework-independent CSS/JavaScript design system for human-agent collaboration interfaces, including workflow states, approvals, progress indicators, tokens, themes, and agent-readable design guidance. Documentation primarily in Portuguese.
+- [leanrea](https://github.com/aicodeking/leanrea) `Skill + comparative benchmarks` — Evidence-based reverse-engineering workflow using existing command-line tools for minified JavaScript, source maps, Electron applications, WebAssembly, native binaries, SQLite, and browser runtime inspection. Distinguishes observed evidence from inference and recommends working on copies. Maintainer-reported benchmarks cover four tasks on one model and macOS machine; broader efficiency gains remain unverified.
 - [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) `Skill collection` — Web platform guidance for coding agents covering native CSS, browser APIs, responsive design, accessibility, performance, and compatibility, with browser-based evaluations.
 - [Peter Fox Agent Skills](https://github.com/peterfox/agent-skills) `Skill collection` — Specialized PHP engineering skills for custom Rector rules, PHPStan extensions, Composer dependency upgrades, type safety, and GritQL structural transformations. Select individual skills; adoption is relatively limited.
 - [PHP Modernization Skill](https://github.com/netresearch/php-modernization-skill) `Skill + verification scripts` — Guides PHP 8.0–8.5 modernization through project inspection, static analysis, dry-run refactoring, and verification using PHPStan, Rector, PHP-CS-Fixer, PHPat, and Composer auditing. Adapt generic PHP conventions to WordPress projects; use working copies for legacy archives.
@@ -192,6 +195,8 @@ Descriptions are based on each project's published documentation and source. The
 
 - [WordPress MCP Adapter](https://github.com/WordPress/mcp-adapter) `WordPress plugin + PHP library` — Official implementation bridging the WordPress Abilities API with MCP tools, resources, and prompts, using HTTP or STDIO via WP-CLI, with authentication, permission checks, logging, and extensible transports. Abilities require explicit exposure; production integrations need a separate security review.
 - [wp-abilities-api](https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-api/SKILL.md) `Skill` — Official WordPress skill for registering machine-readable abilities, defining input schemas and permissions, and exposing capabilities through REST endpoints.
+- [wp-abilities-audit](https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-audit/SKILL.md) `Skill` — Official WordPress skill for auditing existing plugin REST controllers, routes, callbacks, and permissions before proposing Abilities API exposure, with source references and structured Markdown planning output. Requires preliminary wp-project-triage and an existing plugin with REST controllers; targets WordPress 7.0+.
+- [wp-abilities-verify](https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-verify/SKILL.md) `Skill` — Official WordPress skill for static and runtime verification of ability annotations, schemas, permissions, side effects, and repeated invocation behavior. Static checks alone cannot establish absence of side effects; execute runtime checks only in isolated development installations.
 - [wp-block-development](https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-block-development) `Skill` — Builds or updates Gutenberg blocks, including block.json, rendering, and deprecations.
 - [wp-performance](https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-performance) `Skill` — Official backend-focused WordPress performance workflow for WP-CLI profiling, query analysis, autoloaded options, object caching, cron, and before/after verification; targets WordPress 7.0+.
 - [wp-phpstan](https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-phpstan) `Skill` — Guides WordPress-aware PHP static analysis. Useful for reviewing a legacy plugin in a working copy.

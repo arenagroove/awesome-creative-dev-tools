@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 1 December 2026
 
 - 7 new resources, now 182 in 11 categories and 11 discovery sources, all tagged from the existing vocabulary: Brad Frost Skills, CAD to 3D, Earshot, Maneki VFX, Pixel2Motion, Text-to-Lottie and Workflow Verification Skills.
+- 5 more resources, now 187 (12 added today): leanrea, Make the Film, Procedural Art, wp-abilities-audit and wp-abilities-verify.
 
 ## 30 November 2026
 

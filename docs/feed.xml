@@ -12,7 +12,7 @@
 <title>Catalogue updated 1 December 2026</title>
 <updated>2026-12-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>182 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>187 resources in 11 categories, plus 11 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#brad-frost-skills</id>
@@ -36,6 +36,20 @@
 <summary>CLI + agent skills + Claude plugin. Local sound-design and audio-analysis toolkit combining procedural synthesis with sound designs derived from public-domain recordings, including acoustic measurements, classification, texture synthesis, soundtrack assembly, and mastering. Finite sound catalogue; does not generate speech, singing, or complete melodies. Complex mixes and subjective quality require listening tests.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#leanrea</id>
+<title>leanrea — Software Development &amp; Code Quality</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#leanrea"/>
+<summary>Skill + comparative benchmarks. Evidence-based reverse-engineering workflow using existing command-line tools for minified JavaScript, source maps, Electron applications, WebAssembly, native binaries, SQLite, and browser runtime inspection. Distinguishes observed evidence from inference and recommends working on copies. Maintainer-reported benchmarks cover four tasks on one model and macOS machine; broader efficiency gains remain unverified.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#make-the-film</id>
+<title>Make the Film — Video &amp; Motion Production</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#make-the-film"/>
+<summary>Skill. Renderer-independent filmmaking workflow emphasizing early tests of uncertain visual effects, a complete low-resolution workprint with synchronized sound, motion and continuity inspection, and final video checks for decoding, duration, audio synchronization, and loudness. Requires FFmpeg and FFprobe; provides production guidance rather than a rendering engine.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#maneki-vfx</id>
 <title>Maneki VFX — Web Animation &amp; Interactive Experiences</title>
 <updated>2026-12-01T00:00:00Z</updated>
@@ -50,6 +64,13 @@
 <summary>Skill + Python verification toolkit. Reconstructs raster logos as editable SVG and creates animated brand identities, separating static vector reconstruction from motion choreography. Includes geometric overlay comparisons, Bézier inspection, deterministic frame capture, and continuity checks; exports HTML, SVG, and CSS. Complex logo fitting is agent-guided, not guaranteed automatic vectorization. Requires Python 3.10+, Pillow, NumPy, and Chromium with Playwright for verification.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#procedural-art</id>
+<title>Procedural Art — Design &amp; Visual Effects</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#procedural-art"/>
+<summary>Skill collection + Python rendering and painting engines. Code-driven landscape and painting workflows with procedural terrain, spectral pigment mixing, bristle strokes, watercolor washes, paper texture, and temporally coherent animated paintings. Includes Python implementations and rendered examples without image-generation models; physical fidelity and rendering performance remain unverified.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-lottie</id>
 <title>Text-to-Lottie — Design &amp; Visual Effects</title>
 <updated>2026-12-01T00:00:00Z</updated>
@@ -62,6 +83,20 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#workflow-verification-skills"/>
 <summary>Skill collection + Python verification scripts. Five deterministic verification workflows covering artifact drift with SHA-256 receipts, CLI output and exit-code contracts, GitHub Actions cache restoration, source-archive comparison with exact Git commits, and scientific data handoffs. Includes executable scripts and test fixtures; requires Python 3.11+.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-audit</id>
+<title>wp-abilities-audit — WordPress Development</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-audit"/>
+<summary>Skill. Official WordPress skill for auditing existing plugin REST controllers, routes, callbacks, and permissions before proposing Abilities API exposure, with source references and structured Markdown planning output. Requires preliminary wp-project-triage and an existing plugin with REST controllers; targets WordPress 7.0+.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-verify</id>
+<title>wp-abilities-verify — WordPress Development</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-verify"/>
+<summary>Skill. Official WordPress skill for static and runtime verification of ability annotations, schemas, permissions, side effects, and repeated invocation behavior. Static checks alone cannot establish absence of side effects; execute runtime checks only in isolated development installations.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#actions-speedup</id>

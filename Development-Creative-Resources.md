@@ -111,6 +111,11 @@ Library of 99 code-driven film styles across 15 categories, with demonstration f
 Tags: Canvas, Three.js, WebGL, Blender, Animation, Procedural Generation  
 GitHub: <https://github.com/lemomo-ai/lemo-opuscar>
 
+**Make the Film** · `Skill`  
+Renderer-independent filmmaking workflow emphasizing early tests of uncertain visual effects, a complete low-resolution workprint with synchronized sound, motion and continuity inspection, and final video checks for decoding, duration, audio synchronization, and loudness. Requires FFmpeg and FFprobe; provides production guidance rather than a rendering engine.  
+Tags: FFmpeg, Animation, Audio  
+GitHub: <https://github.com/JamesDimachkie/make-the-film>
+
 **MakeMyClip Editor** · `Application + skill + CLI + MCP server`  
 Local non-destructive video editor with transcript-based editing, captions, silence and retake removal, reframing, and editable timeline exports for DaVinci Resolve, Premiere Pro, and Final Cut Pro. Uses FFmpeg and local Whisper.cpp transcription; requires Node.js 24+. Pre-1.0; export fidelity not independently tested.  
 Tags: FFmpeg  
@@ -577,6 +582,11 @@ GitHub: <https://github.com/nolangz/pixel2motion>
 Tags: Pixel Art, Visual Effects  
 GitHub: <https://github.com/patch-gg/pixelfx>
 
+**Procedural Art** · `Skill collection + Python rendering and painting engines`  
+Code-driven landscape and painting workflows with procedural terrain, spectral pigment mixing, bristle strokes, watercolor washes, paper texture, and temporally coherent animated paintings. Includes Python implementations and rendered examples without image-generation models; physical fidelity and rendering performance remain unverified.  
+Tags: Python, Animation, Illustration, Procedural Generation, Generative Art  
+GitHub: <https://github.com/dogum/procedural-art>
+
 **Sakushi Lab** · `Application`  
 Interactive optical-illusion playground with adjustable parameters and PNG, SVG, WebM, and shareable-URL exports.  
 Tags: Generative Art  
@@ -715,6 +725,11 @@ Early-stage framework-independent CSS/JavaScript design system for human-agent c
 Tags: JavaScript, CSS, Design Systems  
 GitHub: <https://github.com/pycodebr/hedesign>
 
+**leanrea** · `Skill + comparative benchmarks`  
+Evidence-based reverse-engineering workflow using existing command-line tools for minified JavaScript, source maps, Electron applications, WebAssembly, native binaries, SQLite, and browser runtime inspection. Distinguishes observed evidence from inference and recommends working on copies. Maintainer-reported benchmarks cover four tasks on one model and macOS machine; broader efficiency gains remain unverified.  
+Tags: Code Quality, Agent Efficiency  
+GitHub: <https://github.com/aicodeking/leanrea>
+
 **Modern Web Guidance** · `Skill collection`  
 Web platform guidance for coding agents covering native CSS, browser APIs, responsive design, accessibility, performance, and compatibility, with browser-based evaluations.  
 Tags: CSS, Performance, Accessibility  
@@ -787,6 +802,16 @@ GitHub: <https://github.com/WordPress/mcp-adapter>
 Official WordPress skill for registering machine-readable abilities, defining input schemas and permissions, and exposing capabilities through REST endpoints.  
 Tags: WordPress  
 GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-api/SKILL.md>
+
+**wp-abilities-audit** · `Skill`  
+Official WordPress skill for auditing existing plugin REST controllers, routes, callbacks, and permissions before proposing Abilities API exposure, with source references and structured Markdown planning output. Requires preliminary wp-project-triage and an existing plugin with REST controllers; targets WordPress 7.0+.  
+Tags: PHP, WordPress, Documentation, Code Quality  
+GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-audit/SKILL.md>
+
+**wp-abilities-verify** · `Skill`  
+Official WordPress skill for static and runtime verification of ability annotations, schemas, permissions, side effects, and repeated invocation behavior. Static checks alone cannot establish absence of side effects; execute runtime checks only in isolated development installations.  
+Tags: PHP, WordPress, Security, Testing, Code Quality  
+GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-verify/SKILL.md>
 
 **wp-block-development** · `Skill`  
 Builds or updates Gutenberg blocks, including block.json, rendering, and deprecations.  

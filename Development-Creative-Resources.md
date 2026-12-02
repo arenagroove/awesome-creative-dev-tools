@@ -577,6 +577,11 @@ Creates bespoke SVG icon families matching existing project design tokens and vi
 Tags: Python, SVG  
 GitHub: <https://github.com/sergiobanhos/generate-icons>
 
+**Google Fonts MCP** · `MCP server + skill + Python CLI`  
+Typography research toolkit with categorized Google Fonts, font pairings, modular type scales, browsable examples, and CSS custom property generation. Font classifications and pairings are editorial judgments; consider font licensing, privacy, and self-hosting for client websites.  
+Tags: CSS, Typography, Design Systems  
+GitHub: <https://github.com/sliday/google-fonts-skill>
+
 **Hairline** · `JavaScript library + skill collection`  
 Creates minimalist interactive isometric illustrations with consistent line weights, geometric shapes, pointer-responsive spring motion, and CSS customization. Two accompanying skills cover original figures and reinterpretation of existing SVG illustrations or logos. Supports standalone HTML; React is optional.  
 Tags: JavaScript, SVG, Animation, Illustration, Isometric  
@@ -785,6 +790,11 @@ Evidence-based reverse-engineering workflow using existing command-line tools fo
 Tags: Code Quality, Agent Efficiency  
 GitHub: <https://github.com/aicodeking/leanrea>
 
+**Mint** · `Application + CLI + CSS analysis toolkit`  
+Audits legacy CSS, identifies modernization opportunities, checks browser compatibility, measures stylesheet complexity, and extracts and validates design tokens, with dry-run substitutions and CSS or DTCG JSON exports. Deterministic CLI checks need no model API; AI-assisted audits require a supported API or local model. Requires Node.js 20+; complexity scores do not establish visual quality or runtime performance.  
+Tags: CSS, Design Systems, Code Quality  
+GitHub: <https://github.com/nujovich/mint>
+
 **Modern Web Guidance** · `Skill collection`  
 Web platform guidance for coding agents covering native CSS, browser APIs, responsive design, accessibility, performance, and compatibility, with browser-based evaluations.  
 Tags: CSS, Performance, Accessibility  
@@ -857,6 +867,11 @@ GitHub: <https://github.com/vxxqv/workflow-verification-skills>
 Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements wp-playground by defining the environment rather than operating it.  
 Tags: WordPress, Testing  
 GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md>
+
+**WordPress DevKit** · `Skill collection + agent plugins + Python tooling`  
+Evidence-based WordPress engineering workflows covering ACF, administration interfaces, migrations, inherited websites, PHP analysis, performance, security, and accessibility. Separates confirmed findings from suspected problems and unexecuted checks, with approval boundaries for implementation and deployment. Published installation and runtime tests do not establish universal reliability; diagnostic tools are separate dependencies and review restrictions are procedural.  
+Tags: PHP, WordPress, Performance, Accessibility, Security, Code Quality  
+GitHub: <https://github.com/ehsanenaloo/wordpress-devkit>
 
 **WordPress MCP Adapter** · `WordPress plugin + PHP library`  
 Official implementation bridging the WordPress Abilities API with MCP tools, resources, and prompts, using HTTP or STDIO via WP-CLI, with authentication, permission checks, logging, and extensible transports. Abilities require explicit exposure; production integrations need a separate security review.  
@@ -979,6 +994,10 @@ GitHub: <https://github.com/numman-ali/openskills>
 Rust-based instruction linting and deterministic enforcement for agent configuration, including protected paths, prohibited commands, dry runs, shadow mode, and rule fixtures. Core checks need no model API. Installation modifies agent hook configuration; native Windows binaries are not documented, and hook enforcement is not a security sandbox.  
 Tags: Security, Context Engineering  
 GitHub: <https://github.com/itsthecsguy/ratchet>
+
+**Record & Replay** · `Skill + browser recording toolkit`  
+Turns demonstrated browser workflows into reusable agent instructions or automation scripts using recorded interactions, semantic selectors, navigation, DOM snapshots, and Playwright traces. Supports Windows, macOS, and Linux. Recordings may contain sensitive data; use authorized demonstrations with disposable browser profiles and dummy data. Generated workflow reliability is unverified; avoid global desktop recording on production workstations.  
+GitHub: <https://github.com/ugarchance/record-and-replay-skill>
 
 **Ship Skill** · `Skill + offline Python CLI`  
 Validates and packages agent skills for distribution, checking specification compliance, cross-agent compatibility, and missing references; generates repository scaffolding, installation documentation, CI validation, and reproducible ZIP and .skill packages. Does not evaluate task effectiveness; native Windows execution remains untested.  

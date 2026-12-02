@@ -3,16 +3,79 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-01T00:00:00Z</updated>
+<updated>2026-12-02T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-01</id>
-<title>Catalogue updated 1 December 2026</title>
-<updated>2026-12-01T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-02</id>
+<title>Catalogue updated 2 December 2026</title>
+<updated>2026-12-02T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>191 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>200 resources in 11 categories, plus 11 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#blueprint</id>
+<title>blueprint — WordPress Development</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blueprint"/>
+<summary>Skill. Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements wp-playground by defining the environment rather than operating it.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cloudflare-security-audit-skill</id>
+<title>Cloudflare Security Audit Skill — Software Development &amp; Code Quality</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cloudflare-security-audit-skill"/>
+<summary>Skill + deterministic validation scripts. Evidence-based security audit workflow combining architecture inspection, coverage tracking, separate verification agents, structured findings, and Node.js validation scripts. Distinguishes confirmed, unresolved, and disproved findings; full multi-agent audits may be resource-intensive, and untrusted code requires isolation.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#diagramsmith</id>
+<title>Diagramsmith — Research, Learning &amp; Communication</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#diagramsmith"/>
+<summary>Skill + CLI + MCP server + Claude plugin. Local technical diagram rendering and standalone interactive HTML exploration with Mermaid and Excalidraw-style graphics, inspectable nodes, nested diagrams, search, guided presentations, and SVG, PNG, and editable Excalidraw exports. Early-stage; MCP integration and export fidelity remain untested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#effect-atlas</id>
+<title>Effect Atlas — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#effect-atlas"/>
+<summary>Interactive reference library + reusable source code. Library of interactive web motion examples with implementation code and agent-oriented reproduction instructions, covering cursor interactions, scroll transitions, image distortion, typography, masking, and galleries. Source-available rather than open source; commercial client use is permitted subject to license conditions, including copyright notices and restrictions on standalone resale or substantial mirroring.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#find-before-build</id>
+<title>Find Before Build — Research, Learning &amp; Communication</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#find-before-build"/>
+<summary>Skill + Python research toolkit. Researches existing implementations before development through GitHub search, README indexing, alternative search terminology, and repository inspection. Includes standard-library Python scripts without mandatory API credentials. Early-stage; published evaluations are small and maintainer-conducted, and thorough searches can take considerable time.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#goodcode</id>
+<title>GoodCode — Software Development &amp; Code Quality</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#goodcode"/>
+<summary>Skill collection + Claude Code plugin. Engineering guidance and code review based on 40 explicit rules for architecture, state, boundaries, error handling, readability, and implementation restraint, with rule-linked source findings. Small maintainer-run evaluations report improved input validation but approximately 2.2 times higher cost; not a deterministic validator.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ship-skill</id>
+<title>Ship Skill — Agent Systems &amp; Skill Management</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ship-skill"/>
+<summary>Skill + offline Python CLI. Validates and packages agent skills for distribution, checking specification compliance, cross-agent compatibility, and missing references; generates repository scaffolding, installation documentation, CI validation, and reproducible ZIP and .skill packages. Does not evaluate task effectiveness; native Windows execution remains untested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#uxui-studio</id>
+<title>UXUI Studio — Software Development &amp; Code Quality</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#uxui-studio"/>
+<summary>Skill collection + browser auditing CLI. Design and interface auditing toolkit combining static analysis with live Chromium inspection of computed contrast, overflow, alignment, keyboard focus, and desktop/mobile and light/dark states, with annotated screenshots. Some design rules are opinionated and framework-oriented; select auditing workflows rather than adopting the complete methodology.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-ability-development</id>
+<title>wp-ability-development — WordPress Development</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-ability-development"/>
+<summary>Skill. Official WordPress skill for designing ability contracts, including input and output schemas, caller requirements, behavior, permissions, and compatibility with existing consumers. Complements ability registration, audit, and verification workflows.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#agentcad</id>
@@ -300,26 +363,5 @@
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-wolffe"/>
 <summary>Skill collection + JavaScript toolkit. 29 skills targeting Three.js r187, WebGPU, and TSL, with procedural geometry, environments, lighting, character controls, materials, and Jolt WASM physics. Includes reusable JavaScript implementations; no WebGL fallback is documented.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ui-perspective-shots</id>
-<title>UI Perspective Shots — Video &amp; Motion Production</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ui-perspective-shots"/>
-<summary>Skill + JavaScript rendering toolkit. Creates cinematic stills and videos from existing web interfaces using their HTML, CSS, and fonts, with perspective transforms, camera motion, lighting, depth of field, and deterministic rendering. Includes reference-motion measurement and H.264 export; requires Node.js 18+, Chrome, Playwright, Python, and FFmpeg. Avoid capturing sensitive client data.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#video-talkcraft</id>
-<title>Video Talkcraft — Video &amp; Motion Production</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#video-talkcraft"/>
-<summary>Skill + Remotion toolkit + timeline editor. Narration-driven explanatory video production with motion recipes, word-level audio synchronization, camera choreography, selective shot rendering, frozen-frame detection, and contact sheets. Requires Node.js, Python, FFmpeg, and speech-alignment dependencies.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-mcp-adapter</id>
-<title>WordPress MCP Adapter — WordPress Development</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-mcp-adapter"/>
-<summary>WordPress plugin + PHP library. Official implementation bridging the WordPress Abilities API with MCP tools, resources, and prompts, using HTTP or STDIO via WP-CLI, with authentication, permission checks, logging, and extensible transports. Abilities require explicit exposure; production integrations need a separate security review.</summary>
 </entry>
 </feed>

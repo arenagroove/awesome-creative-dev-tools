@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 191,
+    "resources": 200,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -41,7 +41,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 19
+      "count": 20
     },
     {
       "id": "browser-inspection--automation",
@@ -61,22 +61,22 @@
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 30
+      "count": 33
     },
     {
       "id": "wordpress-development",
       "name": "WordPress Development",
-      "count": 13
+      "count": 15
     },
     {
       "id": "agent-systems--skill-management",
       "name": "Agent Systems & Skill Management",
-      "count": 15
+      "count": 16
     },
     {
       "id": "research-learning--communication",
       "name": "Research, Learning & Communication",
-      "count": 11
+      "count": 13
     },
     {
       "id": "skill-collections--creative-workspaces",
@@ -874,6 +874,28 @@
       "description": "Engine-specific and general game-development skills covering Three.js, Phaser, PixiJS, procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-gamedev-agent-skills"
+    },
+    {
+      "id": "effect-atlas",
+      "name": "Effect Atlas",
+      "url": "https://effectatlas.com/",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Interactive reference library + reusable source code",
+      "facets": [
+        "Reference"
+      ],
+      "tags": [
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Animation",
+        "Visual Effects"
+      ],
+      "description": "Library of interactive web motion examples with implementation code and agent-oriented reproduction instructions, covering cursor interactions, scroll transitions, image distortion, typography, masking, and galleries. Source-available rather than open source; commercial client use is permitted subject to license conditions, including copyright notices and restrictions on standalone resale or substantial mirroring.",
+      "listed": "2026-12-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#effect-atlas"
     },
     {
       "id": "emil-kowalski-design-engineering-skills",
@@ -2692,6 +2714,26 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#caldo-skills"
     },
     {
+      "id": "cloudflare-security-audit-skill",
+      "name": "Cloudflare Security Audit Skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + deterministic validation scripts",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "Security",
+        "Code Quality"
+      ],
+      "description": "Evidence-based security audit workflow combining architecture inspection, coverage tracking, separate verification agents, structured findings, and Node.js validation scripts. Distinguishes confirmed, unresolved, and disproved findings; full multi-agent audits may be resource-intensive, and untrusted code requires isolation.",
+      "listed": "2026-12-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cloudflare-security-audit-skill"
+    },
+    {
       "id": "code-graph",
       "name": "code-graph",
       "url": "https://github.com/dagoSte/code-graph",
@@ -2833,6 +2875,25 @@
       "description": "Modern native CSS techniques with working browser examples, source code, explanations, and attribution. Prioritizes platform features over unnecessary JavaScript and breakpoint-based implementations.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#good-css"
+    },
+    {
+      "id": "goodcode",
+      "name": "GoodCode",
+      "url": "https://github.com/matasurbonavicius/GoodCode",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill collection + Claude Code plugin",
+      "facets": [
+        "Skill collection",
+        "Plugin"
+      ],
+      "tags": [
+        "Code Quality"
+      ],
+      "description": "Engineering guidance and code review based on 40 explicit rules for architecture, state, boundaries, error handling, readability, and implementation restraint, with rule-linked source findings. Small maintainer-run evaluations report improved input validation but approximately 2.2 times higher cost; not a deterministic validator.",
+      "listed": "2026-12-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#goodcode"
     },
     {
       "id": "graphify",
@@ -3075,6 +3136,27 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tray-ui"
     },
     {
+      "id": "uxui-studio",
+      "name": "UXUI Studio",
+      "url": "https://github.com/BlackOwl242/uxui-studio",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill collection + browser auditing CLI",
+      "facets": [
+        "Skill collection",
+        "CLI"
+      ],
+      "tags": [
+        "Interface Design",
+        "Accessibility",
+        "Testing"
+      ],
+      "description": "Design and interface auditing toolkit combining static analysis with live Chromium inspection of computed contrast, overflow, alignment, keyboard focus, and desktop/mobile and light/dark states, with annotated screenshots. Some design rules are opinionated and framework-oriented; select auditing workflows rather than adopting the complete methodology.",
+      "listed": "2026-12-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#uxui-studio"
+    },
+    {
       "id": "vercel-agent-skills",
       "name": "Vercel Agent Skills",
       "url": "https://github.com/vercel-labs/agent-skills",
@@ -3133,6 +3215,25 @@
       "description": "Five deterministic verification workflows covering artifact drift with SHA-256 receipts, CLI output and exit-code contracts, GitHub Actions cache restoration, source-archive comparison with exact Git commits, and scientific data handoffs. Includes executable scripts and test fixtures; requires Python 3.11+.",
       "listed": "2026-12-01",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#workflow-verification-skills"
+    },
+    {
+      "id": "blueprint",
+      "name": "blueprint",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "WordPress",
+        "Testing"
+      ],
+      "description": "Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements wp-playground by defining the environment rather than operating it.",
+      "listed": "2026-12-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blueprint"
     },
     {
       "id": "wordpress-mcp-adapter",
@@ -3214,6 +3315,25 @@
       "description": "Official WordPress skill for static and runtime verification of ability annotations, schemas, permissions, side effects, and repeated invocation behavior. Static checks alone cannot establish absence of side effects; execute runtime checks only in isolated development installations.",
       "listed": "2026-12-01",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-verify"
+    },
+    {
+      "id": "wp-ability-development",
+      "name": "wp-ability-development",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-ability-development/SKILL.md",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "PHP",
+        "WordPress"
+      ],
+      "description": "Official WordPress skill for designing ability contracts, including input and output schemas, caller requirements, behavior, permissions, and compatibility with existing consumers. Complements ability registration, audit, and verification workflows.",
+      "listed": "2026-12-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-ability-development"
     },
     {
       "id": "wp-block-development",
@@ -3557,6 +3677,23 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ratchet"
     },
     {
+      "id": "ship-skill",
+      "name": "Ship Skill",
+      "url": "https://github.com/Albatany/ship-skill",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "Skill + offline Python CLI",
+      "facets": [
+        "Skill",
+        "CLI"
+      ],
+      "tags": [],
+      "description": "Validates and packages agent skills for distribution, checking specification compliance, cross-agent compatibility, and missing references; generates repository scaffolding, installation documentation, CI validation, and reproducible ZIP and .skill packages. Does not evaluate task effectiveness; native Windows execution remains untested.",
+      "listed": "2026-12-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ship-skill"
+    },
+    {
       "id": "skill-distill",
       "name": "Skill Distill",
       "url": "https://github.com/sybil-solutions/skill-distill",
@@ -3708,6 +3845,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#diagram-design"
     },
     {
+      "id": "diagramsmith",
+      "name": "Diagramsmith",
+      "url": "https://github.com/Zune2004/diagramsmith",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + CLI + MCP server + Claude plugin",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Plugin"
+      ],
+      "tags": [
+        "HTML",
+        "SVG",
+        "Diagrams"
+      ],
+      "description": "Local technical diagram rendering and standalone interactive HTML exploration with Mermaid and Excalidraw-style graphics, inspectable nodes, nested diagrams, search, guided presentations, and SVG, PNG, and editable Excalidraw exports. Early-stage; MCP integration and export fidelity remain untested.",
+      "listed": "2026-12-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#diagramsmith"
+    },
+    {
       "id": "explain-this",
       "name": "Explain This",
       "url": "https://github.com/analyticalmonk/explain-this",
@@ -3726,6 +3886,23 @@
       "description": "Three skills for generating standalone interactive HTML explainers from topics, documents, or codebases, including source checking and fact-verification workflows.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#explain-this"
+    },
+    {
+      "id": "find-before-build",
+      "name": "Find Before Build",
+      "url": "https://github.com/panbergco/find-before-build",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + Python research toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [],
+      "description": "Researches existing implementations before development through GitHub search, README indexing, alternative search terminology, and repository inspection. Includes standard-library Python scripts without mandatory API credentials. Early-stage; published evaluations are small and maintainer-conducted, and thorough searches can take considerable time.",
+      "listed": "2026-12-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#find-before-build"
     },
     {
       "id": "founder",

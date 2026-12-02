@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-01"
+updated: "2026-12-02"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 1 December 2026
+**Last updated:** 2 December 2026
 
 ## Contents
 
@@ -249,6 +249,11 @@ GitHub: <https://github.com/finktheartist/aura-clash-ui>
 Engine-specific and general game-development skills covering Three.js, Phaser, PixiJS, procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.  
 Tags: Three.js, Procedural Generation, Physics, Games, Performance  
 GitHub: <https://github.com/gamedev-skills/awesome-gamedev-agent-skills>
+
+**Effect Atlas** · `Interactive reference library + reusable source code`  
+Library of interactive web motion examples with implementation code and agent-oriented reproduction instructions, covering cursor interactions, scroll transitions, image distortion, typography, masking, and galleries. Source-available rather than open source; commercial client use is permitted subject to license conditions, including copyright notices and restrictions on standalone resale or substantial mirroring.  
+Tags: JavaScript, CSS, HTML, Animation, Visual Effects  
+Website: <https://effectatlas.com/>
 
 **Emil Kowalski Design Engineering Skills** · `Skill collection`  
 Focused design-engineering guidance for reviewing, improving, removing, and choreographing animations, diagnosing animation performance, and handling gestures. Select framework-independent guidance where appropriate.  
@@ -695,6 +700,11 @@ Two focused skills for identifying unnecessary architectural complexity and low-
 Tags: Testing, Code Quality  
 GitHub: <https://github.com/caldoai/skills>
 
+**Cloudflare Security Audit Skill** · `Skill + deterministic validation scripts`  
+Evidence-based security audit workflow combining architecture inspection, coverage tracking, separate verification agents, structured findings, and Node.js validation scripts. Distinguishes confirmed, unresolved, and disproved findings; full multi-agent audits may be resource-intensive, and untrusted code requires isolation.  
+Tags: Security, Code Quality  
+GitHub: <https://github.com/cloudflare/security-audit-skill>
+
 **code-graph** · `CLI + MCP server + skill + local dashboard`  
 Static code indexing and dependency analysis for PHP, JavaScript, and WordPress hooks, with call graphs, change-impact analysis, test selection, SQLite indexing, and offline HTML reports. Core analysis needs no LLM; dynamic PHP resolution is limited. Writes a local cache; use a working copy of protected archives. FSL-1.1-MIT license.  
 Tags: JavaScript, PHP, WordPress, Testing, Code Quality  
@@ -729,6 +739,11 @@ GitHub: <https://github.com/finnvle/framework-first>
 Modern native CSS techniques with working browser examples, source code, explanations, and attribution. Prioritizes platform features over unnecessary JavaScript and breakpoint-based implementations.  
 Tags: CSS  
 GitHub: <https://github.com/vojtaholik/good-css>
+
+**GoodCode** · `Skill collection + Claude Code plugin`  
+Engineering guidance and code review based on 40 explicit rules for architecture, state, boundaries, error handling, readability, and implementation restraint, with rule-linked source findings. Small maintainer-run evaluations report improved input validation but approximately 2.2 times higher cost; not a deterministic validator.  
+Tags: Code Quality  
+GitHub: <https://github.com/matasurbonavicius/GoodCode>
 
 **Graphify** · `Skill + CLI tool + MCP server`  
 Builds queryable knowledge graphs from source code, documentation, SQL schemas, and configuration, with an interactive HTML explorer and machine-readable reports. Writes generated files and may modify agent configuration during setup; use isolated copies for legacy projects.  
@@ -790,6 +805,11 @@ Framework-independent design system with reusable HTML/CSS components, page bloc
 Tags: CSS, HTML, Design Systems  
 GitHub: <https://github.com/VladislavKorzh/trayui>
 
+**UXUI Studio** · `Skill collection + browser auditing CLI`  
+Design and interface auditing toolkit combining static analysis with live Chromium inspection of computed contrast, overflow, alignment, keyboard focus, and desktop/mobile and light/dark states, with annotated screenshots. Some design rules are opinionated and framework-oriented; select auditing workflows rather than adopting the complete methodology.  
+Tags: Interface Design, Accessibility, Testing  
+GitHub: <https://github.com/BlackOwl242/uxui-studio>
+
 **Vercel Agent Skills** · `Skill collection`  
 Vercel’s agent skills for React/Next.js performance, component design, UI quality, accessibility, and web interface best practices.  
 Tags: React, Interface Design, Performance, Accessibility  
@@ -807,6 +827,11 @@ Tags: Testing, Code Quality
 GitHub: <https://github.com/vxxqv/workflow-verification-skills>
 
 ## WordPress Development
+
+**blueprint** · `Skill`  
+Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements wp-playground by defining the environment rather than operating it.  
+Tags: WordPress, Testing  
+GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md>
 
 **WordPress MCP Adapter** · `WordPress plugin + PHP library`  
 Official implementation bridging the WordPress Abilities API with MCP tools, resources, and prompts, using HTTP or STDIO via WP-CLI, with authentication, permission checks, logging, and extensible transports. Abilities require explicit exposure; production integrations need a separate security review.  
@@ -827,6 +852,11 @@ GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilitie
 Official WordPress skill for static and runtime verification of ability annotations, schemas, permissions, side effects, and repeated invocation behavior. Static checks alone cannot establish absence of side effects; execute runtime checks only in isolated development installations.  
 Tags: PHP, WordPress, Security, Testing, Code Quality  
 GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-verify/SKILL.md>
+
+**wp-ability-development** · `Skill`  
+Official WordPress skill for designing ability contracts, including input and output schemas, caller requirements, behavior, permissions, and compatibility with existing consumers. Complements ability registration, audit, and verification workflows.  
+Tags: PHP, WordPress  
+GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-ability-development/SKILL.md>
 
 **wp-block-development** · `Skill`  
 Builds or updates Gutenberg blocks, including block.json, rendering, and deprecations.  
@@ -920,6 +950,10 @@ Rust-based instruction linting and deterministic enforcement for agent configura
 Tags: Security, Context Engineering  
 GitHub: <https://github.com/itsthecsguy/ratchet>
 
+**Ship Skill** · `Skill + offline Python CLI`  
+Validates and packages agent skills for distribution, checking specification compliance, cross-agent compatibility, and missing references; generates repository scaffolding, installation documentation, CI validation, and reproducible ZIP and .skill packages. Does not evaluate task effectiveness; native Windows execution remains untested.  
+GitHub: <https://github.com/Albatany/ship-skill>
+
 **Skill Distill** · `Skill + Python evaluation toolkit`  
 Extracts successful agent sessions into reusable skills, using isolated execution trials, screenshot comparisons, evaluation records, and human approval. Experimental; requires tmux, another configured model, and repeated execution.  
 Tags: Skill Evaluation  
@@ -963,10 +997,19 @@ Creates editorial and technical diagrams using 52 diagram types, including archi
 Tags: HTML, SVG, Diagrams  
 GitHub: <https://github.com/cathrynlavery/diagram-design>
 
+**Diagramsmith** · `Skill + CLI + MCP server + Claude plugin`  
+Local technical diagram rendering and standalone interactive HTML exploration with Mermaid and Excalidraw-style graphics, inspectable nodes, nested diagrams, search, guided presentations, and SVG, PNG, and editable Excalidraw exports. Early-stage; MCP integration and export fidelity remain untested.  
+Tags: HTML, SVG, Diagrams  
+GitHub: <https://github.com/Zune2004/diagramsmith>
+
 **Explain This** · `Claude plugin + skill collection`  
 Three skills for generating standalone interactive HTML explainers from topics, documents, or codebases, including source checking and fact-verification workflows.  
 Tags: HTML, Explainers  
 GitHub: <https://github.com/analyticalmonk/explain-this>
+
+**Find Before Build** · `Skill + Python research toolkit`  
+Researches existing implementations before development through GitHub search, README indexing, alternative search terminology, and repository inspection. Includes standard-library Python scripts without mandatory API credentials. Early-stage; published evaluations are small and maintainer-conducted, and thorough searches can take considerable time.  
+GitHub: <https://github.com/panbergco/find-before-build>
 
 **Founder** · `Skill`  
 Pressure-tests business ideas with simulated advisers and buyers.  

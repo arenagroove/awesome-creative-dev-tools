@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 2 December 2026
+
+- 9 new resources, now 200 in 11 categories and 11 discovery sources: blueprint, Cloudflare Security Audit Skill, Diagramsmith, Effect Atlas, Find Before Build, GoodCode, Ship Skill, UXUI Studio and wp-ability-development. 186 resources carry tags (529 in all, from 48); Find Before Build and Ship Skill are untagged.
+
 ## 1 December 2026
 
 - 7 new resources, now 182 in 11 categories and 11 discovery sources, all tagged from the existing vocabulary: Brad Frost Skills, CAD to 3D, Earshot, Maneki VFX, Pixel2Motion, Text-to-Lottie and Workflow Verification Skills.

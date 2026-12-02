@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 2 December 2026
 
 - 9 new resources, now 200 in 11 categories and 11 discovery sources: blueprint, Cloudflare Security Audit Skill, Diagramsmith, Effect Atlas, Find Before Build, GoodCode, Ship Skill, UXUI Studio and wp-ability-development. 186 resources carry tags (529 in all, from 48); Find Before Build and Ship Skill are untagged.
+- 6 more resources, now 206 (15 added today): img-auto-parallax, MCP Accessibility Scanner, Shader Skills, SpriteCast, WebdriverIO Browser Agent Benchmark and WP Security Audit. 192 resources carry tags (551 in all).
 
 ## 1 December 2026
 

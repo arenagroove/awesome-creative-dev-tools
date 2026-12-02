@@ -270,6 +270,11 @@ Official guidance for building JavaScript animations with GSAP, including timeli
 Tags: JavaScript, GSAP, Animation  
 GitHub: <https://github.com/greensock/gsap-skills>
 
+**img-auto-parallax** · `Web Component + TypeScript library`  
+Framework-independent image-depth parallax component using local depth estimation, pointer and gyroscope interaction, configurable focus blur and motion, and cached or precomputed depth maps. Model downloads range from 5 to 67 MB; advanced browser capabilities require a secure context. Estimated depth is not reconstructed 3D geometry, and device performance requires testing.  
+Tags: TypeScript, Web Components, WebGPU, Animation, Visual Effects  
+GitHub: <https://github.com/antfu/img-auto-parallax>
+
 **Isometric Game Agent Skills** · `Skill collection + Canvas2D toolkit`  
 Creates isometric interactive environments with procedural terrain, tilemaps, sprite atlases, depth sorting, occlusion, pathfinding, and camera controls; includes a dependency-free renderer and tested grid utilities.  
 Tags: Canvas, Procedural Generation, Isometric, Games  
@@ -358,6 +363,11 @@ Mozilla’s MCP server for controlling a local Firefox browser and inspecting li
 Tags: Debugging  
 GitHub: <https://github.com/mozilla/firefox-mcp>
 
+**MCP Accessibility Scanner** · `MCP server + interactive CLI`  
+Browser accessibility testing with axe-core, keyboard interaction scenarios, focus visibility and obstruction checks, accessible-name inspection, form-validation testing, annotated screenshots, and comparative scans across viewport, forced-colors, reduced-motion, and zoom settings. Automated checks and accessibility-tree inspection do not replace screen-reader testing or establish WCAG conformance.  
+Tags: Accessibility, Testing  
+GitHub: <https://github.com/JustasMonkev/mcp-accessibility-scanner>
+
 **Playwright MCP** · `MCP server`  
 Browser automation MCP server using Playwright; lets AI agents navigate, interact with, and inspect web pages through structured accessibility snapshots and screenshots.  
 GitHub: <https://github.com/microsoft/playwright-mcp>
@@ -372,6 +382,11 @@ GitHub: <https://github.com/QwertyBit-Ventures/pr-preview>
 Direct Chromium automation through the Chrome DevTools Protocol, with compact accessibility snapshots, stable element references, incremental DOM updates, and batched interactions. Requires Node.js 20+ and a Chromium browser. Reported token and time savings come from a maintainer-designed September 2026 benchmark against Agent Browser 0.38.1; broader efficiency gains and subscription savings are unverified.  
 Tags: Agent Efficiency  
 GitHub: <https://github.com/silbercue/public-browser>
+
+**WebdriverIO Browser Agent Benchmark** · `Benchmark framework + technical reference`  
+Reproducible browser-agent comparisons measuring task completion, token consumption, execution time, tool calls, and estimated API costs across browser automation configurations. Maintained by WebdriverIO; results depend on model, task set, and configuration, and API-equivalent costs do not establish Claude Max subscription savings.  
+Tags: Testing, Agent Efficiency  
+GitHub: <https://github.com/webdriverio/benchmark>
 
 ## 3D & Technical Visualization
 
@@ -617,6 +632,11 @@ Creates barrier-grid animations from images, GIFs, or text, with live previews a
 Tags: Animation  
 GitHub: <https://github.com/Labiless/scanimation>
 
+**Shader Skills** · `Skill collection + GLSL library + verification toolkit`  
+Reusable GLSL functions, interactive WebGL2 studies, WebGPU environments, shader bundling and compilation checks, and GPU-based mathematical verification for procedural terrain, oceans, clouds, optical materials, and other visual effects. Published performance measurements are hardware-specific; analytical ocean waves do not constitute a full hydrodynamic simulation.  
+Tags: WebGL, WebGPU, Shaders, Procedural Generation, Generative Art, Visual Effects  
+GitHub: <https://github.com/gokayfem/shader-skills>
+
 **Spotkit** · `Skill`  
 Produces editable SVG spot illustrations from 12 defined layouts, with a design specification, examples, and validation scripts for consistent illustration sets.  
 Tags: SVG, Illustration  
@@ -626,6 +646,11 @@ GitHub: <https://github.com/Devesh-Shirsath/spotkit>
 Reconstructs rotatable pseudo-3D pixel-art objects from four orthographic views using voxel carving and stacked layers; includes an HTML viewer, lighting, shadows, normal maps, and directional sprite-sheet export. Requires Python, Pillow, and NumPy.  
 Tags: Python, Pixel Art, Reference Reconstruction  
 GitHub: <https://github.com/danielwh2/sprite-stacking>
+
+**SpriteCast** · `Skill + Claude plugin + Python asset-production toolkit`  
+Creates animated 2D game assets using deterministic 3D motion, proportions, perspective, and lighting as guides for image-generated styling. Supports multidirectional walking cycles, action sequences, isometric props, and pixel-art sprites. Automated image generation requires external API access and may incur costs; a manual image-generation workflow is documented.  
+Tags: Animation, Illustration, Pixel Art, Isometric, Games  
+GitHub: <https://github.com/Sunghwan0112/spritecast>
 
 **Style Atlas** · `Skill + interactive visual reference library`  
 Comparative visual design library with reusable rendering functions, HTML examples, design specifications, and screenshot comparisons covering printmaking, typography, illustration, photography, and other styles. Documentation predominantly Chinese; screenshot validation requires Chrome and Node.js 22+.  
@@ -837,6 +862,11 @@ GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/S
 Official implementation bridging the WordPress Abilities API with MCP tools, resources, and prompts, using HTTP or STDIO via WP-CLI, with authentication, permission checks, logging, and extensible transports. Abilities require explicit exposure; production integrations need a separate security review.  
 Tags: PHP, WordPress  
 GitHub: <https://github.com/WordPress/mcp-adapter>
+
+**WP Security Audit** · `Skill + Claude plugin`  
+WordPress security auditing workflow with remote HTTP inspection and deeper SSH/WP-CLI checks for security headers, public file exposure, core checksums, plugin and theme vulnerabilities, file permissions, and suspicious files or accounts. Early-stage; read-only instructions are not sandbox enforcement, and version-based findings require verification. Use restricted credentials.  
+Tags: WordPress, Security  
+GitHub: <https://github.com/mwstech/wp-security-audit-skill>
 
 **wp-abilities-api** · `Skill`  
 Official WordPress skill for registering machine-readable abilities, defining input schemas and permissions, and exposing capabilities through REST endpoints.  

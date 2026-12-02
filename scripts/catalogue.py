@@ -29,16 +29,17 @@ LINK_RE = re.compile(r"^(?P<label>GitHub|Website): <(?P<url>https?://[^>]+)>\s*$
 FACET_RULES: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"\bmcp\b", re.I), "MCP server"),
     (re.compile(r"directory|discovery index", re.I), "Directory"),
-    (re.compile(r"reference", re.I), "Reference"),
+    (re.compile(r"reference|comparative", re.I), "Reference"),
     (re.compile(r"framework", re.I), "Framework"),
     (re.compile(r"skill collection|\bskills\b", re.I), "Skill collection"),
     (re.compile(r"\bskill\b", re.I), "Skill"),
     (re.compile(r"\bcli\b|scanner", re.I), "CLI"),
     (re.compile(r"plugin|add-on", re.I), "Plugin"),
-    (re.compile(r"application|interface|dashboard|\btui\b", re.I), "Application"),
-    (re.compile(r"library|\bsdk\b|runtime|design system|synthesizer|web components?", re.I), "Library"),
-    (re.compile(r"toolkit|engine|templates|starter|examples|utilities|scripts|"
-                r"pipeline|implementations|tools|hooks", re.I), "Toolkit"),
+    (re.compile(r"application|interface|dashboard|\btui\b|editor|studio", re.I), "Application"),
+    (re.compile(r"library|\bsdk\b|runtime|design system|synthesizer|web components?|client",
+                re.I), "Library"),
+    (re.compile(r"toolkit|engine|templates?|starter|examples|utilities|scripts|"
+                r"pipeline|implementations|tools|tooling|source code|hooks", re.I), "Toolkit"),
 ]
 
 FACET_ORDER = [

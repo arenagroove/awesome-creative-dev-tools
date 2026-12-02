@@ -713,6 +713,7 @@
       "type": "Skill + Remotion toolkit + timeline editor",
       "facets": [
         "Skill",
+        "Application",
         "Toolkit"
       ],
       "tags": [
@@ -884,6 +885,7 @@
       "category_id": "web-animation--interactive-experiences",
       "type": "Interactive reference library + reusable source code",
       "facets": [
+        "Toolkit",
         "Reference"
       ],
       "tags": [
@@ -2635,6 +2637,7 @@
       "type": "Skill + animation framework + preview studio",
       "facets": [
         "Skill",
+        "Application",
         "Framework"
       ],
       "tags": [
@@ -3078,7 +3081,8 @@
       "category_id": "software-development--code-quality",
       "type": "Skill + comparative benchmarks",
       "facets": [
-        "Skill"
+        "Skill",
+        "Reference"
       ],
       "tags": [
         "Code Quality",
@@ -3400,7 +3404,8 @@
       "type": "Skill collection + agent plugins + Python tooling",
       "facets": [
         "Skill collection",
-        "Plugin"
+        "Plugin",
+        "Toolkit"
       ],
       "tags": [
         "PHP",
@@ -4198,7 +4203,8 @@
       "category_id": "research-learning--communication",
       "type": "Skill + standalone HTML template",
       "facets": [
-        "Skill"
+        "Skill",
+        "Toolkit"
       ],
       "tags": [
         "HTML",
@@ -4418,6 +4424,7 @@
       "category_id": "discovery-sources",
       "type": "Curated directory + comparative tests",
       "facets": [
+        "Reference",
         "Directory"
       ],
       "tags": [],

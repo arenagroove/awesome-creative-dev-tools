@@ -7,6 +7,7 @@ Research history of the archive. Dates are when changes were published to this r
 - 9 new resources, now 200 in 11 categories and 11 discovery sources: blueprint, Cloudflare Security Audit Skill, Diagramsmith, Effect Atlas, Find Before Build, GoodCode, Ship Skill, UXUI Studio and wp-ability-development. 186 resources carry tags (529 in all, from 48); Find Before Build and Ship Skill are untagged.
 - 6 more resources, now 206 (15 added today): img-auto-parallax, MCP Accessibility Scanner, Shader Skills, SpriteCast, WebdriverIO Browser Agent Benchmark and WP Security Audit. 192 resources carry tags (551 in all).
 - 4 more resources, now 210 (19 added today): Google Fonts MCP, Mint, Record & Replay and WordPress DevKit. 195 resources carry tags (563 in all); Record & Replay is untagged.
+- Website Type filter: every word in a type label now counts towards a type. Editor and studio count as Application, client as Library, template, tooling and source code as Toolkit, and comparative tests or benchmarks as Reference. Seven entries gain a type; the labels themselves are unchanged.
 
 ## 1 December 2026
 

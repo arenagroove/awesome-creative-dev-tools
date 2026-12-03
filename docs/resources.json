@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 222,
+    "resources": 225,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -42,7 +42,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 21
+      "count": 22
     },
     {
       "id": "browser-inspection--automation",
@@ -52,12 +52,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 29
+      "count": 30
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 32
+      "count": 33
     },
     {
       "id": "software-development--code-quality",
@@ -1010,6 +1010,30 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#explanatory-animations"
     },
     {
+      "id": "gamefactory-3a",
+      "name": "GameFactory-3A",
+      "url": "https://github.com/OpenDCAI/GameFactory-3A",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill collection + asset-generation framework + engine adapters",
+      "facets": [
+        "Skill collection",
+        "Framework",
+        "Toolkit"
+      ],
+      "tags": [
+        "Three.js",
+        "Blender",
+        "Animation",
+        "Games"
+      ],
+      "description": "Research-oriented game production framework covering asset generation, rigging, animation, audio, cinematics, mechanics, and quality assessment, with guidance for Unity, Unreal, Godot, and Three.js. Best evaluated as a reference for individual production techniques; full workflows may require multiple models, GPU resources, external APIs, and substantial agent usage.",
+      "added": "2026-12-03",
+      "listed": "2026-12-03",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#gamefactory-3a"
+    },
+    {
       "id": "gsap-skills",
       "name": "GSAP Skills",
       "url": "https://github.com/greensock/gsap-skills",
@@ -1639,6 +1663,30 @@
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anatomy"
+    },
+    {
+      "id": "anymachine",
+      "name": "AnyMachine",
+      "url": "https://github.com/apekshik/anymachine",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Experimental Blender Python toolkit + modelling and rigging reference",
+      "facets": [
+        "Toolkit",
+        "Reference"
+      ],
+      "tags": [
+        "Python",
+        "Blender",
+        "Animation",
+        "Procedural Generation",
+        "Reference Reconstruction"
+      ],
+      "description": "Reference workflows for constructing articulated mechanical assets in Blender from procedural geometry and generated meshes, with normalized joint controls, geometry overlap and motion checks, and GLB export/reimport comparisons. Some workflows use external image-to-3D services; not an automatic machine generator, and checks do not establish physical accuracy.",
+      "added": "2026-12-03",
+      "listed": "2026-12-03",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anymachine"
     },
     {
       "id": "blender-agent-skills",
@@ -2395,6 +2443,28 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#generate-icons"
+    },
+    {
+      "id": "glsl-studies",
+      "name": "GLSL Studies",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Procedural shader library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "WebGL",
+        "Shaders",
+        "Procedural Generation",
+        "Visual Effects"
+      ],
+      "description": "Collection of over 450 procedural shader studies with GLSL source and rendered previews, covering terrain, water, atmospheric optics, volumetric effects, textiles, minerals, vegetation, and materials. Complements Shader Skills as a source of reusable implementations; rendering performance and suitability for specific projects require testing.",
+      "added": "2026-12-03",
+      "listed": "2026-12-03",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#glsl-studies"
     },
     {
       "id": "google-fonts-mcp",

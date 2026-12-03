@@ -311,6 +311,12 @@ Tags: HTML, SVG, Animation, Explainers
 Added: 2026-11-21  
 GitHub: <https://github.com/NightZpy/explanatory-animations-skill>
 
+**GameFactory-3A** · `Skill collection + asset-generation framework + engine adapters`  
+Research-oriented game production framework covering asset generation, rigging, animation, audio, cinematics, mechanics, and quality assessment, with guidance for Unity, Unreal, Godot, and Three.js. Best evaluated as a reference for individual production techniques; full workflows may require multiple models, GPU resources, external APIs, and substantial agent usage.  
+Tags: Three.js, Blender, Animation, Games  
+Added: 2026-12-03  
+GitHub: <https://github.com/OpenDCAI/GameFactory-3A>
+
 **GSAP Skills** · `Skill collection`  
 Official guidance for building JavaScript animations with GSAP, including timelines, easing, ScrollTrigger, and plugins.  
 Tags: JavaScript, GSAP, Animation  
@@ -489,6 +495,12 @@ Interactive isometric illustrations of machines and systems, with SVG, optional 
 Tags: SVG, Illustration, Isometric, Explainers  
 Added: 2026-11-20  
 GitHub: <https://github.com/wheresryan22/anatomy>
+
+**AnyMachine** · `Experimental Blender Python toolkit + modelling and rigging reference`  
+Reference workflows for constructing articulated mechanical assets in Blender from procedural geometry and generated meshes, with normalized joint controls, geometry overlap and motion checks, and GLB export/reimport comparisons. Some workflows use external image-to-3D services; not an automatic machine generator, and checks do not establish physical accuracy.  
+Tags: Python, Blender, Animation, Procedural Generation, Reference Reconstruction  
+Added: 2026-12-03  
+GitHub: <https://github.com/apekshik/anymachine>
 
 **Blender Agent Skills** · `Skill collection`  
 28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships Blender-tested scripts and can complement Blender MCP.  
@@ -695,6 +707,12 @@ Creates bespoke SVG icon families matching existing project design tokens and vi
 Tags: Python, SVG  
 Added: 2026-11-29  
 GitHub: <https://github.com/sergiobanhos/generate-icons>
+
+**GLSL Studies** · `Procedural shader library`  
+Collection of over 450 procedural shader studies with GLSL source and rendered previews, covering terrain, water, atmospheric optics, volumetric effects, textiles, minerals, vegetation, and materials. Complements Shader Skills as a source of reusable implementations; rendering performance and suitability for specific projects require testing.  
+Tags: WebGL, Shaders, Procedural Generation, Visual Effects  
+Added: 2026-12-03  
+GitHub: <https://github.com/gokayfem/glsl-studies>
 
 **Google Fonts MCP** · `MCP server + skill + Python CLI`  
 Typography research toolkit with categorized Google Fonts, font pairings, modular type scales, browsable examples, and CSS custom property generation. Font classifications and pairings are editorial judgments; consider font licensing, privacy, and self-hosting for client websites.  

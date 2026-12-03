@@ -12,7 +12,14 @@
 <title>Catalogue updated 3 December 2026</title>
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>222 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>225 resources in 11 categories, plus 11 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#anymachine</id>
+<title>AnyMachine — 3D &amp; Technical Visualization</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#anymachine"/>
+<summary>Experimental Blender Python toolkit + modelling and rigging reference. Reference workflows for constructing articulated mechanical assets in Blender from procedural geometry and generated meshes, with normalized joint controls, geometry overlap and motion checks, and GLB export/reimport comparisons. Some workflows use external image-to-3D services; not an automatic machine generator, and checks do not establish physical accuracy.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#composer-ai-agent-skill-plugin</id>
@@ -27,6 +34,20 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#drawio-design"/>
 <summary>Skill + Python toolkit + Claude plugin. Port of Diagram Design for native editable draw.io documents, with reusable brand profiles, diagram examples, connector routing, structural validation, and preview rendering. Requires Python 3.10+; PNG, SVG, and PDF exports additionally require draw.io Desktop and relevant fonts.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#gamefactory-3a</id>
+<title>GameFactory-3A — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#gamefactory-3a"/>
+<summary>Skill collection + asset-generation framework + engine adapters. Research-oriented game production framework covering asset generation, rigging, animation, audio, cinematics, mechanics, and quality assessment, with guidance for Unity, Unreal, Godot, and Three.js. Best evaluated as a reference for individual production techniques; full workflows may require multiple models, GPU resources, external APIs, and substantial agent usage.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#glsl-studies</id>
+<title>GLSL Studies — Design &amp; Visual Effects</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#glsl-studies"/>
+<summary>Procedural shader library. Collection of over 450 procedural shader studies with GLSL source and rendered previews, covering terrain, water, atmospheric optics, volumetric effects, textiles, minerals, vegetation, and materials. Complements Shader Skills as a source of reusable implementations; rendering performance and suitability for specific projects require testing.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#openfilm</id>
@@ -342,26 +363,5 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-plugin-directory-guidelines"/>
 <summary>Skill. Official WordPress skill for reviewing plugins against WordPress.org directory guidelines, including GPL compatibility, bundled libraries, plugin naming, trademarks, freemium restrictions, and evidence-based Plugin Check validation. Targets WordPress 7.0+; automated checks require a local WordPress environment, WP-CLI, and Plugin Check. Directory compliance does not establish application security.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#actions-speedup</id>
-<title>Actions Speedup — Software Development &amp; Code Quality</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#actions-speedup"/>
-<summary>Skill + Python diagnostic scripts. Analyzes GitHub Actions execution history, logs, test durations, and workflow configuration to identify bottlenecks without weakening verification or test coverage. Read-only by default; history analysis requires GitHub API access. Published evaluations include cases where a simple prompt outperforms the skill.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#asciify-engine</id>
-<title>Asciify Engine — Design &amp; Visual Effects</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#asciify-engine"/>
-<summary>JavaScript engine + CLI + skill. GPU-based ASCII rendering engine for images, video, interactive graphics, and interface elements, with configurable character sets, color modes, reduced-motion support, offscreen pausing, and screenshot regression tests. Core engine is framework-independent; performance claims are maintainer-reported.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#audio-as-code</id>
-<title>Audio as Code — Audio &amp; Sound Design</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#audio-as-code"/>
-<summary>Python framework + CLI + skill. Local programmable music synthesis with structured scores, 70 instrument entries, and WAV, MIDI, and JSON exports. Supports project-local Python environments on Windows; procedural instrument models do not establish realistic acoustic reproduction.</summary>
 </entry>
 </feed>

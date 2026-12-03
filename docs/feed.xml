@@ -12,7 +12,21 @@
 <title>Catalogue updated 3 December 2026</title>
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>215 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>218 resources in 11 categories, plus 11 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#drawio-design</id>
+<title>drawio-design — Research, Learning &amp; Communication</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#drawio-design"/>
+<summary>Skill + Python toolkit + Claude plugin. Port of Diagram Design for native editable draw.io documents, with reusable brand profiles, diagram examples, connector routing, structural validation, and preview rendering. Requires Python 3.10+; PNG, SVG, and PDF exports additionally require draw.io Desktop and relevant fonts.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#openfilm</id>
+<title>OpenFilm — Video &amp; Motion Production</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#openfilm"/>
+<summary>Desktop application + video rendering framework + agent skills. Editable HTML-based film scenes with time-dependent frame rendering, native browser graphics, timeline editing, annotations, subtitles, colour grading, and manual adjustments stored separately from generated scene code. Windows and macOS applications are documented; Claude Max compatibility and editing round-trip reliability remain unverified. External media-generation services may incur costs.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#openhop</id>
@@ -48,6 +62,13 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#webperf-snippets"/>
 <summary>JavaScript reference library + skill collection + CLI + MCP server. Executable browser performance diagnostics covering long animation frames, forced layouts, interaction latency, long tasks, loading, Core Web Vitals, and media assets. Runs through DevTools, a Playwright-based CLI, or MCP. Chromium is the primary tested browser; Firefox coverage varies, and measurements do not replace dedicated GPU profiling or real-user data.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-static-clone</id>
+<title>wp-static-clone — WordPress Development</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-static-clone"/>
+<summary>Skill + website archiving scripts. Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata and form handling. Requires wget and shell utilities; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#blueprint</id>
@@ -342,26 +363,5 @@
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#craft"/>
 <summary>Skill collection. Design workflow covering project-specific design direction, missing interface states, structural alternatives, design-system consistency, design-to-implementation synchronization, and rendered-interface critique. Supports HTML and design-tool workflows including Figma and Penpot; the full process may be excessive for small changes.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#delineate</id>
-<title>Delineate — Design &amp; Visual Effects</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#delineate"/>
-<summary>Skill collection + creative coding examples. Interactive illustration and creative coding experiments with eleven reusable skills and source implementations, including layered SVG, procedural gardens, raymarched glass, WebGL2 optical effects, embroidery, and spring-driven micro-interactions.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#framework-first</id>
-<title>Framework First — Software Development &amp; Code Quality</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#framework-first"/>
-<summary>Skill. Evidence-based audit of redundant abstractions, wrappers, and custom implementations of existing framework functionality. Initial review is read-only; implementation requires approval. Potentially applicable to WordPress core and native browser APIs, but these uses have not been validated.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#globestudio</id>
-<title>Globestudio — 3D &amp; Technical Visualization</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#globestudio"/>
-<summary>Application + Web Component + MCP server + skill. Design studio for stylized maps and animated globes with 21 visual styles, geographic selections, GeoJSON overlays, network connections, and flat-to-sphere transitions. Exports SVG, GLB, PNG, video, GIF, and JSON; framework-independent embedding is available, but SVG/GLB cannot preserve every shader or animation.</summary>
 </entry>
 </feed>

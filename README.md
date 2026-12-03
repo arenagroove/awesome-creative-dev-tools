@@ -5,7 +5,7 @@
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
 Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder · Less Rain GmbH.  
-**215 resources · 11 categories · 11 discovery sources · updated 3 December 2026**
+**218 resources · 11 categories · 11 discovery sources · updated 3 December 2026**
 
 [Searchable catalogue](https://arenagroove.github.io/awesome-creative-dev-tools/) · [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json) · [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml) · [Canonical source](Development-Creative-Resources.md) · [How resources are chosen](ABOUT.md)
 
@@ -13,16 +13,16 @@ Descriptions are based on each project's published documentation and source. The
 
 ## Contents
 
-- [Video & Motion Production](#video--motion-production) (30)
+- [Video & Motion Production](#video--motion-production) (31)
 - [Audio & Sound Design](#audio--sound-design) (4)
 - [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (21)
 - [Browser Inspection & Automation](#browser-inspection--automation) (11)
 - [3D & Technical Visualization](#3d--technical-visualization) (29)
 - [Design & Visual Effects](#design--visual-effects) (31)
 - [Software Development & Code Quality](#software-development--code-quality) (35)
-- [WordPress Development](#wordpress-development) (17)
+- [WordPress Development](#wordpress-development) (18)
 - [Agent Systems & Skill Management](#agent-systems--skill-management) (17)
-- [Research, Learning & Communication](#research-learning--communication) (14)
+- [Research, Learning & Communication](#research-learning--communication) (15)
 - [Skill Collections & Creative Workspaces](#skill-collections--creative-workspaces) (6)
 - [Discovery Sources](#discovery-sources) (11)
 - [About this archive](#about-this-archive)
@@ -43,6 +43,7 @@ Descriptions are based on each project's published documentation and source. The
 - [MakeMyClip Editor](https://github.com/MakeMyClip/editor) `Application + skill + CLI + MCP server` — Local non-destructive video editor with transcript-based editing, captions, silence and retake removal, reframing, and editable timeline exports for DaVinci Resolve, Premiere Pro, and Final Cut Pro. Uses FFmpeg and local Whisper.cpp transcription; requires Node.js 24+. Pre-1.0; export fidelity not independently tested.
 - [Motion Director](https://github.com/hideewsj-maker/motion-skills) `Skill + rendering engine` — Generates short animated videos with music and local MP4 rendering without Remotion or a video-generation API; experimental alternative to existing motion-production workflows.
 - [Motion2Code](https://github.com/lovisdotio/motion2code) `Skill collection` — Reconstructs motion-design video as editable looping SVG and GSAP animation, with source-frame comparison and loop validation. Evaluate alongside reanimate and HyperFrames.
+- [OpenFilm](https://github.com/openfilm/openfilm) `Desktop application + video rendering framework + agent skills` — Editable HTML-based film scenes with time-dependent frame rendering, native browser graphics, timeline editing, annotations, subtitles, colour grading, and manual adjustments stored separately from generated scene code. Windows and macOS applications are documented; Claude Max compatibility and editing round-trip reliability remain unverified. External media-generation services may incur costs.
 - [OpenMotion](https://github.com/nexu-io/openmotion) `Application` — Open-source, agent-assisted motion-design studio for turning reference videos into editable motion graphics and exporting finished videos.
 - [Opus Video Skills](https://github.com/tuzhechen2005/opus-video-skills) `Skill collection + procedural video rendering engines` — Two code-driven video workflows for painted watercolour and ink animation using p5.js and p5.brush, and kinetic typography, particles, Three.js scenes, and procedural audio. Includes reusable renderers, storyboards, examples, and frame checks. Requires Node.js, Chrome, and FFmpeg; painted rendering can be slow without GPU acceleration.
 - [OrenCut](https://github.com/OrenFang/orencut) `Motion component library + skill` — Collection of 33 editable Remotion motion-design components with a browser studio for customization, ZIP downloads, and MP4 export. Predominantly Chinese documentation; silent output by design, and third-party assets retain their own licensing conditions.
@@ -227,6 +228,7 @@ Descriptions are based on each project's published documentation and source. The
 - [wp-plugin-directory-guidelines](https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-plugin-directory-guidelines/SKILL.md) `Skill` — Official WordPress skill for reviewing plugins against WordPress.org directory guidelines, including GPL compatibility, bundled libraries, plugin naming, trademarks, freemium restrictions, and evidence-based Plugin Check validation. Targets WordPress 7.0+; automated checks require a local WordPress environment, WP-CLI, and Plugin Check. Directory compliance does not establish application security.
 - [wp-project-triage](https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-project-triage/SKILL.md) `Skill` — Official WordPress skill for inspecting project architecture, tooling, test infrastructure, and version requirements; generates a structured JSON report before development.
 - [wp-rest-api](https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-rest-api) `Skill` — Guides custom WordPress REST endpoints, including schemas, authentication, and permissions.
+- [wp-static-clone](https://github.com/jdevalk/skills/tree/main/wp-static-clone) `Skill + website archiving scripts` — Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata and form handling. Requires wget and shell utilities; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.
 - [wp-wpcli-and-ops](https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-wpcli-and-ops/SKILL.md) `Skill` — Official WordPress operational workflows for WP-CLI migrations, database inspection, search-and-replace, cron, cache management, multisite, and plugin maintenance, with environment checks and dry-run safeguards.
 
 ## Agent Systems & Skill Management
@@ -254,6 +256,7 @@ Descriptions are based on each project's published documentation and source. The
 - [Answer Me With HTML](https://github.com/QingYunA/answer-me-with-html) `Skill` — Turns a complex answer into one HTML page. Useful for technical reviews with screenshots and before-and-after comparisons.
 - [Diagram Design](https://github.com/cathrynlavery/diagram-design) `Skill` — Creates editorial and technical diagrams using 52 diagram types, including architecture, decision trees, timelines, and service blueprints. Produces standalone HTML with inline SVG and brand-specific typography and colors, without a JavaScript runtime or build step.
 - [Diagramsmith](https://github.com/Zune2004/diagramsmith) `Skill + CLI + MCP server + Claude plugin` — Local technical diagram rendering and standalone interactive HTML exploration with Mermaid and Excalidraw-style graphics, inspectable nodes, nested diagrams, search, guided presentations, and SVG, PNG, and editable Excalidraw exports. Early-stage; MCP integration and export fidelity remain untested.
+- [drawio-design](https://github.com/MitchStares/drawio-design) `Skill + Python toolkit + Claude plugin` — Port of Diagram Design for native editable draw.io documents, with reusable brand profiles, diagram examples, connector routing, structural validation, and preview rendering. Requires Python 3.10+; PNG, SVG, and PDF exports additionally require draw.io Desktop and relevant fonts.
 - [Explain This](https://github.com/analyticalmonk/explain-this) `Claude plugin + skill collection` — Three skills for generating standalone interactive HTML explainers from topics, documents, or codebases, including source checking and fact-verification workflows.
 - [Find Before Build](https://github.com/panbergco/find-before-build) `Skill + Python research toolkit` — Researches existing implementations before development through GitHub search, README indexing, alternative search terminology, and repository inspection. Includes standard-library Python scripts without mandatory API credentials. Early-stage; published evaluations are small and maintainer-conducted, and thorough searches can take considerable time.
 - [Founder](https://github.com/Jakeschincariol/founder-skill) `Skill` — Pressure-tests business ideas with simulated advisers and buyers.

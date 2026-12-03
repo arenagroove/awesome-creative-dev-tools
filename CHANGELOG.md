@@ -6,6 +6,7 @@ Research history of the archive. Dates are when changes were published to this r
 
 - 5 new resources, now 215 in 11 categories and 11 discovery sources: OpenHop, Reticle, Rustorizer, Tuppence and WebPerf Snippets. 200 resources carry tags (577 in all, from 48).
 - Website Type filter: API and SDK count as Library, also beside "application", and renderer as Toolkit.
+- 3 more resources, now 218 (8 added today): drawio-design, OpenFilm and wp-static-clone. 203 resources carry tags (587 in all).
 
 ## 2 December 2026
 

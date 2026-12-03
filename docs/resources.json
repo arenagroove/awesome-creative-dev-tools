@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 215,
+    "resources": 218,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -31,7 +31,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 30
+      "count": 31
     },
     {
       "id": "audio--sound-design",
@@ -66,7 +66,7 @@
     {
       "id": "wordpress-development",
       "name": "WordPress Development",
-      "count": 17
+      "count": 18
     },
     {
       "id": "agent-systems--skill-management",
@@ -76,7 +76,7 @@
     {
       "id": "research-learning--communication",
       "name": "Research, Learning & Communication",
-      "count": 14
+      "count": 15
     },
     {
       "id": "skill-collections--creative-workspaces",
@@ -388,6 +388,32 @@
       "description": "Reconstructs motion-design video as editable looping SVG and GSAP animation, with source-frame comparison and loop validation. Evaluate alongside reanimate and HyperFrames.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion2code"
+    },
+    {
+      "id": "openfilm",
+      "name": "OpenFilm",
+      "url": "https://github.com/openfilm/openfilm",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Desktop application + video rendering framework + agent skills",
+      "facets": [
+        "Skill collection",
+        "Application",
+        "Framework"
+      ],
+      "tags": [
+        "CSS",
+        "HTML",
+        "SVG",
+        "Canvas",
+        "Three.js",
+        "WebGL",
+        "Animation"
+      ],
+      "description": "Editable HTML-based film scenes with time-dependent frame rendering, native browser graphics, timeline editing, annotations, subtitles, colour grading, and manual adjustments stored separately from generated scene code. Windows and macOS applications are documented; Claude Max compatibility and editing round-trip reliability remain unverified. External media-generation services may incur costs.",
+      "listed": "2026-12-03",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openfilm"
     },
     {
       "id": "openmotion",
@@ -3778,6 +3804,26 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-rest-api"
     },
     {
+      "id": "wp-static-clone",
+      "name": "wp-static-clone",
+      "url": "https://github.com/jdevalk/skills/tree/main/wp-static-clone",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill + website archiving scripts",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "HTML",
+        "WordPress"
+      ],
+      "description": "Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata and form handling. Requires wget and shell utilities; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.",
+      "listed": "2026-12-03",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-static-clone"
+    },
+    {
       "id": "wp-wpcli-and-ops",
       "name": "wp-wpcli-and-ops",
       "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-wpcli-and-ops/SKILL.md",
@@ -4173,6 +4219,26 @@
       "description": "Local technical diagram rendering and standalone interactive HTML exploration with Mermaid and Excalidraw-style graphics, inspectable nodes, nested diagrams, search, guided presentations, and SVG, PNG, and editable Excalidraw exports. Early-stage; MCP integration and export fidelity remain untested.",
       "listed": "2026-12-02",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#diagramsmith"
+    },
+    {
+      "id": "drawio-design",
+      "name": "drawio-design",
+      "url": "https://github.com/MitchStares/drawio-design",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + Python toolkit + Claude plugin",
+      "facets": [
+        "Skill",
+        "Plugin",
+        "Toolkit"
+      ],
+      "tags": [
+        "Diagrams"
+      ],
+      "description": "Port of Diagram Design for native editable draw.io documents, with reusable brand profiles, diagram examples, connector routing, structural validation, and preview rendering. Requires Python 3.10+; PNG, SVG, and PDF exports additionally require draw.io Desktop and relevant fonts.",
+      "listed": "2026-12-03",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#drawio-design"
     },
     {
       "id": "explain-this",

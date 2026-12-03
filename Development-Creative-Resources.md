@@ -131,6 +131,11 @@ Reconstructs motion-design video as editable looping SVG and GSAP animation, wit
 Tags: SVG, GSAP, Animation, Reference Reconstruction  
 GitHub: <https://github.com/lovisdotio/motion2code>
 
+**OpenFilm** · `Desktop application + video rendering framework + agent skills`  
+Editable HTML-based film scenes with time-dependent frame rendering, native browser graphics, timeline editing, annotations, subtitles, colour grading, and manual adjustments stored separately from generated scene code. Windows and macOS applications are documented; Claude Max compatibility and editing round-trip reliability remain unverified. External media-generation services may incur costs.  
+Tags: CSS, HTML, SVG, Canvas, Three.js, WebGL, Animation  
+GitHub: <https://github.com/openfilm/openfilm>
+
 **OpenMotion** · `Application`  
 Open-source, agent-assisted motion-design studio for turning reference videos into editable motion graphics and exporting finished videos.  
 Tags: Animation, Reference Reconstruction  
@@ -963,6 +968,11 @@ Guides custom WordPress REST endpoints, including schemas, authentication, and p
 Tags: WordPress  
 GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-rest-api>
 
+**wp-static-clone** · `Skill + website archiving scripts`  
+Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata and form handling. Requires wget and shell utilities; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.  
+Tags: HTML, WordPress  
+GitHub: <https://github.com/jdevalk/skills/tree/main/wp-static-clone>
+
 **wp-wpcli-and-ops** · `Skill`  
 Official WordPress operational workflows for WP-CLI migrations, database inspection, search-and-replace, cron, cache management, multisite, and plugin maintenance, with environment checks and dry-run safeguards.  
 Tags: WordPress  
@@ -1070,6 +1080,11 @@ GitHub: <https://github.com/cathrynlavery/diagram-design>
 Local technical diagram rendering and standalone interactive HTML exploration with Mermaid and Excalidraw-style graphics, inspectable nodes, nested diagrams, search, guided presentations, and SVG, PNG, and editable Excalidraw exports. Early-stage; MCP integration and export fidelity remain untested.  
 Tags: HTML, SVG, Diagrams  
 GitHub: <https://github.com/Zune2004/diagramsmith>
+
+**drawio-design** · `Skill + Python toolkit + Claude plugin`  
+Port of Diagram Design for native editable draw.io documents, with reusable brand profiles, diagram examples, connector routing, structural validation, and preview rendering. Requires Python 3.10+; PNG, SVG, and PDF exports additionally require draw.io Desktop and relevant fonts.  
+Tags: Diagrams  
+GitHub: <https://github.com/MitchStares/drawio-design>
 
 **Explain This** · `Claude plugin + skill collection`  
 Three skills for generating standalone interactive HTML explainers from topics, documents, or codebases, including source checking and fact-verification workflows.  

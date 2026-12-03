@@ -159,7 +159,7 @@ def render_entry(e: Entry) -> str:
     shown = parts.netloc.removeprefix("www.") + parts.path.rstrip("/")
     listed = f' data-listed="{h(e.listed)}"' if e.listed else ""
     added = f' data-added="{h(e.added)}"' if e.added else ""
-    added_text = (f'<time class="entry-added" datetime="{h(e.added)}">Added {long_date(e.added)}</time> '
+    added_text = (f'<p class="entry-added">Added <time datetime="{h(e.added)}">{long_date(e.added)}</time></p>\n'
                   if e.added else "")
     tags = (f'<p class="entry-tags"><span class="visually-hidden">Tags: </span>'
             f'{h(", ".join(e.tags))}</p>\n' if e.tags else "")
@@ -167,10 +167,10 @@ def render_entry(e: Entry) -> str:
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="{h(e.url)}">{h(e.name)}</a></h3>
 <p class="entry-type"><span class="visually-hidden">Type: </span>{h(e.type)}</p>
-</div>
+{added_text}</div>
 <div class="entry-body">
 <p class="entry-description">{h(e.description)}</p>
-{tags}<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> {added_text}<a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
+{tags}<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
 </div>
 </li>"""
 

@@ -7,6 +7,7 @@ Research history of the archive. Dates are when changes were published to this r
 - 5 new resources, now 215 in 11 categories and 11 discovery sources: OpenHop, Reticle, Rustorizer, Tuppence and WebPerf Snippets. 200 resources carry tags (577 in all, from 48).
 - Website Type filter: API and SDK count as Library, also beside "application", and renderer as Toolkit.
 - 3 more resources, now 218 (8 added today): drawio-design, OpenFilm and wp-static-clone. 203 resources carry tags (587 in all).
+- 4 more resources, now 222 (12 added today): Composer AI Agent Skill Plugin, Pixelbolt, Skills over MCP and Web Performance Engineer. 205 resources carry tags (596 in all); Composer AI Agent Skill Plugin and Skills over MCP are untagged. In the Type filter, a protocol extension counts as Reference and test fixtures as Toolkit.
 
 ## 2 December 2026
 

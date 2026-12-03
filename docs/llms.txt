@@ -2,7 +2,7 @@
 
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
-Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 218 resources in 11 categories and 11 discovery sources, updated 2026-12-03.
+Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 222 resources in 11 categories and 11 discovery sources, updated 2026-12-03.
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -21,10 +21,10 @@ Descriptions are based on each project's published documentation and source. The
 - [Web Animation & Interactive Experiences](https://arenagroove.github.io/awesome-creative-dev-tools/#web-animation--interactive-experiences): 21 entries
 - [Browser Inspection & Automation](https://arenagroove.github.io/awesome-creative-dev-tools/#browser-inspection--automation): 11 entries
 - [3D & Technical Visualization](https://arenagroove.github.io/awesome-creative-dev-tools/#3d--technical-visualization): 29 entries
-- [Design & Visual Effects](https://arenagroove.github.io/awesome-creative-dev-tools/#design--visual-effects): 31 entries
-- [Software Development & Code Quality](https://arenagroove.github.io/awesome-creative-dev-tools/#software-development--code-quality): 35 entries
+- [Design & Visual Effects](https://arenagroove.github.io/awesome-creative-dev-tools/#design--visual-effects): 32 entries
+- [Software Development & Code Quality](https://arenagroove.github.io/awesome-creative-dev-tools/#software-development--code-quality): 36 entries
 - [WordPress Development](https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-development): 18 entries
-- [Agent Systems & Skill Management](https://arenagroove.github.io/awesome-creative-dev-tools/#agent-systems--skill-management): 17 entries
+- [Agent Systems & Skill Management](https://arenagroove.github.io/awesome-creative-dev-tools/#agent-systems--skill-management): 19 entries
 - [Research, Learning & Communication](https://arenagroove.github.io/awesome-creative-dev-tools/#research-learning--communication): 15 entries
 - [Skill Collections & Creative Workspaces](https://arenagroove.github.io/awesome-creative-dev-tools/#skill-collections--creative-workspaces): 6 entries
 - [Discovery Sources](https://arenagroove.github.io/awesome-creative-dev-tools/#discovery-sources): 11 entries

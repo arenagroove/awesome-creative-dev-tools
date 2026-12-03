@@ -632,6 +632,11 @@ Reconstructs raster logos as editable SVG and creates animated brand identities,
 Tags: CSS, HTML, SVG, Animation, Reference Reconstruction  
 GitHub: <https://github.com/nolangz/pixel2motion>
 
+**Pixelbolt** · `JavaScript toolkit + CLI + MCP server + skill + local studio`  
+Procedural pixel-art production from editable JSON recipes, with material simulations, terrain tiles, animated sprites, palette controls, frame inspection, and PNG sprite sheets, animated PNG, GIF, and texture atlas exports. CLI requires Node.js 20+; browser playground available. Visual quality depends on authored recipes, and material simulations are intended for visual effects rather than scientific accuracy.  
+Tags: JavaScript, Animation, Procedural Generation, Pixel Art, Visual Effects, Games  
+GitHub: <https://github.com/skulitom/Pixelbolt>
+
 **pixelfx** · `Toolkit + skill`  
 244 code-driven pixel-art effects and a skill for creating custom effects and exporting sprite sheets.  
 Tags: Pixel Art, Visual Effects  
@@ -875,6 +880,11 @@ Vercel’s agent skills for React/Next.js performance, component design, UI qual
 Tags: React, Interface Design, Performance, Accessibility  
 GitHub: <https://github.com/vercel-labs/agent-skills>
 
+**Web Performance Engineer** · `Skill + browser test fixtures + verification toolkit`  
+Controlled browser performance investigation using reproducible scenarios, baseline measurements, source-level bottleneck identification, minimal changes, and repeat measurements to decide whether to retain or revert an optimization. Includes diagnostic workflows, evaluation cases, and browser fixtures for layout, memory, interaction, rendering, and paint problems. Requires Chrome DevTools integration; published evaluations do not establish effectiveness across all applications.  
+Tags: Performance, Debugging, Code Quality  
+GitHub: <https://github.com/open-southeners/web-performance-analysis-skill>
+
 **Web Quality Skills** · `Skill collection`  
 Addy Osmani’s framework-independent collection for web performance, Core Web Vitals, accessibility, SEO, and browser-based quality diagnostics. Distinct from the general Addy Osmani Agent Skills collection.  
 Tags: Performance, Accessibility  
@@ -1006,6 +1016,10 @@ Inspects repositories before proposing project-specific CLAUDE.md instructions, 
 Tags: Context Engineering  
 GitHub: <https://github.com/shifulegend/claude-ready>
 
+**Composer AI Agent Skill Plugin** · `Composer plugin + CLI commands`  
+Distributes and versions agent skills through Composer, with package discovery, version constraints, GitHub sources, project-local skill directories, lockfiles, and agent-readable skill indexes. Requires PHP 8.2+ and Composer 2.1+; executes Composer plugin code and modifies project-level AGENTS.md. Evaluate before adopting in existing WordPress projects.  
+GitHub: <https://github.com/netresearch/composer-agent-skill-plugin>
+
 **NVIDIA SkillEvaluator** · `Evaluation framework + CLI + skill`  
 Evaluates agent skills through static validation, redundancy detection, and live comparisons of agent performance with and without skills. Static checks can run without an LLM; semantic and live evaluation require model access, and live evaluation normally requires Docker. Additional costs may apply.  
 Tags: Skill Evaluation  
@@ -1052,6 +1066,10 @@ GitHub: <https://github.com/agentigy/skillcheck>
 Static validation of agent skill metadata, descriptions, file references, scripts, instruction structure, and potential security issues, with rules linked to official documentation. Its scoring methodology is maintainer-defined; a high score does not establish effectiveness or security.  
 Tags: Security  
 GitHub: <https://github.com/skillland-io/skill-validator>
+
+**Skills over MCP** · `Official protocol extension + technical reference`  
+MCP Skills extension for distributing reusable agent instructions and supporting files through compatible servers, with skill discovery, file manifests, resource retrieval, SHA-256 integrity verification, and caching. Accepted proposal SEP-2640; extension remains in beta, and client support varies. Integrity verification does not establish instruction safety.  
+GitHub: <https://github.com/modelcontextprotocol/ext-skills>
 
 **TokBurn** · `CLI + local dashboard`  
 Analyzes local Claude Code session logs to visualize token usage, API-equivalent costs, repeated file reads, costly sessions, and other potential inefficiencies; estimates are not subscription charges.  

@@ -29,7 +29,7 @@ LINK_RE = re.compile(r"^(?P<label>GitHub|Website): <(?P<url>https?://[^>]+)>\s*$
 FACET_RULES: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"\bmcp\b", re.I), "MCP server"),
     (re.compile(r"directory|discovery index", re.I), "Directory"),
-    (re.compile(r"reference|comparative", re.I), "Reference"),
+    (re.compile(r"reference|comparative|protocol extension", re.I), "Reference"),
     (re.compile(r"framework", re.I), "Framework"),
     (re.compile(r"skill collection|\bskills\b", re.I), "Skill collection"),
     (re.compile(r"\bskill\b", re.I), "Skill"),
@@ -40,7 +40,7 @@ FACET_RULES: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"library|runtime|design system|synthesizer|web components?|client",
                 re.I), "Library"),
     (re.compile(r"toolkit|engine|renderer|templates?|starter|examples|utilities|scripts|"
-                r"pipeline|implementations|tools|tooling|source code|hooks", re.I), "Toolkit"),
+                r"pipeline|implementations|tools|tooling|source code|hooks|fixtures", re.I), "Toolkit"),
 ]
 
 FACET_ORDER = [

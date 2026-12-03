@@ -12,7 +12,14 @@
 <title>Catalogue updated 3 December 2026</title>
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>218 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>222 resources in 11 categories, plus 11 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#composer-ai-agent-skill-plugin</id>
+<title>Composer AI Agent Skill Plugin — Agent Systems &amp; Skill Management</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#composer-ai-agent-skill-plugin"/>
+<summary>Composer plugin + CLI commands. Distributes and versions agent skills through Composer, with package discovery, version constraints, GitHub sources, project-local skill directories, lockfiles, and agent-readable skill indexes. Requires PHP 8.2+ and Composer 2.1+; executes Composer plugin code and modifies project-level AGENTS.md. Evaluate before adopting in existing WordPress projects.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#drawio-design</id>
@@ -36,6 +43,13 @@
 <summary>Skill + CLI + interactive diagram renderer. Creates interactive sequential data-flow diagrams from YAML, with step-by-step playback, nested flows, schema validation, a local rendering server, and a browser playground. Diagrams describe supplied data rather than verified execution traces; check generated flows against the source code.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixelbolt</id>
+<title>Pixelbolt — Design &amp; Visual Effects</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixelbolt"/>
+<summary>JavaScript toolkit + CLI + MCP server + skill + local studio. Procedural pixel-art production from editable JSON recipes, with material simulations, terrain tiles, animated sprites, palette controls, frame inspection, and PNG sprite sheets, animated PNG, GIF, and texture atlas exports. CLI requires Node.js 20+; browser playground available. Visual quality depends on authored recipes, and material simulations are intended for visual effects rather than scientific accuracy.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#reticle</id>
 <title>Reticle — Software Development &amp; Code Quality</title>
 <updated>2026-12-03T00:00:00Z</updated>
@@ -50,11 +64,25 @@
 <summary>CLI + local browser application + HTTP API. Deterministic raster-to-vector conversion of PNG, JPEG, WebP, BMP, and GIF images into editable SVG, with tracing algorithms, illustration and line-art presets, gradient handling, and background removal. Complex-image reconstruction quality remains unverified; documented setup scripts target Unix-compatible shells, and native Windows installation is not established.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#skills-over-mcp</id>
+<title>Skills over MCP — Agent Systems &amp; Skill Management</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#skills-over-mcp"/>
+<summary>Official protocol extension + technical reference. MCP Skills extension for distributing reusable agent instructions and supporting files through compatible servers, with skill discovery, file manifests, resource retrieval, SHA-256 integrity verification, and caching. Accepted proposal SEP-2640; extension remains in beta, and client support varies. Integrity verification does not establish instruction safety.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#tuppence</id>
 <title>Tuppence — Browser Inspection &amp; Automation</title>
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tuppence"/>
 <summary>JavaScript instrumentation library. Profiles Web Component lifecycle events, custom-element registration, update causes, and execution durations in Chrome Performance tracks, with explicit instrumentation for arbitrary JavaScript operations. Automatic rendering instrumentation is richer for Lit and Stencil; plain JavaScript rendering requires explicit instrumentation.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#web-performance-engineer</id>
+<title>Web Performance Engineer — Software Development &amp; Code Quality</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#web-performance-engineer"/>
+<summary>Skill + browser test fixtures + verification toolkit. Controlled browser performance investigation using reproducible scenarios, baseline measurements, source-level bottleneck identification, minimal changes, and repeat measurements to decide whether to retain or revert an optimization. Includes diagnostic workflows, evaluation cases, and browser fixtures for layout, memory, interaction, rendering, and paint problems. Requires Chrome DevTools integration; published evaluations do not establish effectiveness across all applications.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#webperf-snippets</id>
@@ -335,33 +363,5 @@
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#audio-as-code"/>
 <summary>Python framework + CLI + skill. Local programmable music synthesis with structured scores, 70 instrument entries, and WAV, MIDI, and JSON exports. Supports project-local Python environments on Windows; procedural instrument models do not establish realistic acoustic reproduction.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#aura-clash-ui</id>
-<title>Aura Clash UI — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#aura-clash-ui"/>
-<summary>JavaScript library + Web Components. Twelve native Web Components with real-time WebGL2 shader and particle effects inspired by fighting games, distributed as individual ES modules without runtime dependencies or a mandatory build process. GPU performance and accessibility require testing.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#blender-cars</id>
-<title>Blender Cars — 3D &amp; Technical Visualization</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blender-cars"/>
-<summary>Skill + procedural modeling templates. Parametric vehicle and mechanical modeling workflow using Blender Python, with project scaffolding, reference research, subsystem documentation, geometry checks, control renders, and smoke tests. Not an automatic vehicle generator; documentation predominantly in Russian.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#blender-skills-arjun</id>
-<title>Blender Skills (Arjun) — 3D &amp; Technical Visualization</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blender-skills-arjun"/>
-<summary>Skill collection. Collection of 94 Blender skills with particular emphasis on art direction, reference-image matching, composition, cinematography, lighting, architectural visualization, and material consistency. Reference comparisons separate camera, geometry, materials, and lighting. Execution workflow requires Blender MCP; select individual skills rather than installing the entire collection.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#craft</id>
-<title>Craft — Design &amp; Visual Effects</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#craft"/>
-<summary>Skill collection. Design workflow covering project-specific design direction, missing interface states, structural alternatives, design-system consistency, design-to-implementation synchronization, and rendered-interface critique. Supports HTML and design-tool workflows including Figma and Penpot; the full process may be excessive for small changes.</summary>
 </entry>
 </feed>

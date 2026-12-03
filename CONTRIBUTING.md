@@ -21,16 +21,19 @@ Open an issue or a pull request that names the entry and the source showing the 
 
 Edit only `Development-Creative-Resources.md`. Everything else (README, website, JSON dataset, feed, sitemap, llms.txt files, citation file) is generated from it.
 
-Each entry is three or four lines followed by a blank line. Every line but the last ends with two spaces:
+Each entry is three to five lines followed by a blank line. Every line but the last ends with two spaces:
 
 ```markdown
 **Name** · `Type + Type`  
 One or two sentences describing what it does, followed by any caveats.  
 Tags: JavaScript, SVG, Animation  
+Added: 2026-12-03  
 GitHub: <https://github.com/owner/repository>
 ```
 
-The `Tags:` line is optional and goes just before the link. See [Tags](#tags).
+The `Tags:` line is optional and goes before the `Added:` line, or before the link when there is none. See [Tags](#tags).
+
+`Added:` is the day the entry joined the archive, written YYYY-MM-DD, just before the link. A new entry gets the day it is added. The date stays as first written when the entry is edited later. Leave the line out where the day cannot be established, rather than guessing one. `validate.py` rejects a date that is not real or is in the future, warns when a new entry has none or a committed date changes, and lists entries without one.
 
 Keep entries in alphabetical order within their section. Then run:
 

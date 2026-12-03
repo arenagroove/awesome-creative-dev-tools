@@ -1,4 +1,4 @@
-// Progressive enhancement for the pre-rendered catalogue: search, filter chips and A–Z ordering.
+// Progressive enhancement for the pre-rendered catalogue: search, filter chips and ordering.
 // Without this script the page is a complete, static document.
 //
 // The usual faceted search: the search narrows the entries; within Category, Type or Tags, choosing
@@ -9,7 +9,7 @@
   "use strict";
 
   const FILTERS = ["category", "type", "tag"];  // checkboxes: choose any number
-  const DEFAULT_SORT = "category";              // radios: By category or A–Z
+  const DEFAULT_SORT = "category";              // radios: By category, by date added or by name
 
   // Helpers
 
@@ -48,10 +48,11 @@
   if (!dom.form || !dom.searchBar) return;
 
   // Search reads what an entry shows: name, type, description, tags and address. Not the words only
-  // screen readers hear ("Type:", "Tags:", "GitHub:"), nor Copy permalink, which every entry has.
+  // screen readers hear ("Type:", "Tags:", "GitHub:"), nor the Added date and Copy permalink, which
+  // every entry has.
   const searchText = (el) => {
     const copy = el.cloneNode(true);
-    copy.querySelectorAll(".visually-hidden, .entry-copy").forEach((node) => node.remove());
+    copy.querySelectorAll(".visually-hidden, .entry-added, .entry-copy").forEach((node) => node.remove());
     return copy.textContent;
   };
 
@@ -63,8 +64,20 @@
     category: el.dataset.category,
     facets: el.dataset.facets.split("|"),
     tags: (el.dataset.tags ?? "").split("|").filter(Boolean),
+    added: el.dataset.added ?? "",  // YYYY-MM-DD, or "" where the date is not known
   }));
+
+  // Orders other than By category: one list. By date, entries without a date come last; entries of
+  // the same day, and those without a date, go A–Z.
   const byName = [...entries].sort((a, b) => a.name.localeCompare(b.name));
+  const byDate = (direction) => [...byName].sort((a, b) =>
+    !a.added || !b.added ? Boolean(b.added) - Boolean(a.added) : direction * a.added.localeCompare(b.added));
+  const ORDERS = {
+    newest: byDate(-1),
+    oldest: byDate(1),
+    name: byName,
+    "name-desc": [...byName].reverse(),
+  };
   const total = entries.length;
 
   const inputsOf = (name) => [...dom.form.querySelectorAll(`input[name="${name}"]`)];
@@ -154,7 +167,7 @@
     CSS.highlights.set("search", new Highlight(...ranges));
   };
 
-  // URL: ?q=…&category=a&category=b&type=…&tag=…&sort=name. Values that no longer exist are dropped.
+  // URL: ?q=…&category=a&category=b&type=…&tag=…&sort=newest. Values that no longer exist are dropped.
   const readUrl = () => {
     const params = new URLSearchParams(location.search);
     Object.assign(state, emptyState());
@@ -179,8 +192,8 @@
   // Rendering
 
   const placeEntries = () => {
-    if (state.sort === "name") {
-      dom.flatList.append(...byName.map((entry) => entry.el));
+    if (state.sort in ORDERS) {
+      dom.flatList.append(...ORDERS[state.sort].map((entry) => entry.el));
     } else {
       // Restore source order; appending in document order rebuilds each list.
       for (const entry of entries) entry.home.append(entry.el);
@@ -199,7 +212,7 @@
     highlightTerms(terms);
 
     // Categories: hidden when nothing in them matches; the count under the title says how many do.
-    const flat = state.sort === "name";
+    const flat = state.sort in ORDERS;
     for (const section of dom.sections) {
       const all = section.querySelectorAll(".entry").length;
       const shown = section.querySelectorAll(".entry:not([hidden])").length;

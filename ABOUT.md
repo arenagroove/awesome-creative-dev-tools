@@ -24,6 +24,8 @@ Each entry sits in one category and carries a type label in the curator's own wo
 
 Most resources also carry tags from a fixed list: the languages and tools they work with, the techniques they use and what they make, such as "SVG, Animation, Explainers". The Tag filter finds every resource with a tag, across categories.
 
+Each entry shows the day it was added to the archive, taken from its research history. The website can list the entries by that date.
+
 Discovery sources are directories and indexes that are useful starting points. Listing one does not endorse every project it lists.
 
 ## Corrections

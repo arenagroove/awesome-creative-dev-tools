@@ -13,9 +13,11 @@ Exit code 1 on any error. Warnings are printed but do not fail the run
 from __future__ import annotations
 
 import re
+import subprocess
 import sys
+import tempfile
 from collections import Counter
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -25,6 +27,21 @@ import catalogue  # noqa: E402
 REQUIRED_META = ["title", "description", "curator", "updated", "language",
                  "repository", "site_url"]
 PLACEHOLDER = re.compile(r"\bOWNER\b")
+
+
+def committed_dates() -> dict[str, str | None] | None:
+    """The Added date of each URL in the last commit; None outside a repository."""
+    try:
+        text = subprocess.run(
+            ["git", "show", f"HEAD:{catalogue.SOURCE.name}"], cwd=catalogue.ROOT,
+            capture_output=True, text=True, encoding="utf-8", check=True,
+        ).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    with tempfile.TemporaryDirectory() as folder:
+        path = Path(folder) / catalogue.SOURCE.name
+        path.write_text(text, encoding="utf-8")
+        return {e.url: e.added for e in catalogue.parse(path, with_dates=False).entries}
 
 
 def main(argv: list[str]) -> int:
@@ -76,6 +93,9 @@ def main(argv: list[str]) -> int:
             errors.append(f"section '{s.name}' has no entries")
 
     # Entries
+    committed = committed_dates()
+    # A day of leeway: the curator's day can be ahead of the build machine's (CI runs in UTC).
+    latest = date.today() + timedelta(days=1)
     for e in archive.entries:
         where = f"line {e.line} ({e.name})"
         if not e.description:
@@ -113,6 +133,22 @@ def main(argv: list[str]) -> int:
         known = [t for t in e.raw_tags if t in catalogue.TAG_ORDER]
         if known != sorted(set(known), key=catalogue.TAG_ORDER.index):
             warnings.append(f"{where}: tags are not in vocabulary order ({', '.join(e.tags)})")
+        # Added: the day the entry joined the archive. Written once and kept: an edit to an
+        # entry leaves its date alone. New entries get the day they are added.
+        new = committed is not None and e.url not in committed
+        try:
+            if e.added and date.fromisoformat(e.added) > latest:
+                errors.append(f"{where}: Added {e.added} is in the future")
+        except ValueError:
+            pass  # reported by the parser
+        if new and not e.added:
+            warnings.append(f"{where}: new entry without an Added line; write the day it is added")
+        elif not new and not e.added:
+            info.append(f"{where}: no Added date")
+        if committed and committed.get(e.url) and e.added != committed[e.url]:
+            warnings.append(f"{where}: Added was {committed[e.url]} in the last commit, now "
+                            f"{e.added or 'missing'}; dates are kept as first written")
+
         if not e.is_discovery and not e.raw_tags:
             mentioned = [t for t in catalogue.TAG_ORDER
                          if re.search(rf"(?<![\w.]){re.escape(t)}(?![\w])", e.description, re.I)]

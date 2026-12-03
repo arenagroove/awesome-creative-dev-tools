@@ -4,6 +4,8 @@ Shared by build.py and validate.py. Standard library only.
 
 The Markdown file is the single source of truth. Nothing here rewrites it;
 derived values (anchors, type facets, listing dates) are computed on read.
+The Added date is the curator's, written in the file; the listing date is derived
+from git.
 """
 
 from __future__ import annotations
@@ -68,6 +70,10 @@ TAG_GROUPS: dict[str, list[str]] = {
 TAG_ORDER = [tag for tags in TAG_GROUPS.values() for tag in tags]
 TAGS_RE = re.compile(r"^Tags:\s*(?P<tags>.*?)\s*$")
 
+# Added: the day the entry joined the archive (YYYY-MM-DD), written by the curator on the
+# line just before the link. Optional: left out where the day cannot be established.
+ADDED_RE = re.compile(r"^Added:\s*(?P<date>.*?)\s*$")
+
 
 @dataclass
 class Entry:
@@ -80,6 +86,7 @@ class Entry:
     line: int
     raw_lines: list[str] = field(default_factory=list)
     raw_tags: list[str] = field(default_factory=list)  # as written on the Tags line
+    added: str | None = None  # ISO date from the Added line
     listed: str | None = None  # first date the URL appears in git history
 
     @property
@@ -245,17 +252,35 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
     url = label = ""
     description_lines = []
     raw_tags: list[str] = []
+    added = None
+    # Line order: description, Tags (optional), Added (optional), link.
+    has_added = any(ADDED_RE.match(text.strip()) for text in block[1:])
     for offset, text in enumerate(block[1:], start=1):
         link = LINK_RE.match(text.strip())
         tags = TAGS_RE.match(text.strip())
+        date = ADDED_RE.match(text.strip())
         if link:
             url, label = link.group("url"), link.group("label")
             if offset != len(block) - 1:
                 problems.append((line + offset, "Link line is not the last line of the entry"))
         elif tags:
             raw_tags = [t.strip() for t in tags.group("tags").split(",") if t.strip()]
+            if offset != len(block) - (3 if has_added else 2):
+                problems.append((line + offset, "Tags line is not just before the "
+                                 + ("Added line" if has_added else "link line")))
+        elif date:
+            if added is not None:
+                problems.append((line + offset, "more than one Added line"))
+            added = date.group("date")
+            try:
+                datetime.date.fromisoformat(added)
+            except ValueError:
+                problems.append((line + offset, f"Added '{added}' is not a date (YYYY-MM-DD)"))
+            else:
+                if len(added) != 10:
+                    problems.append((line + offset, f"Added '{added}' is not written YYYY-MM-DD"))
             if offset != len(block) - 2:
-                problems.append((line + offset, "Tags line is not just before the link line"))
+                problems.append((line + offset, "Added line is not just before the link line"))
         else:
             description_lines.append(text.strip())
     return Entry(
@@ -268,6 +293,7 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
         line=line,
         raw_lines=block,
         raw_tags=raw_tags,
+        added=added,
     )
 
 

@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-02"
+updated: "2026-12-03"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 2 December 2026
+**Last updated:** 3 December 2026
 
 ## Contents
 
@@ -383,10 +383,20 @@ Direct Chromium automation through the Chrome DevTools Protocol, with compact ac
 Tags: Agent Efficiency  
 GitHub: <https://github.com/silbercue/public-browser>
 
+**Tuppence** · `JavaScript instrumentation library`  
+Profiles Web Component lifecycle events, custom-element registration, update causes, and execution durations in Chrome Performance tracks, with explicit instrumentation for arbitrary JavaScript operations. Automatic rendering instrumentation is richer for Lit and Stencil; plain JavaScript rendering requires explicit instrumentation.  
+Tags: JavaScript, Web Components, Performance, Debugging  
+GitHub: <https://github.com/denodell/tuppence>
+
 **WebdriverIO Browser Agent Benchmark** · `Benchmark framework + technical reference`  
 Reproducible browser-agent comparisons measuring task completion, token consumption, execution time, tool calls, and estimated API costs across browser automation configurations. Maintained by WebdriverIO; results depend on model, task set, and configuration, and API-equivalent costs do not establish Claude Max subscription savings.  
 Tags: Testing, Agent Efficiency  
 GitHub: <https://github.com/webdriverio/benchmark>
+
+**WebPerf Snippets** · `JavaScript reference library + skill collection + CLI + MCP server`  
+Executable browser performance diagnostics covering long animation frames, forced layouts, interaction latency, long tasks, loading, Core Web Vitals, and media assets. Runs through DevTools, a Playwright-based CLI, or MCP. Chromium is the primary tested browser; Firefox coverage varies, and measurements do not replace dedicated GPU profiling or real-user data.  
+Tags: JavaScript, Performance, Debugging  
+GitHub: <https://github.com/nucliweb/webperf-snippets>
 
 ## 3D & Technical Visualization
 
@@ -627,6 +637,11 @@ Code-driven landscape and painting workflows with procedural terrain, spectral p
 Tags: Python, Animation, Illustration, Procedural Generation, Generative Art  
 GitHub: <https://github.com/dogum/procedural-art>
 
+**Rustorizer** · `CLI + local browser application + HTTP API`  
+Deterministic raster-to-vector conversion of PNG, JPEG, WebP, BMP, and GIF images into editable SVG, with tracing algorithms, illustration and line-art presets, gradient handling, and background removal. Complex-image reconstruction quality remains unverified; documented setup scripts target Unix-compatible shells, and native Windows installation is not established.  
+Tags: SVG, Reference Reconstruction  
+GitHub: <https://github.com/dqev/rustorizer>
+
 **Sakushi Lab** · `Application`  
 Interactive optical-illusion playground with adjustable parameters and PNG, SVG, WebM, and shareable-URL exports.  
 Tags: Generative Art  
@@ -824,6 +839,11 @@ GitHub: <https://github.com/DietrichGebert/ponytail>
 A workflow for studying an app, rebuilding its functionality, and testing the result.  
 Tags: Reference Reconstruction, Testing  
 GitHub: <https://github.com/Jakeschincariol/replica-skill>
+
+**Reticle** · `MCP server + CLI + application verification SDK`  
+Verifies application behavior using network responses, application state, console errors, and observable side effects, distinguishing pass, fail, and unknown outcomes; supports replay of saved interaction sequences without a model. Deep browser inspection requires a development SDK; equivalent vanilla JavaScript and WordPress coverage is unverified. Worker, IndexedDB, closed shadow-root, and cross-origin iframe inspection are not supported in the reviewed documentation; some desktop diagnostics are macOS-only.  
+Tags: Testing, Debugging  
+GitHub: <https://github.com/reticlehq/reticle>
 
 **safe-anything** · `CLI + MCP server + skill`  
 Rust-based source and configuration security scanner covering PHP, JavaScript, agent settings, exposed credentials, and dependency vulnerabilities, with baseline comparisons and JSON/SARIF reports. Pattern-based findings need review; OSV.dev checks require network access unless offline mode is selected.  
@@ -1067,6 +1087,11 @@ GitHub: <https://github.com/Jakeschincariol/founder-skill>
 **Last30Days** · `Skill + multi-source research toolkit`  
 Researches recent developments across GitHub, Reddit, Hacker News, YouTube, X, and other sources using engagement signals and source material. Some sources require API credentials or authenticated browser sessions; popularity does not establish technical quality.  
 GitHub: <https://github.com/mvanhorn/last30days-skill>
+
+**OpenHop** · `Skill + CLI + interactive diagram renderer`  
+Creates interactive sequential data-flow diagrams from YAML, with step-by-step playback, nested flows, schema validation, a local rendering server, and a browser playground. Diagrams describe supplied data rather than verified execution traces; check generated flows against the source code.  
+Tags: Animation, Diagrams, Explainers  
+GitHub: <https://github.com/naorsabag/openhop>
 
 **ReDerive** · `Skill`  
 Uses Socratic questioning to help developers reconstruct and understand design decisions in existing or AI-generated codebases, supporting technical understanding and ownership.  

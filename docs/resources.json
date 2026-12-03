@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 210,
+    "resources": 215,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -46,7 +46,7 @@
     {
       "id": "browser-inspection--automation",
       "name": "Browser Inspection & Automation",
-      "count": 9
+      "count": 11
     },
     {
       "id": "3d--technical-visualization",
@@ -56,12 +56,12 @@
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 30
+      "count": 31
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 34
+      "count": 35
     },
     {
       "id": "wordpress-development",
@@ -76,7 +76,7 @@
     {
       "id": "research-learning--communication",
       "name": "Research, Learning & Communication",
-      "count": 13
+      "count": 14
     },
     {
       "id": "skill-collections--creative-workspaces",
@@ -1417,6 +1417,27 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#public-browser"
     },
     {
+      "id": "tuppence",
+      "name": "Tuppence",
+      "url": "https://github.com/denodell/tuppence",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "JavaScript instrumentation library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Web Components",
+        "Performance",
+        "Debugging"
+      ],
+      "description": "Profiles Web Component lifecycle events, custom-element registration, update causes, and execution durations in Chrome Performance tracks, with explicit instrumentation for arbitrary JavaScript operations. Automatic rendering instrumentation is richer for Lit and Stencil; plain JavaScript rendering requires explicit instrumentation.",
+      "listed": "2026-12-03",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tuppence"
+    },
+    {
       "id": "webdriverio-browser-agent-benchmark",
       "name": "WebdriverIO Browser Agent Benchmark",
       "url": "https://github.com/webdriverio/benchmark",
@@ -1435,6 +1456,29 @@
       "description": "Reproducible browser-agent comparisons measuring task completion, token consumption, execution time, tool calls, and estimated API costs across browser automation configurations. Maintained by WebdriverIO; results depend on model, task set, and configuration, and API-equivalent costs do not establish Claude Max subscription savings.",
       "listed": "2026-12-02",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#webdriverio-browser-agent-benchmark"
+    },
+    {
+      "id": "webperf-snippets",
+      "name": "WebPerf Snippets",
+      "url": "https://github.com/nucliweb/webperf-snippets",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "JavaScript reference library + skill collection + CLI + MCP server",
+      "facets": [
+        "Skill collection",
+        "MCP server",
+        "CLI",
+        "Reference"
+      ],
+      "tags": [
+        "JavaScript",
+        "Performance",
+        "Debugging"
+      ],
+      "description": "Executable browser performance diagnostics covering long animation frames, forced layouts, interaction latency, long tasks, loading, Core Web Vitals, and media assets. Runs through DevTools, a Playwright-based CLI, or MCP. Chromium is the primary tested browser; Firefox coverage varies, and measurements do not replace dedicated GPU profiling or real-user data.",
+      "listed": "2026-12-03",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#webperf-snippets"
     },
     {
       "id": "3dviz-pro-max",
@@ -2438,6 +2482,27 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#procedural-art"
     },
     {
+      "id": "rustorizer",
+      "name": "Rustorizer",
+      "url": "https://github.com/dqev/rustorizer",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "CLI + local browser application + HTTP API",
+      "facets": [
+        "CLI",
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "SVG",
+        "Reference Reconstruction"
+      ],
+      "description": "Deterministic raster-to-vector conversion of PNG, JPEG, WebP, BMP, and GIF images into editable SVG, with tracing algorithms, illustration and line-art presets, gradient handling, and background removal. Complex-image reconstruction quality remains unverified; documented setup scripts target Unix-compatible shells, and native Windows installation is not established.",
+      "listed": "2026-12-03",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#rustorizer"
+    },
+    {
       "id": "sakushi-lab",
       "name": "Sakushi Lab",
       "url": "https://github.com/piccoripico/sakushi-lab",
@@ -3229,6 +3294,27 @@
       "description": "A workflow for studying an app, rebuilding its functionality, and testing the result.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#replica"
+    },
+    {
+      "id": "reticle",
+      "name": "Reticle",
+      "url": "https://github.com/reticlehq/reticle",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "MCP server + CLI + application verification SDK",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "Testing",
+        "Debugging"
+      ],
+      "description": "Verifies application behavior using network responses, application state, console errors, and observable side effects, distinguishing pass, fail, and unknown outcomes; supports replay of saved interaction sequences without a model. Deep browser inspection requires a development SDK; equivalent vanilla JavaScript and WordPress coverage is unverified. Worker, IndexedDB, closed shadow-root, and cross-origin iframe inspection are not supported in the reviewed documentation; some desktop diagnostics are macOS-only.",
+      "listed": "2026-12-03",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#reticle"
     },
     {
       "id": "safe-anything",
@@ -4157,6 +4243,28 @@
       "description": "Researches recent developments across GitHub, Reddit, Hacker News, YouTube, X, and other sources using engagement signals and source material. Some sources require API credentials or authenticated browser sessions; popularity does not establish technical quality.",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#last30days"
+    },
+    {
+      "id": "openhop",
+      "name": "OpenHop",
+      "url": "https://github.com/naorsabag/openhop",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + CLI + interactive diagram renderer",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Toolkit"
+      ],
+      "tags": [
+        "Animation",
+        "Diagrams",
+        "Explainers"
+      ],
+      "description": "Creates interactive sequential data-flow diagrams from YAML, with step-by-step playback, nested flows, schema validation, a local rendering server, and a browser playground. Diagrams describe supplied data rather than verified execution traces; check generated flows against the source code.",
+      "listed": "2026-12-03",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openhop"
     },
     {
       "id": "rederive",

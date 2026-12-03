@@ -2,6 +2,11 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 3 December 2026
+
+- 5 new resources, now 215 in 11 categories and 11 discovery sources: OpenHop, Reticle, Rustorizer, Tuppence and WebPerf Snippets. 200 resources carry tags (577 in all, from 48).
+- Website Type filter: API and SDK count as Library, also beside "application", and renderer as Toolkit.
+
 ## 2 December 2026
 
 - 9 new resources, now 200 in 11 categories and 11 discovery sources: blueprint, Cloudflare Security Audit Skill, Diagramsmith, Effect Atlas, Find Before Build, GoodCode, Ship Skill, UXUI Studio and wp-ability-development. 186 resources carry tags (529 in all, from 48); Find Before Build and Ship Skill are untagged.

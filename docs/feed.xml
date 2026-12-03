@@ -3,16 +3,51 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-02T00:00:00Z</updated>
+<updated>2026-12-03T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-02</id>
-<title>Catalogue updated 2 December 2026</title>
-<updated>2026-12-02T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-03</id>
+<title>Catalogue updated 3 December 2026</title>
+<updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>210 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>215 resources in 11 categories, plus 11 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#openhop</id>
+<title>OpenHop — Research, Learning &amp; Communication</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#openhop"/>
+<summary>Skill + CLI + interactive diagram renderer. Creates interactive sequential data-flow diagrams from YAML, with step-by-step playback, nested flows, schema validation, a local rendering server, and a browser playground. Diagrams describe supplied data rather than verified execution traces; check generated flows against the source code.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#reticle</id>
+<title>Reticle — Software Development &amp; Code Quality</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#reticle"/>
+<summary>MCP server + CLI + application verification SDK. Verifies application behavior using network responses, application state, console errors, and observable side effects, distinguishing pass, fail, and unknown outcomes; supports replay of saved interaction sequences without a model. Deep browser inspection requires a development SDK; equivalent vanilla JavaScript and WordPress coverage is unverified. Worker, IndexedDB, closed shadow-root, and cross-origin iframe inspection are not supported in the reviewed documentation; some desktop diagnostics are macOS-only.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#rustorizer</id>
+<title>Rustorizer — Design &amp; Visual Effects</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#rustorizer"/>
+<summary>CLI + local browser application + HTTP API. Deterministic raster-to-vector conversion of PNG, JPEG, WebP, BMP, and GIF images into editable SVG, with tracing algorithms, illustration and line-art presets, gradient handling, and background removal. Complex-image reconstruction quality remains unverified; documented setup scripts target Unix-compatible shells, and native Windows installation is not established.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tuppence</id>
+<title>Tuppence — Browser Inspection &amp; Automation</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tuppence"/>
+<summary>JavaScript instrumentation library. Profiles Web Component lifecycle events, custom-element registration, update causes, and execution durations in Chrome Performance tracks, with explicit instrumentation for arbitrary JavaScript operations. Automatic rendering instrumentation is richer for Lit and Stencil; plain JavaScript rendering requires explicit instrumentation.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#webperf-snippets</id>
+<title>WebPerf Snippets — Browser Inspection &amp; Automation</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#webperf-snippets"/>
+<summary>JavaScript reference library + skill collection + CLI + MCP server. Executable browser performance diagnostics covering long animation frames, forced layouts, interaction latency, long tasks, loading, Core Web Vitals, and media assets. Runs through DevTools, a Playwright-based CLI, or MCP. Chromium is the primary tested browser; Firefox coverage varies, and measurements do not replace dedicated GPU profiling or real-user data.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#blueprint</id>
@@ -328,40 +363,5 @@
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#globestudio"/>
 <summary>Application + Web Component + MCP server + skill. Design studio for stylized maps and animated globes with 21 visual styles, geographic selections, GeoJSON overlays, network connections, and flat-to-sphere transitions. Exports SVG, GLB, PNG, video, GIF, and JSON; framework-independent embedding is available, but SVG/GLB cannot preserve every shader or animation.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#hairline</id>
-<title>Hairline — Design &amp; Visual Effects</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#hairline"/>
-<summary>JavaScript library + skill collection. Creates minimalist interactive isometric illustrations with consistent line weights, geometric shapes, pointer-responsive spring motion, and CSS customization. Two accompanying skills cover original figures and reinterpretation of existing SVG illustrations or logos. Supports standalone HTML; React is optional.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#img2threejs</id>
-<title>img2threejs — 3D &amp; Technical Visualization</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#img2threejs"/>
-<summary>Skill + procedural Three.js reconstruction toolkit. Agent-guided reconstruction of reference images into procedural Three.js geometry, materials, shaders, and animation hierarchies, with multi-view silhouette analysis, render comparisons, and confidence reporting. Generates TypeScript factories; not automatic photogrammetry, and hidden geometry cannot be reliably inferred from a single image. Complex models may require substantial agent usage.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#opendesign</id>
-<title>OpenDesign — Skill Collections &amp; Creative Workspaces</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#opendesign"/>
-<summary>Application + CLI + MCP server + skill collection. Agent-assisted creative workspace for HTML prototypes, design systems, presentations, images, and HyperFrames motion graphics, with reusable templates and coding-agent integrations. Some image-generation and cloud workflows require external services; subscription-only Claude Max compatibility remains unverified.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#opus-video-skills</id>
-<title>Opus Video Skills — Video &amp; Motion Production</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#opus-video-skills"/>
-<summary>Skill collection + procedural video rendering engines. Two code-driven video workflows for painted watercolour and ink animation using p5.js and p5.brush, and kinetic typography, particles, Three.js scenes, and procedural audio. Includes reusable renderers, storyboards, examples, and frame checks. Requires Node.js, Chrome, and FFmpeg; painted rendering can be slow without GPU acceleration.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#plannotator</id>
-<title>Plannotator — Software Development &amp; Code Quality</title>
-<updated>2026-11-30T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#plannotator"/>
-<summary>Application + CLI + agent plugins. Local browser-based review of agent plans, documentation, code diffs, and running applications, with inline annotations and structured feedback to coding agents. Supports Claude Code, Codex, and others; Windows support documented, with some hook integrations experimental. Review sharing settings before using confidential material.</summary>
 </entry>
 </feed>

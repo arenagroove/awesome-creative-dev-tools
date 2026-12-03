@@ -12,7 +12,7 @@
 <title>Catalogue updated 3 December 2026</title>
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>225 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>226 resources in 11 categories, plus 11 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#anymachine</id>
@@ -62,6 +62,13 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#openhop"/>
 <summary>Skill + CLI + interactive diagram renderer. Creates interactive sequential data-flow diagrams from YAML, with step-by-step playback, nested flows, schema validation, a local rendering server, and a browser playground. Diagrams describe supplied data rather than verified execution traces; check generated flows against the source code.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#orkasvideostudio</id>
+<title>OrkasVideoStudio — Video &amp; Motion Production</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#orkasvideostudio"/>
+<summary>CLI + MCP server + skill collection + browser editor. Agent-driven video production from existing footage and HTML/CSS motion graphics, with local transcription, editable scene timelines, captions, narration fitting, audio mixing and checked MP4 delivery, rendered through HyperFrames and FFmpeg; also built into the Orkas desktop app. Editing, motion graphics, captions and transcription need no API keys; image, video and speech generation use your own provider accounts and ask before each paid request. Installs from source (Node.js 22+, pnpm, FFmpeg); every change re-renders the full video, and caption edits do not re-voice narration.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixelbolt</id>
@@ -356,12 +363,5 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-verify"/>
 <summary>Skill. Official WordPress skill for static and runtime verification of ability annotations, schemas, permissions, side effects, and repeated invocation behavior. Static checks alone cannot establish absence of side effects; execute runtime checks only in isolated development installations.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-plugin-directory-guidelines</id>
-<title>wp-plugin-directory-guidelines — WordPress Development</title>
-<updated>2026-12-01T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-plugin-directory-guidelines"/>
-<summary>Skill. Official WordPress skill for reviewing plugins against WordPress.org directory guidelines, including GPL compatibility, bundled libraries, plugin naming, trademarks, freemium restrictions, and evidence-based Plugin Check validation. Targets WordPress 7.0+; automated checks require a local WordPress environment, WP-CLI, and Plugin Check. Directory compliance does not establish application security.</summary>
 </entry>
 </feed>

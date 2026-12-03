@@ -10,6 +10,7 @@ Research history of the archive. Dates are when changes were published to this r
 - 4 more resources, now 222 (12 added today): Composer AI Agent Skill Plugin, Pixelbolt, Skills over MCP and Web Performance Engineer. 205 resources carry tags (596 in all); Composer AI Agent Skill Plugin and Skills over MCP are untagged. In the Type filter, a protocol extension counts as Reference and test fixtures as Toolkit.
 - Added dates: every entry now carries the day it joined the archive, on an `Added:` line in the canonical Markdown. The dates come from the archive's research history: the revisions of the Gist it began in (from 19 November 2026) and this repository's commits. The first 43 entries are dated 20 November 2026, when the Gist became this archive; the 12 of them in its first revision, a list of skills to test, had been noted the day before. The website shows each date under the entry's type and can list entries by Recently added, Oldest added, A–Z or Z–A; `resources.json` has an `added` field, `llms-full.txt` gives each date, and the feed uses it. `validate.py` checks the dates.
 - 3 more resources, now 225 (15 added today), from an external curated selection: AnyMachine, GameFactory-3A and GLSL Studies. 208 resources carry tags (609 in all); every entry has its Added date.
+- 1 more resource, now 226 (16 added today): OrkasVideoStudio, suggested in the first public issue. 209 resources carry tags (615 in all).
 
 ## 2 December 2026
 

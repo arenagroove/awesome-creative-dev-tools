@@ -169,6 +169,12 @@ Tags: Remotion, Animation
 Added: 2026-11-29  
 GitHub: <https://github.com/OrenFang/orencut>
 
+**OrkasVideoStudio** · `CLI + MCP server + skill collection + browser editor`  
+Agent-driven video production from existing footage and HTML/CSS motion graphics, with local transcription, editable scene timelines, captions, narration fitting, audio mixing and checked MP4 delivery, rendered through HyperFrames and FFmpeg; also built into the Orkas desktop app. Editing, motion graphics, captions and transcription need no API keys; image, video and speech generation use your own provider accounts and ask before each paid request. Installs from source (Node.js 22+, pnpm, FFmpeg); every change re-renders the full video, and caption edits do not re-voice narration.  
+Tags: CSS, HTML, HyperFrames, FFmpeg, Animation, Audio  
+Added: 2026-12-03  
+GitHub: <https://github.com/Orkas-AI/Orkas-VideoStudio>
+
 **Paper Vinyl** · `Skill + Blender rendering templates`  
 Creates music-synchronized miniature paper theatres on rotating vinyl records using Blender scene templates, timing instructions, and rendering scripts. Requires Blender, Python, and FFmpeg; early-stage, with predominantly Chinese documentation.  
 Tags: Blender, Animation, Audio  

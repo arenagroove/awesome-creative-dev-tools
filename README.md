@@ -5,7 +5,7 @@
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
 Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder · Less Rain GmbH.  
-**225 resources · 11 categories · 11 discovery sources · updated 3 December 2026**
+**226 resources · 11 categories · 11 discovery sources · updated 3 December 2026**
 
 [Searchable catalogue](https://arenagroove.github.io/awesome-creative-dev-tools/) · [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json) · [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml) · [Canonical source](Development-Creative-Resources.md) · [How resources are chosen](ABOUT.md)
 
@@ -13,7 +13,7 @@ Descriptions are based on each project's published documentation and source. The
 
 ## Contents
 
-- [Video & Motion Production](#video--motion-production) (31)
+- [Video & Motion Production](#video--motion-production) (32)
 - [Audio & Sound Design](#audio--sound-design) (4)
 - [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (22)
 - [Browser Inspection & Automation](#browser-inspection--automation) (11)
@@ -47,6 +47,7 @@ Descriptions are based on each project's published documentation and source. The
 - [OpenMotion](https://github.com/nexu-io/openmotion) `Application` — Open-source, agent-assisted motion-design studio for turning reference videos into editable motion graphics and exporting finished videos.
 - [Opus Video Skills](https://github.com/tuzhechen2005/opus-video-skills) `Skill collection + procedural video rendering engines` — Two code-driven video workflows for painted watercolour and ink animation using p5.js and p5.brush, and kinetic typography, particles, Three.js scenes, and procedural audio. Includes reusable renderers, storyboards, examples, and frame checks. Requires Node.js, Chrome, and FFmpeg; painted rendering can be slow without GPU acceleration.
 - [OrenCut](https://github.com/OrenFang/orencut) `Motion component library + skill` — Collection of 33 editable Remotion motion-design components with a browser studio for customization, ZIP downloads, and MP4 export. Predominantly Chinese documentation; silent output by design, and third-party assets retain their own licensing conditions.
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) `CLI + MCP server + skill collection + browser editor` — Agent-driven video production from existing footage and HTML/CSS motion graphics, with local transcription, editable scene timelines, captions, narration fitting, audio mixing and checked MP4 delivery, rendered through HyperFrames and FFmpeg; also built into the Orkas desktop app. Editing, motion graphics, captions and transcription need no API keys; image, video and speech generation use your own provider accounts and ask before each paid request. Installs from source (Node.js 22+, pnpm, FFmpeg); every change re-renders the full video, and caption edits do not re-voice narration.
 - [Paper Vinyl](https://github.com/Rain-dust/paper-vinyl) `Skill + Blender rendering templates` — Creates music-synchronized miniature paper theatres on rotating vinyl records using Blender scene templates, timing instructions, and rendering scripts. Requires Blender, Python, and FFmpeg; early-stage, with predominantly Chinese documentation.
 - [raea](https://github.com/shinyobjectz/raea) `Rendering engine + desktop application + CLI + skill collection` — Rust/Bevy GPU rendering engine for video, motion graphics, 3D scenes, and games from React/TypeScript compositions, with editable source and agent-oriented visual feedback. Performance claims remain independently unverified; Windows and Linux support is unstable.
 - [Remotion Skills](https://github.com/remotion-dev/skills) `Skill collection` — Official agent skills for React-based video production, including compositions, animation, captions, audio, previews, and rendering.

@@ -6,6 +6,7 @@ Research history of the archive. Dates are when changes were published to this r
 
 - 11 new resources, now 237 in 11 categories and 11 discovery sources: Bang Motion, Cadra, DESIGN:OS SVG Animation, Illustration to 3D Scene, Marble Drop MV, runout, SmartImposter WebGPU, svg-techo, Virtual Plotter, Vork and Vortex FX. 220 resources carry tags (670 in all, from 48).
 - 1 more resource, now 238 (12 added today): CutVoke, suggested by its author in a public issue. 221 resources carry tags (674 in all).
+- 4 more resources, now 242 (16 added today), from a review of the Awesome FFmpeg collection: Editly, FFmpeg Cheatsheet for Video Automation, GL Transitions and lottie-render. 225 resources carry tags (690 in all).
 
 ## 3 December 2026
 

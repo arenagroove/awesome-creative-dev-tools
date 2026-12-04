@@ -109,11 +109,23 @@ Tags: HTML, SVG, Animation, Explainers
 Added: 2026-12-04  
 GitHub: <https://github.com/jangtrinh/design-os-svg-animation>
 
+**Editly** · `JavaScript library + CLI + video editing framework`  
+Declarative video editing with editable JSON or JavaScript compositions, layered footage, images and titles, custom Canvas graphics, GLSL transitions, audio mixing and ducking, and low-resolution previews. Requires Node.js, FFmpeg, FFprobe, and native graphics dependencies; Windows support is documented, but installation and rendering remain untested. Latest reviewed release is a release candidate following a period of inactivity.  
+Tags: JavaScript, Canvas, Shaders, FFmpeg, Animation, Audio  
+Added: 2026-12-04  
+GitHub: <https://github.com/mifi/editly>
+
 **EffectCraft** · `Application + CLI + MCP server`  
 Open-source Rust motion-graphics and compositing application with editable JSON projects, scriptable effects and keyframes, headless rendering, and agent access to project structure and frames. Experimental; Windows support is less mature, and After Effects project files are not supported.  
 Tags: Animation, Visual Effects  
 Added: 2026-11-26  
 GitHub: <https://github.com/storytold/effectcraft>
+
+**FFmpeg Cheatsheet for Video Automation** · `Technical reference`  
+Categorized FFmpeg command examples and explanations for media processing and automated video workflows, with links to official documentation. Commands are described as manually tested by the maintainer; individual examples have not been independently verified.  
+Tags: FFmpeg, Documentation  
+Added: 2026-12-04  
+GitHub: <https://github.com/rendi-api/ffmpeg-cheatsheet>
 
 **FFmpeg Skill** · `Skill + MCP server`  
 Local, agent-operated video processing toolkit with 42 FFmpeg tools for cutting, joining, reframing, captions, audio, platform exports, and output verification; also exposes an MCP server.  
@@ -144,6 +156,12 @@ Library of 99 code-driven film styles across 15 categories, with demonstration f
 Tags: Canvas, Three.js, WebGL, Blender, Animation, Procedural Generation  
 Added: 2026-11-29  
 GitHub: <https://github.com/lemomo-ai/lemo-opuscar>
+
+**lottie-render** · `JavaScript library + CLI + self-hosted HTTP service`  
+Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected. CLI availability in the published npm package remains unverified.  
+Tags: JavaScript, FFmpeg, Animation  
+Added: 2026-12-04  
+GitHub: <https://github.com/steven-panxd/lottie-render>
 
 **Make the Film** · `Skill`  
 Renderer-independent filmmaking workflow emphasizing early tests of uncertain visual effects, a complete low-resolution workprint with synchronized sound, motion and continuity inspection, and final video checks for decoding, duration, audio synchronization, and loudness. Requires FFmpeg and FFprobe; provides production guidance rather than a rendering engine.  
@@ -779,6 +797,12 @@ Creates bespoke SVG icon families matching existing project design tokens and vi
 Tags: Python, SVG  
 Added: 2026-11-29  
 GitHub: <https://github.com/sergiobanhos/generate-icons>
+
+**GL Transitions** · `Shader library + skill + interactive reference`  
+Reusable image-transition shaders with configurable parameters, an interactive gallery and editor, WebGL and WebGPU implementations, shader translations, and agent guidance for integration and visual verification. Backend compatibility varies; FFmpeg integration requires a custom filter build. Most shaders are MIT licensed, with exceptions under BSD licenses.  
+Tags: WebGL, WebGPU, Shaders, Animation, Visual Effects  
+Added: 2026-12-04  
+GitHub: <https://github.com/gl-transitions/gl-transitions>
 
 **GLSL Studies** · `Procedural shader library`  
 Collection of over 450 procedural shader studies with GLSL source and rendered previews, covering terrain, water, atmospheric optics, volumetric effects, textiles, minerals, vegetation, and materials. Complements Shader Skills as a source of reusable implementations; rendering performance and suitability for specific projects require testing.  

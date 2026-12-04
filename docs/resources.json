@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 238,
+    "resources": 242,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -32,7 +32,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 38
+      "count": 41
     },
     {
       "id": "audio--sound-design",
@@ -57,7 +57,7 @@
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 34
+      "count": 35
     },
     {
       "id": "software-development--code-quality",
@@ -286,6 +286,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#designos-svg-animation"
     },
     {
+      "id": "editly",
+      "name": "Editly",
+      "url": "https://github.com/mifi/editly",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "JavaScript library + CLI + video editing framework",
+      "facets": [
+        "CLI",
+        "Library",
+        "Framework"
+      ],
+      "tags": [
+        "JavaScript",
+        "Canvas",
+        "Shaders",
+        "FFmpeg",
+        "Animation",
+        "Audio"
+      ],
+      "description": "Declarative video editing with editable JSON or JavaScript compositions, layered footage, images and titles, custom Canvas graphics, GLSL transitions, audio mixing and ducking, and low-resolution previews. Requires Node.js, FFmpeg, FFprobe, and native graphics dependencies; Windows support is documented, but installation and rendering remain untested. Latest reviewed release is a release candidate following a period of inactivity.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#editly"
+    },
+    {
       "id": "effectcraft",
       "name": "EffectCraft",
       "url": "https://github.com/storytold/effectcraft",
@@ -306,6 +332,26 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#effectcraft"
+    },
+    {
+      "id": "ffmpeg-cheatsheet-for-video-automation",
+      "name": "FFmpeg Cheatsheet for Video Automation",
+      "url": "https://github.com/rendi-api/ffmpeg-cheatsheet",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Technical reference",
+      "facets": [
+        "Reference"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Documentation"
+      ],
+      "description": "Categorized FFmpeg command examples and explanations for media processing and automated video workflows, with links to official documentation. Commands are described as manually tested by the maintainer; individual examples have not been independently verified.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ffmpeg-cheatsheet-for-video-automation"
     },
     {
       "id": "ffmpeg-skill",
@@ -420,6 +466,28 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#lemo-opuscar"
+    },
+    {
+      "id": "lottie-render",
+      "name": "lottie-render",
+      "url": "https://github.com/steven-panxd/lottie-render",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "JavaScript library + CLI + self-hosted HTTP service",
+      "facets": [
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "FFmpeg",
+        "Animation"
+      ],
+      "description": "Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected. CLI availability in the published npm package remains unverified.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#lottie-render"
     },
     {
       "id": "make-the-film",
@@ -2738,6 +2806,31 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#generate-icons"
+    },
+    {
+      "id": "gl-transitions",
+      "name": "GL Transitions",
+      "url": "https://github.com/gl-transitions/gl-transitions",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Shader library + skill + interactive reference",
+      "facets": [
+        "Skill",
+        "Library",
+        "Reference"
+      ],
+      "tags": [
+        "WebGL",
+        "WebGPU",
+        "Shaders",
+        "Animation",
+        "Visual Effects"
+      ],
+      "description": "Reusable image-transition shaders with configurable parameters, an interactive gallery and editor, WebGL and WebGPU implementations, shader translations, and agent guidance for integration and visual verification. Backend compatibility varies; FFmpeg integration requires a custom filter build. Most shaders are MIT licensed, with exceptions under BSD licenses.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#gl-transitions"
     },
     {
       "id": "glsl-studies",

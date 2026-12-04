@@ -12,7 +12,7 @@
 <title>Catalogue updated 4 December 2026</title>
 <updated>2026-12-04T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>238 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>242 resources in 11 categories, plus 11 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#bang-motion</id>
@@ -43,11 +43,39 @@
 <summary>Skill + CLI + vector animation engine. Deterministic vector animation pipeline with a structured motion representation, virtual clock, interactive HTML playback, and 60 fps video exports. Includes timeline, frame-timing, cursor-alignment, and output validation for animated tutorials and technical illustrations. Early-stage; PolyForm Shield 1.0.0 permits client work subject to restrictions on competing products.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#editly</id>
+<title>Editly — Video &amp; Motion Production</title>
+<updated>2026-12-04T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#editly"/>
+<summary>JavaScript library + CLI + video editing framework. Declarative video editing with editable JSON or JavaScript compositions, layered footage, images and titles, custom Canvas graphics, GLSL transitions, audio mixing and ducking, and low-resolution previews. Requires Node.js, FFmpeg, FFprobe, and native graphics dependencies; Windows support is documented, but installation and rendering remain untested. Latest reviewed release is a release candidate following a period of inactivity.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ffmpeg-cheatsheet-for-video-automation</id>
+<title>FFmpeg Cheatsheet for Video Automation — Video &amp; Motion Production</title>
+<updated>2026-12-04T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ffmpeg-cheatsheet-for-video-automation"/>
+<summary>Technical reference. Categorized FFmpeg command examples and explanations for media processing and automated video workflows, with links to official documentation. Commands are described as manually tested by the maintainer; individual examples have not been independently verified.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#gl-transitions</id>
+<title>GL Transitions — Design &amp; Visual Effects</title>
+<updated>2026-12-04T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#gl-transitions"/>
+<summary>Shader library + skill + interactive reference. Reusable image-transition shaders with configurable parameters, an interactive gallery and editor, WebGL and WebGPU implementations, shader translations, and agent guidance for integration and visual verification. Backend compatibility varies; FFmpeg integration requires a custom filter build. Most shaders are MIT licensed, with exceptions under BSD licenses.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#illustration-to-3d-scene</id>
 <title>Illustration to 3D Scene — 3D &amp; Technical Visualization</title>
 <updated>2026-12-04T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#illustration-to-3d-scene"/>
 <summary>Skill + procedural modelling toolkit + visual verification tools. Reconstructs isometric illustrations as animated 3D environments through reference-point camera calibration, ground and path extraction, procedural geometry, coordinated motion, and rendered reference comparisons. Example uses React Three Fiber; methodology is transferable. Published demonstration uses a synthetic reference with known geometry; arbitrary illustration reconstruction remains unverified.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#lottie-render</id>
+<title>lottie-render — Video &amp; Motion Production</title>
+<updated>2026-12-04T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#lottie-render"/>
+<summary>JavaScript library + CLI + self-hosted HTTP service. Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected. CLI availability in the published npm package remains unverified.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#marble-drop-mv</id>
@@ -335,33 +363,5 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-security-audit"/>
 <summary>Skill + Claude plugin. WordPress security auditing workflow with remote HTTP inspection and deeper SSH/WP-CLI checks for security headers, public file exposure, core checksums, plugin and theme vulnerabilities, file permissions, and suspicious files or accounts. Early-stage; read-only instructions are not sandbox enforcement, and version-based findings require verification. Use restricted credentials.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-ability-development</id>
-<title>wp-ability-development — WordPress Development</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-ability-development"/>
-<summary>Skill. Official WordPress skill for designing ability contracts, including input and output schemas, caller requirements, behavior, permissions, and compatibility with existing consumers. Complements ability registration, audit, and verification workflows.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#agentcad</id>
-<title>agentcad — 3D &amp; Technical Visualization</title>
-<updated>2026-12-01T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#agentcad"/>
-<summary>CLI + MCP server + skill. Local parametric CAD workflow using Python and build123d, with editable modeling scripts, STEP and mesh exports, geometric measurements, version comparisons, validation, and browser previews. Python 3.12 recommended; geometric validation does not establish structural strength or manufacturability. Published effectiveness results are limited to specific model and release configurations.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#brad-frost-skills</id>
-<title>Brad Frost Skills — Software Development &amp; Code Quality</title>
-<updated>2026-12-01T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#brad-frost-skills"/>
-<summary>Skill collection. Design-system engineering skills for auditing existing systems, agent constraints, design-token architecture, component adoption, interface reconstruction, and usability, accessibility, and performance reviews. Separates advisory instructions from enforceable checks; some workflows assume Storybook. Select framework-independent skills where appropriate.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cad-to-3d</id>
-<title>CAD to 3D — 3D &amp; Technical Visualization</title>
-<updated>2026-12-01T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cad-to-3d"/>
-<summary>Skill + Three.js toolkit. Converts architectural CAD floor plans into interactive monochromatic Three.js building models using vector extraction from PDF/DXF, geometry reconstruction, multistorey layouts, 1:1 floor-plan comparisons, and verification screenshots. Requires appropriately prepared drawings; accuracy for arbitrary plans is unverified. Documentation predominantly Chinese.</summary>
 </entry>
 </feed>

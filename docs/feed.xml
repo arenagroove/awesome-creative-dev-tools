@@ -12,7 +12,7 @@
 <title>Catalogue updated 4 December 2026</title>
 <updated>2026-12-04T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>237 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>238 resources in 11 categories, plus 11 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#bang-motion</id>
@@ -27,6 +27,13 @@
 <updated>2026-12-04T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cadra"/>
 <summary>3D animation framework + visual studio + CLI + MCP server. Three.js and WebGPU animation framework with shared editable scene descriptions for programmatic, agent-assisted, and visual timeline editing. Documents deterministic frame rendering, WebGL2 fallback, keyframes, audio synchronization, parallel rendering, and resumable render jobs. Complex monorepo; preview and headless rendering parity remains unverified, and external media generation requires provider access.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cutvoke</id>
+<title>CutVoke — Video &amp; Motion Production</title>
+<updated>2026-12-04T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cutvoke"/>
+<summary>Application + CLI + MCP server + skill. Local-first, non-destructive multitrack video editor whose MCP server, CLI and HTTP API edit the same timeline as its desktop interface, with transcript-based cuts, editable captions, keyframes, masks and compositing, reusable effect recipes, audio mixing and ducking, and FFmpeg export. Agent edits are checked against the current project revision, and the editor can take over from an agent at any time. Preview desktop packages for Windows, macOS and Linux bundle FFmpeg; intermittent playback timeouts and keyframe misalignment after some trims remain, macOS packages are not notarized, and real MCP-client installation is not yet validated.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#designos-svg-animation</id>
@@ -356,12 +363,5 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cad-to-3d"/>
 <summary>Skill + Three.js toolkit. Converts architectural CAD floor plans into interactive monochromatic Three.js building models using vector extraction from PDF/DXF, geometry reconstruction, multistorey layouts, 1:1 floor-plan comparisons, and verification screenshots. Requires appropriately prepared drawings; accuracy for arbitrary plans is unverified. Documentation predominantly Chinese.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#earshot</id>
-<title>Earshot — Audio &amp; Sound Design</title>
-<updated>2026-12-01T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#earshot"/>
-<summary>CLI + agent skills + Claude plugin. Local sound-design and audio-analysis toolkit combining procedural synthesis with sound designs derived from public-domain recordings, including acoustic measurements, classification, texture synthesis, soundtrack assembly, and mastering. Finite sound catalogue; does not generate speech, singing, or complete melodies. Complex mixes and subjective quality require listening tests.</summary>
 </entry>
 </feed>

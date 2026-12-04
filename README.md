@@ -5,7 +5,7 @@
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
 Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder · Less Rain GmbH.  
-**237 resources · 11 categories · 11 discovery sources · updated 4 December 2026**
+**238 resources · 11 categories · 11 discovery sources · updated 4 December 2026**
 
 [Searchable catalogue](https://arenagroove.github.io/awesome-creative-dev-tools/) · [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json) · [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml) · [Canonical source](Development-Creative-Resources.md) · [How resources are chosen](ABOUT.md)
 
@@ -13,7 +13,7 @@ Descriptions are based on each project's published documentation and source. The
 
 ## Contents
 
-- [Video & Motion Production](#video--motion-production) (37)
+- [Video & Motion Production](#video--motion-production) (38)
 - [Audio & Sound Design](#audio--sound-design) (4)
 - [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (23)
 - [Browser Inspection & Automation](#browser-inspection--automation) (11)
@@ -35,6 +35,7 @@ Descriptions are based on each project's published documentation and source. The
 - [Animation Styles](https://github.com/deenukhan/animation-styles) `Skill + Remotion toolkit` — Comparative library of 39 procedural animation styles with editable SVG and Canvas implementations of the same short scene, including printmaking, painting, paper, and generative techniques. Demonstrated examples are short and silent; complex storytelling remains unverified.
 - [Bang Motion](https://github.com/bangtutorial/bang-motion) `Skill + Claude plugin + HTML rendering toolkit` — Browser-based motion graphics workflow with 19 opening concepts, six explainer styles, editable HTML output, and frame-by-frame MP4 rendering. Emphasizes art direction, composition, narrative, rhythm, and brand-specific motion. Some styles require supplied or externally generated assets; creative quality depends on the agent and source material.
 - [Cadra](https://github.com/YASSERRMD/Cadra) `3D animation framework + visual studio + CLI + MCP server` — Three.js and WebGPU animation framework with shared editable scene descriptions for programmatic, agent-assisted, and visual timeline editing. Documents deterministic frame rendering, WebGL2 fallback, keyframes, audio synchronization, parallel rendering, and resumable render jobs. Complex monorepo; preview and headless rendering parity remains unverified, and external media generation requires provider access.
+- [CutVoke](https://github.com/frankShan001/CutVoke) `Application + CLI + MCP server + skill` — Local-first, non-destructive multitrack video editor whose MCP server, CLI and HTTP API edit the same timeline as its desktop interface, with transcript-based cuts, editable captions, keyframes, masks and compositing, reusable effect recipes, audio mixing and ducking, and FFmpeg export. Agent edits are checked against the current project revision, and the editor can take over from an agent at any time. Preview desktop packages for Windows, macOS and Linux bundle FFmpeg; intermittent playback timeouts and keyframe misalignment after some trims remain, macOS packages are not notarized, and real MCP-client installation is not yet validated.
 - [DESIGN:OS SVG Animation](https://github.com/jangtrinh/design-os-svg-animation) `Skill + CLI + vector animation engine` — Deterministic vector animation pipeline with a structured motion representation, virtual clock, interactive HTML playback, and 60 fps video exports. Includes timeline, frame-timing, cursor-alignment, and output validation for animated tutorials and technical illustrations. Early-stage; PolyForm Shield 1.0.0 permits client work subject to restrictions on competing products.
 - [EffectCraft](https://github.com/storytold/effectcraft) `Application + CLI + MCP server` — Open-source Rust motion-graphics and compositing application with editable JSON projects, scriptable effects and keyframes, headless rendering, and agent access to project structure and frames. Experimental; Windows support is less mature, and After Effects project files are not supported.
 - [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) `Skill + MCP server` — Local, agent-operated video processing toolkit with 42 FFmpeg tools for cutting, joining, reframing, captions, audio, platform exports, and output verification; also exposes an MCP server.

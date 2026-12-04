@@ -2,7 +2,7 @@
 
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
-Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 237 resources in 11 categories and 11 discovery sources, updated 2026-12-04.
+Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 238 resources in 11 categories and 11 discovery sources, updated 2026-12-04.
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -16,7 +16,7 @@ Descriptions are based on each project's published documentation and source. The
 
 ## Categories
 
-- [Video & Motion Production](https://arenagroove.github.io/awesome-creative-dev-tools/#video--motion-production): 37 entries
+- [Video & Motion Production](https://arenagroove.github.io/awesome-creative-dev-tools/#video--motion-production): 38 entries
 - [Audio & Sound Design](https://arenagroove.github.io/awesome-creative-dev-tools/#audio--sound-design): 4 entries
 - [Web Animation & Interactive Experiences](https://arenagroove.github.io/awesome-creative-dev-tools/#web-animation--interactive-experiences): 23 entries
 - [Browser Inspection & Automation](https://arenagroove.github.io/awesome-creative-dev-tools/#browser-inspection--automation): 11 entries

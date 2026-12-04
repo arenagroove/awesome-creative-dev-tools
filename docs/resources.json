@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 237,
+    "resources": 238,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -32,7 +32,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 37
+      "count": 38
     },
     {
       "id": "audio--sound-design",
@@ -235,6 +235,31 @@
       "added": "2026-12-04",
       "listed": "2026-12-04",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cadra"
+    },
+    {
+      "id": "cutvoke",
+      "name": "CutVoke",
+      "url": "https://github.com/frankShan001/CutVoke",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Application + CLI + MCP server + skill",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Animation",
+        "Visual Effects",
+        "Audio"
+      ],
+      "description": "Local-first, non-destructive multitrack video editor whose MCP server, CLI and HTTP API edit the same timeline as its desktop interface, with transcript-based cuts, editable captions, keyframes, masks and compositing, reusable effect recipes, audio mixing and ducking, and FFmpeg export. Agent edits are checked against the current project revision, and the editor can take over from an agent at any time. Preview desktop packages for Windows, macOS and Linux bundle FFmpeg; intermittent playback timeouts and keyframe misalignment after some trims remain, macOS packages are not notarized, and real MCP-client installation is not yet validated.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cutvoke"
     },
     {
       "id": "designos-svg-animation",

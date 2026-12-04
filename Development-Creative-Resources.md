@@ -97,6 +97,12 @@ Tags: TypeScript, Three.js, WebGL, WebGPU, Animation, Audio
 Added: 2026-12-04  
 GitHub: <https://github.com/YASSERRMD/Cadra>
 
+**CutVoke** · `Application + CLI + MCP server + skill`  
+Local-first, non-destructive multitrack video editor whose MCP server, CLI and HTTP API edit the same timeline as its desktop interface, with transcript-based cuts, editable captions, keyframes, masks and compositing, reusable effect recipes, audio mixing and ducking, and FFmpeg export. Agent edits are checked against the current project revision, and the editor can take over from an agent at any time. Preview desktop packages for Windows, macOS and Linux bundle FFmpeg; intermittent playback timeouts and keyframe misalignment after some trims remain, macOS packages are not notarized, and real MCP-client installation is not yet validated.  
+Tags: FFmpeg, Animation, Visual Effects, Audio  
+Added: 2026-12-04  
+GitHub: <https://github.com/frankShan001/CutVoke>
+
 **DESIGN:OS SVG Animation** · `Skill + CLI + vector animation engine`  
 Deterministic vector animation pipeline with a structured motion representation, virtual clock, interactive HTML playback, and 60 fps video exports. Includes timeline, frame-timing, cursor-alignment, and output validation for animated tutorials and technical illustrations. Early-stage; PolyForm Shield 1.0.0 permits client work subject to restrictions on competing products.  
 Tags: HTML, SVG, Animation, Explainers  

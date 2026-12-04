@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 226,
+    "resources": 237,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -32,7 +32,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 32
+      "count": 37
     },
     {
       "id": "audio--sound-design",
@@ -42,7 +42,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 22
+      "count": 23
     },
     {
       "id": "browser-inspection--automation",
@@ -52,12 +52,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 30
+      "count": 34
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 33
+      "count": 34
     },
     {
       "id": "software-development--code-quality",
@@ -181,6 +181,84 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animation-styles"
+    },
+    {
+      "id": "bang-motion",
+      "name": "Bang Motion",
+      "url": "https://github.com/bangtutorial/bang-motion",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + Claude plugin + HTML rendering toolkit",
+      "facets": [
+        "Skill",
+        "Plugin",
+        "Toolkit"
+      ],
+      "tags": [
+        "CSS",
+        "HTML",
+        "SVG",
+        "Animation",
+        "Illustration",
+        "Typography",
+        "Explainers"
+      ],
+      "description": "Browser-based motion graphics workflow with 19 opening concepts, six explainer styles, editable HTML output, and frame-by-frame MP4 rendering. Emphasizes art direction, composition, narrative, rhythm, and brand-specific motion. Some styles require supplied or externally generated assets; creative quality depends on the agent and source material.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bang-motion"
+    },
+    {
+      "id": "cadra",
+      "name": "Cadra",
+      "url": "https://github.com/YASSERRMD/Cadra",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "3D animation framework + visual studio + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application",
+        "Framework"
+      ],
+      "tags": [
+        "TypeScript",
+        "Three.js",
+        "WebGL",
+        "WebGPU",
+        "Animation",
+        "Audio"
+      ],
+      "description": "Three.js and WebGPU animation framework with shared editable scene descriptions for programmatic, agent-assisted, and visual timeline editing. Documents deterministic frame rendering, WebGL2 fallback, keyframes, audio synchronization, parallel rendering, and resumable render jobs. Complex monorepo; preview and headless rendering parity remains unverified, and external media generation requires provider access.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cadra"
+    },
+    {
+      "id": "designos-svg-animation",
+      "name": "DESIGN:OS SVG Animation",
+      "url": "https://github.com/jangtrinh/design-os-svg-animation",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + CLI + vector animation engine",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Toolkit"
+      ],
+      "tags": [
+        "HTML",
+        "SVG",
+        "Animation",
+        "Explainers"
+      ],
+      "description": "Deterministic vector animation pipeline with a structured motion representation, virtual clock, interactive HTML playback, and 60 fps video exports. Includes timeline, frame-timing, cursor-alignment, and output validation for animated tutorials and technical illustrations. Early-stage; PolyForm Shield 1.0.0 permits client work subject to restrictions on competing products.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#designos-svg-animation"
     },
     {
       "id": "effectcraft",
@@ -360,6 +438,29 @@
       "added": "2026-11-27",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#makemyclip-editor"
+    },
+    {
+      "id": "marble-drop-mv",
+      "name": "Marble Drop MV",
+      "url": "https://github.com/GordenSun/marble-drop-mv",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + procedural video rendering toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Animation",
+        "Procedural Generation",
+        "Audio"
+      ],
+      "description": "Creates music-synchronized 3D marble-drop animations with procedural objects, editable JSON scene plans, browser previews, contact sheets, and local FFmpeg rendering. Vocal timing is approximate; optional Demucs processing supports vocal isolation. Windows setup is documented; documentation is predominantly Chinese.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#marble-drop-mv"
     },
     {
       "id": "motion-director",
@@ -810,6 +911,29 @@
       "added": "2026-11-30",
       "listed": "2026-11-30",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#video-talkcraft"
+    },
+    {
+      "id": "vork",
+      "name": "Vork",
+      "url": "https://github.com/voyager-so/vork",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "GPU rendering engine + CLI + skill",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Toolkit"
+      ],
+      "tags": [
+        "Shaders",
+        "Animation",
+        "Visual Effects"
+      ],
+      "description": "Rust-based Vulkan and Metal rendering engine for editable JSON scenes, particles, path tracing, typography, footage compositing, and GPU previews. Native Windows support is documented for compatible NVIDIA GPUs. Source-available and free during the research preview; published performance comparisons use differing rendering settings and remain independently unverified.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vork"
     },
     {
       "id": "audio-as-code",
@@ -1398,6 +1522,30 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tegaki"
     },
     {
+      "id": "virtual-plotter",
+      "name": "Virtual Plotter",
+      "url": "https://github.com/KilledByAPixel/VirtualPlotter",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Interactive browser application + creative coding reference",
+      "facets": [
+        "Application",
+        "Reference"
+      ],
+      "tags": [
+        "SVG",
+        "Three.js",
+        "Animation",
+        "Generative Art",
+        "Audio"
+      ],
+      "description": "Virtual 3D pen plotter that draws imported SVG artwork on simulated paper with different pen types, ink depletion, layered drawings, mechanical movements, and machine sounds. A creative reference for simulating physical artistic processes, not physical plotter-control software. GPL-3.0 licensing applies to code reuse.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#virtual-plotter"
+    },
+    {
       "id": "agent-browser",
       "name": "Agent Browser",
       "url": "https://github.com/vercel-labs/agent-browser",
@@ -1892,6 +2040,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#globestudio"
     },
     {
+      "id": "illustration-to-3d-scene",
+      "name": "Illustration to 3D Scene",
+      "url": "https://github.com/patrikherak/illustration-to-3d-scene",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + procedural modelling toolkit + visual verification tools",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Three.js",
+        "React",
+        "Animation",
+        "Procedural Generation",
+        "Isometric",
+        "Reference Reconstruction"
+      ],
+      "description": "Reconstructs isometric illustrations as animated 3D environments through reference-point camera calibration, ground and path extraction, procedural geometry, coordinated motion, and rendered reference comparisons. Example uses React Three Fiber; methodology is transferable. Published demonstration uses a synthetic reference with known geometry; arbitrary illustration reconstruction remains unverified.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#illustration-to-3d-scene"
+    },
+    {
       "id": "img2threejs",
       "name": "img2threejs",
       "url": "https://github.com/img2threejs/img2threejs",
@@ -2093,6 +2267,28 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pop-up-pro"
     },
     {
+      "id": "runout",
+      "name": "runout",
+      "url": "https://github.com/Axial-Compute/runout",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Python library + CLI",
+      "facets": [
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "Python",
+        "CAD",
+        "Testing"
+      ],
+      "description": "Geometry verification for mechanical assemblies using NVIDIA Warp, including clearance, collisions, overlap volumes, continuous disassembly checks, rigid-body poses, and wall thickness. GPU acceleration requires CUDA; CPU and NumPy fallbacks are available. Requires Python 3.10+ and additional dependencies for some CAD formats; does not establish structural or physical accuracy.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#runout"
+    },
+    {
       "id": "sand3d",
       "name": "Sand3D",
       "url": "https://github.com/Sandflow-ai/sand3d",
@@ -2113,6 +2309,27 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sand3d"
+    },
+    {
+      "id": "smartimposter-webgpu",
+      "name": "SmartImposter WebGPU",
+      "url": "https://github.com/SamG-Coder/SmartImposter-WebGPU",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Graphics implementation + technical reference",
+      "facets": [
+        "Reference"
+      ],
+      "tags": [
+        "WebGPU",
+        "Shaders",
+        "Performance"
+      ],
+      "description": "Large-scale forest rendering in WebGPU using Rust and WebAssembly, combining geometry, depth-based impostors, distance-dependent rendering, and GPU compute. Includes visual comparisons, performance measurements, and documented engineering trade-offs. Not a drop-in Three.js library; demo downloads are substantial, and published benchmarks are hardware-specific.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#smartimposter-webgpu"
     },
     {
       "id": "stack-diagram",
@@ -2272,6 +2489,32 @@
       "added": "2026-11-30",
       "listed": "2026-11-30",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-wolffe"
+    },
+    {
+      "id": "vortex-fx",
+      "name": "Vortex FX",
+      "url": "https://github.com/wieslawsoltes/VortexFX",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Browser application + procedural 3D engine",
+      "facets": [
+        "Application",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "WebGL",
+        "WebGPU",
+        "Animation",
+        "Procedural Generation"
+      ],
+      "description": "Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vortex-fx"
     },
     {
       "id": "webgpu-threejs-tsl",
@@ -2967,6 +3210,31 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg-skills"
+    },
+    {
+      "id": "svg-techo",
+      "name": "svg-techo",
+      "url": "https://github.com/licher255/svg-techo",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "JavaScript library + skill",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "SVG",
+        "WebGL",
+        "Animation",
+        "Procedural Generation",
+        "Visual Effects"
+      ],
+      "description": "Deterministic procedural graphics library with 19 SVG generators and additional WebGL effects for graphic textures, animated backgrounds, technical overlays, and decorative materials. Includes seeded randomness, time and parameter controls, reusable JavaScript, TypeScript declarations, and examples without runtime npm dependencies. Very early-stage; production readiness remains unverified.",
+      "added": "2026-12-04",
+      "listed": "2026-12-04",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg-techo"
     },
     {
       "id": "text-to-lottie",

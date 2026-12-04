@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-03"
+updated: "2026-12-04"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 3 December 2026
+**Last updated:** 4 December 2026
 
 ## Contents
 
@@ -84,6 +84,24 @@ Comparative library of 39 procedural animation styles with editable SVG and Canv
 Tags: SVG, Canvas, Remotion, Animation, Procedural Generation  
 Added: 2026-11-29  
 GitHub: <https://github.com/deenukhan/animation-styles>
+
+**Bang Motion** · `Skill + Claude plugin + HTML rendering toolkit`  
+Browser-based motion graphics workflow with 19 opening concepts, six explainer styles, editable HTML output, and frame-by-frame MP4 rendering. Emphasizes art direction, composition, narrative, rhythm, and brand-specific motion. Some styles require supplied or externally generated assets; creative quality depends on the agent and source material.  
+Tags: CSS, HTML, SVG, Animation, Illustration, Typography, Explainers  
+Added: 2026-12-04  
+GitHub: <https://github.com/bangtutorial/bang-motion>
+
+**Cadra** · `3D animation framework + visual studio + CLI + MCP server`  
+Three.js and WebGPU animation framework with shared editable scene descriptions for programmatic, agent-assisted, and visual timeline editing. Documents deterministic frame rendering, WebGL2 fallback, keyframes, audio synchronization, parallel rendering, and resumable render jobs. Complex monorepo; preview and headless rendering parity remains unverified, and external media generation requires provider access.  
+Tags: TypeScript, Three.js, WebGL, WebGPU, Animation, Audio  
+Added: 2026-12-04  
+GitHub: <https://github.com/YASSERRMD/Cadra>
+
+**DESIGN:OS SVG Animation** · `Skill + CLI + vector animation engine`  
+Deterministic vector animation pipeline with a structured motion representation, virtual clock, interactive HTML playback, and 60 fps video exports. Includes timeline, frame-timing, cursor-alignment, and output validation for animated tutorials and technical illustrations. Early-stage; PolyForm Shield 1.0.0 permits client work subject to restrictions on competing products.  
+Tags: HTML, SVG, Animation, Explainers  
+Added: 2026-12-04  
+GitHub: <https://github.com/jangtrinh/design-os-svg-animation>
 
 **EffectCraft** · `Application + CLI + MCP server`  
 Open-source Rust motion-graphics and compositing application with editable JSON projects, scriptable effects and keyframes, headless rendering, and agent access to project structure and frames. Experimental; Windows support is less mature, and After Effects project files are not supported.  
@@ -132,6 +150,12 @@ Local non-destructive video editor with transcript-based editing, captions, sile
 Tags: FFmpeg  
 Added: 2026-11-27  
 GitHub: <https://github.com/MakeMyClip/editor>
+
+**Marble Drop MV** · `Skill + procedural video rendering toolkit`  
+Creates music-synchronized 3D marble-drop animations with procedural objects, editable JSON scene plans, browser previews, contact sheets, and local FFmpeg rendering. Vocal timing is approximate; optional Demucs processing supports vocal isolation. Windows setup is documented; documentation is predominantly Chinese.  
+Tags: FFmpeg, Animation, Procedural Generation, Audio  
+Added: 2026-12-04  
+GitHub: <https://github.com/GordenSun/marble-drop-mv>
 
 **Motion Director** · `Skill + rendering engine`  
 Generates short animated videos with music and local MP4 rendering without Remotion or a video-generation API; experimental alternative to existing motion-production workflows.  
@@ -250,6 +274,12 @@ Narration-driven explanatory video production with motion recipes, word-level au
 Tags: Remotion, Animation, Audio, Explainers  
 Added: 2026-11-30  
 GitHub: <https://github.com/Vincentwei1021/video-talkcraft>
+
+**Vork** · `GPU rendering engine + CLI + skill`  
+Rust-based Vulkan and Metal rendering engine for editable JSON scenes, particles, path tracing, typography, footage compositing, and GPU previews. Native Windows support is documented for compatible NVIDIA GPUs. Source-available and free during the research preview; published performance comparisons use differing rendering settings and remain independently unverified.  
+Tags: Shaders, Animation, Visual Effects  
+Added: 2026-12-04  
+GitHub: <https://github.com/voyager-so/vork>
 
 
 ## Audio & Sound Design
@@ -413,6 +443,12 @@ Tags: JavaScript, Web Components, Animation, Typography
 Added: 2026-11-26  
 GitHub: <https://github.com/gkurt/tegaki>
 
+**Virtual Plotter** · `Interactive browser application + creative coding reference`  
+Virtual 3D pen plotter that draws imported SVG artwork on simulated paper with different pen types, ink depletion, layered drawings, mechanical movements, and machine sounds. A creative reference for simulating physical artistic processes, not physical plotter-control software. GPL-3.0 licensing applies to code reuse.  
+Tags: SVG, Three.js, Animation, Generative Art, Audio  
+Added: 2026-12-04  
+GitHub: <https://github.com/KilledByAPixel/VirtualPlotter>
+
 
 ## Browser Inspection & Automation
 
@@ -556,6 +592,12 @@ Tags: SVG, Web Components, Animation, Data Visualization
 Added: 2026-11-30  
 GitHub: <https://github.com/alevizio/globestudio>
 
+**Illustration to 3D Scene** · `Skill + procedural modelling toolkit + visual verification tools`  
+Reconstructs isometric illustrations as animated 3D environments through reference-point camera calibration, ground and path extraction, procedural geometry, coordinated motion, and rendered reference comparisons. Example uses React Three Fiber; methodology is transferable. Published demonstration uses a synthetic reference with known geometry; arbitrary illustration reconstruction remains unverified.  
+Tags: Python, Three.js, React, Animation, Procedural Generation, Isometric, Reference Reconstruction  
+Added: 2026-12-04  
+GitHub: <https://github.com/patrikherak/illustration-to-3d-scene>
+
 **img2threejs** · `Skill + procedural Three.js reconstruction toolkit`  
 Agent-guided reconstruction of reference images into procedural Three.js geometry, materials, shaders, and animation hierarchies, with multi-view silhouette analysis, render comparisons, and confidence reporting. Generates TypeScript factories; not automatic photogrammetry, and hidden geometry cannot be reliably inferred from a single image. Complex models may require substantial agent usage.  
 Tags: TypeScript, Three.js, Shaders, Procedural Generation, Reference Reconstruction  
@@ -610,11 +652,23 @@ Tags: SVG, Blender, Animation
 Added: 2026-11-21  
 GitHub: <https://github.com/Liatach/Pop-UpPro>
 
+**runout** · `Python library + CLI`  
+Geometry verification for mechanical assemblies using NVIDIA Warp, including clearance, collisions, overlap volumes, continuous disassembly checks, rigid-body poses, and wall thickness. GPU acceleration requires CUDA; CPU and NumPy fallbacks are available. Requires Python 3.10+ and additional dependencies for some CAD formats; does not establish structural or physical accuracy.  
+Tags: Python, CAD, Testing  
+Added: 2026-12-04  
+GitHub: <https://github.com/Axial-Compute/runout>
+
 **Sand3D** · `Python library`  
 Blender-based parametric modeling library for geometry, materials, articulated assemblies, and exports including GLB, URDF, USD, IFC, OBJ, and STL. Requires compatible Python and bpy versions; articulation does not establish physical accuracy.  
 Tags: Python, Blender, Procedural Generation, CAD  
 Added: 2026-11-29  
 GitHub: <https://github.com/Sandflow-ai/sand3d>
+
+**SmartImposter WebGPU** · `Graphics implementation + technical reference`  
+Large-scale forest rendering in WebGPU using Rust and WebAssembly, combining geometry, depth-based impostors, distance-dependent rendering, and GPU compute. Includes visual comparisons, performance measurements, and documented engineering trade-offs. Not a drop-in Three.js library; demo downloads are substantial, and published benchmarks are hardware-specific.  
+Tags: WebGPU, Shaders, Performance  
+Added: 2026-12-04  
+GitHub: <https://github.com/SamG-Coder/SmartImposter-WebGPU>
 
 **stack-diagram** · `Skill`  
 Turns a plain-language description of your stack into an architecture diagram with official logos.  
@@ -658,6 +712,12 @@ GitHub: <https://github.com/emiliodominguez/threejs-skills>
 Tags: JavaScript, Three.js, WebGPU, Shaders, Procedural Generation, Physics  
 Added: 2026-11-30  
 GitHub: <https://github.com/wolffe/three.js-skills>
+
+**Vortex FX** · `Browser application + procedural 3D engine`  
+Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing.  
+Tags: JavaScript, CSS, HTML, WebGL, WebGPU, Animation, Procedural Generation  
+Added: 2026-12-04  
+GitHub: <https://github.com/wieslawsoltes/VortexFX>
 
 **WebGPU Three.js TSL** · `Skill`  
 Guidance and examples for Three.js WebGPU and TSL, including GPU compute, particles, node materials, post-processing, and GPU-based simulations. Check compatibility with the current Three.js version.  
@@ -845,6 +905,12 @@ Three skills for illustration planning, editable vector illustration, and image-
 Tags: Python, SVG, Illustration, Reference Reconstruction  
 Added: 2026-11-26  
 GitHub: <https://github.com/syi0808/svg-skills>
+
+**svg-techo** · `JavaScript library + skill`  
+Deterministic procedural graphics library with 19 SVG generators and additional WebGL effects for graphic textures, animated backgrounds, technical overlays, and decorative materials. Includes seeded randomness, time and parameter controls, reusable JavaScript, TypeScript declarations, and examples without runtime npm dependencies. Very early-stage; production readiness remains unverified.  
+Tags: JavaScript, SVG, WebGL, Animation, Procedural Generation, Visual Effects  
+Added: 2026-12-04  
+GitHub: <https://github.com/licher255/svg-techo>
 
 **Text-to-Lottie** · `Skill + animation framework + preview studio`  
 Creates editable Lottie JSON animations through coding agents, with a local live-preview studio, timeline scrubbing, SVG-based source material, customization controls, and HTML embedding. Animation quality depends on the implementation and source material; complex effects are limited by Lottie rendering capabilities.  

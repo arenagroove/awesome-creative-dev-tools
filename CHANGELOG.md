@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 4 December 2026
+
+- 11 new resources, now 237 in 11 categories and 11 discovery sources: Bang Motion, Cadra, DESIGN:OS SVG Animation, Illustration to 3D Scene, Marble Drop MV, runout, SmartImposter WebGPU, svg-techo, Virtual Plotter, Vork and Vortex FX. 220 resources carry tags (670 in all, from 48).
+
 ## 3 December 2026
 
 - 5 new resources, now 215 in 11 categories and 11 discovery sources: OpenHop, Reticle, Rustorizer, Tuppence and WebPerf Snippets. 200 resources carry tags (577 in all, from 48).

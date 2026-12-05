@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-04"
+updated: "2026-12-05"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 4 December 2026
+**Last updated:** 5 December 2026
 
 ## Contents
 
@@ -90,6 +90,12 @@ Browser-based motion graphics workflow with 19 opening concepts, six explainer s
 Tags: CSS, HTML, SVG, Animation, Illustration, Typography, Explainers  
 Added: 2026-12-04  
 GitHub: <https://github.com/bangtutorial/bang-motion>
+
+**Blender Procedural Animation Skill** · `Skill collection + Python production toolkit`  
+Nine production-derived Blender skills for character animation with quaternion pose targets, numerical pose solving, contact and penetration checks, rotation continuity, secondary motion, and low-resolution preview rendering. Includes production scripts and pose/contact utilities. The maintainer reports around 90 minutes of agent processing and rendering for a five-second sequence; evaluate individual techniques rather than adopting the full workflow. Example assets have separate licensing restrictions.  
+Tags: Python, Blender, Animation, Procedural Generation  
+Added: 2026-12-05  
+GitHub: <https://github.com/remi-kailli/blender-procedural-animation-skill>
 
 **Cadra** · `3D animation framework + visual studio + CLI + MCP server`  
 Three.js and WebGPU animation framework with shared editable scene descriptions for programmatic, agent-assisted, and visual timeline editing. Documents deterministic frame rendering, WebGL2 fallback, keyframes, audio synchronization, parallel rendering, and resumable render jobs. Complex monorepo; preview and headless rendering parity remains unverified, and external media generation requires provider access.  
@@ -192,6 +198,12 @@ Reconstructs motion-design video as editable looping SVG and GSAP animation, wit
 Tags: SVG, GSAP, Animation, Reference Reconstruction  
 Added: 2026-11-26  
 GitHub: <https://github.com/lovisdotio/motion2code>
+
+**motlab** · `Video rendering engine + CLI + skill collection + visual review studio`  
+Deterministic Canvas-based video production with time-addressable scene rendering, frame-specific visual annotations, time-range feedback, project versions, WebCodecs encoding, and MP4 or transparent ProRes 4444 exports. Requires Node.js 24+, Chromium, and FFmpeg; some workflows require Python or Blender. Published speed comparisons are maintainer-reported for a single composition, and rendering reliability remains untested.  
+Tags: JavaScript, Canvas, FFmpeg, Animation, Visual Effects, Audio  
+Added: 2026-12-05  
+GitHub: <https://github.com/staryone/motlab>
 
 **OpenFilm** · `Desktop application + video rendering framework + agent skills`  
 Editable HTML-based film scenes with time-dependent frame rendering, native browser graphics, timeline editing, annotations, subtitles, colour grading, and manual adjustments stored separately from generated scene code. Windows and macOS applications are documented; Claude Max compatibility and editing round-trip reliability remain unverified. External media-generation services may incur costs.  
@@ -335,6 +347,18 @@ GitHub: <https://github.com/maximilianfeix/plinkfx>
 
 ## Web Animation & Interactive Experiences
 
+**Agentic Gamedev Skills** · `Skill collection + game development and verification resources`  
+37 skills covering game concepts, procedural audio, visual feedback, interaction quality, and gameplay verification. Game-feel guidance separates visual deformation from collision geometry and preserves input responsiveness; balance workflows combine reproducible telemetry with human playtesting. Some skills target Godot or crisp-game-lib; effectiveness remains independently unverified.  
+Tags: Animation, Audio, Games, Testing  
+Added: 2026-12-05  
+GitHub: <https://github.com/abagames/agentic-gamedev-skills>
+
+**Animation Handbook** · `Interactive reference library + reusable source code`  
+Collection of 176 interactive animation techniques implemented in native HTML, CSS, and JavaScript, with adjustable parameters, implementation explanations, and reusable examples. Covers scroll effects, typography, transitions, micro-interactions, backgrounds, and 3D effects. No mandatory framework or build process; browser compatibility, accessibility, and performance require individual checks.  
+Tags: JavaScript, CSS, HTML, Animation, Typography, Visual Effects  
+Added: 2026-12-05  
+GitHub: <https://github.com/matinmonshizadeh/animation-handbook>
+
 **Animation Principles** · `Skill collection`  
 Applies the twelve classical animation principles to code-driven motion, including anticipation, arcs, timing, weight, follow-through, and overlapping action. A motion-design critique reference rather than a rendering engine.  
 Tags: Animation  
@@ -418,6 +442,12 @@ Adapts books or textbook material into animated, narrated, interactive web exper
 Tags: Animation, Explainers  
 Added: 2026-11-20  
 GitHub: <https://github.com/DozenTwelve/Papermorph>
+
+**Pixelcore** · `Skill + JavaScript graphics engine + rendering toolkit`  
+Procedural pixel-art engine for animated environments and games using native JavaScript, WebGL2, and Web Audio, with computed lighting, material-aware surfaces, layered depth, parallax, atmosphere, deterministic frame capture, and standalone HTML exports. Supporting scripts require Node.js 22+ and Chromium. Some gallery illustrations are AI-generated rather than engine renders; the complete agent workflow can be time-intensive.  
+Tags: JavaScript, WebGL, Animation, Procedural Generation, Pixel Art, Visual Effects, Games  
+Added: 2026-12-05  
+GitHub: <https://github.com/xikhar/pixelcore>
 
 **REA Games** · `Skill + behavioral verification toolkit`  
 Reverse-engineers game rules and recorded behavior into specifications and reimplementations in JavaScript, Rust, or Godot, then compares internal state to identify mismatches. Demonstrated on relatively simple games.  
@@ -610,6 +640,12 @@ Tags: Three.js, Animation
 Added: 2026-11-21  
 GitHub: <https://github.com/sloemo01/diorama>
 
+**Ghibli Three.js** · `Skill collection + technical implementation references`  
+31 project-derived Three.js skills covering GPU butterflies, shader-driven character motion, stylized rock materials, fish schooling, shell fur, guided camera paths, and Blender-to-GLB asset preparation. Documents coordinate, UV, vertex-color, and compression pitfalls. Early-stage collection; complete environment performance and transferability of individual techniques require testing.  
+Tags: Three.js, WebGL, Shaders, Blender, Animation, Procedural Generation  
+Added: 2026-12-05  
+GitHub: <https://github.com/nicksonthc/ghibli-threejs>
+
 **Globestudio** · `Application + Web Component + MCP server + skill`  
 Design studio for stylized maps and animated globes with 21 visual styles, geographic selections, GeoJSON overlays, network connections, and flat-to-sphere transitions. Exports SVG, GLB, PNG, video, GIF, and JSON; framework-independent embedding is available, but SVG/GLB cannot preserve every shader or animation.  
 Tags: SVG, Web Components, Animation, Data Visualization  
@@ -694,6 +730,12 @@ Tags: WebGPU, Shaders, Performance
 Added: 2026-12-04  
 GitHub: <https://github.com/SamG-Coder/SmartImposter-WebGPU>
 
+**Splat Walkthrough** · `Skill + cinematic rendering and verification toolkit`  
+Creates cinematic walkthrough videos from existing 3D Gaussian splat scans using Remotion, HyperFrames, or PlayCanvas, with camera choreography, focus, exposure, spatial graphics, and scan-quality inspection. Does not generate the scans themselves. Requires Python 3.12, Node.js, FFmpeg, and adequate GPU memory; large scans can be resource-intensive. Windows and Apple silicon testing is documented; Linux remains untested.  
+Tags: Three.js, WebGL, Animation, Visual Effects  
+Added: 2026-12-05  
+GitHub: <https://github.com/michaelrubloff/splat-walkthrough>
+
 **stack-diagram** · `Skill`  
 Turns a plain-language description of your stack into an architecture diagram with official logos.  
 Tags: Diagrams  
@@ -736,6 +778,12 @@ GitHub: <https://github.com/emiliodominguez/threejs-skills>
 Tags: JavaScript, Three.js, WebGPU, Shaders, Procedural Generation, Physics  
 Added: 2026-11-30  
 GitHub: <https://github.com/wolffe/three.js-skills>
+
+**Visualize** · `Skill + Three.js toolkit + simulation verification scripts`  
+Creates interactive narrated technical explainers as standalone offline HTML, with procedural mechanical cutaways, interactive 2D instruments, separate simulation logic, and browser-based runtime, telemetry, and layout checks. Automated checks and agent reviews do not establish scientific accuracy; the multi-agent review workflow may be resource-intensive.  
+Tags: HTML, Three.js, WebGL, Shaders, Procedural Generation, Explainers  
+Added: 2026-12-05  
+GitHub: <https://github.com/Aaryan1524/Visualize>
 
 **Vortex FX** · `Browser application + procedural 3D engine`  
 Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing.  
@@ -780,6 +828,12 @@ Tags: Interface Design, Design Systems
 Added: 2026-11-30  
 GitHub: <https://github.com/diego3g/craft>
 
+**Creative Skills** · `Skill collection + native JavaScript creative coding engines`  
+Creative coding skills with reusable engines, templates, and examples for risograph-style isometric rooms, hand-drawn Canvas animation, ink abstraction, geometric morphing, dithered dioramas, technical illustrations, and stylized 3D objects. Select individual techniques; some workflows require paid generation services, and imported code, assets, and artistic references may have separate rights conditions.  
+Tags: JavaScript, SVG, Canvas, Three.js, Animation, Illustration, Procedural Generation, Generative Art  
+Added: 2026-12-05  
+GitHub: <https://github.com/IshaanKalra2103/creative-skills>
+
 **Delineate** · `Skill collection + creative coding examples`  
 Interactive illustration and creative coding experiments with eleven reusable skills and source implementations, including layered SVG, procedural gardens, raymarched glass, WebGL2 optical effects, embroidery, and spring-driven micro-interactions.  
 Tags: SVG, WebGL, Animation, Illustration, Procedural Generation, Generative Art, Visual Effects  
@@ -815,6 +869,12 @@ Typography research toolkit with categorized Google Fonts, font pairings, modula
 Tags: CSS, Typography, Design Systems  
 Added: 2026-12-02  
 GitHub: <https://github.com/sliday/google-fonts-skill>
+
+**Graphite** · `Application + procedural graphics engine`  
+Open-source non-destructive graphics editor combining layer-based design and node-based procedural graphics, with editable geometric operations, patterns, parameters, and compositing. Browser editor remains in alpha and primarily targets procedural vector graphics; full raster editing and advanced motion-production capabilities are still under development.  
+Tags: SVG, Illustration, Procedural Generation, Generative Art  
+Added: 2026-12-05  
+GitHub: <https://github.com/GraphiteEditor/Graphite>
 
 **Hairline** · `JavaScript library + skill collection`  
 Creates minimalist interactive isometric illustrations with consistent line weights, geometric shapes, pointer-responsive spring motion, and CSS customization. Two accompanying skills cover original figures and reinterpretation of existing SVG illustrations or logos. Supports standalone HTML; React is optional.  
@@ -948,6 +1008,12 @@ Tags: SVG, Animation
 Added: 2026-12-01  
 GitHub: <https://github.com/diffusionstudio/lottie>
 
+**TextureCraft** · `Desktop application + CLI + MCP server`  
+Rust-based 3D texture-painting application with layered PBR materials, masks, procedural brushes, UV-seam painting, map baking, model imports, and texture or textured-model exports. Supports programmatic editing through a CLI, JSON commands, and MCP. Nightly Windows packages are documented; GPU performance, installation, and MCP interoperability remain independently untested.  
+Tags: Procedural Generation, Visual Effects  
+Added: 2026-12-05  
+GitHub: <https://github.com/storytold/texturecraft>
+
 **Unslop** · `Skill + Claude plugin`  
 Audits generic AI-looking interfaces and guides targeted improvements to layout, typography, spacing, copy, and motion; supports plain HTML/CSS and can optionally use Playwright for visual capture.  
 Tags: CSS, HTML, Typography, Interface Design  
@@ -959,6 +1025,12 @@ Specialized procedural visual experiments including woven curtain physics, swimm
 Tags: SVG, Animation, Procedural Generation, Generative Art, Visual Effects, Physics  
 Added: 2026-11-29  
 GitHub: <https://github.com/vibe-motion/skills>
+
+**vpype** · `Python library + CLI + vector graphics processing toolkit`  
+Line-based vector graphics processing for generative art and physical pen plotting, with precise page layouts, geometric transformations, multilayer SVG processing, path optimization, procedural artwork generation, and HPGL export. Plugins extend hatching, halftoning, and pixel-art plotting. Not a general SVG renderer and does not preserve every SVG feature.  
+Tags: Python, SVG, Generative Art  
+Added: 2026-12-05  
+GitHub: <https://github.com/abey79/vpype>
 
 
 ## Software Development & Code Quality
@@ -1035,6 +1107,12 @@ Tags: Code Quality
 Added: 2026-11-20  
 GitHub: <https://github.com/tomasz-tomczyk/crit>
 
+**Database Deslop** · `Skill + SQL technical references`  
+33 database review rules covering MySQL 8+, PostgreSQL, and SQLite, with guidance on transaction integrity, concurrency, indexing, unsafe SQL, N+1 queries, and migrations. Distinguishes confirmed defects from investigation leads and requires evidence for performance findings. Application-layer guidance primarily targets JavaScript and TypeScript libraries; do not blindly apply generic schema recommendations to WordPress core tables.  
+Tags: Performance, Security, Code Quality  
+Added: 2026-12-05  
+GitHub: <https://github.com/reylosql/database-deslop>
+
 **fast-anything** · `Skill + CLI + MCP server`  
 Profiles computational bottlenecks, captures function inputs and outputs, selectively ports hot functions to Rust, and verifies equivalence and performance with replay benchmarks and fallback. JavaScript support targets server-side runtimes rather than browsers; PHP integration requires FFI.  
 Tags: Performance  
@@ -1052,6 +1130,12 @@ Evidence-based audit of redundant abstractions, wrappers, and custom implementat
 Tags: Code Quality  
 Added: 2026-11-30  
 GitHub: <https://github.com/finnvle/framework-first>
+
+**Freshness Protocol** · `Skill + comparative benchmark`  
+Guides coding agents to verify changing APIs, dependency versions, and configuration against local lockfiles, authoritative package registries, official documentation, and web research as needed, while identifying unresolved information. Instruction-based rather than deterministic enforcement; published comparisons use small samples and two model configurations.  
+Tags: Code Quality  
+Added: 2026-12-05  
+GitHub: <https://github.com/nagisanzenin/freshness-protocol>
 
 **good-css** · `Skill + interactive CSS reference`  
 Modern native CSS techniques with working browser examples, source code, explanations, and attribution. Prioritizes platform features over unnecessary JavaScript and breakpoint-based implementations.  

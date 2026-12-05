@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 242,
+    "resources": 256,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -32,7 +32,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 41
+      "count": 43
     },
     {
       "id": "audio--sound-design",
@@ -42,7 +42,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 23
+      "count": 26
     },
     {
       "id": "browser-inspection--automation",
@@ -52,17 +52,17 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 34
+      "count": 37
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 35
+      "count": 39
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 36
+      "count": 38
     },
     {
       "id": "wordpress-development",
@@ -208,6 +208,29 @@
       "added": "2026-12-04",
       "listed": "2026-12-04",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bang-motion"
+    },
+    {
+      "id": "blender-procedural-animation-skill",
+      "name": "Blender Procedural Animation Skill",
+      "url": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill collection + Python production toolkit",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Blender",
+        "Animation",
+        "Procedural Generation"
+      ],
+      "description": "Nine production-derived Blender skills for character animation with quaternion pose targets, numerical pose solving, contact and penetration checks, rotation continuity, secondary motion, and low-resolution preview rendering. Includes production scripts and pose/contact utilities. The maintainer reports around 90 minutes of agent processing and rendering for a five-second sequence; evaluate individual techniques rather than adopting the full workflow. Example assets have separate licensing restrictions.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-procedural-animation-skill"
     },
     {
       "id": "cadra",
@@ -597,6 +620,33 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion2code"
+    },
+    {
+      "id": "motlab",
+      "name": "motlab",
+      "url": "https://github.com/staryone/motlab",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Video rendering engine + CLI + skill collection + visual review studio",
+      "facets": [
+        "Skill collection",
+        "CLI",
+        "Application",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Canvas",
+        "FFmpeg",
+        "Animation",
+        "Visual Effects",
+        "Audio"
+      ],
+      "description": "Deterministic Canvas-based video production with time-addressable scene rendering, frame-specific visual annotations, time-range feedback, project versions, WebCodecs encoding, and MP4 or transparent ProRes 4444 exports. Requires Node.js 24+, Chromium, and FFmpeg; some workflows require Python or Blender. Published speed comparisons are maintainer-reported for a single composition, and rendering reliability remains untested.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motlab"
     },
     {
       "id": "openfilm",
@@ -1120,6 +1170,53 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#plinkfx"
     },
     {
+      "id": "agentic-gamedev-skills",
+      "name": "Agentic Gamedev Skills",
+      "url": "https://github.com/abagames/agentic-gamedev-skills",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill collection + game development and verification resources",
+      "facets": [
+        "Skill collection"
+      ],
+      "tags": [
+        "Animation",
+        "Audio",
+        "Games",
+        "Testing"
+      ],
+      "description": "37 skills covering game concepts, procedural audio, visual feedback, interaction quality, and gameplay verification. Game-feel guidance separates visual deformation from collision geometry and preserves input responsiveness; balance workflows combine reproducible telemetry with human playtesting. Some skills target Godot or crisp-game-lib; effectiveness remains independently unverified.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agentic-gamedev-skills"
+    },
+    {
+      "id": "animation-handbook",
+      "name": "Animation Handbook",
+      "url": "https://github.com/matinmonshizadeh/animation-handbook",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Interactive reference library + reusable source code",
+      "facets": [
+        "Toolkit",
+        "Reference"
+      ],
+      "tags": [
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Animation",
+        "Typography",
+        "Visual Effects"
+      ],
+      "description": "Collection of 176 interactive animation techniques implemented in native HTML, CSS, and JavaScript, with adjustable parameters, implementation explanations, and reusable examples. Covers scroll effects, typography, transitions, micro-interactions, backgrounds, and 3D effects. No mandatory framework or build process; browser compatibility, accessibility, and performance require individual checks.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animation-handbook"
+    },
+    {
       "id": "animation-principles",
       "name": "Animation Principles",
       "url": "https://github.com/dylantarre/animation-principles",
@@ -1436,6 +1533,32 @@
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#papermorph"
+    },
+    {
+      "id": "pixelcore",
+      "name": "Pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill + JavaScript graphics engine + rendering toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "WebGL",
+        "Animation",
+        "Procedural Generation",
+        "Pixel Art",
+        "Visual Effects",
+        "Games"
+      ],
+      "description": "Procedural pixel-art engine for animated environments and games using native JavaScript, WebGL2, and Web Audio, with computed lighting, material-aware surfaces, layered depth, parallax, atmosphere, deterministic frame capture, and standalone HTML exports. Supporting scripts require Node.js 22+ and Chromium. Some gallery illustrations are AI-generated rather than engine renders; the complete agent workflow can be time-intensive.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelcore"
     },
     {
       "id": "rea-games",
@@ -2108,6 +2231,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#diorama"
     },
     {
+      "id": "ghibli-threejs",
+      "name": "Ghibli Three.js",
+      "url": "https://github.com/nicksonthc/ghibli-threejs",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill collection + technical implementation references",
+      "facets": [
+        "Skill collection",
+        "Reference"
+      ],
+      "tags": [
+        "Three.js",
+        "WebGL",
+        "Shaders",
+        "Blender",
+        "Animation",
+        "Procedural Generation"
+      ],
+      "description": "31 project-derived Three.js skills covering GPU butterflies, shader-driven character motion, stylized rock materials, fish schooling, shell fur, guided camera paths, and Blender-to-GLB asset preparation. Documents coordinate, UV, vertex-color, and compression pitfalls. Early-stage collection; complete environment performance and transferability of individual techniques require testing.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ghibli-threejs"
+    },
+    {
       "id": "globestudio",
       "name": "Globestudio",
       "url": "https://github.com/alevizio/globestudio",
@@ -2425,6 +2573,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#smartimposter-webgpu"
     },
     {
+      "id": "splat-walkthrough",
+      "name": "Splat Walkthrough",
+      "url": "https://github.com/michaelrubloff/splat-walkthrough",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + cinematic rendering and verification toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "Three.js",
+        "WebGL",
+        "Animation",
+        "Visual Effects"
+      ],
+      "description": "Creates cinematic walkthrough videos from existing 3D Gaussian splat scans using Remotion, HyperFrames, or PlayCanvas, with camera choreography, focus, exposure, spatial graphics, and scan-quality inspection. Does not generate the scans themselves. Requires Python 3.12, Node.js, FFmpeg, and adequate GPU memory; large scans can be resource-intensive. Windows and Apple silicon testing is documented; Linux remains untested.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#splat-walkthrough"
+    },
+    {
       "id": "stack-diagram",
       "name": "stack-diagram",
       "url": "https://github.com/caru-ini/stack-diagram",
@@ -2584,6 +2755,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-wolffe"
     },
     {
+      "id": "visualize",
+      "name": "Visualize",
+      "url": "https://github.com/Aaryan1524/Visualize",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js toolkit + simulation verification scripts",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "HTML",
+        "Three.js",
+        "WebGL",
+        "Shaders",
+        "Procedural Generation",
+        "Explainers"
+      ],
+      "description": "Creates interactive narrated technical explainers as standalone offline HTML, with procedural mechanical cutaways, interactive 2D instruments, separate simulation logic, and browser-based runtime, telemetry, and layout checks. Automated checks and agent reviews do not establish scientific accuracy; the multi-agent review workflow may be resource-intensive.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#visualize"
+    },
+    {
       "id": "vortex-fx",
       "name": "Vortex FX",
       "url": "https://github.com/wieslawsoltes/VortexFX",
@@ -2739,6 +2935,33 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#craft"
     },
     {
+      "id": "creative-skills",
+      "name": "Creative Skills",
+      "url": "https://github.com/IshaanKalra2103/creative-skills",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill collection + native JavaScript creative coding engines",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "SVG",
+        "Canvas",
+        "Three.js",
+        "Animation",
+        "Illustration",
+        "Procedural Generation",
+        "Generative Art"
+      ],
+      "description": "Creative coding skills with reusable engines, templates, and examples for risograph-style isometric rooms, hand-drawn Canvas animation, ink abstraction, geometric morphing, dithered dioramas, technical illustrations, and stylized 3D objects. Select individual techniques; some workflows require paid generation services, and imported code, assets, and artistic references may have separate rights conditions.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#creative-skills"
+    },
+    {
       "id": "delineate",
       "name": "Delineate",
       "url": "https://github.com/appautomaton/delineate",
@@ -2876,6 +3099,29 @@
       "added": "2026-12-02",
       "listed": "2026-12-02",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#google-fonts-mcp"
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "url": "https://github.com/GraphiteEditor/Graphite",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Application + procedural graphics engine",
+      "facets": [
+        "Application",
+        "Toolkit"
+      ],
+      "tags": [
+        "SVG",
+        "Illustration",
+        "Procedural Generation",
+        "Generative Art"
+      ],
+      "description": "Open-source non-destructive graphics editor combining layer-based design and node-based procedural graphics, with editable geometric operations, patterns, parameters, and compositing. Browser editor remains in alpha and primarily targets procedural vector graphics; full raster editing and advanced motion-production capabilities are still under development.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#graphite"
     },
     {
       "id": "hairline",
@@ -3377,6 +3623,28 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-lottie"
     },
     {
+      "id": "texturecraft",
+      "name": "TextureCraft",
+      "url": "https://github.com/storytold/texturecraft",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Desktop application + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "Procedural Generation",
+        "Visual Effects"
+      ],
+      "description": "Rust-based 3D texture-painting application with layered PBR materials, masks, procedural brushes, UV-seam painting, map baking, model imports, and texture or textured-model exports. Supports programmatic editing through a CLI, JSON commands, and MCP. Nightly Windows packages are documented; GPU performance, installation, and MCP interoperability remain independently untested.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#texturecraft"
+    },
+    {
       "id": "unslop",
       "name": "Unslop",
       "url": "https://github.com/heydamir/unslop",
@@ -3423,6 +3691,29 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vibe-motion-skills"
+    },
+    {
+      "id": "vpype",
+      "name": "vpype",
+      "url": "https://github.com/abey79/vpype",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Python library + CLI + vector graphics processing toolkit",
+      "facets": [
+        "CLI",
+        "Library",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "SVG",
+        "Generative Art"
+      ],
+      "description": "Line-based vector graphics processing for generative art and physical pen plotting, with precise page layouts, geometric transformations, multilayer SVG processing, path optimization, procedural artwork generation, and HPGL export. Plugins extend hatching, halftoning, and pixel-art plotting. Not a general SVG renderer and does not preserve every SVG feature.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vpype"
     },
     {
       "id": "accessibility-audit-skill",
@@ -3676,6 +3967,28 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#crit"
     },
     {
+      "id": "database-deslop",
+      "name": "Database Deslop",
+      "url": "https://github.com/reylosql/database-deslop",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + SQL technical references",
+      "facets": [
+        "Skill",
+        "Reference"
+      ],
+      "tags": [
+        "Performance",
+        "Security",
+        "Code Quality"
+      ],
+      "description": "33 database review rules covering MySQL 8+, PostgreSQL, and SQLite, with guidance on transaction integrity, concurrency, indexing, unsafe SQL, N+1 queries, and migrations. Distinguishes confirmed defects from investigation leads and requires evidence for performance findings. Application-layer guidance primarily targets JavaScript and TypeScript libraries; do not blindly apply generic schema recommendations to WordPress core tables.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#database-deslop"
+    },
+    {
       "id": "fast-anything",
       "name": "fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
@@ -3737,6 +4050,26 @@
       "added": "2026-11-30",
       "listed": "2026-11-30",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#framework-first"
+    },
+    {
+      "id": "freshness-protocol",
+      "name": "Freshness Protocol",
+      "url": "https://github.com/nagisanzenin/freshness-protocol",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + comparative benchmark",
+      "facets": [
+        "Skill",
+        "Reference"
+      ],
+      "tags": [
+        "Code Quality"
+      ],
+      "description": "Guides coding agents to verify changing APIs, dependency versions, and configuration against local lockfiles, authoritative package registries, official documentation, and web research as needed, while identifying unresolved information. Instruction-based rather than deterministic enforcement; published comparisons use small samples and two model configurations.",
+      "added": "2026-12-05",
+      "listed": "2026-12-05",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#freshness-protocol"
     },
     {
       "id": "good-css",

@@ -3,16 +3,114 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-04T00:00:00Z</updated>
+<updated>2026-12-05T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-04</id>
-<title>Catalogue updated 4 December 2026</title>
-<updated>2026-12-04T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-05</id>
+<title>Catalogue updated 5 December 2026</title>
+<updated>2026-12-05T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>242 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>256 resources in 11 categories, plus 11 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#agentic-gamedev-skills</id>
+<title>Agentic Gamedev Skills — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#agentic-gamedev-skills"/>
+<summary>Skill collection + game development and verification resources. 37 skills covering game concepts, procedural audio, visual feedback, interaction quality, and gameplay verification. Game-feel guidance separates visual deformation from collision geometry and preserves input responsiveness; balance workflows combine reproducible telemetry with human playtesting. Some skills target Godot or crisp-game-lib; effectiveness remains independently unverified.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#animation-handbook</id>
+<title>Animation Handbook — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#animation-handbook"/>
+<summary>Interactive reference library + reusable source code. Collection of 176 interactive animation techniques implemented in native HTML, CSS, and JavaScript, with adjustable parameters, implementation explanations, and reusable examples. Covers scroll effects, typography, transitions, micro-interactions, backgrounds, and 3D effects. No mandatory framework or build process; browser compatibility, accessibility, and performance require individual checks.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#blender-procedural-animation-skill</id>
+<title>Blender Procedural Animation Skill — Video &amp; Motion Production</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blender-procedural-animation-skill"/>
+<summary>Skill collection + Python production toolkit. Nine production-derived Blender skills for character animation with quaternion pose targets, numerical pose solving, contact and penetration checks, rotation continuity, secondary motion, and low-resolution preview rendering. Includes production scripts and pose/contact utilities. The maintainer reports around 90 minutes of agent processing and rendering for a five-second sequence; evaluate individual techniques rather than adopting the full workflow. Example assets have separate licensing restrictions.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#creative-skills</id>
+<title>Creative Skills — Design &amp; Visual Effects</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#creative-skills"/>
+<summary>Skill collection + native JavaScript creative coding engines. Creative coding skills with reusable engines, templates, and examples for risograph-style isometric rooms, hand-drawn Canvas animation, ink abstraction, geometric morphing, dithered dioramas, technical illustrations, and stylized 3D objects. Select individual techniques; some workflows require paid generation services, and imported code, assets, and artistic references may have separate rights conditions.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#database-deslop</id>
+<title>Database Deslop — Software Development &amp; Code Quality</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#database-deslop"/>
+<summary>Skill + SQL technical references. 33 database review rules covering MySQL 8+, PostgreSQL, and SQLite, with guidance on transaction integrity, concurrency, indexing, unsafe SQL, N+1 queries, and migrations. Distinguishes confirmed defects from investigation leads and requires evidence for performance findings. Application-layer guidance primarily targets JavaScript and TypeScript libraries; do not blindly apply generic schema recommendations to WordPress core tables.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#freshness-protocol</id>
+<title>Freshness Protocol — Software Development &amp; Code Quality</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#freshness-protocol"/>
+<summary>Skill + comparative benchmark. Guides coding agents to verify changing APIs, dependency versions, and configuration against local lockfiles, authoritative package registries, official documentation, and web research as needed, while identifying unresolved information. Instruction-based rather than deterministic enforcement; published comparisons use small samples and two model configurations.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ghibli-threejs</id>
+<title>Ghibli Three.js — 3D &amp; Technical Visualization</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ghibli-threejs"/>
+<summary>Skill collection + technical implementation references. 31 project-derived Three.js skills covering GPU butterflies, shader-driven character motion, stylized rock materials, fish schooling, shell fur, guided camera paths, and Blender-to-GLB asset preparation. Documents coordinate, UV, vertex-color, and compression pitfalls. Early-stage collection; complete environment performance and transferability of individual techniques require testing.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#graphite</id>
+<title>Graphite — Design &amp; Visual Effects</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#graphite"/>
+<summary>Application + procedural graphics engine. Open-source non-destructive graphics editor combining layer-based design and node-based procedural graphics, with editable geometric operations, patterns, parameters, and compositing. Browser editor remains in alpha and primarily targets procedural vector graphics; full raster editing and advanced motion-production capabilities are still under development.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#motlab</id>
+<title>motlab — Video &amp; Motion Production</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#motlab"/>
+<summary>Video rendering engine + CLI + skill collection + visual review studio. Deterministic Canvas-based video production with time-addressable scene rendering, frame-specific visual annotations, time-range feedback, project versions, WebCodecs encoding, and MP4 or transparent ProRes 4444 exports. Requires Node.js 24+, Chromium, and FFmpeg; some workflows require Python or Blender. Published speed comparisons are maintainer-reported for a single composition, and rendering reliability remains untested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixelcore</id>
+<title>Pixelcore — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixelcore"/>
+<summary>Skill + JavaScript graphics engine + rendering toolkit. Procedural pixel-art engine for animated environments and games using native JavaScript, WebGL2, and Web Audio, with computed lighting, material-aware surfaces, layered depth, parallax, atmosphere, deterministic frame capture, and standalone HTML exports. Supporting scripts require Node.js 22+ and Chromium. Some gallery illustrations are AI-generated rather than engine renders; the complete agent workflow can be time-intensive.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#splat-walkthrough</id>
+<title>Splat Walkthrough — 3D &amp; Technical Visualization</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#splat-walkthrough"/>
+<summary>Skill + cinematic rendering and verification toolkit. Creates cinematic walkthrough videos from existing 3D Gaussian splat scans using Remotion, HyperFrames, or PlayCanvas, with camera choreography, focus, exposure, spatial graphics, and scan-quality inspection. Does not generate the scans themselves. Requires Python 3.12, Node.js, FFmpeg, and adequate GPU memory; large scans can be resource-intensive. Windows and Apple silicon testing is documented; Linux remains untested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#texturecraft</id>
+<title>TextureCraft — Design &amp; Visual Effects</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#texturecraft"/>
+<summary>Desktop application + CLI + MCP server. Rust-based 3D texture-painting application with layered PBR materials, masks, procedural brushes, UV-seam painting, map baking, model imports, and texture or textured-model exports. Supports programmatic editing through a CLI, JSON commands, and MCP. Nightly Windows packages are documented; GPU performance, installation, and MCP interoperability remain independently untested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#visualize</id>
+<title>Visualize — 3D &amp; Technical Visualization</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#visualize"/>
+<summary>Skill + Three.js toolkit + simulation verification scripts. Creates interactive narrated technical explainers as standalone offline HTML, with procedural mechanical cutaways, interactive 2D instruments, separate simulation logic, and browser-based runtime, telemetry, and layout checks. Automated checks and agent reviews do not establish scientific accuracy; the multi-agent review workflow may be resource-intensive.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#vpype</id>
+<title>vpype — Design &amp; Visual Effects</title>
+<updated>2026-12-05T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#vpype"/>
+<summary>Python library + CLI + vector graphics processing toolkit. Line-based vector graphics processing for generative art and physical pen plotting, with precise page layouts, geometric transformations, multilayer SVG processing, path optimization, procedural artwork generation, and HPGL export. Plugins extend hatching, halftoning, and pixel-art plotting. Not a general SVG renderer and does not preserve every SVG feature.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#bang-motion</id>
@@ -265,103 +363,5 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#effect-atlas"/>
 <summary>Interactive reference library + reusable source code. Library of interactive web motion examples with implementation code and agent-oriented reproduction instructions, covering cursor interactions, scroll transitions, image distortion, typography, masking, and galleries. Source-available rather than open source; commercial client use is permitted subject to license conditions, including copyright notices and restrictions on standalone resale or substantial mirroring.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#find-before-build</id>
-<title>Find Before Build — Research, Learning &amp; Communication</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#find-before-build"/>
-<summary>Skill + Python research toolkit. Researches existing implementations before development through GitHub search, README indexing, alternative search terminology, and repository inspection. Includes standard-library Python scripts without mandatory API credentials. Early-stage; published evaluations are small and maintainer-conducted, and thorough searches can take considerable time.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#goodcode</id>
-<title>GoodCode — Software Development &amp; Code Quality</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#goodcode"/>
-<summary>Skill collection + Claude Code plugin. Engineering guidance and code review based on 40 explicit rules for architecture, state, boundaries, error handling, readability, and implementation restraint, with rule-linked source findings. Small maintainer-run evaluations report improved input validation but approximately 2.2 times higher cost; not a deterministic validator.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#google-fonts-mcp</id>
-<title>Google Fonts MCP — Design &amp; Visual Effects</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#google-fonts-mcp"/>
-<summary>MCP server + skill + Python CLI. Typography research toolkit with categorized Google Fonts, font pairings, modular type scales, browsable examples, and CSS custom property generation. Font classifications and pairings are editorial judgments; consider font licensing, privacy, and self-hosting for client websites.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#img-auto-parallax</id>
-<title>img-auto-parallax — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#img-auto-parallax"/>
-<summary>Web Component + TypeScript library. Framework-independent image-depth parallax component using local depth estimation, pointer and gyroscope interaction, configurable focus blur and motion, and cached or precomputed depth maps. Model downloads range from 5 to 67 MB; advanced browser capabilities require a secure context. Estimated depth is not reconstructed 3D geometry, and device performance requires testing.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#mcp-accessibility-scanner</id>
-<title>MCP Accessibility Scanner — Browser Inspection &amp; Automation</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#mcp-accessibility-scanner"/>
-<summary>MCP server + interactive CLI. Browser accessibility testing with axe-core, keyboard interaction scenarios, focus visibility and obstruction checks, accessible-name inspection, form-validation testing, annotated screenshots, and comparative scans across viewport, forced-colors, reduced-motion, and zoom settings. Automated checks and accessibility-tree inspection do not replace screen-reader testing or establish WCAG conformance.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#mint</id>
-<title>Mint — Software Development &amp; Code Quality</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#mint"/>
-<summary>Application + CLI + CSS analysis toolkit. Audits legacy CSS, identifies modernization opportunities, checks browser compatibility, measures stylesheet complexity, and extracts and validates design tokens, with dry-run substitutions and CSS or DTCG JSON exports. Deterministic CLI checks need no model API; AI-assisted audits require a supported API or local model. Requires Node.js 20+; complexity scores do not establish visual quality or runtime performance.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#record--replay</id>
-<title>Record &amp; Replay — Agent Systems &amp; Skill Management</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#record--replay"/>
-<summary>Skill + browser recording toolkit. Turns demonstrated browser workflows into reusable agent instructions or automation scripts using recorded interactions, semantic selectors, navigation, DOM snapshots, and Playwright traces. Supports Windows, macOS, and Linux. Recordings may contain sensitive data; use authorized demonstrations with disposable browser profiles and dummy data. Generated workflow reliability is unverified; avoid global desktop recording on production workstations.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#shader-skills</id>
-<title>Shader Skills — Design &amp; Visual Effects</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#shader-skills"/>
-<summary>Skill collection + GLSL library + verification toolkit. Reusable GLSL functions, interactive WebGL2 studies, WebGPU environments, shader bundling and compilation checks, and GPU-based mathematical verification for procedural terrain, oceans, clouds, optical materials, and other visual effects. Published performance measurements are hardware-specific; analytical ocean waves do not constitute a full hydrodynamic simulation.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ship-skill</id>
-<title>Ship Skill — Agent Systems &amp; Skill Management</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ship-skill"/>
-<summary>Skill + offline Python CLI. Validates and packages agent skills for distribution, checking specification compliance, cross-agent compatibility, and missing references; generates repository scaffolding, installation documentation, CI validation, and reproducible ZIP and .skill packages. Does not evaluate task effectiveness; native Windows execution remains untested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#spritecast</id>
-<title>SpriteCast — Design &amp; Visual Effects</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#spritecast"/>
-<summary>Skill + Claude plugin + Python asset-production toolkit. Creates animated 2D game assets using deterministic 3D motion, proportions, perspective, and lighting as guides for image-generated styling. Supports multidirectional walking cycles, action sequences, isometric props, and pixel-art sprites. Automated image generation requires external API access and may incur costs; a manual image-generation workflow is documented.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#uxui-studio</id>
-<title>UXUI Studio — Software Development &amp; Code Quality</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#uxui-studio"/>
-<summary>Skill collection + browser auditing CLI. Design and interface auditing toolkit combining static analysis with live Chromium inspection of computed contrast, overflow, alignment, keyboard focus, and desktop/mobile and light/dark states, with annotated screenshots. Some design rules are opinionated and framework-oriented; select auditing workflows rather than adopting the complete methodology.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#webdriverio-browser-agent-benchmark</id>
-<title>WebdriverIO Browser Agent Benchmark — Browser Inspection &amp; Automation</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#webdriverio-browser-agent-benchmark"/>
-<summary>Benchmark framework + technical reference. Reproducible browser-agent comparisons measuring task completion, token consumption, execution time, tool calls, and estimated API costs across browser automation configurations. Maintained by WebdriverIO; results depend on model, task set, and configuration, and API-equivalent costs do not establish Claude Max subscription savings.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-devkit</id>
-<title>WordPress DevKit — WordPress Development</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-devkit"/>
-<summary>Skill collection + agent plugins + Python tooling. Evidence-based WordPress engineering workflows covering ACF, administration interfaces, migrations, inherited websites, PHP analysis, performance, security, and accessibility. Separates confirmed findings from suspected problems and unexecuted checks, with approval boundaries for implementation and deployment. Published installation and runtime tests do not establish universal reliability; diagnostic tools are separate dependencies and review restrictions are procedural.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-security-audit</id>
-<title>WP Security Audit — WordPress Development</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-security-audit"/>
-<summary>Skill + Claude plugin. WordPress security auditing workflow with remote HTTP inspection and deeper SSH/WP-CLI checks for security headers, public file exposure, core checksums, plugin and theme vulnerabilities, file permissions, and suspicious files or accounts. Early-stage; read-only instructions are not sandbox enforcement, and version-based findings require verification. Use restricted credentials.</summary>
 </entry>
 </feed>

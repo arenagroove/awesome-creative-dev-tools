@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 5 December 2026
+
+- 14 new resources, now 256 in 11 categories and 11 discovery sources: Agentic Gamedev Skills, Animation Handbook, Blender Procedural Animation Skill, Creative Skills, Database Deslop, Freshness Protocol, Ghibli Three.js, Graphite, motlab, Pixelcore, Splat Walkthrough, TextureCraft, Visualize and vpype. 239 resources carry tags (754 in all, from 48).
+
 ## 4 December 2026
 
 - 11 new resources, now 237 in 11 categories and 11 discovery sources: Bang Motion, Cadra, DESIGN:OS SVG Animation, Illustration to 3D Scene, Marble Drop MV, runout, SmartImposter WebGPU, svg-techo, Virtual Plotter, Vork and Vortex FX. 220 resources carry tags (670 in all, from 48).

@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-05"
+updated: "2026-12-06"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 5 December 2026
+**Last updated:** 6 December 2026
 
 ## Contents
 
@@ -622,6 +622,12 @@ Tags: Blender, Reference Reconstruction
 Added: 2026-11-30  
 GitHub: <https://github.com/arjun988/blender-skills>
 
+**Blender to Web** · `Two agent skills + Blender Python and Three.js production toolkit`  
+Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property.  
+Tags: Python, Three.js, Blender, Performance, Testing  
+Added: 2026-12-06  
+GitHub: <https://github.com/cth9191/blender-to-web>
+
 **CAD to 3D** · `Skill + Three.js toolkit`  
 Converts architectural CAD floor plans into interactive monochromatic Three.js building models using vector extraction from PDF/DXF, geometry reconstruction, multistorey layouts, 1:1 floor-plan comparisons, and verification screenshots. Requires appropriately prepared drawings; accuracy for arbitrary plans is unverified. Documentation predominantly Chinese.  
 Tags: JavaScript, HTML, Three.js, Procedural Generation, Reference Reconstruction, CAD  
@@ -881,6 +887,12 @@ Creates minimalist interactive isometric illustrations with consistent line weig
 Tags: JavaScript, SVG, Animation, Illustration, Isometric  
 Added: 2026-11-30  
 GitHub: <https://github.com/lucasmarkes/hairline>
+
+**ibelick Skills** · `Skill collection`  
+Interface and creative-production skills for software photography, demonstration films, dimensionally consistent device frames, component exploration, and visual reference analysis. Includes camera and composition guidance; primarily implementation instructions rather than a rendering engine, with photographic realism dependent on the agent’s implementation.  
+Tags: Animation, Interface Design, Reference Reconstruction  
+Added: 2026-12-06  
+GitHub: <https://github.com/ibelick/skills>
 
 **Icons8 Illustration Animator** · `Skill collection + local animation engine`  
 Animates existing SVG artwork through simple and articulated animation workflows, with joint-based movement, masking, loop validation, and Lottie, GIF, and video exports. Local engine requires Node.js and dependencies; no Icons8 account required for the animation engine. Complex reconstruction quality requires testing.  
@@ -1533,6 +1545,12 @@ GitHub: <https://github.com/Jakeschincariol/founder-skill>
 Researches recent developments across GitHub, Reddit, Hacker News, YouTube, X, and other sources using engagement signals and source material. Some sources require API credentials or authenticated browser sessions; popularity does not establish technical quality.  
 Added: 2026-11-29  
 GitHub: <https://github.com/mvanhorn/last30days-skill>
+
+**Lekhan** · `Skill + local Python PDF rendering toolkit`  
+Creates designed PDF documents from HTML/CSS or Markdown with Chromium print rendering, reusable examples, repeated table headers, running page numbers, and page-by-page visual verification. Requires Python 3.10+, Playwright Chromium, and PDF-processing dependencies; Windows setup is documented, while professional prepress features remain unverified.  
+Tags: Python, CSS, HTML, Documentation  
+Added: 2026-12-06  
+GitHub: <https://github.com/nayan-kunwar/lekhan-pdf-skill>
 
 **OpenHop** · `Skill + CLI + interactive diagram renderer`  
 Creates interactive sequential data-flow diagrams from YAML, with step-by-step playback, nested flows, schema validation, a local rendering server, and a browser playground. Diagrams describe supplied data rather than verified execution traces; check generated flows against the source code.  

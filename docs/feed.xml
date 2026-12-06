@@ -3,16 +3,37 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-05T00:00:00Z</updated>
+<updated>2026-12-06T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-05</id>
-<title>Catalogue updated 5 December 2026</title>
-<updated>2026-12-05T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-06</id>
+<title>Catalogue updated 6 December 2026</title>
+<updated>2026-12-06T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>256 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>259 resources in 11 categories, plus 11 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#blender-to-web</id>
+<title>Blender to Web — 3D &amp; Technical Visualization</title>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blender-to-web"/>
+<summary>Two agent skills + Blender Python and Three.js production toolkit. Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ibelick-skills</id>
+<title>ibelick Skills — Design &amp; Visual Effects</title>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ibelick-skills"/>
+<summary>Skill collection. Interface and creative-production skills for software photography, demonstration films, dimensionally consistent device frames, component exploration, and visual reference analysis. Includes camera and composition guidance; primarily implementation instructions rather than a rendering engine, with photographic realism dependent on the agent’s implementation.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#lekhan</id>
+<title>Lekhan — Research, Learning &amp; Communication</title>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#lekhan"/>
+<summary>Skill + local Python PDF rendering toolkit. Creates designed PDF documents from HTML/CSS or Markdown with Chromium print rendering, reusable examples, repeated table headers, running page numbers, and page-by-page visual verification. Requires Python 3.10+, Playwright Chromium, and PDF-processing dependencies; Windows setup is documented, while professional prepress features remain unverified.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#agentic-gamedev-skills</id>
@@ -342,26 +363,5 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blueprint"/>
 <summary>Skill. Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements wp-playground by defining the environment rather than operating it.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cloudflare-security-audit-skill</id>
-<title>Cloudflare Security Audit Skill — Software Development &amp; Code Quality</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cloudflare-security-audit-skill"/>
-<summary>Skill + deterministic validation scripts. Evidence-based security audit workflow combining architecture inspection, coverage tracking, separate verification agents, structured findings, and Node.js validation scripts. Distinguishes confirmed, unresolved, and disproved findings; full multi-agent audits may be resource-intensive, and untrusted code requires isolation.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#diagramsmith</id>
-<title>Diagramsmith — Research, Learning &amp; Communication</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#diagramsmith"/>
-<summary>Skill + CLI + MCP server + Claude plugin. Local technical diagram rendering and standalone interactive HTML exploration with Mermaid and Excalidraw-style graphics, inspectable nodes, nested diagrams, search, guided presentations, and SVG, PNG, and editable Excalidraw exports. Early-stage; MCP integration and export fidelity remain untested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#effect-atlas</id>
-<title>Effect Atlas — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#effect-atlas"/>
-<summary>Interactive reference library + reusable source code. Library of interactive web motion examples with implementation code and agent-oriented reproduction instructions, covering cursor interactions, scroll transitions, image distortion, typography, masking, and galleries. Source-available rather than open source; commercial client use is permitted subject to license conditions, including copyright notices and restrictions on standalone resale or substantial mirroring.</summary>
 </entry>
 </feed>

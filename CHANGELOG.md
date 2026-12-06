@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 6 December 2026
+
+- 3 new resources, now 259 in 11 categories and 11 discovery sources: Blender to Web, ibelick Skills and Lekhan. 242 resources carry tags (766 in all, from 48).
+
 ## 5 December 2026
 
 - 14 new resources, now 256 in 11 categories and 11 discovery sources: Agentic Gamedev Skills, Animation Handbook, Blender Procedural Animation Skill, Creative Skills, Database Deslop, Freshness Protocol, Ghibli Three.js, Graphite, motlab, Pixelcore, Splat Walkthrough, TextureCraft, Visualize and vpype. 239 resources carry tags (754 in all, from 48).

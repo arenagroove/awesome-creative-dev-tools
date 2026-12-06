@@ -1026,6 +1026,12 @@ Tags: Procedural Generation, Visual Effects
 Added: 2026-12-05  
 GitHub: <https://github.com/storytold/texturecraft>
 
+**Typography Skills** · `Skill collection + technical references`  
+Focused typography guidance derived from established typography books, covering microtypography, editorial composition, layout systems, variable fonts, multilingual typesetting, critique, and font-loading performance. Framework-independent instructions rather than an executable validator; some recommendations are prescriptive, and agent effectiveness remains unverified.  
+Tags: CSS, Typography, Design Systems, Accessibility  
+Added: 2026-12-06  
+GitHub: <https://github.com/jpoindexter/typography-skills>
+
 **Unslop** · `Skill + Claude plugin`  
 Audits generic AI-looking interfaces and guides targeted improvements to layout, typography, spacing, copy, and motion; supports plain HTML/CSS and can optionally use Playwright for visual capture.  
 Tags: CSS, HTML, Typography, Interface Design  
@@ -1468,6 +1474,12 @@ Versioned skill evolution using isolated trials, regression checks, holdout task
 Tags: Skill Evaluation  
 Added: 2026-11-29  
 GitHub: <https://github.com/JoeJiang-927117/Skill-DGM>
+
+**skill-truce** · `Claude Code plugin + skill-conflict detection and evaluation toolkit`  
+Identifies conflicting agent skill instructions and generates a human-approved reconciliation document without modifying the original skills; marks reconciliations outdated when source skills change. Maintainer evaluations show mixed results on real skill pairs, including increased agent costs. Detection invokes additional Claude processes; reconciliations are guidance rather than deterministic enforcement. Windows support is documented with Python 3.9+, Claude CLI, and Git for Windows.  
+Tags: Context Engineering, Skill Evaluation  
+Added: 2026-12-06  
+GitHub: <https://github.com/danielrispler/skill-truce>
 
 **SkillCheck** · `CLI tool`  
 Static security scanner for agent skill files that flags suspicious commands, exposed secrets, and other risky patterns; not a safety guarantee.  

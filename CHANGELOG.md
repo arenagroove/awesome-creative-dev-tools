@@ -6,6 +6,7 @@ Research history of the archive. Dates are when changes were published to this r
 
 - 3 new resources, now 259 in 11 categories and 11 discovery sources: Blender to Web, ibelick Skills and Lekhan. 242 resources carry tags (766 in all, from 48).
 - About this archive: integrations with commercial services are considered when they provide substantial technical or creative value beyond access to the service itself.
+- 2 more resources, now 261 (5 added today): skill-truce and Typography Skills. 244 resources carry tags (772 in all).
 
 ## 5 December 2026
 

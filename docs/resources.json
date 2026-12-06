@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 259,
+    "resources": 261,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -57,7 +57,7 @@
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 40
+      "count": 41
     },
     {
       "id": "software-development--code-quality",
@@ -72,7 +72,7 @@
     {
       "id": "agent-systems--skill-management",
       "name": "Agent Systems & Skill Management",
-      "count": 19
+      "count": 20
     },
     {
       "id": "research-learning--communication",
@@ -3690,6 +3690,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#texturecraft"
     },
     {
+      "id": "typography-skills",
+      "name": "Typography Skills",
+      "url": "https://github.com/jpoindexter/typography-skills",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill collection + technical references",
+      "facets": [
+        "Skill collection",
+        "Reference"
+      ],
+      "tags": [
+        "CSS",
+        "Typography",
+        "Design Systems",
+        "Accessibility"
+      ],
+      "description": "Focused typography guidance derived from established typography books, covering microtypography, editorial composition, layout systems, variable fonts, multilingual typesetting, critique, and font-loading performance. Framework-independent instructions rather than an executable validator; some recommendations are prescriptive, and agent effectiveness remains unverified.",
+      "added": "2026-12-06",
+      "listed": "2026-12-06",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#typography-skills"
+    },
+    {
       "id": "unslop",
       "name": "Unslop",
       "url": "https://github.com/heydamir/unslop",
@@ -5205,6 +5228,27 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skill-dgm"
+    },
+    {
+      "id": "skill-truce",
+      "name": "skill-truce",
+      "url": "https://github.com/danielrispler/skill-truce",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "Claude Code plugin + skill-conflict detection and evaluation toolkit",
+      "facets": [
+        "Skill",
+        "Plugin"
+      ],
+      "tags": [
+        "Context Engineering",
+        "Skill Evaluation"
+      ],
+      "description": "Identifies conflicting agent skill instructions and generates a human-approved reconciliation document without modifying the original skills; marks reconciliations outdated when source skills change. Maintainer evaluations show mixed results on real skill pairs, including increased agent costs. Detection invokes additional Claude processes; reconciliations are guidance rather than deterministic enforcement. Windows support is documented with Python 3.9+, Claude CLI, and Git for Windows.",
+      "added": "2026-12-06",
+      "listed": "2026-12-06",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skill-truce"
     },
     {
       "id": "skillcheck",

@@ -12,7 +12,7 @@
 <title>Catalogue updated 6 December 2026</title>
 <updated>2026-12-06T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>259 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>261 resources in 11 categories, plus 11 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#blender-to-web</id>
@@ -34,6 +34,20 @@
 <updated>2026-12-06T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#lekhan"/>
 <summary>Skill + local Python PDF rendering toolkit. Creates designed PDF documents from HTML/CSS or Markdown with Chromium print rendering, reusable examples, repeated table headers, running page numbers, and page-by-page visual verification. Requires Python 3.10+, Playwright Chromium, and PDF-processing dependencies; Windows setup is documented, while professional prepress features remain unverified.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#skill-truce</id>
+<title>skill-truce — Agent Systems &amp; Skill Management</title>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#skill-truce"/>
+<summary>Claude Code plugin + skill-conflict detection and evaluation toolkit. Identifies conflicting agent skill instructions and generates a human-approved reconciliation document without modifying the original skills; marks reconciliations outdated when source skills change. Maintainer evaluations show mixed results on real skill pairs, including increased agent costs. Detection invokes additional Claude processes; reconciliations are guidance rather than deterministic enforcement. Windows support is documented with Python 3.9+, Claude CLI, and Git for Windows.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#typography-skills</id>
+<title>Typography Skills — Design &amp; Visual Effects</title>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#typography-skills"/>
+<summary>Skill collection + technical references. Focused typography guidance derived from established typography books, covering microtypography, editorial composition, layout systems, variable fonts, multilingual typesetting, critique, and font-loading performance. Framework-independent instructions rather than an executable validator; some recommendations are prescriptive, and agent effectiveness remains unverified.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#agentic-gamedev-skills</id>
@@ -349,19 +363,5 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#webperf-snippets"/>
 <summary>JavaScript reference library + skill collection + CLI + MCP server. Executable browser performance diagnostics covering long animation frames, forced layouts, interaction latency, long tasks, loading, Core Web Vitals, and media assets. Runs through DevTools, a Playwright-based CLI, or MCP. Chromium is the primary tested browser; Firefox coverage varies, and measurements do not replace dedicated GPU profiling or real-user data.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-static-clone</id>
-<title>wp-static-clone — WordPress Development</title>
-<updated>2026-12-03T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-static-clone"/>
-<summary>Skill + website archiving scripts. Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata and form handling. Requires wget and shell utilities; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#blueprint</id>
-<title>blueprint — WordPress Development</title>
-<updated>2026-12-02T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blueprint"/>
-<summary>Skill. Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements wp-playground by defining the environment rather than operating it.</summary>
 </entry>
 </feed>

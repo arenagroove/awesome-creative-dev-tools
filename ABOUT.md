@@ -4,7 +4,7 @@
 
 Candidates come from the [discovery sources](Development-Creative-Resources.md#discovery-sources) listed in the archive and from ongoing research. Each one is assessed on its README, documentation, examples and, where needed, its source code.
 
-A resource is included when it does something specific and useful for creative development, AI-assisted development or digital production, and when its documentation is clear enough to describe it accurately. Popularity, star counts and trending positions help find candidates; they are not a reason to include one.
+A resource is included when it does something specific and useful for creative development, AI-assisted development or digital production, and when its documentation is clear enough to describe it accurately. Integrations with commercial services are considered when they provide substantial technical or creative value beyond access to the service itself. Popularity, star counts and trending positions help find candidates; they are not a reason to include one.
 
 ## What a description tells you
 

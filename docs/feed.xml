@@ -47,7 +47,7 @@
 <title>Typography Skills — Design &amp; Visual Effects</title>
 <updated>2026-12-06T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#typography-skills"/>
-<summary>Skill collection + technical references. Focused typography guidance derived from established typography books, covering microtypography, editorial composition, layout systems, variable fonts, multilingual typesetting, critique, and font-loading performance. Framework-independent instructions rather than an executable validator; some recommendations are prescriptive, and agent effectiveness remains unverified.</summary>
+<summary>Skill collection + technical references. Focused typography guidance derived from established typography books, covering microtypography, editorial composition, layout systems, variable fonts, multilingual typesetting, accessibility, design tokens, critique, and font-loading performance. Framework-independent instructions rather than an executable validator; some recommendations are prescriptive, and agent effectiveness remains unverified.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#agentic-gamedev-skills</id>
@@ -68,7 +68,7 @@
 <title>Blender Procedural Animation Skill — Video &amp; Motion Production</title>
 <updated>2026-12-05T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blender-procedural-animation-skill"/>
-<summary>Skill collection + Python production toolkit. Nine production-derived Blender skills for character animation with quaternion pose targets, numerical pose solving, contact and penetration checks, rotation continuity, secondary motion, and low-resolution preview rendering. Includes production scripts and pose/contact utilities. The maintainer reports around 90 minutes of agent processing and rendering for a five-second sequence; evaluate individual techniques rather than adopting the full workflow. Example assets have separate licensing restrictions.</summary>
+<summary>Skill collection + Python production toolkit. Nine production-derived Blender skills for character animation with quaternion pose targets, numerical pose solving, contact and penetration checks, rotation continuity, secondary motion, and low-resolution preview rendering. Includes production scripts and pose/contact utilities; the maintainer reports testing with Blender 5.3 and documents no minimum version. The maintainer reports around 90 minutes of agent processing and rendering for a five-second sequence; evaluate individual techniques rather than adopting the full workflow. Example assets have separate licensing restrictions.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#creative-skills</id>
@@ -124,14 +124,14 @@
 <title>Splat Walkthrough — 3D &amp; Technical Visualization</title>
 <updated>2026-12-05T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#splat-walkthrough"/>
-<summary>Skill + cinematic rendering and verification toolkit. Creates cinematic walkthrough videos from existing 3D Gaussian splat scans using Remotion, HyperFrames, or PlayCanvas, with camera choreography, focus, exposure, spatial graphics, and scan-quality inspection. Does not generate the scans themselves. Requires Python 3.12, Node.js, FFmpeg, and adequate GPU memory; large scans can be resource-intensive. Windows and Apple silicon testing is documented; Linux remains untested.</summary>
+<summary>Skill + cinematic rendering and verification toolkit. Creates cinematic walkthrough videos from existing 3D Gaussian splat scans using Remotion, HyperFrames, or PlayCanvas, with camera choreography, focus, exposure, spatial graphics, and scan-quality inspection. Does not generate the scans themselves. Requires Python 3.12, Node.js, FFmpeg, and adequate GPU memory; large scans can be resource-intensive. Windows and Apple silicon testing is documented; Linux remains untested. Remotion, the default engine, requires a paid company licence for for-profit organisations with more than three employees; HyperFrames and PlayCanvas are open-source alternatives.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#texturecraft</id>
 <title>TextureCraft — Design &amp; Visual Effects</title>
 <updated>2026-12-05T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#texturecraft"/>
-<summary>Desktop application + CLI + MCP server. Rust-based 3D texture-painting application with layered PBR materials, masks, procedural brushes, UV-seam painting, map baking, model imports, and texture or textured-model exports. Supports programmatic editing through a CLI, JSON commands, and MCP. Nightly Windows packages are documented; GPU performance, installation, and MCP interoperability remain independently untested.</summary>
+<summary>Desktop application + CLI + MCP server. Rust-based 3D texture-painting application with layered PBR materials, masks, procedural brushes, UV-seam painting, map baking, model imports, and texture or textured-model exports. Supports programmatic editing through a CLI, JSON commands, and MCP. Release packages are published for Windows, macOS, Linux, and FreeBSD, with a WebAssembly browser build; GPU performance, installation, and MCP interoperability remain independently untested.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#visualize</id>
@@ -180,7 +180,7 @@
 <title>Editly — Video &amp; Motion Production</title>
 <updated>2026-12-04T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#editly"/>
-<summary>JavaScript library + CLI + video editing framework. Declarative video editing with editable JSON or JavaScript compositions, layered footage, images and titles, custom Canvas graphics, GLSL transitions, audio mixing and ducking, and low-resolution previews. Requires Node.js, FFmpeg, FFprobe, and native graphics dependencies; Windows support is documented, but installation and rendering remain untested. Latest reviewed release is a release candidate following a period of inactivity.</summary>
+<summary>JavaScript library + CLI + video editing framework. Declarative video editing with editable JSON or JavaScript compositions, layered footage, images and titles, custom Canvas graphics, GLSL transitions, audio mixing and ducking, and low-resolution previews. Requires Node.js, FFmpeg, FFprobe, and native graphics dependencies; Windows support is documented, but the project&#x27;s CI runs only on Linux and macOS. Latest reviewed release is a release candidate following a period of inactivity.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#ffmpeg-cheatsheet-for-video-automation</id>

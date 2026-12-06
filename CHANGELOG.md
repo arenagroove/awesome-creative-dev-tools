@@ -15,6 +15,12 @@ Research history of the archive. Dates are when changes were published to this r
   - Rewritten from their sources: Awesome Gamedev Agent Skills, Awwwards MCP, Founder and Motion Tools and Skills.
   - Blender Agent Skills attributes its Blender testing to the maintainer.
   - Tags that did not meet their rules are removed: Testing from Blender to Web and blueprint, SVG from Text-to-Lottie, React from Three.js Skills (Emilio Domínguez), Documentation from FFmpeg Cheatsheet for Video Automation, and JavaScript, CSS and HTML from Vortex FX. Blender to Web adds Procedural Generation. 244 resources carry tags (766 in all).
+- Second round of corrections, which completes the review. 62 entries are checked against their sources and corrected; no resource is removed, moved or renamed, and every Added date stays.
+  - Remotion's company licence is noted where Remotion is a substantive part of the workflow: Animated Shorts, Animation Styles, Remotion Skills, Splat Walkthrough (optional), Video Shotcraft and Video Talkcraft. Video Talkcraft also notes its non-commercial licence.
+  - Updated to the current project: Paper Vinyl (now built with Three.js), OpenMotion, Motion Director, Replica and BAMA.
+  - Requirements, paid services and narration sources: Film Director, Garden Skills, Papermorph, Sand3D, Skill Distill, TextureCraft, UPskill, Video Explainer and others.
+  - The official WordPress skills are all attributed as official and give their WordPress 7.0+ target.
+  - Tags follow their rules more consistently. React is added to editable Remotion compositions; Python is removed where it only runs a helper; Code Quality is removed where there is no code review; Debugging is added where a tool finds the causes of slowness. 244 resources carry tags (788 in all).
 
 ## 5 December 2026
 

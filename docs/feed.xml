@@ -19,7 +19,7 @@
 <title>Blender to Web — 3D &amp; Technical Visualization</title>
 <updated>2026-12-06T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blender-to-web"/>
-<summary>Two agent skills + Blender Python and Three.js production toolkit. Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property.</summary>
+<summary>Two agent skills + Blender Python and Three.js production toolkit. Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property. Published demonstration costs include rented GPU time and image-generation credits.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#ibelick-skills</id>
@@ -208,7 +208,7 @@
 <title>lottie-render — Video &amp; Motion Production</title>
 <updated>2026-12-04T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#lottie-render"/>
-<summary>JavaScript library + CLI + self-hosted HTTP service. Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected. CLI availability in the published npm package remains unverified.</summary>
+<summary>JavaScript library + CLI + self-hosted HTTP service. Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#marble-drop-mv</id>
@@ -257,7 +257,7 @@
 <title>Vortex FX — 3D &amp; Technical Visualization</title>
 <updated>2026-12-04T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#vortex-fx"/>
-<summary>Browser application + procedural 3D engine. Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing.</summary>
+<summary>Browser application + procedural 3D engine. Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing. The repository has no licence file.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#anymachine</id>

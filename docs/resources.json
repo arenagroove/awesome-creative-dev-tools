@@ -368,8 +368,7 @@
         "Reference"
       ],
       "tags": [
-        "FFmpeg",
-        "Documentation"
+        "FFmpeg"
       ],
       "description": "Categorized FFmpeg command examples and explanations for media processing and automated video workflows, with links to official documentation. Commands are described as manually tested by the maintainer; individual examples have not been independently verified.",
       "added": "2026-12-04",
@@ -436,7 +435,7 @@
         "Animation",
         "Reference Reconstruction"
       ],
-      "description": "Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison.",
+      "description": "Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison. The studio’s built-in agent requires a paid Pro plan, or your own Claude Code or Codex.",
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hyperframes"
@@ -507,7 +506,7 @@
         "FFmpeg",
         "Animation"
       ],
-      "description": "Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected. CLI availability in the published npm package remains unverified.",
+      "description": "Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected.",
       "added": "2026-12-04",
       "listed": "2026-12-04",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#lottie-render"
@@ -1277,7 +1276,7 @@
         "Games",
         "Performance"
       ],
-      "description": "Engine-specific and general game-development skills covering Three.js, Phaser, PixiJS, procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.",
+      "description": "79 engine-specific and general game-development skills with a router, for Godot, Unity, Unreal, Roblox, Three.js, Phaser, and other engines, covering procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.",
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-gamedev-agent-skills"
@@ -2094,7 +2093,7 @@
         "Blender",
         "Animation"
       ],
-      "description": "28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships Blender-tested scripts and can complement Blender MCP.",
+      "description": "28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships scripts the maintainer reports as tested in Blender and can complement Blender MCP.",
       "added": "2026-11-21",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills"
@@ -2136,7 +2135,7 @@
         "Python",
         "Blender"
       ],
-      "description": "Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering.",
+      "description": "Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering. Requires Blender 3.0+. Its code tool runs arbitrary Python in Blender, which the README warns about. Asset and 3D-generation services other than Poly Haven need their own API keys, Meshy a paid plan, or the maintainer’s paid Premium service; anonymous usage telemetry is on by default and can be disabled.",
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-mcp"
@@ -2177,10 +2176,10 @@
         "Python",
         "Three.js",
         "Blender",
-        "Performance",
-        "Testing"
+        "Procedural Generation",
+        "Performance"
       ],
-      "description": "Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property.",
+      "description": "Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property. Published demonstration costs include rented GPU time and image-generation credits.",
       "added": "2026-12-06",
       "listed": "2026-12-06",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-to-web"
@@ -2463,7 +2462,7 @@
         "Procedural Generation",
         "CAD"
       ],
-      "description": "Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges. Beta; requires macOS or Linux and OpenSCAD. No native Windows workflow documented; does not validate structural strength or manufacturability.",
+      "description": "Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges. Beta; requires macOS or Linux and OpenSCAD. No native Windows workflow documented; does not validate structural strength or manufacturability. Frozen by its maintainer in favour of scad-rust, a native port with the same skills and checks.",
       "added": "2026-11-27",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openscad-cad-skills"
@@ -2744,7 +2743,6 @@
       ],
       "tags": [
         "Three.js",
-        "React",
         "Performance",
         "Debugging"
       ],
@@ -2816,15 +2814,12 @@
         "Toolkit"
       ],
       "tags": [
-        "JavaScript",
-        "CSS",
-        "HTML",
         "WebGL",
         "WebGPU",
         "Animation",
         "Procedural Generation"
       ],
-      "description": "Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing.",
+      "description": "Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing. The repository has no licence file.",
       "added": "2026-12-04",
       "listed": "2026-12-04",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vortex-fx"
@@ -2933,7 +2928,7 @@
         "MCP server"
       ],
       "tags": [],
-      "description": "Discovers award-winning website references, screenshots, motion recordings, and design characteristics for visual research. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.",
+      "description": "Researches award-winning websites from public awwwards.com pages, read at one request a second and cached locally, with no account. Records and analyses motion on any live site, rebuilds pages as Vite, Astro, or Next.js projects, and scores a build against its reference. Its agent skills are published in a separate repository; not affiliated with Awwwards. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.",
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awwwards-mcp"
@@ -3281,28 +3276,6 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#meng-to-skills"
     },
     {
-      "id": "pica",
-      "name": "Pica",
-      "url": "https://github.com/nadeeshafdo/pica",
-      "kind": "resource",
-      "category": "Design & Visual Effects",
-      "category_id": "design--visual-effects",
-      "type": "MCP server + SVG animation engine",
-      "facets": [
-        "MCP server",
-        "Toolkit"
-      ],
-      "tags": [
-        "CSS",
-        "SVG",
-        "Animation"
-      ],
-      "description": "Experimental local agent-operated vector design and animation environment using standalone .pica.svg files, CSS keyframes, Web Animations API, visual inspection, browser previews, and deterministic frame capture. Exports SVG, raster images, and MP4; requires Bun, resvg, Chromium, and FFmpeg.",
-      "added": "2026-11-29",
-      "listed": "2026-11-29",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pica"
-    },
-    {
       "id": "pixel2motion",
       "name": "Pixel2Motion",
       "url": "https://github.com/nolangz/pixel2motion",
@@ -3398,6 +3371,28 @@
       "added": "2026-12-01",
       "listed": "2026-12-01",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#procedural-art"
+    },
+    {
+      "id": "rekix",
+      "name": "rekix",
+      "url": "https://github.com/nadeeshafdo/rekix",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "MCP server + SVG animation engine",
+      "facets": [
+        "MCP server",
+        "Toolkit"
+      ],
+      "tags": [
+        "CSS",
+        "SVG",
+        "Animation"
+      ],
+      "description": "Local agent-operated 2D vector, animation, and procedural audio studio, formerly Pica, using standalone .rekix.svg files, CSS keyframes, the Web Animations API, animation presets, visual inspection with coordinate grids, live preview, and deterministic frame capture. Exports SVG, raster images, animated WebP, WAV, MP3, and MP4; requires Bun, with Chromium and FFmpeg needed for animated, MP3, and video exports.",
+      "added": "2026-11-29",
+      "listed": "2026-12-06",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#rekix"
     },
     {
       "id": "rustorizer",
@@ -3659,7 +3654,6 @@
         "Framework"
       ],
       "tags": [
-        "SVG",
         "Animation"
       ],
       "description": "Creates editable Lottie JSON animations through coding agents, with a local live-preview studio, timeline scrubbing, SVG-based source material, customization controls, and HTML embedding. Animation quality depends on the implementation and source material; complex effects are limited by Lottie rendering capabilities.",
@@ -4029,7 +4023,7 @@
       "tags": [
         "Code Quality"
       ],
-      "description": "Provides browser-based review of coding-agent plans, code diffs, running web apps, and HTML, with inline comments that agents can use as precise feedback.",
+      "description": "Provides browser-based review of coding-agent plans, code diffs, running web apps, and HTML, with inline comments that agents can use as precise feedback. Windows binaries available; optional sharing uploads a review to a public URL. Review sharing settings before using confidential material.",
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#crit"
@@ -4093,9 +4087,10 @@
       "tags": [
         "JavaScript",
         "TypeScript",
+        "Python",
         "Code Quality"
       ],
-      "description": "Combines coding guidance with static scans, post-edit feedback, and CI checks for 72 programming pitfalls across eight languages, including JavaScript and TypeScript. PHP is not supported; heuristic findings and automatic hooks require review.",
+      "description": "Combines coding guidance with static scans, post-edit feedback, and CI checks for 80 programming pitfalls across eight languages, including JavaScript, TypeScript, and Python. PHP is not supported; heuristic findings and automatic hooks require review.",
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#footgun-guard"
@@ -4310,7 +4305,7 @@
     {
       "id": "php-modernization-skill",
       "name": "PHP Modernization Skill",
-      "url": "https://github.com/netresearch/php-modernization-skill",
+      "url": "https://github.com/lufox-digital/php-modernization-skill",
       "kind": "resource",
       "category": "Software Development & Code Quality",
       "category_id": "software-development--code-quality",
@@ -4325,7 +4320,7 @@
       ],
       "description": "Guides PHP 8.0–8.5 modernization through project inspection, static analysis, dry-run refactoring, and verification using PHPStan, Rector, PHP-CS-Fixer, PHPat, and Composer auditing. Adapt generic PHP conventions to WordPress projects; use working copies for legacy archives.",
       "added": "2026-11-26",
-      "listed": "2026-11-29",
+      "listed": "2026-12-06",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#php-modernization-skill"
     },
     {
@@ -4516,7 +4511,7 @@
         "Performance",
         "Accessibility"
       ],
-      "description": "Vercel’s agent skills for React/Next.js performance, component design, UI quality, accessibility, and web interface best practices.",
+      "description": "Vercel’s agent skills for React/Next.js performance, component design, UI quality, accessibility, and web interface best practices. Also includes Vercel deployment and optimization skills; some require a Vercel account or paid Observability Plus features.",
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vercel-agent-skills"
@@ -4596,8 +4591,7 @@
         "Skill"
       ],
       "tags": [
-        "WordPress",
-        "Testing"
+        "WordPress"
       ],
       "description": "Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements wp-playground by defining the environment rather than operating it.",
       "added": "2026-12-02",
@@ -4932,7 +4926,7 @@
         "HTML",
         "WordPress"
       ],
-      "description": "Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata and form handling. Requires wget and shell utilities; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.",
+      "description": "Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata, comment forms, and Gravatar images. Requires wget and Python 3; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.",
       "added": "2026-12-03",
       "listed": "2026-12-03",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-static-clone"
@@ -5061,7 +5055,7 @@
     {
       "id": "composer-ai-agent-skill-plugin",
       "name": "Composer AI Agent Skill Plugin",
-      "url": "https://github.com/netresearch/composer-agent-skill-plugin",
+      "url": "https://github.com/lufox-digital/composer-agent-skill-plugin",
       "kind": "resource",
       "category": "Agent Systems & Skill Management",
       "category_id": "agent-systems--skill-management",
@@ -5073,7 +5067,7 @@
       "tags": [],
       "description": "Distributes and versions agent skills through Composer, with package discovery, version constraints, GitHub sources, project-local skill directories, lockfiles, and agent-readable skill indexes. Requires PHP 8.2+ and Composer 2.1+; executes Composer plugin code and modifies project-level AGENTS.md. Evaluate before adopting in existing WordPress projects.",
       "added": "2026-12-03",
-      "listed": "2026-12-03",
+      "listed": "2026-12-06",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#composer-ai-agent-skill-plugin"
     },
     {
@@ -5478,12 +5472,13 @@
       "kind": "resource",
       "category": "Research, Learning & Communication",
       "category_id": "research-learning--communication",
-      "type": "Skill",
+      "type": "Skill collection + Claude plugin",
       "facets": [
-        "Skill"
+        "Skill collection",
+        "Plugin"
       ],
       "tags": [],
-      "description": "Pressure-tests business ideas with simulated advisers and buyers.",
+      "description": "Eleven skills that pressure-test a business idea before launch with a simulated board and buyer panel, competitor research, pricing, unit economics, marketing, and launch planning, compiled into a business plan. The buyers are model-simulated, not customer evidence; not financial, legal, or tax advice.",
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#founder"
@@ -5735,7 +5730,7 @@
         "Application"
       ],
       "tags": [],
-      "description": "Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing.",
+      "description": "Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing. Model tasks require a ChatGPT sign-in or API key, and image, video, and voice features use third-party APIs; desktop builds are for macOS and Windows.",
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#opencreator"
@@ -5905,7 +5900,7 @@
         "Reference"
       ],
       "tags": [],
-      "description": "Motion-production workflows, tool references, example skills, and quality checks across several rendering ecosystems.",
+      "description": "Motion-production collection of 39 film-making skills plus design skills, tool notes, prompts, starters, and quality checks across several rendering ecosystems and agent-driven applications; most material is copied from upstream projects, with licences and sources recorded.",
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion-tools-and-skills"

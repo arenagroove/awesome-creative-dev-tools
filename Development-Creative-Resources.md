@@ -129,7 +129,7 @@ GitHub: <https://github.com/storytold/effectcraft>
 
 **FFmpeg Cheatsheet for Video Automation** · `Technical reference`  
 Categorized FFmpeg command examples and explanations for media processing and automated video workflows, with links to official documentation. Commands are described as manually tested by the maintainer; individual examples have not been independently verified.  
-Tags: FFmpeg, Documentation  
+Tags: FFmpeg  
 Added: 2026-12-04  
 GitHub: <https://github.com/rendi-api/ffmpeg-cheatsheet>
 
@@ -146,7 +146,7 @@ Added: 2026-11-27
 GitHub: <https://github.com/memoryoffish/film-director-skill-plugin>
 
 **HyperFrames** · `Framework + skill collection`  
-Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison.  
+Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison. The studio’s built-in agent requires a paid Pro plan, or your own Claude Code or Codex.  
 Tags: CSS, HTML, HyperFrames, Animation, Reference Reconstruction  
 Added: 2026-11-20  
 GitHub: <https://github.com/heygen-com/hyperframes>
@@ -164,7 +164,7 @@ Added: 2026-11-29
 GitHub: <https://github.com/lemomo-ai/lemo-opuscar>
 
 **lottie-render** · `JavaScript library + CLI + self-hosted HTTP service`  
-Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected. CLI availability in the published npm package remains unverified.  
+Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected.  
 Tags: JavaScript, FFmpeg, Animation  
 Added: 2026-12-04  
 GitHub: <https://github.com/steven-panxd/lottie-render>
@@ -372,7 +372,7 @@ Added: 2026-11-30
 GitHub: <https://github.com/finktheartist/aura-clash-ui>
 
 **Awesome Gamedev Agent Skills** · `Skill collection`  
-Engine-specific and general game-development skills covering Three.js, Phaser, PixiJS, procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.  
+79 engine-specific and general game-development skills with a router, for Godot, Unity, Unreal, Roblox, Three.js, Phaser, and other engines, covering procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.  
 Tags: Three.js, Procedural Generation, Physics, Games, Performance  
 Added: 2026-11-26  
 GitHub: <https://github.com/gamedev-skills/awesome-gamedev-agent-skills>
@@ -599,7 +599,7 @@ Added: 2026-12-03
 GitHub: <https://github.com/apekshik/anymachine>
 
 **Blender Agent Skills** · `Skill collection`  
-28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships Blender-tested scripts and can complement Blender MCP.  
+28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships scripts the maintainer reports as tested in Blender and can complement Blender MCP.  
 Tags: Blender, Animation  
 Added: 2026-11-21  
 GitHub: <https://github.com/EL4CTEO/blender-skills>
@@ -611,7 +611,7 @@ Added: 2026-11-30
 GitHub: <https://github.com/MrGipso/blender-cars>
 
 **Blender MCP** · `MCP server`  
-Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering.  
+Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering. Requires Blender 3.0+. Its code tool runs arbitrary Python in Blender, which the README warns about. Asset and 3D-generation services other than Poly Haven need their own API keys, Meshy a paid plan, or the maintainer’s paid Premium service; anonymous usage telemetry is on by default and can be disabled.  
 Tags: Python, Blender  
 Added: 2026-11-20  
 GitHub: <https://github.com/ahujasid/mcp-for-blender>
@@ -623,8 +623,8 @@ Added: 2026-11-30
 GitHub: <https://github.com/arjun988/blender-skills>
 
 **Blender to Web** · `Two agent skills + Blender Python and Three.js production toolkit`  
-Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property.  
-Tags: Python, Three.js, Blender, Performance, Testing  
+Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property. Published demonstration costs include rented GPU time and image-generation credits.  
+Tags: Python, Three.js, Blender, Procedural Generation, Performance  
 Added: 2026-12-06  
 GitHub: <https://github.com/cth9191/blender-to-web>
 
@@ -695,7 +695,7 @@ Added: 2026-11-26
 GitHub: <https://github.com/Moh4696/open-3d-skills>
 
 **OpenSCAD CAD Skills** · `Skill collection + validation toolkit`  
-Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges. Beta; requires macOS or Linux and OpenSCAD. No native Windows workflow documented; does not validate structural strength or manufacturability.  
+Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges. Beta; requires macOS or Linux and OpenSCAD. No native Windows workflow documented; does not validate structural strength or manufacturability. Frozen by its maintainer in favour of scad-rust, a native port with the same skills and checks.  
 Tags: Procedural Generation, CAD  
 Added: 2026-11-27  
 GitHub: <https://github.com/Altern92/openscad-cad-skills>
@@ -775,7 +775,7 @@ GitHub: <https://github.com/majidmanzarpour/threejs-game-skills>
 
 **Three.js Skills (Emilio Domínguez)** · `Skill collection + diagnostics toolkit`  
 Inspects, profiles, renders, and optimizes Three.js scenes and models using executable Node.js tools, including Scene Doctor, model inspection, visual comparisons, and asset licensing records. Supports vanilla Three.js and React Three Fiber; references target r186, and optional model generation requires external services.  
-Tags: Three.js, React, Performance, Debugging  
+Tags: Three.js, Performance, Debugging  
 Added: 2026-11-30  
 GitHub: <https://github.com/emiliodominguez/threejs-skills>
 
@@ -792,8 +792,8 @@ Added: 2026-12-05
 GitHub: <https://github.com/Aaryan1524/Visualize>
 
 **Vortex FX** · `Browser application + procedural 3D engine`  
-Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing.  
-Tags: JavaScript, CSS, HTML, WebGL, WebGPU, Animation, Procedural Generation  
+Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing. The repository has no licence file.  
+Tags: WebGL, WebGPU, Animation, Procedural Generation  
 Added: 2026-12-04  
 GitHub: <https://github.com/wieslawsoltes/VortexFX>
 
@@ -824,7 +824,7 @@ Added: 2026-11-30
 GitHub: <https://github.com/ayangabryl/asciify-engine>
 
 **Awwwards MCP** · `MCP server + agent skills`  
-Discovers award-winning website references, screenshots, motion recordings, and design characteristics for visual research. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.  
+Researches award-winning websites from public awwwards.com pages, read at one request a second and cached locally, with no account. Records and analyses motion on any live site, rebuilds pages as Vite, Astro, or Next.js projects, and scores a build against its reference. Its agent skills are published in a separate repository; not affiliated with Awwwards. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.  
 Added: 2026-11-26  
 GitHub: <https://github.com/INSANE0777/Awwwards-mcp>
 
@@ -918,12 +918,6 @@ Tags: SVG, Shaders, Illustration, Generative Art, Visual Effects
 Added: 2026-11-26  
 GitHub: <https://github.com/MengTo/skills>
 
-**Pica** · `MCP server + SVG animation engine`  
-Experimental local agent-operated vector design and animation environment using standalone .pica.svg files, CSS keyframes, Web Animations API, visual inspection, browser previews, and deterministic frame capture. Exports SVG, raster images, and MP4; requires Bun, resvg, Chromium, and FFmpeg.  
-Tags: CSS, SVG, Animation  
-Added: 2026-11-29  
-GitHub: <https://github.com/nadeeshafdo/pica>
-
 **Pixel2Motion** · `Skill + Python verification toolkit`  
 Reconstructs raster logos as editable SVG and creates animated brand identities, separating static vector reconstruction from motion choreography. Includes geometric overlay comparisons, Bézier inspection, deterministic frame capture, and continuity checks; exports HTML, SVG, and CSS. Complex logo fitting is agent-guided, not guaranteed automatic vectorization. Requires Python 3.10+, Pillow, NumPy, and Chromium with Playwright for verification.  
 Tags: CSS, HTML, SVG, Animation, Reference Reconstruction  
@@ -947,6 +941,12 @@ Code-driven landscape and painting workflows with procedural terrain, spectral p
 Tags: Python, Animation, Illustration, Procedural Generation, Generative Art  
 Added: 2026-12-01  
 GitHub: <https://github.com/dogum/procedural-art>
+
+**rekix** · `MCP server + SVG animation engine`  
+Local agent-operated 2D vector, animation, and procedural audio studio, formerly Pica, using standalone .rekix.svg files, CSS keyframes, the Web Animations API, animation presets, visual inspection with coordinate grids, live preview, and deterministic frame capture. Exports SVG, raster images, animated WebP, WAV, MP3, and MP4; requires Bun, with Chromium and FFmpeg needed for animated, MP3, and video exports.  
+Tags: CSS, SVG, Animation  
+Added: 2026-11-29  
+GitHub: <https://github.com/nadeeshafdo/rekix>
 
 **Rustorizer** · `CLI + local browser application + HTTP API`  
 Deterministic raster-to-vector conversion of PNG, JPEG, WebP, BMP, and GIF images into editable SVG, with tracing algorithms, illustration and line-art presets, gradient handling, and background removal. Complex-image reconstruction quality remains unverified; documented setup scripts target Unix-compatible shells, and native Windows installation is not established.  
@@ -1016,7 +1016,7 @@ GitHub: <https://github.com/licher255/svg-techo>
 
 **Text-to-Lottie** · `Skill + animation framework + preview studio`  
 Creates editable Lottie JSON animations through coding agents, with a local live-preview studio, timeline scrubbing, SVG-based source material, customization controls, and HTML embedding. Animation quality depends on the implementation and source material; complex effects are limited by Lottie rendering capabilities.  
-Tags: SVG, Animation  
+Tags: Animation  
 Added: 2026-12-01  
 GitHub: <https://github.com/diffusionstudio/lottie>
 
@@ -1120,7 +1120,7 @@ Added: 2026-11-20
 GitHub: <https://github.com/Houseofmvps/codesight>
 
 **Crit** · `CLI + local review application`  
-Provides browser-based review of coding-agent plans, code diffs, running web apps, and HTML, with inline comments that agents can use as precise feedback.  
+Provides browser-based review of coding-agent plans, code diffs, running web apps, and HTML, with inline comments that agents can use as precise feedback. Windows binaries available; optional sharing uploads a review to a public URL. Review sharing settings before using confidential material.  
 Tags: Code Quality  
 Added: 2026-11-20  
 GitHub: <https://github.com/tomasz-tomczyk/crit>
@@ -1138,8 +1138,8 @@ Added: 2026-11-29
 GitHub: <https://github.com/EL4CTEO/fast-anything>
 
 **Footgun Guard** · `Skill + CLI + hooks`  
-Combines coding guidance with static scans, post-edit feedback, and CI checks for 72 programming pitfalls across eight languages, including JavaScript and TypeScript. PHP is not supported; heuristic findings and automatic hooks require review.  
-Tags: JavaScript, TypeScript, Code Quality  
+Combines coding guidance with static scans, post-edit feedback, and CI checks for 80 programming pitfalls across eight languages, including JavaScript, TypeScript, and Python. PHP is not supported; heuristic findings and automatic hooks require review.  
+Tags: JavaScript, TypeScript, Python, Code Quality  
 Added: 2026-11-29  
 GitHub: <https://github.com/PenglinChina/footgun-guard>
 
@@ -1207,7 +1207,7 @@ GitHub: <https://github.com/peterfox/agent-skills>
 Guides PHP 8.0–8.5 modernization through project inspection, static analysis, dry-run refactoring, and verification using PHPStan, Rector, PHP-CS-Fixer, PHPat, and Composer auditing. Adapt generic PHP conventions to WordPress projects; use working copies for legacy archives.  
 Tags: PHP, Code Quality  
 Added: 2026-11-26  
-GitHub: <https://github.com/netresearch/php-modernization-skill>
+GitHub: <https://github.com/lufox-digital/php-modernization-skill>
 
 **Plannotator** · `Application + CLI + agent plugins`  
 Local browser-based review of agent plans, documentation, code diffs, and running applications, with inline annotations and structured feedback to coding agents. Supports Claude Code, Codex, and others; Windows support documented, with some hook integrations experimental. Review sharing settings before using confidential material.  
@@ -1258,7 +1258,7 @@ Added: 2026-12-02
 GitHub: <https://github.com/BlackOwl242/uxui-studio>
 
 **Vercel Agent Skills** · `Skill collection`  
-Vercel’s agent skills for React/Next.js performance, component design, UI quality, accessibility, and web interface best practices.  
+Vercel’s agent skills for React/Next.js performance, component design, UI quality, accessibility, and web interface best practices. Also includes Vercel deployment and optimization skills; some require a Vercel account or paid Observability Plus features.  
 Tags: React, Interface Design, Performance, Accessibility  
 Added: 2026-11-20  
 GitHub: <https://github.com/vercel-labs/agent-skills>
@@ -1286,7 +1286,7 @@ GitHub: <https://github.com/vxxqv/workflow-verification-skills>
 
 **blueprint** · `Skill`  
 Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements wp-playground by defining the environment rather than operating it.  
-Tags: WordPress, Testing  
+Tags: WordPress  
 Added: 2026-12-02  
 GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md>
 
@@ -1381,7 +1381,7 @@ Added: 2026-11-20
 GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-rest-api>
 
 **wp-static-clone** · `Skill + website archiving scripts`  
-Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata and form handling. Requires wget and shell utilities; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.  
+Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata, comment forms, and Gravatar images. Requires wget and Python 3; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.  
 Tags: HTML, WordPress  
 Added: 2026-12-03  
 GitHub: <https://github.com/jdevalk/skills/tree/main/wp-static-clone>
@@ -1428,7 +1428,7 @@ GitHub: <https://github.com/shifulegend/claude-ready>
 **Composer AI Agent Skill Plugin** · `Composer plugin + CLI commands`  
 Distributes and versions agent skills through Composer, with package discovery, version constraints, GitHub sources, project-local skill directories, lockfiles, and agent-readable skill indexes. Requires PHP 8.2+ and Composer 2.1+; executes Composer plugin code and modifies project-level AGENTS.md. Evaluate before adopting in existing WordPress projects.  
 Added: 2026-12-03  
-GitHub: <https://github.com/netresearch/composer-agent-skill-plugin>
+GitHub: <https://github.com/lufox-digital/composer-agent-skill-plugin>
 
 **NVIDIA SkillEvaluator** · `Evaluation framework + CLI + skill`  
 Evaluates agent skills through static validation, redundancy detection, and live comparisons of agent performance with and without skills. Static checks can run without an LLM; semantic and live evaluation require model access, and live evaluation normally requires Docker. Additional costs may apply.  
@@ -1548,8 +1548,8 @@ Researches existing implementations before development through GitHub search, RE
 Added: 2026-12-02  
 GitHub: <https://github.com/panbergco/find-before-build>
 
-**Founder** · `Skill`  
-Pressure-tests business ideas with simulated advisers and buyers.  
+**Founder** · `Skill collection + Claude plugin`  
+Eleven skills that pressure-test a business idea before launch with a simulated board and buyer panel, competitor research, pricing, unit economics, marketing, and launch planning, compiled into a business plan. The buyers are model-simulated, not customer evidence; not financial, legal, or tax advice.  
 Added: 2026-11-20  
 GitHub: <https://github.com/Jakeschincariol/founder-skill>
 
@@ -1624,7 +1624,7 @@ Added: 2026-11-20
 GitHub: <https://github.com/ConardLi/garden-skills>
 
 **OpenCreator** · `Application`  
-Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing.  
+Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing. Model tasks require a ChatGPT sign-in or API key, and image, video, and voice features use third-party APIs; desktop builds are for macOS and Windows.  
 Added: 2026-11-20  
 GitHub: <https://github.com/krillinai/OpenCreator>
 
@@ -1676,7 +1676,7 @@ Added: 2026-11-27
 Website: <https://hotskills.dev/>
 
 **Motion Tools and Skills** · `Reference collection + skills`  
-Motion-production workflows, tool references, example skills, and quality checks across several rendering ecosystems.  
+Motion-production collection of 39 film-making skills plus design skills, tool notes, prompts, starters, and quality checks across several rendering ecosystems and agent-driven applications; most material is copied from upstream projects, with licences and sources recorded.  
 Added: 2026-11-26  
 GitHub: <https://github.com/VisualxIntelligence/motion-tools-and-skills>
 

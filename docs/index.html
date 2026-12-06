@@ -200,7 +200,7 @@
      "name": "FFmpeg Cheatsheet for Video Automation",
      "description": "Categorized FFmpeg command examples and explanations for media processing and automated video workflows, with links to official documentation. Commands are described as manually tested by the maintainer; individual examples have not been independently verified.",
      "url": "https://github.com/rendi-api/ffmpeg-cheatsheet",
-     "keywords": "Technical reference, FFmpeg, Documentation",
+     "keywords": "Technical reference, FFmpeg",
      "codeRepository": "https://github.com/rendi-api/ffmpeg-cheatsheet"
     }
    },
@@ -237,7 +237,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "HyperFrames",
-     "description": "Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison.",
+     "description": "Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison. The studio’s built-in agent requires a paid Pro plan, or your own Claude Code or Codex.",
      "url": "https://github.com/heygen-com/hyperframes",
      "keywords": "Framework + skill collection, CSS, HTML, HyperFrames, Animation, Reference Reconstruction",
      "codeRepository": "https://github.com/heygen-com/hyperframes"
@@ -276,7 +276,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "lottie-render",
-     "description": "Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected. CLI availability in the published npm package remains unverified.",
+     "description": "Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected.",
      "url": "https://github.com/steven-panxd/lottie-render",
      "keywords": "JavaScript library + CLI + self-hosted HTTP service, JavaScript, FFmpeg, Animation",
      "codeRepository": "https://github.com/steven-panxd/lottie-render"
@@ -718,7 +718,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Awesome Gamedev Agent Skills",
-     "description": "Engine-specific and general game-development skills covering Three.js, Phaser, PixiJS, procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.",
+     "description": "79 engine-specific and general game-development skills with a router, for Godot, Unity, Unreal, Roblox, Three.js, Phaser, and other engines, covering procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.",
      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
      "keywords": "Skill collection, Three.js, Procedural Generation, Physics, Games, Performance",
      "codeRepository": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
@@ -1198,7 +1198,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Blender Agent Skills",
-     "description": "28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships Blender-tested scripts and can complement Blender MCP.",
+     "description": "28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships scripts the maintainer reports as tested in Blender and can complement Blender MCP.",
      "url": "https://github.com/EL4CTEO/blender-skills",
      "keywords": "Skill collection, Blender, Animation",
      "codeRepository": "https://github.com/EL4CTEO/blender-skills"
@@ -1224,7 +1224,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Blender MCP",
-     "description": "Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering.",
+     "description": "Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering. Requires Blender 3.0+. Its code tool runs arbitrary Python in Blender, which the README warns about. Asset and 3D-generation services other than Poly Haven need their own API keys, Meshy a paid plan, or the maintainer’s paid Premium service; anonymous usage telemetry is on by default and can be disabled.",
      "url": "https://github.com/ahujasid/mcp-for-blender",
      "keywords": "MCP server, Python, Blender",
      "codeRepository": "https://github.com/ahujasid/mcp-for-blender"
@@ -1250,9 +1250,9 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Blender to Web",
-     "description": "Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property.",
+     "description": "Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property. Published demonstration costs include rented GPU time and image-generation credits.",
      "url": "https://github.com/cth9191/blender-to-web",
-     "keywords": "Two agent skills + Blender Python and Three.js production toolkit, Python, Three.js, Blender, Performance, Testing",
+     "keywords": "Two agent skills + Blender Python and Three.js production toolkit, Python, Three.js, Blender, Procedural Generation, Performance",
      "codeRepository": "https://github.com/cth9191/blender-to-web"
     }
    },
@@ -1406,7 +1406,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "OpenSCAD CAD Skills",
-     "description": "Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges. Beta; requires macOS or Linux and OpenSCAD. No native Windows workflow documented; does not validate structural strength or manufacturability.",
+     "description": "Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges. Beta; requires macOS or Linux and OpenSCAD. No native Windows workflow documented; does not validate structural strength or manufacturability. Frozen by its maintainer in favour of scad-rust, a native port with the same skills and checks.",
      "url": "https://github.com/Altern92/openscad-cad-skills",
      "keywords": "Skill collection + validation toolkit, Procedural Generation, CAD",
      "codeRepository": "https://github.com/Altern92/openscad-cad-skills"
@@ -1577,7 +1577,7 @@
      "name": "Three.js Skills (Emilio Domínguez)",
      "description": "Inspects, profiles, renders, and optimizes Three.js scenes and models using executable Node.js tools, including Scene Doctor, model inspection, visual comparisons, and asset licensing records. Supports vanilla Three.js and React Three Fiber; references target r186, and optional model generation requires external services.",
      "url": "https://github.com/emiliodominguez/threejs-skills",
-     "keywords": "Skill collection + diagnostics toolkit, Three.js, React, Performance, Debugging",
+     "keywords": "Skill collection + diagnostics toolkit, Three.js, Performance, Debugging",
      "codeRepository": "https://github.com/emiliodominguez/threejs-skills"
     }
    },
@@ -1614,9 +1614,9 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Vortex FX",
-     "description": "Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing.",
+     "description": "Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing. The repository has no licence file.",
      "url": "https://github.com/wieslawsoltes/VortexFX",
-     "keywords": "Browser application + procedural 3D engine, JavaScript, CSS, HTML, WebGL, WebGPU, Animation, Procedural Generation",
+     "keywords": "Browser application + procedural 3D engine, WebGL, WebGPU, Animation, Procedural Generation",
      "codeRepository": "https://github.com/wieslawsoltes/VortexFX"
     }
    },
@@ -1679,7 +1679,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Awwwards MCP",
-     "description": "Discovers award-winning website references, screenshots, motion recordings, and design characteristics for visual research. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.",
+     "description": "Researches award-winning websites from public awwwards.com pages, read at one request a second and cached locally, with no account. Records and analyses motion on any live site, rebuilds pages as Vite, Astro, or Next.js projects, and scores a build against its reference. Its agent skills are published in a separate repository; not affiliated with Awwwards. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.",
      "url": "https://github.com/INSANE0777/Awwwards-mcp",
      "keywords": "MCP server + agent skills",
      "codeRepository": "https://github.com/INSANE0777/Awwwards-mcp"
@@ -1883,19 +1883,6 @@
    {
     "@type": "ListItem",
     "position": 142,
-    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pica",
-    "item": {
-     "@type": "SoftwareSourceCode",
-     "name": "Pica",
-     "description": "Experimental local agent-operated vector design and animation environment using standalone .pica.svg files, CSS keyframes, Web Animations API, visual inspection, browser previews, and deterministic frame capture. Exports SVG, raster images, and MP4; requires Bun, resvg, Chromium, and FFmpeg.",
-     "url": "https://github.com/nadeeshafdo/pica",
-     "keywords": "MCP server + SVG animation engine, CSS, SVG, Animation",
-     "codeRepository": "https://github.com/nadeeshafdo/pica"
-    }
-   },
-   {
-    "@type": "ListItem",
-    "position": 143,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixel2motion",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1908,7 +1895,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 144,
+    "position": 143,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelbolt",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1921,7 +1908,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 145,
+    "position": 144,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelfx",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1934,7 +1921,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 146,
+    "position": 145,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#procedural-art",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1943,6 +1930,19 @@
      "url": "https://github.com/dogum/procedural-art",
      "keywords": "Skill collection + Python rendering and painting engines, Python, Animation, Illustration, Procedural Generation, Generative Art",
      "codeRepository": "https://github.com/dogum/procedural-art"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 146,
+    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#rekix",
+    "item": {
+     "@type": "SoftwareSourceCode",
+     "name": "rekix",
+     "description": "Local agent-operated 2D vector, animation, and procedural audio studio, formerly Pica, using standalone .rekix.svg files, CSS keyframes, the Web Animations API, animation presets, visual inspection with coordinate grids, live preview, and deterministic frame capture. Exports SVG, raster images, animated WebP, WAV, MP3, and MP4; requires Bun, with Chromium and FFmpeg needed for animated, MP3, and video exports.",
+     "url": "https://github.com/nadeeshafdo/rekix",
+     "keywords": "MCP server + SVG animation engine, CSS, SVG, Animation",
+     "codeRepository": "https://github.com/nadeeshafdo/rekix"
     }
    },
    {
@@ -2097,7 +2097,7 @@
      "name": "Text-to-Lottie",
      "description": "Creates editable Lottie JSON animations through coding agents, with a local live-preview studio, timeline scrubbing, SVG-based source material, customization controls, and HTML embedding. Animation quality depends on the implementation and source material; complex effects are limited by Lottie rendering capabilities.",
      "url": "https://github.com/diffusionstudio/lottie",
-     "keywords": "Skill + animation framework + preview studio, SVG, Animation",
+     "keywords": "Skill + animation framework + preview studio, Animation",
      "codeRepository": "https://github.com/diffusionstudio/lottie"
     }
    },
@@ -2316,7 +2316,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Crit",
-     "description": "Provides browser-based review of coding-agent plans, code diffs, running web apps, and HTML, with inline comments that agents can use as precise feedback.",
+     "description": "Provides browser-based review of coding-agent plans, code diffs, running web apps, and HTML, with inline comments that agents can use as precise feedback. Windows binaries available; optional sharing uploads a review to a public URL. Review sharing settings before using confidential material.",
      "url": "https://github.com/tomasz-tomczyk/crit",
      "keywords": "CLI + local review application, Code Quality",
      "codeRepository": "https://github.com/tomasz-tomczyk/crit"
@@ -2355,9 +2355,9 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Footgun Guard",
-     "description": "Combines coding guidance with static scans, post-edit feedback, and CI checks for 72 programming pitfalls across eight languages, including JavaScript and TypeScript. PHP is not supported; heuristic findings and automatic hooks require review.",
+     "description": "Combines coding guidance with static scans, post-edit feedback, and CI checks for 80 programming pitfalls across eight languages, including JavaScript, TypeScript, and Python. PHP is not supported; heuristic findings and automatic hooks require review.",
      "url": "https://github.com/PenglinChina/footgun-guard",
-     "keywords": "Skill + CLI + hooks, JavaScript, TypeScript, Code Quality",
+     "keywords": "Skill + CLI + hooks, JavaScript, TypeScript, Python, Code Quality",
      "codeRepository": "https://github.com/PenglinChina/footgun-guard"
     }
    },
@@ -2499,9 +2499,9 @@
      "@type": "SoftwareSourceCode",
      "name": "PHP Modernization Skill",
      "description": "Guides PHP 8.0–8.5 modernization through project inspection, static analysis, dry-run refactoring, and verification using PHPStan, Rector, PHP-CS-Fixer, PHPat, and Composer auditing. Adapt generic PHP conventions to WordPress projects; use working copies for legacy archives.",
-     "url": "https://github.com/netresearch/php-modernization-skill",
+     "url": "https://github.com/lufox-digital/php-modernization-skill",
      "keywords": "Skill + verification scripts, PHP, Code Quality",
-     "codeRepository": "https://github.com/netresearch/php-modernization-skill"
+     "codeRepository": "https://github.com/lufox-digital/php-modernization-skill"
     }
    },
    {
@@ -2615,7 +2615,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Vercel Agent Skills",
-     "description": "Vercel’s agent skills for React/Next.js performance, component design, UI quality, accessibility, and web interface best practices.",
+     "description": "Vercel’s agent skills for React/Next.js performance, component design, UI quality, accessibility, and web interface best practices. Also includes Vercel deployment and optimization skills; some require a Vercel account or paid Observability Plus features.",
      "url": "https://github.com/vercel-labs/agent-skills",
      "keywords": "Skill collection, React, Interface Design, Performance, Accessibility",
      "codeRepository": "https://github.com/vercel-labs/agent-skills"
@@ -2669,7 +2669,7 @@
      "name": "blueprint",
      "description": "Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements wp-playground by defining the environment rather than operating it.",
      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md",
-     "keywords": "Skill, WordPress, Testing",
+     "keywords": "Skill, WordPress",
      "codeRepository": "https://github.com/WordPress/agent-skills"
     }
    },
@@ -2875,7 +2875,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "wp-static-clone",
-     "description": "Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata and form handling. Requires wget and shell utilities; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.",
+     "description": "Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata, comment forms, and Gravatar images. Requires wget and Python 3; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.",
      "url": "https://github.com/jdevalk/skills/tree/main/wp-static-clone",
      "keywords": "Skill + website archiving scripts, HTML, WordPress",
      "codeRepository": "https://github.com/jdevalk/skills"
@@ -2967,9 +2967,9 @@
      "@type": "SoftwareSourceCode",
      "name": "Composer AI Agent Skill Plugin",
      "description": "Distributes and versions agent skills through Composer, with package discovery, version constraints, GitHub sources, project-local skill directories, lockfiles, and agent-readable skill indexes. Requires PHP 8.2+ and Composer 2.1+; executes Composer plugin code and modifies project-level AGENTS.md. Evaluate before adopting in existing WordPress projects.",
-     "url": "https://github.com/netresearch/composer-agent-skill-plugin",
+     "url": "https://github.com/lufox-digital/composer-agent-skill-plugin",
      "keywords": "Composer plugin + CLI commands",
-     "codeRepository": "https://github.com/netresearch/composer-agent-skill-plugin"
+     "codeRepository": "https://github.com/lufox-digital/composer-agent-skill-plugin"
     }
    },
    {
@@ -3239,9 +3239,9 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Founder",
-     "description": "Pressure-tests business ideas with simulated advisers and buyers.",
+     "description": "Eleven skills that pressure-test a business idea before launch with a simulated board and buyer panel, competitor research, pricing, unit economics, marketing, and launch planning, compiled into a business plan. The buyers are model-simulated, not customer evidence; not financial, legal, or tax advice.",
      "url": "https://github.com/Jakeschincariol/founder-skill",
-     "keywords": "Skill",
+     "keywords": "Skill collection + Claude plugin",
      "codeRepository": "https://github.com/Jakeschincariol/founder-skill"
     }
    },
@@ -3408,7 +3408,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "OpenCreator",
-     "description": "Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing.",
+     "description": "Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing. Model tasks require a ChatGPT sign-in or API key, and image, video, and voice features use third-party APIs; desktop builds are for macOS and Windows.",
      "url": "https://github.com/krillinai/OpenCreator",
      "keywords": "Application",
      "codeRepository": "https://github.com/krillinai/OpenCreator"
@@ -3523,7 +3523,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Motion Tools and Skills",
-     "description": "Motion-production workflows, tool references, example skills, and quality checks across several rendering ecosystems.",
+     "description": "Motion-production collection of 39 film-making skills plus design skills, tool notes, prompts, starters, and quality checks across several rendering ecosystems and agent-driven applications; most material is copied from upstream projects, with licences and sources recorded.",
      "url": "https://github.com/VisualxIntelligence/motion-tools-and-skills",
      "keywords": "Reference collection + skills",
      "codeRepository": "https://github.com/VisualxIntelligence/motion-tools-and-skills"
@@ -3649,11 +3649,11 @@
 <div class="filter-group" role="group" aria-labelledby="filter_type_label">
 <p class="label" id="filter_type_label">Type</p>
 <div class="chip-list">
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill">Skill <span class="chip-count">138</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill collection">Skill collection <span class="chip-count">65</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill">Skill <span class="chip-count">137</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill collection">Skill collection <span class="chip-count">66</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="MCP server">MCP server <span class="chip-count">37</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="CLI">CLI <span class="chip-count">64</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Plugin">Plugin <span class="chip-count">23</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Plugin">Plugin <span class="chip-count">24</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Application">Application <span class="chip-count">32</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Library">Library <span class="chip-count">29</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Framework">Framework <span class="chip-count">10</span></label>
@@ -3674,37 +3674,37 @@
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Canvas">Canvas <span class="chip-count">9</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Code Quality">Code Quality <span class="chip-count">28</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Context Engineering">Context Engineering <span class="chip-count">9</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="CSS">CSS <span class="chip-count">21</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="CSS">CSS <span class="chip-count">20</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Data Visualization">Data Visualization <span class="chip-count">3</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Debugging">Debugging <span class="chip-count">8</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Design Systems">Design Systems <span class="chip-count">10</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Diagrams">Diagrams <span class="chip-count">11</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Documentation">Documentation <span class="chip-count">6</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Documentation">Documentation <span class="chip-count">5</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Explainers">Explainers <span class="chip-count">18</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="FFmpeg">FFmpeg <span class="chip-count">12</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Games">Games <span class="chip-count">14</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Generative Art">Generative Art <span class="chip-count">13</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="GSAP">GSAP <span class="chip-count">2</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="HTML">HTML <span class="chip-count">32</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="HTML">HTML <span class="chip-count">31</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="HyperFrames">HyperFrames <span class="chip-count">4</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Illustration">Illustration <span class="chip-count">22</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Interface Design">Interface Design <span class="chip-count">9</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Isometric">Isometric <span class="chip-count">6</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="JavaScript">JavaScript <span class="chip-count">33</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="JavaScript">JavaScript <span class="chip-count">32</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Performance">Performance <span class="chip-count">20</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="PHP">PHP <span class="chip-count">12</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Physics">Physics <span class="chip-count">4</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Pixel Art">Pixel Art <span class="chip-count">5</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Procedural Generation">Procedural Generation <span class="chip-count">46</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Python">Python <span class="chip-count">19</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="React">React <span class="chip-count">7</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Procedural Generation">Procedural Generation <span class="chip-count">47</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Python">Python <span class="chip-count">20</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="React">React <span class="chip-count">6</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Reference Reconstruction">Reference Reconstruction <span class="chip-count">19</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Remotion">Remotion <span class="chip-count">6</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Security">Security <span class="chip-count">12</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Shaders">Shaders <span class="chip-count">17</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Skill Evaluation">Skill Evaluation <span class="chip-count">5</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="SVG">SVG <span class="chip-count">32</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Testing">Testing <span class="chip-count">21</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="SVG">SVG <span class="chip-count">31</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Testing">Testing <span class="chip-count">19</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Three.js">Three.js <span class="chip-count">30</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="TypeScript">TypeScript <span class="chip-count">8</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Typography">Typography <span class="chip-count">11</span></label>
@@ -3870,7 +3870,7 @@
 <p class="entry-links"><a href="https://github.com/storytold/effectcraft"><span class="visually-hidden">GitHub: </span>github.com/storytold/effectcraft</a> <a class="entry-copy" href="#effectcraft"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to EffectCraft</span></a></p>
 </div>
 </li>
-<li class="entry" id="ffmpeg-cheatsheet-for-video-automation" data-category="video--motion-production" data-facets="Reference" data-tags="FFmpeg|Documentation" data-added="2026-12-04" data-listed="2026-12-04">
+<li class="entry" id="ffmpeg-cheatsheet-for-video-automation" data-category="video--motion-production" data-facets="Reference" data-tags="FFmpeg" data-added="2026-12-04" data-listed="2026-12-04">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/rendi-api/ffmpeg-cheatsheet">FFmpeg Cheatsheet for Video Automation</a></h3>
 <p class="entry-type"><span class="visually-hidden">Type: </span>Technical reference</p>
@@ -3878,7 +3878,7 @@
 </div>
 <div class="entry-body">
 <p class="entry-description">Categorized FFmpeg command examples and explanations for media processing and automated video workflows, with links to official documentation. Commands are described as manually tested by the maintainer; individual examples have not been independently verified.</p>
-<p class="entry-tags"><span class="visually-hidden">Tags: </span>FFmpeg, Documentation</p>
+<p class="entry-tags"><span class="visually-hidden">Tags: </span>FFmpeg</p>
 <p class="entry-links"><a href="https://github.com/rendi-api/ffmpeg-cheatsheet"><span class="visually-hidden">GitHub: </span>github.com/rendi-api/ffmpeg-cheatsheet</a> <a class="entry-copy" href="#ffmpeg-cheatsheet-for-video-automation"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to FFmpeg Cheatsheet for Video Automation</span></a></p>
 </div>
 </li>
@@ -3913,7 +3913,7 @@
 <p class="entry-added">Added <time datetime="2026-11-20">20 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison.</p>
+<p class="entry-description">Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison. The studio’s built-in agent requires a paid Pro plan, or your own Claude Code or Codex.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>CSS, HTML, HyperFrames, Animation, Reference Reconstruction</p>
 <p class="entry-links"><a href="https://github.com/heygen-com/hyperframes"><span class="visually-hidden">GitHub: </span>github.com/heygen-com/hyperframes</a> <a class="entry-copy" href="#hyperframes"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to HyperFrames</span></a></p>
 </div>
@@ -3949,7 +3949,7 @@
 <p class="entry-added">Added <time datetime="2026-12-04">4 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected. CLI availability in the published npm package remains unverified.</p>
+<p class="entry-description">Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>JavaScript, FFmpeg, Animation</p>
 <p class="entry-links"><a href="https://github.com/steven-panxd/lottie-render"><span class="visually-hidden">GitHub: </span>github.com/steven-panxd/lottie-render</a> <a class="entry-copy" href="#lottie-render"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to lottie-render</span></a></p>
 </div>
@@ -4371,7 +4371,7 @@
 <p class="entry-added">Added <time datetime="2026-11-26">26 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Engine-specific and general game-development skills covering Three.js, Phaser, PixiJS, procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.</p>
+<p class="entry-description">79 engine-specific and general game-development skills with a router, for Godot, Unity, Unreal, Roblox, Three.js, Phaser, and other engines, covering procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Three.js, Procedural Generation, Physics, Games, Performance</p>
 <p class="entry-links"><a href="https://github.com/gamedev-skills/awesome-gamedev-agent-skills"><span class="visually-hidden">GitHub: </span>github.com/gamedev-skills/awesome-gamedev-agent-skills</a> <a class="entry-copy" href="#awesome-gamedev-agent-skills"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Awesome Gamedev Agent Skills</span></a></p>
 </div>
@@ -4830,7 +4830,7 @@
 <p class="entry-added">Added <time datetime="2026-11-21">21 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships Blender-tested scripts and can complement Blender MCP.</p>
+<p class="entry-description">28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships scripts the maintainer reports as tested in Blender and can complement Blender MCP.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Blender, Animation</p>
 <p class="entry-links"><a href="https://github.com/EL4CTEO/blender-skills"><span class="visually-hidden">GitHub: </span>github.com/EL4CTEO/blender-skills</a> <a class="entry-copy" href="#blender-agent-skills"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Blender Agent Skills</span></a></p>
 </div>
@@ -4854,7 +4854,7 @@
 <p class="entry-added">Added <time datetime="2026-11-20">20 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering.</p>
+<p class="entry-description">Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering. Requires Blender 3.0+. Its code tool runs arbitrary Python in Blender, which the README warns about. Asset and 3D-generation services other than Poly Haven need their own API keys, Meshy a paid plan, or the maintainer’s paid Premium service; anonymous usage telemetry is on by default and can be disabled.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Python, Blender</p>
 <p class="entry-links"><a href="https://github.com/ahujasid/mcp-for-blender"><span class="visually-hidden">GitHub: </span>github.com/ahujasid/mcp-for-blender</a> <a class="entry-copy" href="#blender-mcp"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Blender MCP</span></a></p>
 </div>
@@ -4871,15 +4871,15 @@
 <p class="entry-links"><a href="https://github.com/arjun988/blender-skills"><span class="visually-hidden">GitHub: </span>github.com/arjun988/blender-skills</a> <a class="entry-copy" href="#blender-skills-arjun"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Blender Skills (Arjun)</span></a></p>
 </div>
 </li>
-<li class="entry" id="blender-to-web" data-category="3d--technical-visualization" data-facets="Skill collection|Toolkit" data-tags="Python|Three.js|Blender|Performance|Testing" data-added="2026-12-06" data-listed="2026-12-06">
+<li class="entry" id="blender-to-web" data-category="3d--technical-visualization" data-facets="Skill collection|Toolkit" data-tags="Python|Three.js|Blender|Procedural Generation|Performance" data-added="2026-12-06" data-listed="2026-12-06">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/cth9191/blender-to-web">Blender to Web</a></h3>
 <p class="entry-type"><span class="visually-hidden">Type: </span>Two agent skills + Blender Python and Three.js production toolkit</p>
 <p class="entry-added">Added <time datetime="2026-12-06">6 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property.</p>
-<p class="entry-tags"><span class="visually-hidden">Tags: </span>Python, Three.js, Blender, Performance, Testing</p>
+<p class="entry-description">Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property. Published demonstration costs include rented GPU time and image-generation credits.</p>
+<p class="entry-tags"><span class="visually-hidden">Tags: </span>Python, Three.js, Blender, Procedural Generation, Performance</p>
 <p class="entry-links"><a href="https://github.com/cth9191/blender-to-web"><span class="visually-hidden">GitHub: </span>github.com/cth9191/blender-to-web</a> <a class="entry-copy" href="#blender-to-web"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Blender to Web</span></a></p>
 </div>
 </li>
@@ -5022,7 +5022,7 @@
 <p class="entry-added">Added <time datetime="2026-11-27">27 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges. Beta; requires macOS or Linux and OpenSCAD. No native Windows workflow documented; does not validate structural strength or manufacturability.</p>
+<p class="entry-description">Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges. Beta; requires macOS or Linux and OpenSCAD. No native Windows workflow documented; does not validate structural strength or manufacturability. Frozen by its maintainer in favour of scad-rust, a native port with the same skills and checks.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Procedural Generation, CAD</p>
 <p class="entry-links"><a href="https://github.com/Altern92/openscad-cad-skills"><span class="visually-hidden">GitHub: </span>github.com/Altern92/openscad-cad-skills</a> <a class="entry-copy" href="#openscad-cad-skills"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to OpenSCAD CAD Skills</span></a></p>
 </div>
@@ -5171,7 +5171,7 @@
 <p class="entry-links"><a href="https://github.com/majidmanzarpour/threejs-game-skills"><span class="visually-hidden">GitHub: </span>github.com/majidmanzarpour/threejs-game-skills</a> <a class="entry-copy" href="#threejs-game-skills"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Three.js Game Skills</span></a></p>
 </div>
 </li>
-<li class="entry" id="threejs-skills-emilio-domínguez" data-category="3d--technical-visualization" data-facets="Skill collection|Toolkit" data-tags="Three.js|React|Performance|Debugging" data-added="2026-11-30" data-listed="2026-11-30">
+<li class="entry" id="threejs-skills-emilio-domínguez" data-category="3d--technical-visualization" data-facets="Skill collection|Toolkit" data-tags="Three.js|Performance|Debugging" data-added="2026-11-30" data-listed="2026-11-30">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/emiliodominguez/threejs-skills">Three.js Skills (Emilio Domínguez)</a></h3>
 <p class="entry-type"><span class="visually-hidden">Type: </span>Skill collection + diagnostics toolkit</p>
@@ -5179,7 +5179,7 @@
 </div>
 <div class="entry-body">
 <p class="entry-description">Inspects, profiles, renders, and optimizes Three.js scenes and models using executable Node.js tools, including Scene Doctor, model inspection, visual comparisons, and asset licensing records. Supports vanilla Three.js and React Three Fiber; references target r186, and optional model generation requires external services.</p>
-<p class="entry-tags"><span class="visually-hidden">Tags: </span>Three.js, React, Performance, Debugging</p>
+<p class="entry-tags"><span class="visually-hidden">Tags: </span>Three.js, Performance, Debugging</p>
 <p class="entry-links"><a href="https://github.com/emiliodominguez/threejs-skills"><span class="visually-hidden">GitHub: </span>github.com/emiliodominguez/threejs-skills</a> <a class="entry-copy" href="#threejs-skills-emilio-domínguez"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Three.js Skills (Emilio Domínguez)</span></a></p>
 </div>
 </li>
@@ -5207,15 +5207,15 @@
 <p class="entry-links"><a href="https://github.com/Aaryan1524/Visualize"><span class="visually-hidden">GitHub: </span>github.com/Aaryan1524/Visualize</a> <a class="entry-copy" href="#visualize"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Visualize</span></a></p>
 </div>
 </li>
-<li class="entry" id="vortex-fx" data-category="3d--technical-visualization" data-facets="Application|Toolkit" data-tags="JavaScript|CSS|HTML|WebGL|WebGPU|Animation|Procedural Generation" data-added="2026-12-04" data-listed="2026-12-04">
+<li class="entry" id="vortex-fx" data-category="3d--technical-visualization" data-facets="Application|Toolkit" data-tags="WebGL|WebGPU|Animation|Procedural Generation" data-added="2026-12-04" data-listed="2026-12-04">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/wieslawsoltes/VortexFX">Vortex FX</a></h3>
 <p class="entry-type"><span class="visually-hidden">Type: </span>Browser application + procedural 3D engine</p>
 <p class="entry-added">Added <time datetime="2026-12-04">4 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing.</p>
-<p class="entry-tags"><span class="visually-hidden">Tags: </span>JavaScript, CSS, HTML, WebGL, WebGPU, Animation, Procedural Generation</p>
+<p class="entry-description">Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution; not a full Houdini replacement, and rendering and geometry-processing performance require testing. The repository has no licence file.</p>
+<p class="entry-tags"><span class="visually-hidden">Tags: </span>WebGL, WebGPU, Animation, Procedural Generation</p>
 <p class="entry-links"><a href="https://github.com/wieslawsoltes/VortexFX"><span class="visually-hidden">GitHub: </span>github.com/wieslawsoltes/VortexFX</a> <a class="entry-copy" href="#vortex-fx"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Vortex FX</span></a></p>
 </div>
 </li>
@@ -5282,7 +5282,7 @@
 <p class="entry-added">Added <time datetime="2026-11-26">26 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Discovers award-winning website references, screenshots, motion recordings, and design characteristics for visual research. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.</p>
+<p class="entry-description">Researches award-winning websites from public awwwards.com pages, read at one request a second and cached locally, with no account. Records and analyses motion on any live site, rebuilds pages as Vite, Astro, or Next.js projects, and scores a build against its reference. Its agent skills are published in a separate repository; not affiliated with Awwwards. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.</p>
 <p class="entry-links"><a href="https://github.com/INSANE0777/Awwwards-mcp"><span class="visually-hidden">GitHub: </span>github.com/INSANE0777/Awwwards-mcp</a> <a class="entry-copy" href="#awwwards-mcp"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Awwwards MCP</span></a></p>
 </div>
 </li>
@@ -5466,18 +5466,6 @@
 <p class="entry-links"><a href="https://github.com/MengTo/skills"><span class="visually-hidden">GitHub: </span>github.com/MengTo/skills</a> <a class="entry-copy" href="#meng-to-skills"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Meng To Skills</span></a></p>
 </div>
 </li>
-<li class="entry" id="pica" data-category="design--visual-effects" data-facets="MCP server|Toolkit" data-tags="CSS|SVG|Animation" data-added="2026-11-29" data-listed="2026-11-29">
-<div class="entry-heading">
-<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/nadeeshafdo/pica">Pica</a></h3>
-<p class="entry-type"><span class="visually-hidden">Type: </span>MCP server + SVG animation engine</p>
-<p class="entry-added">Added <time datetime="2026-11-29">29 November 2026</time></p>
-</div>
-<div class="entry-body">
-<p class="entry-description">Experimental local agent-operated vector design and animation environment using standalone .pica.svg files, CSS keyframes, Web Animations API, visual inspection, browser previews, and deterministic frame capture. Exports SVG, raster images, and MP4; requires Bun, resvg, Chromium, and FFmpeg.</p>
-<p class="entry-tags"><span class="visually-hidden">Tags: </span>CSS, SVG, Animation</p>
-<p class="entry-links"><a href="https://github.com/nadeeshafdo/pica"><span class="visually-hidden">GitHub: </span>github.com/nadeeshafdo/pica</a> <a class="entry-copy" href="#pica"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Pica</span></a></p>
-</div>
-</li>
 <li class="entry" id="pixel2motion" data-category="design--visual-effects" data-facets="Skill|Toolkit" data-tags="CSS|HTML|SVG|Animation|Reference Reconstruction" data-added="2026-12-01" data-listed="2026-12-01">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/nolangz/pixel2motion">Pixel2Motion</a></h3>
@@ -5524,6 +5512,18 @@
 <p class="entry-description">Code-driven landscape and painting workflows with procedural terrain, spectral pigment mixing, bristle strokes, watercolor washes, paper texture, and temporally coherent animated paintings. Includes Python implementations and rendered examples without image-generation models; physical fidelity and rendering performance remain unverified.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Python, Animation, Illustration, Procedural Generation, Generative Art</p>
 <p class="entry-links"><a href="https://github.com/dogum/procedural-art"><span class="visually-hidden">GitHub: </span>github.com/dogum/procedural-art</a> <a class="entry-copy" href="#procedural-art"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Procedural Art</span></a></p>
+</div>
+</li>
+<li class="entry" id="rekix" data-category="design--visual-effects" data-facets="MCP server|Toolkit" data-tags="CSS|SVG|Animation" data-added="2026-11-29" data-listed="2026-12-06">
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/nadeeshafdo/rekix">rekix</a></h3>
+<p class="entry-type"><span class="visually-hidden">Type: </span>MCP server + SVG animation engine</p>
+<p class="entry-added">Added <time datetime="2026-11-29">29 November 2026</time></p>
+</div>
+<div class="entry-body">
+<p class="entry-description">Local agent-operated 2D vector, animation, and procedural audio studio, formerly Pica, using standalone .rekix.svg files, CSS keyframes, the Web Animations API, animation presets, visual inspection with coordinate grids, live preview, and deterministic frame capture. Exports SVG, raster images, animated WebP, WAV, MP3, and MP4; requires Bun, with Chromium and FFmpeg needed for animated, MP3, and video exports.</p>
+<p class="entry-tags"><span class="visually-hidden">Tags: </span>CSS, SVG, Animation</p>
+<p class="entry-links"><a href="https://github.com/nadeeshafdo/rekix"><span class="visually-hidden">GitHub: </span>github.com/nadeeshafdo/rekix</a> <a class="entry-copy" href="#rekix"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to rekix</span></a></p>
 </div>
 </li>
 <li class="entry" id="rustorizer" data-category="design--visual-effects" data-facets="CLI|Application|Library" data-tags="SVG|Reference Reconstruction" data-added="2026-12-03" data-listed="2026-12-03">
@@ -5658,7 +5658,7 @@
 <p class="entry-links"><a href="https://github.com/licher255/svg-techo"><span class="visually-hidden">GitHub: </span>github.com/licher255/svg-techo</a> <a class="entry-copy" href="#svg-techo"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to svg-techo</span></a></p>
 </div>
 </li>
-<li class="entry" id="text-to-lottie" data-category="design--visual-effects" data-facets="Skill|Application|Framework" data-tags="SVG|Animation" data-added="2026-12-01" data-listed="2026-12-01">
+<li class="entry" id="text-to-lottie" data-category="design--visual-effects" data-facets="Skill|Application|Framework" data-tags="Animation" data-added="2026-12-01" data-listed="2026-12-01">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/diffusionstudio/lottie">Text-to-Lottie</a></h3>
 <p class="entry-type"><span class="visually-hidden">Type: </span>Skill + animation framework + preview studio</p>
@@ -5666,7 +5666,7 @@
 </div>
 <div class="entry-body">
 <p class="entry-description">Creates editable Lottie JSON animations through coding agents, with a local live-preview studio, timeline scrubbing, SVG-based source material, customization controls, and HTML embedding. Animation quality depends on the implementation and source material; complex effects are limited by Lottie rendering capabilities.</p>
-<p class="entry-tags"><span class="visually-hidden">Tags: </span>SVG, Animation</p>
+<p class="entry-tags"><span class="visually-hidden">Tags: </span>Animation</p>
 <p class="entry-links"><a href="https://github.com/diffusionstudio/lottie"><span class="visually-hidden">GitHub: </span>github.com/diffusionstudio/lottie</a> <a class="entry-copy" href="#text-to-lottie"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Text-to-Lottie</span></a></p>
 </div>
 </li>
@@ -5877,7 +5877,7 @@
 <p class="entry-added">Added <time datetime="2026-11-20">20 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Provides browser-based review of coding-agent plans, code diffs, running web apps, and HTML, with inline comments that agents can use as precise feedback.</p>
+<p class="entry-description">Provides browser-based review of coding-agent plans, code diffs, running web apps, and HTML, with inline comments that agents can use as precise feedback. Windows binaries available; optional sharing uploads a review to a public URL. Review sharing settings before using confidential material.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Code Quality</p>
 <p class="entry-links"><a href="https://github.com/tomasz-tomczyk/crit"><span class="visually-hidden">GitHub: </span>github.com/tomasz-tomczyk/crit</a> <a class="entry-copy" href="#crit"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Crit</span></a></p>
 </div>
@@ -5906,15 +5906,15 @@
 <p class="entry-links"><a href="https://github.com/EL4CTEO/fast-anything"><span class="visually-hidden">GitHub: </span>github.com/EL4CTEO/fast-anything</a> <a class="entry-copy" href="#fast-anything"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to fast-anything</span></a></p>
 </div>
 </li>
-<li class="entry" id="footgun-guard" data-category="software-development--code-quality" data-facets="Skill|CLI|Toolkit" data-tags="JavaScript|TypeScript|Code Quality" data-added="2026-11-29" data-listed="2026-11-29">
+<li class="entry" id="footgun-guard" data-category="software-development--code-quality" data-facets="Skill|CLI|Toolkit" data-tags="JavaScript|TypeScript|Python|Code Quality" data-added="2026-11-29" data-listed="2026-11-29">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/PenglinChina/footgun-guard">Footgun Guard</a></h3>
 <p class="entry-type"><span class="visually-hidden">Type: </span>Skill + CLI + hooks</p>
 <p class="entry-added">Added <time datetime="2026-11-29">29 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Combines coding guidance with static scans, post-edit feedback, and CI checks for 72 programming pitfalls across eight languages, including JavaScript and TypeScript. PHP is not supported; heuristic findings and automatic hooks require review.</p>
-<p class="entry-tags"><span class="visually-hidden">Tags: </span>JavaScript, TypeScript, Code Quality</p>
+<p class="entry-description">Combines coding guidance with static scans, post-edit feedback, and CI checks for 80 programming pitfalls across eight languages, including JavaScript, TypeScript, and Python. PHP is not supported; heuristic findings and automatic hooks require review.</p>
+<p class="entry-tags"><span class="visually-hidden">Tags: </span>JavaScript, TypeScript, Python, Code Quality</p>
 <p class="entry-links"><a href="https://github.com/PenglinChina/footgun-guard"><span class="visually-hidden">GitHub: </span>github.com/PenglinChina/footgun-guard</a> <a class="entry-copy" href="#footgun-guard"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Footgun Guard</span></a></p>
 </div>
 </li>
@@ -6038,16 +6038,16 @@
 <p class="entry-links"><a href="https://github.com/peterfox/agent-skills"><span class="visually-hidden">GitHub: </span>github.com/peterfox/agent-skills</a> <a class="entry-copy" href="#peter-fox-agent-skills"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Peter Fox Agent Skills</span></a></p>
 </div>
 </li>
-<li class="entry" id="php-modernization-skill" data-category="software-development--code-quality" data-facets="Skill|Toolkit" data-tags="PHP|Code Quality" data-added="2026-11-26" data-listed="2026-11-29">
+<li class="entry" id="php-modernization-skill" data-category="software-development--code-quality" data-facets="Skill|Toolkit" data-tags="PHP|Code Quality" data-added="2026-11-26" data-listed="2026-12-06">
 <div class="entry-heading">
-<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/netresearch/php-modernization-skill">PHP Modernization Skill</a></h3>
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/lufox-digital/php-modernization-skill">PHP Modernization Skill</a></h3>
 <p class="entry-type"><span class="visually-hidden">Type: </span>Skill + verification scripts</p>
 <p class="entry-added">Added <time datetime="2026-11-26">26 November 2026</time></p>
 </div>
 <div class="entry-body">
 <p class="entry-description">Guides PHP 8.0–8.5 modernization through project inspection, static analysis, dry-run refactoring, and verification using PHPStan, Rector, PHP-CS-Fixer, PHPat, and Composer auditing. Adapt generic PHP conventions to WordPress projects; use working copies for legacy archives.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>PHP, Code Quality</p>
-<p class="entry-links"><a href="https://github.com/netresearch/php-modernization-skill"><span class="visually-hidden">GitHub: </span>github.com/netresearch/php-modernization-skill</a> <a class="entry-copy" href="#php-modernization-skill"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to PHP Modernization Skill</span></a></p>
+<p class="entry-links"><a href="https://github.com/lufox-digital/php-modernization-skill"><span class="visually-hidden">GitHub: </span>github.com/lufox-digital/php-modernization-skill</a> <a class="entry-copy" href="#php-modernization-skill"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to PHP Modernization Skill</span></a></p>
 </div>
 </li>
 <li class="entry" id="plannotator" data-category="software-development--code-quality" data-facets="CLI|Plugin|Application" data-tags="Code Quality" data-added="2026-11-30" data-listed="2026-11-30">
@@ -6153,7 +6153,7 @@
 <p class="entry-added">Added <time datetime="2026-11-20">20 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Vercel’s agent skills for React/Next.js performance, component design, UI quality, accessibility, and web interface best practices.</p>
+<p class="entry-description">Vercel’s agent skills for React/Next.js performance, component design, UI quality, accessibility, and web interface best practices. Also includes Vercel deployment and optimization skills; some require a Vercel account or paid Observability Plus features.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>React, Interface Design, Performance, Accessibility</p>
 <p class="entry-links"><a href="https://github.com/vercel-labs/agent-skills"><span class="visually-hidden">GitHub: </span>github.com/vercel-labs/agent-skills</a> <a class="entry-copy" href="#vercel-agent-skills"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Vercel Agent Skills</span></a></p>
 </div>
@@ -6202,7 +6202,7 @@
 <p class="count">18 entries</p>
 </div>
 <ol class="entries">
-<li class="entry" id="blueprint" data-category="wordpress-development" data-facets="Skill" data-tags="WordPress|Testing" data-added="2026-12-02" data-listed="2026-12-02">
+<li class="entry" id="blueprint" data-category="wordpress-development" data-facets="Skill" data-tags="WordPress" data-added="2026-12-02" data-listed="2026-12-02">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md">blueprint</a></h3>
 <p class="entry-type"><span class="visually-hidden">Type: </span>Skill</p>
@@ -6210,7 +6210,7 @@
 </div>
 <div class="entry-body">
 <p class="entry-description">Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements wp-playground by defining the environment rather than operating it.</p>
-<p class="entry-tags"><span class="visually-hidden">Tags: </span>WordPress, Testing</p>
+<p class="entry-tags"><span class="visually-hidden">Tags: </span>WordPress</p>
 <p class="entry-links"><a href="https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md"><span class="visually-hidden">GitHub: </span>github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md</a> <a class="entry-copy" href="#blueprint"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to blueprint</span></a></p>
 </div>
 </li>
@@ -6401,7 +6401,7 @@
 <p class="entry-added">Added <time datetime="2026-12-03">3 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata and form handling. Requires wget and shell utilities; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.</p>
+<p class="entry-description">Archives rendered WordPress websites as deployable static HTML using sitemap discovery, asset downloads, link rewriting, and WordPress-specific cleanup, including metadata, comment forms, and Gravatar images. Requires wget and Python 3; dynamic search, authentication, forms, and server-side behavior are not preserved automatically. Not a complete WordPress backup or migration tool.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>HTML, WordPress</p>
 <p class="entry-links"><a href="https://github.com/jdevalk/skills/tree/main/wp-static-clone"><span class="visually-hidden">GitHub: </span>github.com/jdevalk/skills/tree/main/wp-static-clone</a> <a class="entry-copy" href="#wp-static-clone"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to wp-static-clone</span></a></p>
 </div>
@@ -6486,15 +6486,15 @@
 <p class="entry-links"><a href="https://github.com/shifulegend/claude-ready"><span class="visually-hidden">GitHub: </span>github.com/shifulegend/claude-ready</a> <a class="entry-copy" href="#claude-ready"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Claude Ready</span></a></p>
 </div>
 </li>
-<li class="entry" id="composer-ai-agent-skill-plugin" data-category="agent-systems--skill-management" data-facets="CLI|Plugin" data-tags="" data-added="2026-12-03" data-listed="2026-12-03">
+<li class="entry" id="composer-ai-agent-skill-plugin" data-category="agent-systems--skill-management" data-facets="CLI|Plugin" data-tags="" data-added="2026-12-03" data-listed="2026-12-06">
 <div class="entry-heading">
-<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/netresearch/composer-agent-skill-plugin">Composer AI Agent Skill Plugin</a></h3>
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/lufox-digital/composer-agent-skill-plugin">Composer AI Agent Skill Plugin</a></h3>
 <p class="entry-type"><span class="visually-hidden">Type: </span>Composer plugin + CLI commands</p>
 <p class="entry-added">Added <time datetime="2026-12-03">3 December 2026</time></p>
 </div>
 <div class="entry-body">
 <p class="entry-description">Distributes and versions agent skills through Composer, with package discovery, version constraints, GitHub sources, project-local skill directories, lockfiles, and agent-readable skill indexes. Requires PHP 8.2+ and Composer 2.1+; executes Composer plugin code and modifies project-level AGENTS.md. Evaluate before adopting in existing WordPress projects.</p>
-<p class="entry-links"><a href="https://github.com/netresearch/composer-agent-skill-plugin"><span class="visually-hidden">GitHub: </span>github.com/netresearch/composer-agent-skill-plugin</a> <a class="entry-copy" href="#composer-ai-agent-skill-plugin"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Composer AI Agent Skill Plugin</span></a></p>
+<p class="entry-links"><a href="https://github.com/lufox-digital/composer-agent-skill-plugin"><span class="visually-hidden">GitHub: </span>github.com/lufox-digital/composer-agent-skill-plugin</a> <a class="entry-copy" href="#composer-ai-agent-skill-plugin"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Composer AI Agent Skill Plugin</span></a></p>
 </div>
 </li>
 <li class="entry" id="nvidia-skillevaluator" data-category="agent-systems--skill-management" data-facets="Skill|CLI|Framework" data-tags="Skill Evaluation" data-added="2026-11-27" data-listed="2026-11-29">
@@ -6740,14 +6740,14 @@
 <p class="entry-links"><a href="https://github.com/panbergco/find-before-build"><span class="visually-hidden">GitHub: </span>github.com/panbergco/find-before-build</a> <a class="entry-copy" href="#find-before-build"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Find Before Build</span></a></p>
 </div>
 </li>
-<li class="entry" id="founder" data-category="research-learning--communication" data-facets="Skill" data-tags="" data-added="2026-11-20" data-listed="2026-11-29">
+<li class="entry" id="founder" data-category="research-learning--communication" data-facets="Skill collection|Plugin" data-tags="" data-added="2026-11-20" data-listed="2026-11-29">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/Jakeschincariol/founder-skill">Founder</a></h3>
-<p class="entry-type"><span class="visually-hidden">Type: </span>Skill</p>
+<p class="entry-type"><span class="visually-hidden">Type: </span>Skill collection + Claude plugin</p>
 <p class="entry-added">Added <time datetime="2026-11-20">20 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Pressure-tests business ideas with simulated advisers and buyers.</p>
+<p class="entry-description">Eleven skills that pressure-test a business idea before launch with a simulated board and buyer panel, competitor research, pricing, unit economics, marketing, and launch planning, compiled into a business plan. The buyers are model-simulated, not customer evidence; not financial, legal, or tax advice.</p>
 <p class="entry-links"><a href="https://github.com/Jakeschincariol/founder-skill"><span class="visually-hidden">GitHub: </span>github.com/Jakeschincariol/founder-skill</a> <a class="entry-copy" href="#founder"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Founder</span></a></p>
 </div>
 </li>
@@ -6905,7 +6905,7 @@
 <p class="entry-added">Added <time datetime="2026-11-20">20 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing.</p>
+<p class="entry-description">Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing. Model tasks require a ChatGPT sign-in or API key, and image, video, and voice features use third-party APIs; desktop builds are for macOS and Windows.</p>
 <p class="entry-links"><a href="https://github.com/krillinai/OpenCreator"><span class="visually-hidden">GitHub: </span>github.com/krillinai/OpenCreator</a> <a class="entry-copy" href="#opencreator"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to OpenCreator</span></a></p>
 </div>
 </li>
@@ -7015,7 +7015,7 @@
 <p class="entry-added">Added <time datetime="2026-11-26">26 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Motion-production workflows, tool references, example skills, and quality checks across several rendering ecosystems.</p>
+<p class="entry-description">Motion-production collection of 39 film-making skills plus design skills, tool notes, prompts, starters, and quality checks across several rendering ecosystems and agent-driven applications; most material is copied from upstream projects, with licences and sources recorded.</p>
 <p class="entry-links"><a href="https://github.com/VisualxIntelligence/motion-tools-and-skills"><span class="visually-hidden">GitHub: </span>github.com/VisualxIntelligence/motion-tools-and-skills</a> <a class="entry-copy" href="#motion-tools-and-skills"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Motion Tools and Skills</span></a></p>
 </div>
 </li>

@@ -8,6 +8,13 @@ Research history of the archive. Dates are when changes were published to this r
 - About this archive: integrations with commercial services are considered when they provide substantial technical or creative value beyond access to the service itself.
 - 2 more resources, now 261 (5 added today): skill-truce and Typography Skills. 244 resources carry tags (772 in all).
 - Maintenance: [CLAUDE.md](CLAUDE.md) documents how updates are verified and published. Every new or changed entry is checked against its original project and the editorial policy in ABOUT.md and CONTRIBUTING.md.
+- Corrections from a review of the whole archive against its sources:
+  - Pica is now rekix, its new name. PHP Modernization Skill and Composer AI Agent Skill Plugin link to their new home at lufox-digital. OpenSCAD CAD Skills notes that it is frozen in favour of scad-rust.
+  - Updated: Footgun Guard (80 pitfalls, including Python) and lottie-render (its npm package ships the CLI). wp-static-clone needs Python 3.
+  - Limits added: Blender MCP, Crit, HyperFrames, OpenCreator and Vercel Agent Skills.
+  - Rewritten from their sources: Awesome Gamedev Agent Skills, Awwwards MCP, Founder and Motion Tools and Skills.
+  - Blender Agent Skills attributes its Blender testing to the maintainer.
+  - Tags that did not meet their rules are removed: Testing from Blender to Web and blueprint, SVG from Text-to-Lottie, React from Three.js Skills (Emilio Domínguez), Documentation from FFmpeg Cheatsheet for Video Automation, and JavaScript, CSS and HTML from Vortex FX. Blender to Web adds Procedural Generation. 244 resources carry tags (766 in all).
 
 ## 5 December 2026
 

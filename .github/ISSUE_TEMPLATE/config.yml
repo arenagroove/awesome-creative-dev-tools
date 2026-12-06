@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How resources are chosen
+    url: https://github.com/arenagroove/awesome-creative-dev-tools/blob/main/ABOUT.md
+    about: The selection criteria and what each description tells you.
+  - name: Report a security problem
+    url: https://github.com/arenagroove/awesome-creative-dev-tools/blob/main/SECURITY.md
+    about: A listed project that is malicious or compromised, or a problem with this repository. Please report privately.

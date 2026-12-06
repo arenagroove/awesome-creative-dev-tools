@@ -1,0 +1,41 @@
+name: Report a correction
+description: An entry is out of date, a link is broken or a limitation is missing.
+title: "Correction: "
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The entry's name as it appears in the archive.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - Broken or moved link
+        - Outdated description
+        - Missing limitation (platform, paid service, licence, maturity)
+        - Wrong category, type or tags
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong, and what it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A README, release note, licence file or other page that shows the correction.
+      placeholder: https://
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        If a listed project is malicious or compromised, please don't use this form. Report it privately as described in the [security policy](https://github.com/arenagroove/awesome-creative-dev-tools/blob/main/SECURITY.md).

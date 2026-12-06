@@ -21,6 +21,7 @@ Research history of the archive. Dates are when changes were published to this r
   - Requirements, paid services and narration sources: Film Director, Garden Skills, Papermorph, Sand3D, Skill Distill, TextureCraft, UPskill, Video Explainer and others.
   - The official WordPress skills are all attributed as official and give their WordPress 7.0+ target.
   - Tags follow their rules more consistently. React is added to editable Remotion compositions; Python is removed where it only runs a helper; Code Quality is removed where there is no code review; Debugging is added where a tool finds the causes of slowness. 244 resources carry tags (788 in all).
+- Issue forms for suggesting a resource and reporting a correction, asking for what CONTRIBUTING.md asks for. A security policy ([SECURITY.md](SECURITY.md)) explains how to report a malicious or compromised listed project privately.
 
 ## 5 December 2026
 

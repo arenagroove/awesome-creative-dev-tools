@@ -1,0 +1,47 @@
+name: Suggest a resource
+description: Propose a project for the archive.
+title: "Suggest: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. This is a curated archive, so not every suggestion is included. Resources are chosen for technical substance, not popularity; see [How resources are chosen](https://github.com/arenagroove/awesome-creative-dev-tools/blob/main/ABOUT.md#how-resources-are-chosen).
+
+        Please check the [website](https://arenagroove.github.io/awesome-creative-dev-tools/) first to make sure it is not already listed.
+  - type: input
+    id: url
+    attributes:
+      label: Repository or website
+      description: The project's GitHub repository, or its website if it has no public repository.
+      placeholder: https://github.com/owner/repository
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does
+      description: One or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is useful
+      description: For creative development, AI-assisted development or digital production.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Known limitations
+      description: Platform support, paid APIs or accounts it needs, licence conditions, maturity. Leave empty if you know of none.
+  - type: dropdown
+    id: basis
+    attributes:
+      label: How do you know it?
+      options:
+        - I have run it myself
+        - From its documentation only
+        - I am its author or a maintainer
+    validations:
+      required: true

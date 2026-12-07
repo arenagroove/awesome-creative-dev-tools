@@ -25,6 +25,24 @@ For each new or changed entry:
 - Check relevance and overlap with existing entries, and the category, type label and tags against the tag rules and comparable entries.
 - Look for contradictions, unsupported claims and inconsistencies with similar entries.
 
+### Editorial acceptance
+
+Verification includes an independent decision on whether each proposed resource belongs in the archive, not only a check of the proposed description. A recommendation, or a resource's presence in a proposed file, does not establish that it qualifies; challenge it where the evidence calls for it.
+
+For each proposed resource, establish:
+
+- what it actually does, and how much real implementation is behind it;
+- its practical creative or technical value;
+- how it differs from existing entries;
+- its maturity, maintenance and material limitations;
+- the terms for commercial use, from the licence files themselves, including bundled assets and required dependencies;
+- whether its defining functionality needs payment: a paid plan, paid external APIs or commercial dependencies. An open-source licence alone does not mean the advertised functionality is free to use;
+- whether the proposed description, type, category and tags are accurate.
+
+Prefer resources whose defining capabilities can be used commercially without further payment, and distinguish genuinely optional commercial extensions from functionality restricted to paying users. Selection criteria are in ABOUT.md; this adds the questions to answer, not new criteria.
+
+Report ACCEPT, REJECT or DEFER for each candidate, with a short justification and links to the original sources, before integrating anything. The curator's approval is final.
+
 Report discrepancies with links to the sources before publishing. Do not silently rewrite descriptions, categories, types or tags; ask. Ordering-only fixes are applied and reported: alphabetical order within a section, tags in vocabulary order. Do not add tags to untagged entries unless asked; their absence may be intentional.
 
 ## Update workflow
@@ -32,7 +50,7 @@ Report discrepancies with links to the sources before publishing. Do not silentl
 The curator supplies an updated copy of the archive, usually a dated file in the repository root, with the expected totals.
 
 1. Compare it with `HEAD`: new, changed, moved and removed entries. Report changes to existing entries that the request does not mention before going on.
-2. Verify the new and changed entries (above).
+2. Verify the new and changed entries and report an acceptance decision for each new resource (above). Integrate only what the curator approves.
 3. Replace `Development-Creative-Resources.md` with it, then re-apply any ordering-only fixes. Check `updated:` in the front matter.
 4. `python scripts/validate.py --release --expect <resources> <discovery sources>`: no errors; read the warnings.
 5. `python scripts/build.py`, then `python scripts/build.py --check`.

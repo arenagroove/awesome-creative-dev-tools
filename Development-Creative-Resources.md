@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-06"
+updated: "2026-12-07"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 6 December 2026
+**Last updated:** 7 December 2026
 
 ## Contents
 
@@ -730,6 +730,12 @@ Tags: Python, Blender, Procedural Generation, CAD
 Added: 2026-11-29  
 GitHub: <https://github.com/Sandflow-ai/sand3d>
 
+**Sketch-to-3D** · `Skill + Three.js rendering toolkit`  
+Turns 3D model files (GLB, glTF, OBJ, FBX, STL, PLY, USDZ, 3MF, DAE) or objects built in Three.js code into a marker sketch that draws itself on (circle guides, construction box, outlines, pencil and ink passes, hatched marker shading and colour), then wipes to the rendered model. Outputs MP4 with an optional transparent MOV, stage stills, a ten-frame review sheet and a self-check report, or an embeddable web player with scroll, pinned, hover or click playback and drag rotation. Requires Node.js 18+, Playwright Chromium and FFmpeg; the compact transparent HEVC export is macOS-only. Raw scans come out as scribble, and skinned parts and point clouds are not drawn. Early-stage single-maintainer project; no external API required.  
+Tags: JavaScript, Three.js, FFmpeg, Animation, Illustration  
+Added: 2026-12-07  
+GitHub: <https://github.com/dannystuart/sketch-to-3d>
+
 **SmartImposter WebGPU** · `Graphics implementation + technical reference`  
 Large-scale forest rendering in WebGPU using Rust and WebAssembly, combining geometry, depth-based impostors, distance-dependent rendering, and GPU compute. Includes visual comparisons, performance measurements, and documented engineering trade-offs. Not a drop-in Three.js library; demo downloads are substantial, and published benchmarks are hardware-specific.  
 Tags: WebGPU, Shaders, Performance  
@@ -912,6 +918,12 @@ Tags: JavaScript, SVG, Web Components, Animation, Illustration
 Added: 2026-11-27  
 GitHub: <https://github.com/kubai087/kubai-icons>
 
+**Logo Design Skill** · `Skill + Python toolkit + Claude plugin`  
+Logo design guidance and SVG production utilities covering geometry, optical corrections, typography, small-size and monochrome checks, presentation sheets, and favicon and app-icon exports. Bundles 1,432 third-party SVG logos as study references. Requires Python 3.8+ (standard library only); PNG and ICO output needs cairosvg, rsvg-convert, Inkscape, a Chromium browser or macOS Quick Look. Automated checks do not establish originality, artistic quality, or trademark availability. MIT covers the skill, tools and catalogue data; the bundled logos are trademarks of their owners and the repository grants no rights to them.  
+Tags: SVG, Typography  
+Added: 2026-12-07  
+GitHub: <https://github.com/kaankiziltug/logo-design-skill>
+
 **Meng To Skills** · `Skill collection`  
 Creative coding and design skills covering SVG illustration styles, reference artwork, palettes, visual verification, shader effects, and interactive graphics. Select relevant skills rather than adopting the entire frontend workflow.  
 Tags: SVG, Shaders, Illustration, Generative Art, Visual Effects  
@@ -941,6 +953,12 @@ Code-driven landscape and painting workflows with procedural terrain, spectral p
 Tags: Python, Animation, Illustration, Procedural Generation, Generative Art  
 Added: 2026-12-01  
 GitHub: <https://github.com/dogum/procedural-art>
+
+**Projection Mapper** · `Browser application + skill collection`  
+Browser-based projection mapping in plain HTML and JavaScript with WebGL2: perspective-correct corner pinning, warp grids for curved surfaces, polygon masks, camera-assisted calibration, multi-projector edge blending, and 360° mapping onto spheres across several projectors. Exports shape mattes and SVG guides for content production and can bake a projector's output to MP4 for standalone players (Node.js, Playwright and FFmpeg). Four accompanying skills cover mapping geometry, blending, show workflow and Premiere/After Effects content. Requires Python 3 for the local server; no DMX, OSC or MIDI control, and one cue per show file. Built for a single show in October 2026; calibration and sync are maintainer-reported. Demo content is themed on Batman's Arkham Asylum; third-party trademarks apply.  
+Tags: WebGL, Visual Effects  
+Added: 2026-12-07  
+GitHub: <https://github.com/AlixzanderDC/projection-mapper>
 
 **rekix** · `MCP server + SVG animation engine`  
 Local agent-operated 2D vector, animation, and procedural audio studio, formerly Pica, using standalone .rekix.svg files, CSS keyframes, the Web Animations API, animation presets, visual inspection with coordinate grids, live preview, and deterministic frame capture. Exports SVG, raster images, animated WebP, WAV, MP3, and MP4; requires Bun, with Chromium and FFmpeg needed for animated, MP3, and video exports.  

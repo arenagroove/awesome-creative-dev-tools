@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 261,
+    "resources": 264,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -52,12 +52,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 38
+      "count": 39
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 41
+      "count": 43
     },
     {
       "id": "software-development--code-quality",
@@ -2596,6 +2596,30 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sand3d"
     },
     {
+      "id": "sketch-to-3d",
+      "name": "Sketch-to-3D",
+      "url": "https://github.com/dannystuart/sketch-to-3d",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js rendering toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "FFmpeg",
+        "Animation",
+        "Illustration"
+      ],
+      "description": "Turns 3D model files (GLB, glTF, OBJ, FBX, STL, PLY, USDZ, 3MF, DAE) or objects built in Three.js code into a marker sketch that draws itself on (circle guides, construction box, outlines, pencil and ink passes, hatched marker shading and colour), then wipes to the rendered model. Outputs MP4 with an optional transparent MOV, stage stills, a ten-frame review sheet and a self-check report, or an embeddable web player with scroll, pinned, hover or click playback and drag rotation. Requires Node.js 18+, Playwright Chromium and FFmpeg; the compact transparent HEVC export is macOS-only. Raw scans come out as scribble, and skinned parts and point clouds are not drawn. Early-stage single-maintainer project; no external API required.",
+      "added": "2026-12-07",
+      "listed": "2026-12-07",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sketch-to-3d"
+    },
+    {
       "id": "smartimposter-webgpu",
       "name": "SmartImposter WebGPU",
       "url": "https://github.com/SamG-Coder/SmartImposter-WebGPU",
@@ -3273,6 +3297,28 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#kubai-icons"
     },
     {
+      "id": "logo-design-skill",
+      "name": "Logo Design Skill",
+      "url": "https://github.com/kaankiziltug/logo-design-skill",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Python toolkit + Claude plugin",
+      "facets": [
+        "Skill",
+        "Plugin",
+        "Toolkit"
+      ],
+      "tags": [
+        "SVG",
+        "Typography"
+      ],
+      "description": "Logo design guidance and SVG production utilities covering geometry, optical corrections, typography, small-size and monochrome checks, presentation sheets, and favicon and app-icon exports. Bundles 1,432 third-party SVG logos as study references. Requires Python 3.8+ (standard library only); PNG and ICO output needs cairosvg, rsvg-convert, Inkscape, a Chromium browser or macOS Quick Look. Automated checks do not establish originality, artistic quality, or trademark availability. MIT covers the skill, tools and catalogue data; the bundled logos are trademarks of their owners and the repository grants no rights to them.",
+      "added": "2026-12-07",
+      "listed": "2026-12-07",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#logo-design-skill"
+    },
+    {
       "id": "meng-to-skills",
       "name": "Meng To Skills",
       "url": "https://github.com/MengTo/skills",
@@ -3393,6 +3439,27 @@
       "added": "2026-12-01",
       "listed": "2026-12-01",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#procedural-art"
+    },
+    {
+      "id": "projection-mapper",
+      "name": "Projection Mapper",
+      "url": "https://github.com/AlixzanderDC/projection-mapper",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Browser application + skill collection",
+      "facets": [
+        "Skill collection",
+        "Application"
+      ],
+      "tags": [
+        "WebGL",
+        "Visual Effects"
+      ],
+      "description": "Browser-based projection mapping in plain HTML and JavaScript with WebGL2: perspective-correct corner pinning, warp grids for curved surfaces, polygon masks, camera-assisted calibration, multi-projector edge blending, and 360° mapping onto spheres across several projectors. Exports shape mattes and SVG guides for content production and can bake a projector's output to MP4 for standalone players (Node.js, Playwright and FFmpeg). Four accompanying skills cover mapping geometry, blending, show workflow and Premiere/After Effects content. Requires Python 3 for the local server; no DMX, OSC or MIDI control, and one cue per show file. Built for a single show in October 2026; calibration and sync are maintainer-reported. Demo content is themed on Batman's Arkham Asylum; third-party trademarks apply.",
+      "added": "2026-12-07",
+      "listed": "2026-12-07",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#projection-mapper"
     },
     {
       "id": "rekix",

@@ -247,6 +247,12 @@ Tags: TypeScript, React, Animation, Games
 Added: 2026-11-29  
 GitHub: <https://github.com/shinyobjectz/raea>
 
+**reelreader** · `Skill + JavaScript CLI + agent plugins`  
+Local video analysis with contact sheets, slit-scan timelines, hard-cut and dissolve detection, camera-move, colour, palette and composition measurements, editing pace and cuts on the beat, frame-cadence faults, speech, music and loudness analysis, and comparison against a reference or an earlier version. Optional TransNet V2 cut detection runs in JavaScript and WebAssembly with 30 MB of MIT weights downloaded on first use; small face-detection models download on the first run unless disabled. Requires Node.js 20+ and FFmpeg; links need yt-dlp, YouTube refuses cloud and datacenter connections, and Vimeo is not supported. The agent describes content from the sheets; the report card is calibrated on two liquid light shows and is not a quality score. Early-stage single-maintainer project; no paid API.  
+Tags: FFmpeg, Audio  
+Added: 2026-12-07  
+GitHub: <https://github.com/jstevoh/reelreader>
+
 **Remotion Skills** · `Skill collection`  
 Official agent skills for React-based video production, including compositions, animation, captions, audio, previews, and rendering. Remotion requires a paid company licence for for-profit organisations with more than three employees.  
 Tags: Remotion, React, Animation, Audio  
@@ -604,6 +610,12 @@ Tags: Blender, Animation
 Added: 2026-11-21  
 GitHub: <https://github.com/EL4CTEO/blender-skills>
 
+**Blender Agent Skills (oh-ashen-one)** · `Skill collection + Blender Python reference implementations`  
+Five project-derived skills for analytic Blender rigs, voxel dioramas, staged procedural scene construction, concept-image review gates and isolated Blender MCP sessions. Python reference implementations cover constant-arc-length folding, rigid hinge linkages, cables held to a length tolerance, baking to per-frame shape keys with bake-versus-script checks, and label anchors for a scroll-driven render-sequence website. The reference scripts depend on project files that are not included and need adapting; isolated sessions use the Blender MCP add-on. Single-commit repository with no tests and no stated minimum Blender version; numerical results are maintainer-reported.  
+Tags: Python, Blender, Animation, Procedural Generation  
+Added: 2026-12-07  
+GitHub: <https://github.com/oh-ashen-one/blender-agent-skills>
+
 **Blender Cars** · `Skill + procedural modeling templates`  
 Parametric vehicle and mechanical modeling workflow using Blender Python, with project scaffolding, reference research, subsystem documentation, geometry checks, control renders, and smoke tests. Not an automatic vehicle generator; documentation predominantly in Russian.  
 Tags: Python, Blender, Procedural Generation  
@@ -929,6 +941,11 @@ Creative coding and design skills covering SVG illustration styles, reference ar
 Tags: SVG, Shaders, Illustration, Generative Art, Visual Effects  
 Added: 2026-11-26  
 GitHub: <https://github.com/MengTo/skills>
+
+**photo-retouch** · `Skill + Claude plugin + local AI image-processing toolkit`  
+Local photo retouching for Claude Code: segmentation masks, object and person removal, inpainting, and lossless restoration of colour profile, bit depth and metadata. Uses SAM and LaMa for removals and SDXL inpainting (default) or FLUX.2 [klein] 4B for generative fill. Downloads are about 3 to 19 GB, plus 3.4 GB for optional SAM 3, which needs a Hugging Face account and acceptance of Meta's gated terms; FLUX.2 needs about 16 GB of free memory, Intel Macs are unsupported, and generative fill has been tested only on Apple Silicon. SAM, LaMa and FLUX.2 [klein] 4B are Apache 2.0; SDXL inpainting carries OpenRAIL++-M use restrictions. Inference is local and needs no paid API, but the agent views the photo, masks and crops, which sends them to its model provider. Fills masked areas inside the frame; no outpainting. Early-stage.  
+Added: 2026-12-07  
+GitHub: <https://github.com/jlange91/photo-retouch>
 
 **Pixel2Motion** · `Skill + Python verification toolkit`  
 Reconstructs raster logos as editable SVG and creates animated brand identities, separating static vector reconstruction from motion choreography. Includes geometric overlay comparisons, Bézier inspection, deterministic frame capture, and continuity checks; exports HTML, SVG, and CSS. Complex logo fitting is agent-guided, not guaranteed automatic vectorization. Requires Python 3.10+, Pillow, NumPy, and Chromium with Playwright for verification.  
@@ -1640,6 +1657,12 @@ GitHub: <https://github.com/anthropics/claude-code-playground>
 Collection of six agent skills for web design, motion graphics, web video presentations, image generation, knowledge retrieval, and article presentation. Image generation uses GPT Image 2 or another OpenAI-compatible API with your own key; optional narration uses external text-to-speech services such as MiniMax or OpenAI; the web-video workflow scaffolds Vite, React, and TypeScript projects.  
 Added: 2026-11-20  
 GitHub: <https://github.com/ConardLi/garden-skills>
+
+**Infinite** · `Desktop audiovisual workstation + CLI + MCP server + agent skills`  
+Native node-based audiovisual workstation with GLSL effects, video compositing, procedural geometry, particles, cloth, modular synthesis, DSP, VST3 plugin hosting (plus AU on macOS), MIDI, OSC, Syphon, Spout and NDI. Includes Field, its own kernel language whose per-pixel kernels compile to GLSL and whose per-vertex and per-sample kernels drive geometry, audio and notes, plus headless rendering, a CLI, agent skill files and a 12-tool MCP server (requires the installed app) for synthesis, shader and mesh renders, MP4 rendering, patch validation and frame comparison. The path-traced and live 3D engines are Metal-only on macOS; Linux lacks AU, Syphon/Spout and arm64 builds; Windows builds are unsigned and macOS builds are not notarised. The default Linux build is GPLv3 because it bundles GPL FFmpeg with x264. The standalone app is free; the VST3/AU plugin edition for other DAWs is paid. Exports and MCP results carry attribution by default. Single maintainer; first release October 2026.  
+Tags: Shaders, Animation, Procedural Generation, Generative Art, Visual Effects, Audio  
+Added: 2026-12-07  
+GitHub: <https://github.com/n1m21n/Infinite>
 
 **OpenCreator** · `Application`  
 Local AI creative workspace with reusable skills and Codex-powered agents for video, images, voice, translation, scripting, and editing. Model tasks require a ChatGPT sign-in or API key, and image, video, and voice features use third-party APIs; desktop builds are for macOS and Windows.  

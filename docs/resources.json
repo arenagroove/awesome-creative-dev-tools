@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 264,
+    "resources": 268,
     "categories": 11,
     "discovery_sources": 11
   },
@@ -32,7 +32,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 43
+      "count": 44
     },
     {
       "id": "audio--sound-design",
@@ -52,12 +52,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 39
+      "count": 40
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 43
+      "count": 44
     },
     {
       "id": "software-development--code-quality",
@@ -82,7 +82,7 @@
     {
       "id": "skill-collections--creative-workspaces",
       "name": "Skill Collections & Creative Workspaces",
-      "count": 6
+      "count": 7
     },
     {
       "id": "discovery-sources",
@@ -828,6 +828,28 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#raea"
+    },
+    {
+      "id": "reelreader",
+      "name": "reelreader",
+      "url": "https://github.com/jstevoh/reelreader",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + JavaScript CLI + agent plugins",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Plugin"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Audio"
+      ],
+      "description": "Local video analysis with contact sheets, slit-scan timelines, hard-cut and dissolve detection, camera-move, colour, palette and composition measurements, editing pace and cuts on the beat, frame-cadence faults, speech, music and loudness analysis, and comparison against a reference or an earlier version. Optional TransNet V2 cut detection runs in JavaScript and WebAssembly with 30 MB of MIT weights downloaded on first use; small face-detection models download on the first run unless disabled. Requires Node.js 20+ and FFmpeg; links need yt-dlp, YouTube refuses cloud and datacenter connections, and Vimeo is not supported. The agent describes content from the sheets; the report card is calibrated on two liquid light shows and is not a quality score. Early-stage single-maintainer project; no paid API.",
+      "added": "2026-12-07",
+      "listed": "2026-12-07",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#reelreader"
     },
     {
       "id": "remotion-skills",
@@ -2116,6 +2138,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills"
     },
     {
+      "id": "blender-agent-skills-oh-ashen-one",
+      "name": "Blender Agent Skills (oh-ashen-one)",
+      "url": "https://github.com/oh-ashen-one/blender-agent-skills",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill collection + Blender Python reference implementations",
+      "facets": [
+        "Skill collection",
+        "Reference"
+      ],
+      "tags": [
+        "Python",
+        "Blender",
+        "Animation",
+        "Procedural Generation"
+      ],
+      "description": "Five project-derived skills for analytic Blender rigs, voxel dioramas, staged procedural scene construction, concept-image review gates and isolated Blender MCP sessions. Python reference implementations cover constant-arc-length folding, rigid hinge linkages, cables held to a length tolerance, baking to per-frame shape keys with bake-versus-script checks, and label anchors for a scroll-driven render-sequence website. The reference scripts depend on project files that are not included and need adapting; isolated sessions use the Blender MCP add-on. Single-commit repository with no tests and no stated minimum Blender version; numerical results are maintainer-reported.",
+      "added": "2026-12-07",
+      "listed": "2026-12-07",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills-oh-ashen-one"
+    },
+    {
       "id": "blender-cars",
       "name": "Blender Cars",
       "url": "https://github.com/MrGipso/blender-cars",
@@ -3340,6 +3385,25 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#meng-to-skills"
+    },
+    {
+      "id": "photo-retouch",
+      "name": "photo-retouch",
+      "url": "https://github.com/jlange91/photo-retouch",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Claude plugin + local AI image-processing toolkit",
+      "facets": [
+        "Skill",
+        "Plugin",
+        "Toolkit"
+      ],
+      "tags": [],
+      "description": "Local photo retouching for Claude Code: segmentation masks, object and person removal, inpainting, and lossless restoration of colour profile, bit depth and metadata. Uses SAM and LaMa for removals and SDXL inpainting (default) or FLUX.2 [klein] 4B for generative fill. Downloads are about 3 to 19 GB, plus 3.4 GB for optional SAM 3, which needs a Hugging Face account and acceptance of Meta's gated terms; FLUX.2 needs about 16 GB of free memory, Intel Macs are unsupported, and generative fill has been tested only on Apple Silicon. SAM, LaMa and FLUX.2 [klein] 4B are Apache 2.0; SDXL inpainting carries OpenRAIL++-M use restrictions. Inference is local and needs no paid API, but the agent views the photo, masks and crops, which sends them to its model provider. Fills masked areas inside the frame; no outpainting. Early-stage.",
+      "added": "2026-12-07",
+      "listed": "2026-12-07",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#photo-retouch"
     },
     {
       "id": "pixel2motion",
@@ -5811,6 +5875,32 @@
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#garden-skills"
+    },
+    {
+      "id": "infinite",
+      "name": "Infinite",
+      "url": "https://github.com/n1m21n/Infinite",
+      "kind": "resource",
+      "category": "Skill Collections & Creative Workspaces",
+      "category_id": "skill-collections--creative-workspaces",
+      "type": "Desktop audiovisual workstation + CLI + MCP server + agent skills",
+      "facets": [
+        "Skill collection",
+        "MCP server",
+        "CLI"
+      ],
+      "tags": [
+        "Shaders",
+        "Animation",
+        "Procedural Generation",
+        "Generative Art",
+        "Visual Effects",
+        "Audio"
+      ],
+      "description": "Native node-based audiovisual workstation with GLSL effects, video compositing, procedural geometry, particles, cloth, modular synthesis, DSP, VST3 plugin hosting (plus AU on macOS), MIDI, OSC, Syphon, Spout and NDI. Includes Field, its own kernel language whose per-pixel kernels compile to GLSL and whose per-vertex and per-sample kernels drive geometry, audio and notes, plus headless rendering, a CLI, agent skill files and a 12-tool MCP server (requires the installed app) for synthesis, shader and mesh renders, MP4 rendering, patch validation and frame comparison. The path-traced and live 3D engines are Metal-only on macOS; Linux lacks AU, Syphon/Spout and arm64 builds; Windows builds are unsigned and macOS builds are not notarised. The default Linux build is GPLv3 because it bundles GPL FFmpeg with x264. The standalone app is free; the VST3/AU plugin edition for other DAWs is paid. Exports and MCP results carry attribution by default. Single maintainer; first release October 2026.",
+      "added": "2026-12-07",
+      "listed": "2026-12-07",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#infinite"
     },
     {
       "id": "opencreator",

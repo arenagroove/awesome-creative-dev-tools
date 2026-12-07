@@ -12,7 +12,21 @@
 <title>Catalogue updated 7 December 2026</title>
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>264 resources in 11 categories, plus 11 discovery sources.</summary>
+<summary>268 resources in 11 categories, plus 11 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills-oh-ashen-one</id>
+<title>Blender Agent Skills (oh-ashen-one) — 3D &amp; Technical Visualization</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills-oh-ashen-one"/>
+<summary>Skill collection + Blender Python reference implementations. Five project-derived skills for analytic Blender rigs, voxel dioramas, staged procedural scene construction, concept-image review gates and isolated Blender MCP sessions. Python reference implementations cover constant-arc-length folding, rigid hinge linkages, cables held to a length tolerance, baking to per-frame shape keys with bake-versus-script checks, and label anchors for a scroll-driven render-sequence website. The reference scripts depend on project files that are not included and need adapting; isolated sessions use the Blender MCP add-on. Single-commit repository with no tests and no stated minimum Blender version; numerical results are maintainer-reported.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#infinite</id>
+<title>Infinite — Skill Collections &amp; Creative Workspaces</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#infinite"/>
+<summary>Desktop audiovisual workstation + CLI + MCP server + agent skills. Native node-based audiovisual workstation with GLSL effects, video compositing, procedural geometry, particles, cloth, modular synthesis, DSP, VST3 plugin hosting (plus AU on macOS), MIDI, OSC, Syphon, Spout and NDI. Includes Field, its own kernel language whose per-pixel kernels compile to GLSL and whose per-vertex and per-sample kernels drive geometry, audio and notes, plus headless rendering, a CLI, agent skill files and a 12-tool MCP server (requires the installed app) for synthesis, shader and mesh renders, MP4 rendering, patch validation and frame comparison. The path-traced and live 3D engines are Metal-only on macOS; Linux lacks AU, Syphon/Spout and arm64 builds; Windows builds are unsigned and macOS builds are not notarised. The default Linux build is GPLv3 because it bundles GPL FFmpeg with x264. The standalone app is free; the VST3/AU plugin edition for other DAWs is paid. Exports and MCP results carry attribution by default. Single maintainer; first release October 2026.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#logo-design-skill</id>
@@ -22,11 +36,25 @@
 <summary>Skill + Python toolkit + Claude plugin. Logo design guidance and SVG production utilities covering geometry, optical corrections, typography, small-size and monochrome checks, presentation sheets, and favicon and app-icon exports. Bundles 1,432 third-party SVG logos as study references. Requires Python 3.8+ (standard library only); PNG and ICO output needs cairosvg, rsvg-convert, Inkscape, a Chromium browser or macOS Quick Look. Automated checks do not establish originality, artistic quality, or trademark availability. MIT covers the skill, tools and catalogue data; the bundled logos are trademarks of their owners and the repository grants no rights to them.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#photo-retouch</id>
+<title>photo-retouch — Design &amp; Visual Effects</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#photo-retouch"/>
+<summary>Skill + Claude plugin + local AI image-processing toolkit. Local photo retouching for Claude Code: segmentation masks, object and person removal, inpainting, and lossless restoration of colour profile, bit depth and metadata. Uses SAM and LaMa for removals and SDXL inpainting (default) or FLUX.2 [klein] 4B for generative fill. Downloads are about 3 to 19 GB, plus 3.4 GB for optional SAM 3, which needs a Hugging Face account and acceptance of Meta&#x27;s gated terms; FLUX.2 needs about 16 GB of free memory, Intel Macs are unsupported, and generative fill has been tested only on Apple Silicon. SAM, LaMa and FLUX.2 [klein] 4B are Apache 2.0; SDXL inpainting carries OpenRAIL++-M use restrictions. Inference is local and needs no paid API, but the agent views the photo, masks and crops, which sends them to its model provider. Fills masked areas inside the frame; no outpainting. Early-stage.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#projection-mapper</id>
 <title>Projection Mapper — Design &amp; Visual Effects</title>
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#projection-mapper"/>
 <summary>Browser application + skill collection. Browser-based projection mapping in plain HTML and JavaScript with WebGL2: perspective-correct corner pinning, warp grids for curved surfaces, polygon masks, camera-assisted calibration, multi-projector edge blending, and 360° mapping onto spheres across several projectors. Exports shape mattes and SVG guides for content production and can bake a projector&#x27;s output to MP4 for standalone players (Node.js, Playwright and FFmpeg). Four accompanying skills cover mapping geometry, blending, show workflow and Premiere/After Effects content. Requires Python 3 for the local server; no DMX, OSC or MIDI control, and one cue per show file. Built for a single show in October 2026; calibration and sync are maintainer-reported. Demo content is themed on Batman&#x27;s Arkham Asylum; third-party trademarks apply.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#reelreader</id>
+<title>reelreader — Video &amp; Motion Production</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#reelreader"/>
+<summary>Skill + JavaScript CLI + agent plugins. Local video analysis with contact sheets, slit-scan timelines, hard-cut and dissolve detection, camera-move, colour, palette and composition measurements, editing pace and cuts on the beat, frame-cadence faults, speech, music and loudness analysis, and comparison against a reference or an earlier version. Optional TransNet V2 cut detection runs in JavaScript and WebAssembly with 30 MB of MIT weights downloaded on first use; small face-detection models download on the first run unless disabled. Requires Node.js 20+ and FFmpeg; links need yt-dlp, YouTube refuses cloud and datacenter connections, and Vimeo is not supported. The agent describes content from the sheets; the report card is calibrated on two liquid light shows and is not a quality score. Early-stage single-maintainer project; no paid API.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#sketch-to-3d</id>
@@ -335,33 +363,5 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#orkasvideostudio"/>
 <summary>CLI + MCP server + skill collection + browser editor. Agent-driven video production from existing footage and HTML/CSS motion graphics, with local transcription, editable scene timelines, captions, narration fitting, audio mixing and checked MP4 delivery, rendered through HyperFrames and FFmpeg; also built into the Orkas desktop app. Editing, motion graphics, captions and transcription need no API keys; image, video and speech generation use your own provider accounts and ask before each paid request. Installs from source (Node.js 22+, pnpm, FFmpeg); every change re-renders the full video, and caption edits do not re-voice narration.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixelbolt</id>
-<title>Pixelbolt — Design &amp; Visual Effects</title>
-<updated>2026-12-03T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixelbolt"/>
-<summary>JavaScript toolkit + CLI + MCP server + skill + local studio. Procedural pixel-art production from editable JSON recipes, with material simulations, terrain tiles, animated sprites, palette controls, frame inspection, and PNG sprite sheets, animated PNG, GIF, and texture atlas exports. CLI requires Node.js 20+; browser playground available. Visual quality depends on authored recipes, and material simulations are intended for visual effects rather than scientific accuracy.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#reticle</id>
-<title>Reticle — Software Development &amp; Code Quality</title>
-<updated>2026-12-03T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#reticle"/>
-<summary>MCP server + CLI + application verification SDK. Verifies application behavior using network responses, application state, console errors, and observable side effects, distinguishing pass, fail, and unknown outcomes; supports replay of saved interaction sequences without a model. Deep browser inspection requires a development SDK; equivalent vanilla JavaScript and WordPress coverage is unverified. Worker, IndexedDB, closed shadow-root, and cross-origin iframe inspection are not supported in the reviewed documentation; some desktop diagnostics are macOS-only.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#rustorizer</id>
-<title>Rustorizer — Design &amp; Visual Effects</title>
-<updated>2026-12-03T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#rustorizer"/>
-<summary>CLI + local browser application + HTTP API. Deterministic raster-to-vector conversion of PNG, JPEG, WebP, BMP, and GIF images into editable SVG, with tracing algorithms, illustration and line-art presets, gradient handling, and background removal. Complex-image reconstruction quality remains unverified; documented setup scripts target Unix-compatible shells, and native Windows installation is not established.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#skills-over-mcp</id>
-<title>Skills over MCP — Agent Systems &amp; Skill Management</title>
-<updated>2026-12-03T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#skills-over-mcp"/>
-<summary>Official protocol extension + technical reference. MCP Skills extension for distributing reusable agent instructions and supporting files through compatible servers, with skill discovery, file manifests, resource retrieval, SHA-256 integrity verification, and caching. Accepted proposal SEP-2640; extension remains in beta, and client support varies. Integrity verification does not establish instruction safety.</summary>
 </entry>
 </feed>

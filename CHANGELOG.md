@@ -6,6 +6,7 @@ Research history of the archive. Dates are when changes were published to this r
 
 - 3 new resources, now 264 in 11 categories and 11 discovery sources: Logo Design Skill, Projection Mapper and Sketch-to-3D. 247 resources carry tags (797 in all, from 48).
 - Maintenance: [CLAUDE.md](CLAUDE.md) adds an editorial acceptance decision for every proposed resource: what it does, its value and overlap with existing entries, maturity, commercial-use terms and whether its defining functionality needs payment.
+- 4 more resources, now 268 (7 added today): Blender Agent Skills (oh-ashen-one), Infinite, photo-retouch and reelreader. 250 resources carry tags (809 in all); photo-retouch is untagged.
 
 ## 6 December 2026
 

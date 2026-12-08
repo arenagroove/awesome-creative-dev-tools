@@ -352,8 +352,8 @@ Directories and reference collections for finding new resources; inclusion here 
 - [Harness Hub](https://www.harness-hub.org/new?type=skill) `Discovery index` — Indexes recent skill, plugin, and framework releases for agent harnesses.
 - [HotSkills](https://hotskills.dev/) `Discovery index` — Tracks emerging agent skills using repository growth signals; rankings are not quality or security endorsements.
 - [Motion Tools and Skills](https://github.com/VisualxIntelligence/motion-tools-and-skills) `Reference collection + skills` — Motion-production collection of 39 film-making skills plus design skills, tool notes, prompts, starters, and quality checks across several rendering ecosystems and agent-driven applications; most material is copied from upstream projects, with licences and sources recorded.
-- [The Skill Leaderboard](https://www.skillleaderboard.com/new) `Discovery index` — Tracks recently created agent-skill repositories and adoption signals; useful for discovering emerging resources. Rankings are not quality or security endorsements.
 - [skilld Trending Skills](https://skilld.dev/skills/trending) `Discovery index` — Trending agent skills with time-range filters and rankings based on developer discussion; useful for discovering emerging repositories.
+- [The Skill Leaderboard](https://www.skillleaderboard.com/new) `Discovery index` — Tracks recently created agent-skill repositories and adoption signals; useful for discovering emerging resources. Rankings are not quality or security endorsements.
 - [Tierlist.tech](https://tierlist.tech/daily/) `Discovery index` — Daily index of newly created GitHub repositories classified by technical purpose; useful for finding emerging specialized projects. Editorial assessments require independent verification.
 - [Upstar](https://upstar.dev/t/agent-skills?p=day) `Discovery index` — Tracks hourly GitHub trending activity, including an agent-skills topic feed.
 

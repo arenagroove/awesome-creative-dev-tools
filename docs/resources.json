@@ -6371,23 +6371,6 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion-tools-and-skills"
     },
     {
-      "id": "the-skill-leaderboard",
-      "name": "The Skill Leaderboard",
-      "url": "https://www.skillleaderboard.com/new",
-      "kind": "discovery_source",
-      "category": "Discovery Sources",
-      "category_id": "discovery-sources",
-      "type": "Discovery index",
-      "facets": [
-        "Directory"
-      ],
-      "tags": [],
-      "description": "Tracks recently created agent-skill repositories and adoption signals; useful for discovering emerging resources. Rankings are not quality or security endorsements.",
-      "added": "2026-11-26",
-      "listed": "2026-11-29",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#the-skill-leaderboard"
-    },
-    {
       "id": "skilld-trending-skills",
       "name": "skilld Trending Skills",
       "url": "https://skilld.dev/skills/trending",
@@ -6403,6 +6386,23 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skilld-trending-skills"
+    },
+    {
+      "id": "the-skill-leaderboard",
+      "name": "The Skill Leaderboard",
+      "url": "https://www.skillleaderboard.com/new",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Discovery index",
+      "facets": [
+        "Directory"
+      ],
+      "tags": [],
+      "description": "Tracks recently created agent-skill repositories and adoption signals; useful for discovering emerging resources. Rankings are not quality or security endorsements.",
+      "added": "2026-11-26",
+      "listed": "2026-11-29",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#the-skill-leaderboard"
     },
     {
       "id": "tierlisttech",

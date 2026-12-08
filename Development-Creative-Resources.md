@@ -1798,15 +1798,15 @@ Motion-production collection of 39 film-making skills plus design skills, tool n
 Added: 2026-11-26  
 GitHub: <https://github.com/VisualxIntelligence/motion-tools-and-skills>
 
-**The Skill Leaderboard** · `Discovery index`  
-Tracks recently created agent-skill repositories and adoption signals; useful for discovering emerging resources. Rankings are not quality or security endorsements.  
-Added: 2026-11-26  
-Website: <https://www.skillleaderboard.com/new>
-
 **skilld Trending Skills** · `Discovery index`  
 Trending agent skills with time-range filters and rankings based on developer discussion; useful for discovering emerging repositories.  
 Added: 2026-11-26  
 Website: <https://skilld.dev/skills/trending>
+
+**The Skill Leaderboard** · `Discovery index`  
+Tracks recently created agent-skill repositories and adoption signals; useful for discovering emerging resources. Rankings are not quality or security endorsements.  
+Added: 2026-11-26  
+Website: <https://www.skillleaderboard.com/new>
 
 **Tierlist.tech** · `Discovery index`  
 Daily index of newly created GitHub repositories classified by technical purpose; useful for finding emerging specialized projects. Editorial assessments require independent verification.  

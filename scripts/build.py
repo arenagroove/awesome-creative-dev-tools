@@ -350,6 +350,9 @@ def render_html(archive: Archive) -> str:
     about_link_line = ('<p><a href="#about">How resources are chosen</a></p>\n'
                        if ABOUT.exists() else "")
     about_footer = '<li><a href="#about">About this archive</a></li>\n' if ABOUT.exists() else ""
+    advisor_url = m["repository"].rstrip("/") + "/tree/main/skills/project-resource-advisor"
+    advisor_footer = (f'<li><a href="{h(advisor_url)}">Agent skill (experimental)</a></li>\n'
+                      if ADVISOR.exists() else "")
     og_image = ""
     if (SITE_ASSETS / OG_IMAGE).exists():
         og_image = (f'<meta property="og:image" content="{h(canonical + asset_url(OG_IMAGE))}">\n'
@@ -475,7 +478,7 @@ def render_html(archive: Archive) -> str:
 <li><a href="feed.xml">Atom feed</a></li>
 <li><a href="llms.txt">llms.txt</a></li>
 <li><a href="llms-full.txt">llms-full.txt</a></li>
-{contact}</ul>
+{advisor_footer}{contact}</ul>
 </div>
 </footer>
 </body>

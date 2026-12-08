@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 8 December 2026
+
+- 1 new resource, now 269 in 11 categories: Sprite Studio. 1 new discovery source, now 12: Awesome Fable 5.2. 251 resources carry tags (812 in all, from 48).
+
 ## 7 December 2026
 
 - 3 new resources, now 264 in 11 categories and 11 discovery sources: Logo Design Skill, Projection Mapper and Sketch-to-3D. 247 resources carry tags (797 in all, from 48).

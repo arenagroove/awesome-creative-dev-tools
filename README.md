@@ -5,7 +5,7 @@
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
 Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder · Less Rain GmbH.  
-**268 resources · 11 categories · 11 discovery sources · updated 7 December 2026**
+**269 resources · 11 categories · 12 discovery sources · updated 8 December 2026**
 
 [Searchable catalogue](https://arenagroove.github.io/awesome-creative-dev-tools/) · [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json) · [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml) · [Canonical source](Development-Creative-Resources.md) · [How resources are chosen](ABOUT.md)
 
@@ -18,13 +18,13 @@ Descriptions are based on each project's published documentation and source. The
 - [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (26)
 - [Browser Inspection & Automation](#browser-inspection--automation) (11)
 - [3D & Technical Visualization](#3d--technical-visualization) (40)
-- [Design & Visual Effects](#design--visual-effects) (44)
+- [Design & Visual Effects](#design--visual-effects) (45)
 - [Software Development & Code Quality](#software-development--code-quality) (38)
 - [WordPress Development](#wordpress-development) (18)
 - [Agent Systems & Skill Management](#agent-systems--skill-management) (20)
 - [Research, Learning & Communication](#research-learning--communication) (16)
 - [Skill Collections & Creative Workspaces](#skill-collections--creative-workspaces) (7)
-- [Discovery Sources](#discovery-sources) (11)
+- [Discovery Sources](#discovery-sources) (12)
 - [About this archive](#about-this-archive)
 
 ## Video & Motion Production
@@ -202,6 +202,7 @@ Descriptions are based on each project's published documentation and source. The
 - [Shader Skills](https://github.com/gokayfem/shader-skills) `Skill collection + GLSL library + verification toolkit` — Reusable GLSL functions, interactive WebGL2 studies, WebGPU environments, shader bundling and compilation checks, and GPU-based mathematical verification for procedural terrain, oceans, clouds, optical materials, and other visual effects. Published performance measurements are hardware-specific; analytical ocean waves do not constitute a full hydrodynamic simulation.
 - [Spotkit](https://github.com/Devesh-Shirsath/spotkit) `Skill` — Produces editable SVG spot illustrations from 12 defined layouts, with a design specification, examples, and validation scripts for consistent illustration sets.
 - [Sprite Stacking](https://github.com/danielwh2/sprite-stacking) `Skill + Python toolkit` — Reconstructs rotatable pseudo-3D pixel-art objects from four orthographic views using voxel carving and stacked layers; includes an HTML viewer, lighting, shadows, normal maps, and directional sprite-sheet export. Requires Python, Pillow, and NumPy.
+- [Sprite Studio](https://github.com/lenhonbp/sprite-studio) `Application + CLI + MCP server + skill` — Local 2D game-asset studio for cutout bone rigs on PNG layers, with keyframe animation, IK solved with CCD and baked into keyframes, particle, trail and flipbook effects with size and alpha curves, a visual timeline, and a skill, CLI and local MCP server that edit the same project. Engine exports are baked PNG frames, atlases and JSON timing data; bones and keyframes stay editable only in its own project JSON. Effect adapters for Canvas, Phaser, Three.js, PixiJS, Unity, Cocos Creator and Godot are untested in those engines. The editor interface and most documentation are in Vietnamese; image generation relies on the host agent's tools. Requires Node.js 22+, and Python with Pillow for the skill toolkit. Early-stage single-maintainer project; single commit and no releases at the time of review.
 - [SpriteCast](https://github.com/Sunghwan0112/spritecast) `Skill + Claude plugin + Python asset-production toolkit` — Creates animated 2D game assets using deterministic 3D motion, proportions, perspective, and lighting as guides for image-generated styling. Supports multidirectional walking cycles, action sequences, isometric props, and pixel-art sprites. Automated image generation requires external API access and may incur costs; a manual image-generation workflow is documented.
 - [Style Atlas](https://github.com/wailii/style-atlas) `Skill + interactive visual reference library` — Comparative visual design library with reusable rendering functions, HTML examples, design specifications, and screenshot comparisons covering printmaking, typography, illustration, photography, and other styles. Documentation predominantly Chinese; screenshot validation requires Chrome and Node.js 22+.
 - [SVG Animation Studio](https://github.com/ChanMeng666/chanmeng-svg-animation-studio) `Skill collection + SVG toolkit + Claude plugin` — Composable SVG animation primitives and builders for logos, mascots, loaders, illustrations, and animated README demos, with snapshot tests and GitHub SVG compatibility checks.
@@ -335,6 +336,7 @@ Directories and reference collections for finding new resources; inclusion here 
 - [Awesome 3D Skills](https://github.com/zhuyansen/awesome-3d-skills) `Curated directory` — Reference collection for Blender, Three.js, CAD, procedural modeling, and agent-assisted 3D asset production.
 - [Awesome Agent Skills](https://github.com/jqueryscript/awesome-agent-skills) `Curated directory` — Broad GitHub catalogue of agent skills and coding-agent workflows.
 - [Awesome Claude Video Skills](https://github.com/zhuyansen/awesome-claude-video-skills) `Curated directory + comparative tests` — Catalogue of video, motion-graphics, and editing skills with maintainer-reported comparative execution tests and rendered examples; tests do not establish artistic quality.
+- [Awesome Fable 5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) `Curated directory` — Catalogue of games, 3D scenes, web pages, tools, and animations that their creators report making with Claude Fable 5.2, each credited with a link to the creator's X post and a GIF preview; over a third are video-only posts, and a minority link source code. CC0 covers the list only, and its "Get the prompt" links lead to the maintainer's paid prompt pack.
 - [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills) `Curated directory` — Motion-specific catalogue covering web animation, video, Lottie, Rive, and motion QA.
 - [Harness Hub](https://www.harness-hub.org/new?type=skill) `Discovery index` — Indexes recent skill, plugin, and framework releases for agent harnesses.
 - [HotSkills](https://hotskills.dev/) `Discovery index` — Tracks emerging agent skills using repository growth signals; rankings are not quality or security endorsements.

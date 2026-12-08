@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,9 +17,9 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 268,
+    "resources": 269,
     "categories": 11,
-    "discovery_sources": 11
+    "discovery_sources": 12
   },
   "fields": {
     "added": "Day the entry was added to the archive, from the curator's research history; null where it cannot be established.",
@@ -57,7 +57,7 @@
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 44
+      "count": 45
     },
     {
       "id": "software-development--code-quality",
@@ -87,7 +87,7 @@
     {
       "id": "discovery-sources",
       "name": "Discovery Sources",
-      "count": 11
+      "count": 12
     }
   ],
   "entries": [
@@ -3677,6 +3677,30 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sprite-stacking"
     },
     {
+      "id": "sprite-studio",
+      "name": "Sprite Studio",
+      "url": "https://github.com/lenhonbp/sprite-studio",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Application + CLI + MCP server + skill",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "Animation",
+        "Visual Effects",
+        "Games"
+      ],
+      "description": "Local 2D game-asset studio for cutout bone rigs on PNG layers, with keyframe animation, IK solved with CCD and baked into keyframes, particle, trail and flipbook effects with size and alpha curves, a visual timeline, and a skill, CLI and local MCP server that edit the same project. Engine exports are baked PNG frames, atlases and JSON timing data; bones and keyframes stay editable only in its own project JSON. Effect adapters for Canvas, Phaser, Three.js, PixiJS, Unity, Cocos Creator and Godot are untested in those engines. The editor interface and most documentation are in Vietnamese; image generation relies on the host agent's tools. Requires Node.js 22+, and Python with Pillow for the skill toolkit. Early-stage single-maintainer project; single commit and no releases at the time of review.",
+      "added": "2026-12-08",
+      "listed": "2026-12-08",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sprite-studio"
+    },
+    {
       "id": "spritecast",
       "name": "SpriteCast",
       "url": "https://github.com/Sunghwan0112/spritecast",
@@ -6019,6 +6043,23 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-claude-video-skills"
+    },
+    {
+      "id": "awesome-fable-52",
+      "name": "Awesome Fable 5.2",
+      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Curated directory",
+      "facets": [
+        "Directory"
+      ],
+      "tags": [],
+      "description": "Catalogue of games, 3D scenes, web pages, tools, and animations that their creators report making with Claude Fable 5.2, each credited with a link to the creator's X post and a GIF preview; over a third are video-only posts, and a minority link source code. CC0 covers the list only, and its \"Get the prompt\" links lead to the maintainer's paid prompt pack.",
+      "added": "2026-12-08",
+      "listed": "2026-12-08",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-fable-52"
     },
     {
       "id": "awesome-motion-design-agent-skills",

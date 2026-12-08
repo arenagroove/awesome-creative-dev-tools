@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-07"
+updated: "2026-12-08"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 7 December 2026
+**Last updated:** 8 December 2026
 
 ## Contents
 
@@ -1019,6 +1019,12 @@ Tags: Python, Pixel Art, Games, Reference Reconstruction
 Added: 2026-11-26  
 GitHub: <https://github.com/danielwh2/sprite-stacking>
 
+**Sprite Studio** · `Application + CLI + MCP server + skill`  
+Local 2D game-asset studio for cutout bone rigs on PNG layers, with keyframe animation, IK solved with CCD and baked into keyframes, particle, trail and flipbook effects with size and alpha curves, a visual timeline, and a skill, CLI and local MCP server that edit the same project. Engine exports are baked PNG frames, atlases and JSON timing data; bones and keyframes stay editable only in its own project JSON. Effect adapters for Canvas, Phaser, Three.js, PixiJS, Unity, Cocos Creator and Godot are untested in those engines. The editor interface and most documentation are in Vietnamese; image generation relies on the host agent's tools. Requires Node.js 22+, and Python with Pillow for the skill toolkit. Early-stage single-maintainer project; single commit and no releases at the time of review.  
+Tags: Animation, Visual Effects, Games  
+Added: 2026-12-08  
+GitHub: <https://github.com/lenhonbp/sprite-studio>
+
 **SpriteCast** · `Skill + Claude plugin + Python asset-production toolkit`  
 Creates animated 2D game assets using deterministic 3D motion, proportions, perspective, and lighting as guides for image-generated styling. Supports multidirectional walking cycles, action sequences, isometric props, and pixel-art sprites. Automated image generation requires external API access and may incur costs; a manual image-generation workflow is documented.  
 Tags: Animation, Illustration, Pixel Art, Isometric, Games  
@@ -1700,6 +1706,11 @@ GitHub: <https://github.com/jqueryscript/awesome-agent-skills>
 Catalogue of video, motion-graphics, and editing skills with maintainer-reported comparative execution tests and rendered examples; tests do not establish artistic quality.  
 Added: 2026-11-29  
 GitHub: <https://github.com/zhuyansen/awesome-claude-video-skills>
+
+**Awesome Fable 5.2** · `Curated directory`  
+Catalogue of games, 3D scenes, web pages, tools, and animations that their creators report making with Claude Fable 5.2, each credited with a link to the creator's X post and a GIF preview; over a third are video-only posts, and a minority link source code. CC0 covers the list only, and its "Get the prompt" links lead to the maintainer's paid prompt pack.  
+Added: 2026-12-08  
+GitHub: <https://github.com/fengyiqicoder/awesome-fable-5.2>
 
 **Awesome Motion Design Agent Skills** · `Curated directory`  
 Motion-specific catalogue covering web animation, video, Lottie, Rive, and motion QA.  

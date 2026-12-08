@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 269,
+    "resources": 274,
     "categories": 11,
     "discovery_sources": 12
   },
@@ -42,7 +42,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 26
+      "count": 27
     },
     {
       "id": "browser-inspection--automation",
@@ -52,7 +52,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 40
+      "count": 43
     },
     {
       "id": "design--visual-effects",
@@ -62,7 +62,7 @@
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 38
+      "count": 39
     },
     {
       "id": "wordpress-development",
@@ -1600,6 +1600,28 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelcore"
     },
     {
+      "id": "playcanvas-web-components",
+      "name": "PlayCanvas Web Components",
+      "url": "https://github.com/playcanvas/web-components",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Web Components library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "HTML",
+        "Web Components",
+        "WebGL",
+        "WebGPU"
+      ],
+      "description": "Declarative 3D for the browser: 33 custom HTML elements over the PlayCanvas engine for scenes, entities, cameras, lights, assets, materials, animation, sound, particles, 2D and 3D UI, physics and Gaussian splats, with WebXR support. Renders with WebGPU by default and falls back to WebGL2. Works without a framework or build step through a CDN import map; ships a Custom Elements Manifest with editor data and about 50 examples. Requires the MIT PlayCanvas engine; physics needs the Ammo WebAssembly module, and more complex behaviour needs scripts. Pre-1.0; example models carry their own Creative Commons licences.",
+      "added": "2026-12-08",
+      "listed": "2026-12-08",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#playcanvas-web-components"
+    },
+    {
       "id": "rea-games",
       "name": "REA Games",
       "url": "https://github.com/erkamyaman/rea-games",
@@ -2534,6 +2556,28 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openscad-cad-skills"
     },
     {
+      "id": "openvgal",
+      "name": "OpenVGal",
+      "url": "https://github.com/lbartworks/openvgal",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Browser application + Babylon.js gallery engine",
+      "facets": [
+        "Application",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "WebGL"
+      ],
+      "description": "Turns image folders into walkable 3D art galleries in the browser with Babylon.js. Artworks are packed by real-world size onto wall strips in Blender-authored room templates, across about ten styles with PBR node materials. Lighting, shadows and ambient occlusion are baked into lightmaps in the browser when a room loads. Exports a self-contained static gallery, or a lighter version that loads from the maintainer's CDN. GLB objects are experimental, and performance on mobile and low-end devices is unverified. Building and exporting are free and need no account; paid hosting adds a permanent URL, saved hand placement and visitor statistics.",
+      "added": "2026-12-08",
+      "listed": "2026-12-08",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openvgal"
+    },
+    {
       "id": "pid-to-knowledge-graph",
       "name": "P&ID to Knowledge Graph",
       "url": "https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph",
@@ -2709,6 +2753,28 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#splat-walkthrough"
     },
     {
+      "id": "splattransform",
+      "name": "SplatTransform",
+      "url": "https://github.com/playcanvas/splat-transform",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "CLI + TypeScript library",
+      "facets": [
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "TypeScript",
+        "WebGPU"
+      ],
+      "description": "PlayCanvas toolkit for converting, merging, filtering, decimating and compressing 3D Gaussian splats: reads and writes PLY, compressed PLY, SOG, SPZ, GLB and CSV, also reads LCC, KSPLAT and SPLAT, and writes streamed multi-LOD SOG, sparse voxel and collision data, and single-file HTML viewers. Renders WebP stills, panoramas and camera-track frame sequences with depth of field and motion blur; beta JavaScript generator scripts create splats from code. Voxel and collision output, cluster and floater filtering, and image rendering need a WebGPU-capable GPU; SOG compression falls back to a much slower CPU path. GLB export uses the KHR_gaussian_splatting extension on point primitives, which viewers without it show as a point cloud. Requires Node.js 22+; CI runs only on Linux.",
+      "added": "2026-12-08",
+      "listed": "2026-12-08",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#splattransform"
+    },
+    {
       "id": "stack-diagram",
       "name": "stack-diagram",
       "url": "https://github.com/caru-ini/stack-diagram",
@@ -2865,6 +2931,30 @@
       "added": "2026-11-30",
       "listed": "2026-11-30",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-wolffe"
+    },
+    {
+      "id": "vgpu",
+      "name": "vgpu",
+      "url": "https://github.com/vercel-labs/vgpu",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "TypeScript library + CLI + MCP server + skill",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "WebGPU",
+        "Shaders"
+      ],
+      "description": "WebGPU rendering and compute library with typed WGSL module imports, its own binding reflection, a WGSL standard library (noise, hashing, colour), bundler loaders and optional Three.js integration, running in the browser or headless in Node.js through Dawn for server renders and pixel readback. A CLI checks WGSL against a real Dawn device and prints reflection data; the skill and a read-only MCP server serve versioned docs and examples to agents. The mock adapter tests API usage without executing shaders, so it cannot establish rendering correctness or performance. No WebGL fallback; headless rendering requires Node.js 22, and Windows rendering is not covered by CI. Pre-1.0, first released May 2026.",
+      "added": "2026-12-08",
+      "listed": "2026-12-08",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vgpu"
     },
     {
       "id": "visualize",
@@ -4417,6 +4507,26 @@
       "added": "2026-12-01",
       "listed": "2026-12-01",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#leanrea"
+    },
+    {
+      "id": "mago",
+      "name": "Mago",
+      "url": "https://github.com/carthage-software/mago",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI + PHP static analysis and formatting toolchain",
+      "facets": [
+        "CLI"
+      ],
+      "tags": [
+        "PHP",
+        "Code Quality"
+      ],
+      "description": "Rust-based PHP toolchain with a type-inferring static analyzer, a linter with 193 rules (most with safe automatic fixes), a formatter with PER-CS, PSR-12, Laravel and Drupal presets, architectural dependency rules, and Twig formatting and linting. Reads PHPStan and Psalm docblock annotations; optional framework rule sets include eight WordPress security and database rules, but no WordPress Coding Standards preset. Standalone binaries, including x86-64 Windows, need no PHP runtime; the Composer wrapper requires PHP 8.1+ and downloads the binary on first run. Targets PHP 8.0–8.6; no LSP or agent integration. Performance claims are maintainer-reported, and equivalent coverage to PHPStan or WordPress Coding Standards workflows is not established.",
+      "added": "2026-12-08",
+      "listed": "2026-12-08",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#mago"
     },
     {
       "id": "mint",

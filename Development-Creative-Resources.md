@@ -455,6 +455,12 @@ Tags: JavaScript, WebGL, Animation, Procedural Generation, Pixel Art, Visual Eff
 Added: 2026-12-05  
 GitHub: <https://github.com/xikhar/pixelcore>
 
+**PlayCanvas Web Components** · `Web Components library`  
+Declarative 3D for the browser: 33 custom HTML elements over the PlayCanvas engine for scenes, entities, cameras, lights, assets, materials, animation, sound, particles, 2D and 3D UI, physics and Gaussian splats, with WebXR support. Renders with WebGPU by default and falls back to WebGL2. Works without a framework or build step through a CDN import map; ships a Custom Elements Manifest with editor data and about 50 examples. Requires the MIT PlayCanvas engine; physics needs the Ammo WebAssembly module, and more complex behaviour needs scripts. Pre-1.0; example models carry their own Creative Commons licences.  
+Tags: HTML, Web Components, WebGL, WebGPU  
+Added: 2026-12-08  
+GitHub: <https://github.com/playcanvas/web-components>
+
 **REA Games** · `Skill + behavioral verification toolkit`  
 Reverse-engineers game rules and recorded behavior into specifications and reimplementations in JavaScript, Rust, or Godot, then compares internal state to identify mismatches. Demonstrated on relatively simple games.  
 Tags: JavaScript, Games, Reference Reconstruction, Testing  
@@ -712,6 +718,12 @@ Tags: Procedural Generation, CAD
 Added: 2026-11-27  
 GitHub: <https://github.com/Altern92/openscad-cad-skills>
 
+**OpenVGal** · `Browser application + Babylon.js gallery engine`  
+Turns image folders into walkable 3D art galleries in the browser with Babylon.js. Artworks are packed by real-world size onto wall strips in Blender-authored room templates, across about ten styles with PBR node materials. Lighting, shadows and ambient occlusion are baked into lightmaps in the browser when a room loads. Exports a self-contained static gallery, or a lighter version that loads from the maintainer's CDN. GLB objects are experimental, and performance on mobile and low-end devices is unverified. Building and exporting are free and need no account; paid hosting adds a permanent URL, saved hand placement and visitor statistics.  
+Tags: JavaScript, HTML, WebGL  
+Added: 2026-12-08  
+GitHub: <https://github.com/lbartworks/openvgal>
+
 **P&ID to Knowledge Graph** · `Skill + Python processing toolkit`  
 Extracts equipment, valves, sensors, and connections from piping and instrumentation diagrams into structured knowledge graphs. Separates AI interpretation from deterministic graph processing and retains source locations, confidence, and unresolved uncertainties. Engineering findings require human verification.  
 Tags: Python, Diagrams  
@@ -760,6 +772,12 @@ Tags: Three.js, WebGL, Animation, Visual Effects
 Added: 2026-12-05  
 GitHub: <https://github.com/michaelrubloff/splat-walkthrough>
 
+**SplatTransform** · `CLI + TypeScript library`  
+PlayCanvas toolkit for converting, merging, filtering, decimating and compressing 3D Gaussian splats: reads and writes PLY, compressed PLY, SOG, SPZ, GLB and CSV, also reads LCC, KSPLAT and SPLAT, and writes streamed multi-LOD SOG, sparse voxel and collision data, and single-file HTML viewers. Renders WebP stills, panoramas and camera-track frame sequences with depth of field and motion blur; beta JavaScript generator scripts create splats from code. Voxel and collision output, cluster and floater filtering, and image rendering need a WebGPU-capable GPU; SOG compression falls back to a much slower CPU path. GLB export uses the KHR_gaussian_splatting extension on point primitives, which viewers without it show as a point cloud. Requires Node.js 22+; CI runs only on Linux.  
+Tags: JavaScript, TypeScript, WebGPU  
+Added: 2026-12-08  
+GitHub: <https://github.com/playcanvas/splat-transform>
+
 **stack-diagram** · `Skill`  
 Turns a plain-language description of your stack into an architecture diagram with official logos.  
 Tags: Diagrams  
@@ -802,6 +820,12 @@ GitHub: <https://github.com/emiliodominguez/threejs-skills>
 Tags: JavaScript, Three.js, WebGPU, Shaders, Procedural Generation, Physics  
 Added: 2026-11-30  
 GitHub: <https://github.com/wolffe/three.js-skills>
+
+**vgpu** · `TypeScript library + CLI + MCP server + skill`  
+WebGPU rendering and compute library with typed WGSL module imports, its own binding reflection, a WGSL standard library (noise, hashing, colour), bundler loaders and optional Three.js integration, running in the browser or headless in Node.js through Dawn for server renders and pixel readback. A CLI checks WGSL against a real Dawn device and prints reflection data; the skill and a read-only MCP server serve versioned docs and examples to agents. The mock adapter tests API usage without executing shaders, so it cannot establish rendering correctness or performance. No WebGL fallback; headless rendering requires Node.js 22, and Windows rendering is not covered by CI. Pre-1.0, first released May 2026.  
+Tags: TypeScript, WebGPU, Shaders  
+Added: 2026-12-08  
+GitHub: <https://github.com/vercel-labs/vgpu>
 
 **Visualize** · `Skill + Three.js toolkit + simulation verification scripts`  
 Creates interactive narrated technical explainers as standalone offline HTML, with procedural mechanical cutaways, interactive 2D instruments, separate simulation logic, and browser-based runtime, telemetry, and layout checks. Automated checks and agent reviews do not establish scientific accuracy; the multi-agent review workflow may be resource-intensive.  
@@ -1225,6 +1249,12 @@ Evidence-based reverse-engineering workflow using existing command-line tools fo
 Tags: Agent Efficiency  
 Added: 2026-12-01  
 GitHub: <https://github.com/aicodeking/leanrea>
+
+**Mago** · `CLI + PHP static analysis and formatting toolchain`  
+Rust-based PHP toolchain with a type-inferring static analyzer, a linter with 193 rules (most with safe automatic fixes), a formatter with PER-CS, PSR-12, Laravel and Drupal presets, architectural dependency rules, and Twig formatting and linting. Reads PHPStan and Psalm docblock annotations; optional framework rule sets include eight WordPress security and database rules, but no WordPress Coding Standards preset. Standalone binaries, including x86-64 Windows, need no PHP runtime; the Composer wrapper requires PHP 8.1+ and downloads the binary on first run. Targets PHP 8.0–8.6; no LSP or agent integration. Performance claims are maintainer-reported, and equivalent coverage to PHPStan or WordPress Coding Standards workflows is not established.  
+Tags: PHP, Code Quality  
+Added: 2026-12-08  
+GitHub: <https://github.com/carthage-software/mago>
 
 **Mint** · `Application + CLI + CSS analysis toolkit`  
 Audits legacy CSS, identifies modernization opportunities, checks browser compatibility, measures stylesheet complexity, and extracts and validates design tokens, with dry-run substitutions and CSS or DTCG JSON exports. Deterministic CLI checks need no model API; AI-assisted audits require a supported API or local model. Requires Node.js 20+; complexity scores do not establish visual quality or runtime performance.  

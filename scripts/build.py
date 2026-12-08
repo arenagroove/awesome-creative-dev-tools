@@ -25,6 +25,7 @@ from catalogue import ROOT, Archive, Entry  # noqa: E402
 DOCS = ROOT / "docs"
 SITE_ASSETS = ROOT / "site" / "assets"
 ABOUT = ROOT / "ABOUT.md"
+ADVISOR = ROOT / "skills" / "project-resource-advisor" / "SKILL.md"
 OG_IMAGE = "og-image.png"  # rendered from site/og/ by scripts/og_image.py
 TEXT_ASSETS = {".css", ".js", ".svg", ".txt"}
 SOURCE_NAME = catalogue.SOURCE.name
@@ -130,9 +131,17 @@ def render_readme(archive: Archive) -> str:
         "[CITATION.cff](CITATION.cff) to cite the archive.",
         "",
     ]
+    if ADVISOR.exists():
+        out += [
+            "[Project Resource Advisor](skills/project-resource-advisor/) is an experimental agent skill "
+            "that assesses a project against this archive and recommends only what would make a meaningful "
+            "contribution, or nothing. It is not one of the curated resources.",
+            "",
+        ]
     if m.get("license"):
         licence = f"[{m['license']}]({m['license_url']})" if m.get("license_url") else m["license"]
-        out += [f"Original editorial content is licensed under {licence}; the build scripts "
+        scripts = "the build scripts and the skill" if ADVISOR.exists() else "the build scripts"
+        out += [f"Original editorial content is licensed under {licence}; {scripts} "
                 "under MIT. See [LICENSE](LICENSE). Linked projects keep their own licences.", ""]
     if m.get("contact"):
         out += [f"Contact: <{m['contact']}>", ""]

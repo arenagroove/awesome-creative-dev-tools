@@ -350,6 +350,12 @@ Tags: JavaScript, Procedural Generation, Audio
 Added: 2026-11-27  
 GitHub: <https://github.com/maximilianfeix/plinkfx>
 
+**Undertone** · `TypeScript library`  
+Programmable sound and music for games and apps in TypeScript: patterns with exact rational timing, mini-notation and euclidean rhythms, scales, chords and seeded random signals drive polyphonic oscillator, noise and FM synthesis with envelopes, filters, effects and bring-your-own samples. Plays through Web Audio with stereo panning and up to 7.1 speaker placement, and renders offline to WAV (through an OfflineAudioContext, or a supplied context outside the browser). The published npm release (0.3.0) is pure TypeScript; an unreleased 0.4 rebuilds it over a Rust core compiled to WebAssembly. Automated tests compare node graphs and renders, which the maintainer reports were not listened to. Early-stage single-maintainer project.  
+Tags: JavaScript, TypeScript, Procedural Generation, Audio  
+Added: 2026-12-08  
+GitHub: <https://github.com/liminal-hq/undertone>
+
 
 ## Web Animation & Interactive Experiences
 
@@ -536,6 +542,12 @@ Tags: Performance, Debugging
 Added: 2026-11-26  
 GitHub: <https://github.com/ChromeDevTools/chrome-devtools-mcp>
 
+**Design Mode** · `Browser extension + MCP server + CLI`  
+Browser extension for visually editing rendered websites (CSS properties, typography, spacing, layout, text, DOM elements and CSS custom-property design tokens), then handing the changes to a coding agent as selector-level old and new values through Markdown, CSS, SCSS, Tailwind or JSX exports, or MCP tools. Browser edits are previews, not source changes. Works in Chromium browsers, Firefox 140+ and Safari on Mac (temporary manual install); pop-out, Picture-in-Picture and the screen eyedropper are Chromium-only. MCP defaults to the maintainer's hosted Cloud relay, which caps daily tool calls; Local MCP requires a repository checkout, and Copy as Prompt needs no connection. Release builds send usage analytics with a persistent installation ID, with no off switch on Chrome or Safari, and the extension can access every page.  
+Tags: CSS, Interface Design, Design Systems  
+Added: 2026-12-08  
+GitHub: <https://github.com/SandeepBaskaran/design-mode>
+
 **Firefox MCP** · `MCP server`  
 Mozilla’s MCP server for controlling a local Firefox browser and inspecting live pages, including DOM, console, network activity, screenshots, and debugging workflows.  
 Tags: Debugging  
@@ -664,6 +676,12 @@ Tags: JavaScript, Three.js, Animation
 Added: 2026-11-21  
 GitHub: <https://github.com/sloemo01/diorama>
 
+**GeoLibre** · `Application + Python library + CLI + MCP server + skills`  
+Open-source GIS that runs in the browser, as a Windows, macOS and Linux desktop app, on Android and iOS, and in Jupyter, with MapLibre, Cesium, Mapbox or ArcGIS rendering, over 1,000 in-browser geoprocessing tools, CityJSON city models, 3D Tiles and I3S scene layers, story maps, print layouts, and editable JSON projects with reactive parameter controls. A Python library, an MCP server and two agent skills author projects; a headless CLI renders a project's inline GeoJSON layers (no basemap or rasters) to PNG, SVG, GeoPDF or an atlas, and diffs projects structurally or pixel by pixel. HTML export embeds the hosted or a self-hosted GeoLibre viewer in an iframe, so it needs network access. The default basemap needs no key; the Mapbox renderer needs a Mapbox token and Google 3D Tiles a Google Maps key, and the optional AI assistant needs your own provider key.  
+Tags: Python, Data Visualization  
+Added: 2026-12-08  
+GitHub: <https://github.com/opengeos/GeoLibre>
+
 **Ghibli Three.js** · `Skill collection + technical implementation references`  
 31 project-derived Three.js skills covering GPU butterflies, shader-driven character motion, stylized rock materials, fish schooling, shell fur, guided camera paths, and Blender-to-GLB asset preparation. Documents coordinate, UV, vertex-color, and compression pitfalls. Early-stage collection; complete environment performance and transferability of individual techniques require testing.  
 Tags: Three.js, WebGL, Shaders, Blender, Animation, Procedural Generation  
@@ -735,6 +753,12 @@ Creates interactive digital paper dioramas, games, and pop-up scenes with proced
 Tags: Procedural Generation, Games  
 Added: 2026-11-26  
 GitHub: <https://github.com/xikhar/papercraft>
+
+**Polystrata** · `TypeScript library + Rust crate`  
+Robust 2D polygon Boolean operations (union, intersection, difference, XOR, multi-polygon and clipping), self-intersection repair, and polygon reconstruction from unordered line segments, with configurable snap tolerance and winding rules, and GeoJSON Polygon and MultiPolygon input and output. Runs in browsers and Node.js 18+ through embedded WebAssembly with no runtime dependencies, and as a native Rust crate; browser main threads need asynchronous initialisation. Straight-line polygons only, with no offsetting. Tested against an independent exact-predicate oracle and fuzzing; maintainer-reported Node.js benchmarks against Clipper2, polygon-clipping and manifold-3d remain independently unverified. Early-stage (0.1.2, single maintainer); tolerance-based repair can change very small details.  
+Tags: JavaScript, TypeScript  
+Added: 2026-12-08  
+GitHub: <https://github.com/pboyer/polystrata>
 
 **Pop-Up Pro** · `Blender add-on`  
 Designs and animates folding paper mechanisms for pop-up cards and books; exports layered SVG cut, fold, and assembly sheets. Requires Blender 5.0+.  
@@ -844,6 +868,12 @@ Guidance and examples for Three.js WebGPU and TSL, including GPU compute, partic
 Tags: Three.js, WebGPU, Shaders, Visual Effects  
 Added: 2026-11-26  
 GitHub: <https://github.com/dgreenheck/webgpu-claude-skill>
+
+**webgpu-virtual-mesh** · `WebGPU rendering engine + geometry processing toolkit`  
+Experimental WebGPU engine that streams very detailed meshes from static hosting: an offline C++ compiler splits meshes into clusters of about 128 triangles with its own partitioner and simplifier, and the renderer selects levels of detail and culls on the GPU (frustum, backface cone, two-phase Hi-Z occlusion and per-triangle) into a visibility buffer, loading clusters through HTTP Range requests into a bounded GPU memory arena. Preprocessing needs g++ with C++20 and OpenMP, Node.js 20+ and Python 3 with Pillow AVIF support; build scripts assume a POSIX shell, custom meshes are imported as OBJ, and the host must support Range requests. Not a drop-in Three.js extension and not published on npm. Performance and fidelity figures are maintainer-reported on one AMD GPU, and headline triangle counts include instanced copies. First published December 2026 by a single maintainer.  
+Tags: TypeScript, WebGPU, Shaders, Performance  
+Added: 2026-12-08  
+GitHub: <https://github.com/ericflo/webgpu-virtual-mesh>
 
 ## Design & Visual Effects
 
@@ -1159,6 +1189,12 @@ Design-system engineering skills for auditing existing systems, agent constraint
 Tags: Interface Design, Design Systems, Performance, Accessibility  
 Added: 2026-12-01  
 GitHub: <https://github.com/bradfrost/skills>
+
+**bug-echo** · `Skill + Claude Code plugin`  
+Post-fix review workflow for Claude Code and Codex that infers the pattern of a just-fixed defect from the Git diff or a described pattern, checks that the search pattern matches the pre-fix file before scanning, and classifies each match from surrounding code as BUG, WATCH, OK or REVIEW; it can then apply approved fixes and commits. Uses ripgrep and optionally ast-grep; classifications are the agent's judgement, and a clean run means no matches for that pattern, not no bugs. Less suitable for complex cross-file defects and concurrency problems. Maintainer validation covers only small Swift and TypeScript fixtures; other languages, including PHP, are untested.  
+Tags: Code Quality  
+Added: 2026-12-08  
+GitHub: <https://github.com/Terryc21/bug-echo>
 
 **Caldo Skills** · `Skill collection`  
 Two focused skills for identifying unnecessary architectural complexity and low-value tests. Use as a review workflow with explicit approval before refactoring or deleting tests.  

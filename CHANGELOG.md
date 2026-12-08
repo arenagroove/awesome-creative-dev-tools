@@ -6,6 +6,7 @@ Research history of the archive. Dates are when changes were published to this r
 
 - 1 new resource, now 269 in 11 categories: Sprite Studio. 1 new discovery source, now 12: Awesome Fable 5.2. 251 resources carry tags (812 in all, from 48).
 - 5 more resources, now 274 (6 added today): Mago, OpenVGal, PlayCanvas Web Components, SplatTransform and vgpu. 256 resources carry tags (827 in all).
+- 6 more resources, now 280 (12 added today): bug-echo, Design Mode, GeoLibre, Polystrata, Undertone and webgpu-virtual-mesh. 262 resources carry tags (843 in all).
 
 ## 7 December 2026
 

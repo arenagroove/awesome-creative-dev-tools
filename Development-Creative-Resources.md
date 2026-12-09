@@ -344,6 +344,12 @@ Tags: Procedural Generation, Audio
 Added: 2026-12-01  
 GitHub: <https://github.com/Leonxlnx/earshot>
 
+**music-skill** · `Skill + Python music-production toolkit + CLI + agent plugins`  
+Agent skill and Python toolkit in which the agent writes every note of an instrumental piece as an editable JSON project, often from a Python composition script, and renders it locally with no generation model or paid API. Parts play from 31 optional SoundFont banks through FluidSynth, built-in NumPy synthesizers and Surge XT; since 0.14, also SFZ instruments via sfizz and your own VST3 plugins hosted with pedalboard. Mixing runs through FFmpeg buses, generated reverbs and a true-peak limiter to a loudness target, with MIDI, stems, game loops with loop points, per-part re-rendering, score review, audio measurements, version comparison and sound auditioning. Requires Python 3.10+, NumPy, FluidSynth and FFmpeg; all banks are about 3.6 GB to download and 8 GB installed (a lite tier is smaller). MIT, with GPL-3.0-or-later plugin hosts. VST3 is tested on Windows only. Measurements do not replace listening. Early single-maintainer project.  
+Tags: Python, Procedural Generation, Audio  
+Added: 2026-12-09  
+GitHub: <https://github.com/owoevan-dev/music-skill>
+
 **plinkfx** · `Skill + JavaScript library + CLI + MCP server`  
 Procedural sound-effects engine with 180 CC0 sound recipes, a lightweight Web Audio player, offline WAV/OGG rendering, and audio-analysis utilities for loudness, clipping, duration, and frequency characteristics. No external generation API required.  
 Tags: JavaScript, Procedural Generation, Audio  
@@ -754,6 +760,12 @@ Tags: JavaScript, HTML, WebGL
 Added: 2026-12-08  
 GitHub: <https://github.com/lbartworks/openvgal>
 
+**Origami Box Pleating (bp_pipeline)** · `Python library + CLI + browser applications + skill collection`  
+Google DeepMind research code (COrigami) for designing box-pleated origami from 3D tree-shaped stick figures. It packs flaps and rivers on an integer grid, assigns mountain and valley folds, checks global flat-foldability with a port of Jason S. Ku's Flat-Folder, then shapes and poses a 3D model. Exports SVG, FOLD, .cp and Box Pleating Studio files. A Three.js studio plays and records folding sequences graded by an eight-metric scorecard; a separate browser editor runs the pipeline locally in Pyodide, loaded from a CDN. The six agent skills are written guides. Uniaxial box-pleated bases only. Maintainer-reported: 36.5% of the 200 hardest benchmark trees solved within 900 s, and 12 of 15 showcase models cannot be regenerated from their stick figures. The README asks for Python 3.14; the package declares 3.12+. Early-stage (0.1.0); not an official Google product.  
+Tags: Python, SVG, Three.js, Animation, Procedural Generation  
+Added: 2026-12-09  
+GitHub: <https://github.com/google-deepmind/origami-design>
+
 **P&ID to Knowledge Graph** · `Skill + Python processing toolkit`  
 Extracts equipment, valves, sensors, and connections from piping and instrumentation diagrams into structured knowledge graphs. Separates AI interpretation from deterministic graph processing and retains source locations, confidence, and unresolved uncertainties. Engineering findings require human verification.  
 Tags: Python, Diagrams  
@@ -832,6 +844,12 @@ Tags: HTML, Explainers
 Added: 2026-11-20  
 GitHub: <https://github.com/elvarofficial/teardown>
 
+
+**three-avbd** · `TypeScript library + demo gallery`  
+GPU physics for Three.js written in TypeScript and WebGPU compute, using Augmented Vertex Block Descent; the solvers port Chris Giles's reference C++ demos and are tested against them. Supports boxes, spheres, capsules, convex hulls, compounds, static meshes and heightfields, with friction, joints, hinges and breakable structures, plus particles and cloth. Tetrahedral soft bodies are on the main branch, and non-convex SDF collisions are experimental. Includes a demo gallery with side-by-side Rapier comparisons, scene files, sensors, save and restore, CPU and GPU test suites and dated measurement records. Requires a hardware WebGPU adapter (no WebGL fallback) and Three.js r186+. Version 0.4 is a release candidate; restitution is not supported, measurements come from one Apple M4 Max, and cross-device determinism is not promised. Single maintainer, very active since September 2026.  
+Tags: TypeScript, Three.js, WebGPU, Physics  
+Added: 2026-12-09  
+GitHub: <https://github.com/sbobyn/three-avbd>
 
 **Three.js Architecture Effects** · `Skill + interactive 3D starter`  
 Creates interactive architectural miniatures with deterministic construction timelines, procedural materials, animated structural components, and camera controls. Starter uses Vite, React, and Three.js; no video export.  
@@ -1020,11 +1038,29 @@ Tags: SVG, Typography
 Added: 2026-12-07  
 GitHub: <https://github.com/kaankiziltug/logo-design-skill>
 
+**make-font (design.how)** · `Skill + Python font-fitting toolkit`  
+Creates a new font family by fitting an openly licensed variable font to measurements of reference typefaces, taken from font files or screenshots, without copying their outlines. Uses FontTools to set the weight, width and optical-size axes, combine instances per character class and limit horizontal stretching to 3 percent, then adjusts sidebearings and kerning. Logs classes it cannot match, renames the family away from Reserved Font Names, and outputs static TTF and WOFF2 files with a specimen book. Width fitting covers basic Latin only; the base must be a TrueType-flavoured variable font (not CFF2), and hinting is not handled. Finding a base downloads from Google Fonts sources. Requires Python 3.9+ with font libraries; the specimen PDF needs Node.js and Playwright. MIT-licensed skill; fonts it produces are distributed under the base font's OFL.  
+Tags: Python, Typography  
+Added: 2026-12-09  
+GitHub: <https://github.com/arla6ka/design.how/tree/main/skills/make-font>
+
 **Meng To Skills** · `Skill collection`  
 Creative coding and design skills covering SVG illustration styles, reference artwork, palettes, visual verification, shader effects, and interactive graphics. Select relevant skills rather than adopting the entire frontend workflow.  
 Tags: SVG, Shaders, Illustration, Generative Art, Visual Effects  
 Added: 2026-11-26  
 GitHub: <https://github.com/MengTo/skills>
+
+**Paper Unfold Mesh** · `Skill + Canvas animation implementation`  
+Procedural paper that unfolds from crumpled balls, accordions, folded notes and scrolls, frame by frame, in Canvas 2D: triangulated sheets, crease fields, perspective projection, depth-sorted facets, affine per-triangle texture mapping, separate shading buffers, torn edges and seeded stop-motion jitter. The reference implementation is a nine-scene HyperFrames composition timed by a paused GSAP timeline; seven scenes are procedural, and two play frames from an image model. Paper, desk, font, audio and generated-frame assets are not included, and without them the paper grain is not applied. Production notes cover seams and shading. A visual approximation, not physical simulation. Early-stage, single maintainer; MIT licensed.  
+Tags: JavaScript, Canvas, HyperFrames, Animation, Procedural Generation, Visual Effects  
+Added: 2026-12-09  
+GitHub: <https://github.com/OpenRootdev/paper-unfold-mesh>
+
+**photo-kit** · `Skill + Claude plugin + Python image-processing toolkit + browser application`  
+Deterministic batch preparation of existing photographs for ads, social posts and websites: white balance, levels, automatic converging-vertical correction, detail-weighted crops to Google Ads, Business Profile and LinkedIn sizes, and optional branded cards. A web profile writes AVIF, WebP and JPEG width sets with srcset strings and flags files over a byte budget. Strips metadata and verifies exports; outputs are untagged 8-bit sRGB. JSON overrides allow per-photo reruns, and the agent views small review sheets. report.json records local source paths. Requires Python 3.10+, OpenCV and Pillow; HEIC needs the optional pillow-heif. The browser version runs locally on Pyodide loaded from a CDN, without AVIF. MIT; single maintainer, December 2026.  
+Tags: Python, Performance  
+Added: 2026-12-09  
+GitHub: <https://github.com/R3app3r/photo-kit>
 
 **photo-retouch** · `Skill + Claude plugin + local AI image-processing toolkit`  
 Local photo retouching for Claude Code: segmentation masks, object and person removal, inpainting, and lossless restoration of colour profile, bit depth and metadata. Uses SAM and LaMa for removals and SDXL inpainting (default) or FLUX.2 [klein] 4B for generative fill. Downloads are about 3 to 19 GB, plus 3.4 GB for optional SAM 3, which needs a Hugging Face account and acceptance of Meta's gated terms; FLUX.2 needs about 16 GB of free memory, Intel Macs are unsupported, and generative fill has been tested only on Apple Silicon. SAM, LaMa and FLUX.2 [klein] 4B are Apache 2.0; SDXL inpainting carries OpenRAIL++-M use restrictions. Inference is local and needs no paid API, but the agent views the photo, masks and crops, which sends them to its model provider. Fills masked areas inside the frame; no outpainting. Early-stage.  

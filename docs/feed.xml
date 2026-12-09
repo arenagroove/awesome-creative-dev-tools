@@ -12,7 +12,7 @@
 <title>Catalogue updated 9 December 2026</title>
 <updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>285 resources in 11 categories, plus 12 discovery sources.</summary>
+<summary>291 resources in 11 categories, plus 12 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#abyssal-ocean</id>
@@ -22,11 +22,53 @@
 <summary>Interactive browser application + reference implementation. Real-time spectral ocean in a single HTML file, using Three.js (r180, loaded from a CDN) and WebGL2 GLSL shaders. Builds a fetch-limited JONSWAP spectrum with TMA depth attenuation, finite-depth dispersion and adjustable directional spreading, then runs radix-2 inverse FFTs on the GPU for three cascades, producing choppy displacement, slopes and per-cascade Jacobians that drive temporally accumulated foam. Also renders an island, sky, refraction, screen-space reflections, caustics and an underwater view, with live controls and presets. Requires EXT_color_buffer_float. A linear spectral surface model with heuristic foam, shoreline and lighting, not a hydrodynamic solver; wave-height calibration and mobile support are maintainer-reported. Early-stage: three commits by one author in a single day.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#make-font-designhow</id>
+<title>make-font (design.how) — Design &amp; Visual Effects</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#make-font-designhow"/>
+<summary>Skill + Python font-fitting toolkit. Creates a new font family by fitting an openly licensed variable font to measurements of reference typefaces, taken from font files or screenshots, without copying their outlines. Uses FontTools to set the weight, width and optical-size axes, combine instances per character class and limit horizontal stretching to 3 percent, then adjusts sidebearings and kerning. Logs classes it cannot match, renames the family away from Reserved Font Names, and outputs static TTF and WOFF2 files with a specimen book. Width fitting covers basic Latin only; the base must be a TrueType-flavoured variable font (not CFF2), and hinting is not handled. Finding a base downloads from Google Fonts sources. Requires Python 3.9+ with font libraries; the specimen PDF needs Node.js and Playwright. MIT-licensed skill; fonts it produces are distributed under the base font&#x27;s OFL.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#molecular-animation</id>
 <title>Molecular Animation — 3D &amp; Technical Visualization</title>
 <updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#molecular-animation"/>
 <summary>Python framework + Blender pipeline + Claude Code skill. Scripted Blender pipeline for scientific protein and molecule films from PDB or AlphaFold structures. A numpy science layer handles mmCIF assemblies, atom-matched states, constrained morphs, procedural membranes and ion transits, with Brownian and hydrodynamic motion from Stokes–Einstein diffusion and elastic-network normal modes. Cycles depictions use cutaways and a separate label pass. A command line runs from scaffold to rendered, FFmpeg-encoded MP4 and WebM delivery, with motion checks and a production record separating experimental from illustrative content. Requires Blender 5.2, Python 3.10+, FFmpeg and a Cycles-capable GPU; Blender MCP is optional for agent-driven work. Includes a pytest suite and CI.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#music-skill</id>
+<title>music-skill — Audio &amp; Sound Design</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#music-skill"/>
+<summary>Skill + Python music-production toolkit + CLI + agent plugins. Agent skill and Python toolkit in which the agent writes every note of an instrumental piece as an editable JSON project, often from a Python composition script, and renders it locally with no generation model or paid API. Parts play from 31 optional SoundFont banks through FluidSynth, built-in NumPy synthesizers and Surge XT; since 0.14, also SFZ instruments via sfizz and your own VST3 plugins hosted with pedalboard. Mixing runs through FFmpeg buses, generated reverbs and a true-peak limiter to a loudness target, with MIDI, stems, game loops with loop points, per-part re-rendering, score review, audio measurements, version comparison and sound auditioning. Requires Python 3.10+, NumPy, FluidSynth and FFmpeg; all banks are about 3.6 GB to download and 8 GB installed (a lite tier is smaller). MIT, with GPL-3.0-or-later plugin hosts. VST3 is tested on Windows only. Measurements do not replace listening. Early single-maintainer project.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#origami-box-pleating-bp_pipeline</id>
+<title>Origami Box Pleating (bp_pipeline) — 3D &amp; Technical Visualization</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#origami-box-pleating-bp_pipeline"/>
+<summary>Python library + CLI + browser applications + skill collection. Google DeepMind research code (COrigami) for designing box-pleated origami from 3D tree-shaped stick figures. It packs flaps and rivers on an integer grid, assigns mountain and valley folds, checks global flat-foldability with a port of Jason S. Ku&#x27;s Flat-Folder, then shapes and poses a 3D model. Exports SVG, FOLD, .cp and Box Pleating Studio files. A Three.js studio plays and records folding sequences graded by an eight-metric scorecard; a separate browser editor runs the pipeline locally in Pyodide, loaded from a CDN. The six agent skills are written guides. Uniaxial box-pleated bases only. Maintainer-reported: 36.5% of the 200 hardest benchmark trees solved within 900 s, and 12 of 15 showcase models cannot be regenerated from their stick figures. The README asks for Python 3.14; the package declares 3.12+. Early-stage (0.1.0); not an official Google product.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#paper-unfold-mesh</id>
+<title>Paper Unfold Mesh — Design &amp; Visual Effects</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#paper-unfold-mesh"/>
+<summary>Skill + Canvas animation implementation. Procedural paper that unfolds from crumpled balls, accordions, folded notes and scrolls, frame by frame, in Canvas 2D: triangulated sheets, crease fields, perspective projection, depth-sorted facets, affine per-triangle texture mapping, separate shading buffers, torn edges and seeded stop-motion jitter. The reference implementation is a nine-scene HyperFrames composition timed by a paused GSAP timeline; seven scenes are procedural, and two play frames from an image model. Paper, desk, font, audio and generated-frame assets are not included, and without them the paper grain is not applied. Production notes cover seams and shading. A visual approximation, not physical simulation. Early-stage, single maintainer; MIT licensed.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#photo-kit</id>
+<title>photo-kit — Design &amp; Visual Effects</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#photo-kit"/>
+<summary>Skill + Claude plugin + Python image-processing toolkit + browser application. Deterministic batch preparation of existing photographs for ads, social posts and websites: white balance, levels, automatic converging-vertical correction, detail-weighted crops to Google Ads, Business Profile and LinkedIn sizes, and optional branded cards. A web profile writes AVIF, WebP and JPEG width sets with srcset strings and flags files over a byte budget. Strips metadata and verifies exports; outputs are untagged 8-bit sRGB. JSON overrides allow per-photo reruns, and the agent views small review sheets. report.json records local source paths. Requires Python 3.10+, OpenCV and Pillow; HEIC needs the optional pillow-heif. The browser version runs locally on Pyodide loaded from a CDN, without AVIF. MIT; single maintainer, December 2026.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#three-avbd</id>
+<title>three-avbd — 3D &amp; Technical Visualization</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#three-avbd"/>
+<summary>TypeScript library + demo gallery. GPU physics for Three.js written in TypeScript and WebGPU compute, using Augmented Vertex Block Descent; the solvers port Chris Giles&#x27;s reference C++ demos and are tested against them. Supports boxes, spheres, capsules, convex hulls, compounds, static meshes and heightfields, with friction, joints, hinges and breakable structures, plus particles and cloth. Tetrahedral soft bodies are on the main branch, and non-convex SDF collisions are experimental. Includes a demo gallery with side-by-side Rapier comparisons, scene files, sensors, save and restore, CPU and GPU test suites and dated measurement records. Requires a hardware WebGPU adapter (no WebGL fallback) and Three.js r186+. Version 0.4 is a release candidate; restitution is not supported, measurements come from one Apple M4 Max, and cross-device determinism is not promised. Single maintainer, very active since September 2026.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-cinematic-skill-for-agents</id>
@@ -321,47 +363,5 @@
 <updated>2026-12-05T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#vpype"/>
 <summary>Python library + CLI + vector graphics processing toolkit. Line-based vector graphics processing for generative art and physical pen plotting, with precise page layouts, geometric transformations, multilayer SVG processing, path optimization, procedural artwork generation, and HPGL export. Plugins extend hatching, halftoning, and pixel-art plotting. Not a general SVG renderer and does not preserve every SVG feature.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#bang-motion</id>
-<title>Bang Motion — Video &amp; Motion Production</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#bang-motion"/>
-<summary>Skill + Claude plugin + HTML rendering toolkit. Browser-based motion graphics workflow with 19 opening concepts, six explainer styles, editable HTML output, and frame-by-frame MP4 rendering. Emphasizes art direction, composition, narrative, rhythm, and brand-specific motion. Some styles require supplied or externally generated assets; creative quality depends on the agent and source material.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cadra</id>
-<title>Cadra — Video &amp; Motion Production</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cadra"/>
-<summary>3D animation framework + visual studio + CLI + MCP server. Three.js and WebGPU animation framework with shared editable scene descriptions for programmatic, agent-assisted, and visual timeline editing. Documents deterministic frame rendering, WebGL2 fallback, keyframes, audio synchronization, parallel rendering, and resumable render jobs. Complex monorepo; preview and headless rendering parity remains unverified, and external media generation requires provider access.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cutvoke</id>
-<title>CutVoke — Video &amp; Motion Production</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cutvoke"/>
-<summary>Application + CLI + MCP server + skill. Local-first, non-destructive multitrack video editor whose MCP server, CLI and HTTP API edit the same timeline as its desktop interface, with transcript-based cuts, editable captions, keyframes, masks and compositing, reusable effect recipes, audio mixing and ducking, and FFmpeg export. Agent edits are checked against the current project revision, and the editor can take over from an agent at any time. Preview desktop packages for Windows, macOS and Linux bundle FFmpeg; intermittent playback timeouts and keyframe misalignment after some trims remain, macOS packages are not notarized, and real MCP-client installation is not yet validated.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#designos-svg-animation</id>
-<title>DESIGN:OS SVG Animation — Video &amp; Motion Production</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#designos-svg-animation"/>
-<summary>Skill + CLI + vector animation engine. Deterministic vector animation pipeline with a structured motion representation, virtual clock, interactive HTML playback, and 60 fps video exports. Includes timeline, frame-timing, cursor-alignment, and output validation for animated tutorials and technical illustrations. Early-stage; PolyForm Shield 1.0.0 permits client work subject to restrictions on competing products.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#editly</id>
-<title>Editly — Video &amp; Motion Production</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#editly"/>
-<summary>JavaScript library + CLI + video editing framework. Declarative video editing with editable JSON or JavaScript compositions, layered footage, images and titles, custom Canvas graphics, GLSL transitions, audio mixing and ducking, and low-resolution previews. Requires Node.js, FFmpeg, FFprobe, and native graphics dependencies; Windows support is documented, but the project&#x27;s CI runs only on Linux and macOS. Latest reviewed release is a release candidate following a period of inactivity.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ffmpeg-cheatsheet-for-video-automation</id>
-<title>FFmpeg Cheatsheet for Video Automation — Video &amp; Motion Production</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ffmpeg-cheatsheet-for-video-automation"/>
-<summary>Technical reference. Categorized FFmpeg command examples and explanations for media processing and automated video workflows, with links to official documentation. Commands are described as manually tested by the maintainer; individual examples have not been independently verified.</summary>
 </entry>
 </feed>

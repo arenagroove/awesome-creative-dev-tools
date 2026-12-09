@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 285,
+    "resources": 291,
     "categories": 11,
     "discovery_sources": 12
   },
@@ -37,7 +37,7 @@
     {
       "id": "audio--sound-design",
       "name": "Audio & Sound Design",
-      "count": 5
+      "count": 6
     },
     {
       "id": "web-animation--interactive-experiences",
@@ -52,12 +52,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 51
+      "count": 53
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 45
+      "count": 48
     },
     {
       "id": "software-development--code-quality",
@@ -1183,6 +1183,30 @@
       "added": "2026-12-01",
       "listed": "2026-12-01",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#earshot"
+    },
+    {
+      "id": "music-skill",
+      "name": "music-skill",
+      "url": "https://github.com/owoevan-dev/music-skill",
+      "kind": "resource",
+      "category": "Audio & Sound Design",
+      "category_id": "audio--sound-design",
+      "type": "Skill + Python music-production toolkit + CLI + agent plugins",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Plugin",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Procedural Generation",
+        "Audio"
+      ],
+      "description": "Agent skill and Python toolkit in which the agent writes every note of an instrumental piece as an editable JSON project, often from a Python composition script, and renders it locally with no generation model or paid API. Parts play from 31 optional SoundFont banks through FluidSynth, built-in NumPy synthesizers and Surge XT; since 0.14, also SFZ instruments via sfizz and your own VST3 plugins hosted with pedalboard. Mixing runs through FFmpeg buses, generated reverbs and a true-peak limiter to a loudness target, with MIDI, stems, game loops with loop points, per-part re-rendering, score review, audio measurements, version comparison and sound auditioning. Requires Python 3.10+, NumPy, FluidSynth and FFmpeg; all banks are about 3.6 GB to download and 8 GB installed (a lite tier is smaller). MIT, with GPL-3.0-or-later plugin hosts. VST3 is tested on Windows only. Measurements do not replace listening. Early single-maintainer project.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#music-skill"
     },
     {
       "id": "plinkfx",
@@ -2697,6 +2721,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openvgal"
     },
     {
+      "id": "origami-box-pleating-bp_pipeline",
+      "name": "Origami Box Pleating (bp_pipeline)",
+      "url": "https://github.com/google-deepmind/origami-design",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Python library + CLI + browser applications + skill collection",
+      "facets": [
+        "Skill collection",
+        "CLI",
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "Python",
+        "SVG",
+        "Three.js",
+        "Animation",
+        "Procedural Generation"
+      ],
+      "description": "Google DeepMind research code (COrigami) for designing box-pleated origami from 3D tree-shaped stick figures. It packs flaps and rivers on an integer grid, assigns mountain and valley folds, checks global flat-foldability with a port of Jason S. Ku's Flat-Folder, then shapes and poses a 3D model. Exports SVG, FOLD, .cp and Box Pleating Studio files. A Three.js studio plays and records folding sequences graded by an eight-metric scorecard; a separate browser editor runs the pipeline locally in Pyodide, loaded from a CDN. The six agent skills are written guides. Uniaxial box-pleated bases only. Maintainer-reported: 36.5% of the 200 hardest benchmark trees solved within 900 s, and 12 of 15 showcase models cannot be regenerated from their stick figures. The README asks for Python 3.14; the package declares 3.12+. Early-stage (0.1.0); not an official Google product.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#origami-box-pleating-bp_pipeline"
+    },
+    {
       "id": "pid-to-knowledge-graph",
       "name": "P&ID to Knowledge Graph",
       "url": "https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph",
@@ -2973,6 +3023,28 @@
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#teardown"
+    },
+    {
+      "id": "three-avbd",
+      "name": "three-avbd",
+      "url": "https://github.com/sbobyn/three-avbd",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "TypeScript library + demo gallery",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Three.js",
+        "WebGPU",
+        "Physics"
+      ],
+      "description": "GPU physics for Three.js written in TypeScript and WebGPU compute, using Augmented Vertex Block Descent; the solvers port Chris Giles's reference C++ demos and are tested against them. Supports boxes, spheres, capsules, convex hulls, compounds, static meshes and heightfields, with friction, joints, hinges and breakable structures, plus particles and cloth. Tetrahedral soft bodies are on the main branch, and non-convex SDF collisions are experimental. Includes a demo gallery with side-by-side Rapier comparisons, scene files, sensors, save and restore, CPU and GPU test suites and dated measurement records. Requires a hardware WebGPU adapter (no WebGL fallback) and Three.js r186+. Version 0.4 is a release candidate; restitution is not supported, measurements come from one Apple M4 Max, and cross-device determinism is not promised. Single maintainer, very active since September 2026.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#three-avbd"
     },
     {
       "id": "threejs-architecture-effects",
@@ -3688,6 +3760,27 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#logo-design-skill"
     },
     {
+      "id": "make-font-designhow",
+      "name": "make-font (design.how)",
+      "url": "https://github.com/arla6ka/design.how/tree/main/skills/make-font",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Python font-fitting toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Typography"
+      ],
+      "description": "Creates a new font family by fitting an openly licensed variable font to measurements of reference typefaces, taken from font files or screenshots, without copying their outlines. Uses FontTools to set the weight, width and optical-size axes, combine instances per character class and limit horizontal stretching to 3 percent, then adjusts sidebearings and kerning. Logs classes it cannot match, renames the family away from Reserved Font Names, and outputs static TTF and WOFF2 files with a specimen book. Width fitting covers basic Latin only; the base must be a TrueType-flavoured variable font (not CFF2), and hinting is not handled. Finding a base downloads from Google Fonts sources. Requires Python 3.9+ with font libraries; the specimen PDF needs Node.js and Playwright. MIT-licensed skill; fonts it produces are distributed under the base font's OFL.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#make-font-designhow"
+    },
+    {
       "id": "meng-to-skills",
       "name": "Meng To Skills",
       "url": "https://github.com/MengTo/skills",
@@ -3709,6 +3802,53 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#meng-to-skills"
+    },
+    {
+      "id": "paper-unfold-mesh",
+      "name": "Paper Unfold Mesh",
+      "url": "https://github.com/OpenRootdev/paper-unfold-mesh",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Canvas animation implementation",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "JavaScript",
+        "Canvas",
+        "HyperFrames",
+        "Animation",
+        "Procedural Generation",
+        "Visual Effects"
+      ],
+      "description": "Procedural paper that unfolds from crumpled balls, accordions, folded notes and scrolls, frame by frame, in Canvas 2D: triangulated sheets, crease fields, perspective projection, depth-sorted facets, affine per-triangle texture mapping, separate shading buffers, torn edges and seeded stop-motion jitter. The reference implementation is a nine-scene HyperFrames composition timed by a paused GSAP timeline; seven scenes are procedural, and two play frames from an image model. Paper, desk, font, audio and generated-frame assets are not included, and without them the paper grain is not applied. Production notes cover seams and shading. A visual approximation, not physical simulation. Early-stage, single maintainer; MIT licensed.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#paper-unfold-mesh"
+    },
+    {
+      "id": "photo-kit",
+      "name": "photo-kit",
+      "url": "https://github.com/R3app3r/photo-kit",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Claude plugin + Python image-processing toolkit + browser application",
+      "facets": [
+        "Skill",
+        "Plugin",
+        "Application",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Performance"
+      ],
+      "description": "Deterministic batch preparation of existing photographs for ads, social posts and websites: white balance, levels, automatic converging-vertical correction, detail-weighted crops to Google Ads, Business Profile and LinkedIn sizes, and optional branded cards. A web profile writes AVIF, WebP and JPEG width sets with srcset strings and flags files over a byte budget. Strips metadata and verifies exports; outputs are untagged 8-bit sRGB. JSON overrides allow per-photo reruns, and the agent views small review sheets. report.json records local source paths. Requires Python 3.10+, OpenCV and Pillow; HEIC needs the optional pillow-heif. The browser version runs locally on Pyodide loaded from a CDN, without AVIF. MIT; single maintainer, December 2026.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#photo-kit"
     },
     {
       "id": "photo-retouch",

@@ -1505,6 +1505,30 @@ Tags: JavaScript, PHP, WordPress
 Added: 2026-11-20  
 GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-block-development>
 
+**wp-block-themes** · `Skill`  
+Official WordPress skill for block theme development: theme.json settings and styles, templates and template parts, filesystem patterns, style variations and Site Editor troubleshooting, with a Node.js script that locates block theme roots. Covers the style hierarchy (user customisations override theme defaults), WordPress 6.9 form-element and border-radius presets, and the slug normalisation that silently breaks hand-written preset variable references. Short guidance that links to the Theme and Block Editor Handbooks; targets WordPress 7.0+.  
+Tags: PHP, WordPress  
+Added: 2026-12-09  
+GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-block-themes>
+
+**wp-env** · `Skill`  
+Official WordPress skill for setting up and troubleshooting @wordpress/env, the Docker-based local WordPress environment: .wp-env.json configuration, WP-CLI, PHPUnit and MySQL through wp-env run, Xdebug, multisite and automatic port selection. Recommends the wp-playground skill unless a real database, shell commands or an existing wp-env configuration are needed. Requires Docker; the skill states Node.js 18.12+, but @wordpress/env 12.3.0 requires Node.js 22.13+. Targets WordPress 7.0+.  
+Tags: WordPress, Testing  
+Added: 2026-12-09  
+GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-env/SKILL.md>
+
+**wp-interactivity-api** · `Skill`  
+Official WordPress skill for building and debugging Interactivity API features: data-wp-* directives, @wordpress/interactivity stores, viewScriptModule integration and server-side rendering with wp_interactivity_state() and wp_interactivity_data_wp_context(), including derived state replicated in PHP to avoid hydration mismatches and layout shift. Covers WordPress 6.9 changes (data-wp-ignore deprecation, unique directive IDs, state resets during client-side navigation) and diagnostics for directives that do nothing. Targets WordPress 7.0+.  
+Tags: JavaScript, PHP, WordPress, Debugging  
+Added: 2026-12-09  
+GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-interactivity-api>
+
+**wp-patterns** · `Skill`  
+Official WordPress skill for writing and reviewing block patterns, including starter pages, template patterns, template parts and Query Loop layouts. Restricts patterns to block markup with theme.json presets (no inline CSS or JavaScript), covers registration-time PHP, escaping and internationalisation, and adds design-quality and technical checklists, including accessibility checks for alt text, heading order and contrast. Verification uses WordPress Playground or the Code Editor; content already inserted does not update when a pattern changes. Targets WordPress 7.0+.  
+Tags: PHP, WordPress, Accessibility  
+Added: 2026-12-09  
+GitHub: <https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-patterns>
+
 **wp-performance** · `Skill`  
 Official backend-focused WordPress performance workflow for WP-CLI profiling, query analysis, autoloaded options, object caching, cron, and before/after verification; targets WordPress 7.0+.  
 Tags: WordPress, Performance, Debugging  

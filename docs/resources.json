@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 290,
+    "resources": 294,
     "categories": 11,
     "discovery_sources": 12
   },
@@ -67,7 +67,7 @@
     {
       "id": "wordpress-development",
       "name": "WordPress Development",
-      "count": 18
+      "count": 22
     },
     {
       "id": "agent-systems--skill-management",
@@ -5429,6 +5429,89 @@
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-block-development"
+    },
+    {
+      "id": "wp-block-themes",
+      "name": "wp-block-themes",
+      "url": "https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-block-themes",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "PHP",
+        "WordPress"
+      ],
+      "description": "Official WordPress skill for block theme development: theme.json settings and styles, templates and template parts, filesystem patterns, style variations and Site Editor troubleshooting, with a Node.js script that locates block theme roots. Covers the style hierarchy (user customisations override theme defaults), WordPress 6.9 form-element and border-radius presets, and the slug normalisation that silently breaks hand-written preset variable references. Short guidance that links to the Theme and Block Editor Handbooks; targets WordPress 7.0+.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-block-themes"
+    },
+    {
+      "id": "wp-env",
+      "name": "wp-env",
+      "url": "https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-env/SKILL.md",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "WordPress",
+        "Testing"
+      ],
+      "description": "Official WordPress skill for setting up and troubleshooting @wordpress/env, the Docker-based local WordPress environment: .wp-env.json configuration, WP-CLI, PHPUnit and MySQL through wp-env run, Xdebug, multisite and automatic port selection. Recommends the wp-playground skill unless a real database, shell commands or an existing wp-env configuration are needed. Requires Docker; the skill states Node.js 18.12+, but @wordpress/env 12.3.0 requires Node.js 22.13+. Targets WordPress 7.0+.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-env"
+    },
+    {
+      "id": "wp-interactivity-api",
+      "name": "wp-interactivity-api",
+      "url": "https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-interactivity-api",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "JavaScript",
+        "PHP",
+        "WordPress",
+        "Debugging"
+      ],
+      "description": "Official WordPress skill for building and debugging Interactivity API features: data-wp-* directives, @wordpress/interactivity stores, viewScriptModule integration and server-side rendering with wp_interactivity_state() and wp_interactivity_data_wp_context(), including derived state replicated in PHP to avoid hydration mismatches and layout shift. Covers WordPress 6.9 changes (data-wp-ignore deprecation, unique directive IDs, state resets during client-side navigation) and diagnostics for directives that do nothing. Targets WordPress 7.0+.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-interactivity-api"
+    },
+    {
+      "id": "wp-patterns",
+      "name": "wp-patterns",
+      "url": "https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-patterns",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "PHP",
+        "WordPress",
+        "Accessibility"
+      ],
+      "description": "Official WordPress skill for writing and reviewing block patterns, including starter pages, template patterns, template parts and Query Loop layouts. Restricts patterns to block markup with theme.json presets (no inline CSS or JavaScript), covers registration-time PHP, escaping and internationalisation, and adds design-quality and technical checklists, including accessibility checks for alt text, heading order and contrast. Verification uses WordPress Playground or the Code Editor; content already inserted does not update when a pattern changes. Targets WordPress 7.0+.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-patterns"
     },
     {
       "id": "wp-performance",

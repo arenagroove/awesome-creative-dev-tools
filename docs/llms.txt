@@ -2,7 +2,7 @@
 
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
-Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 290 resources in 11 categories and 12 discovery sources, updated 2026-12-09.
+Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 294 resources in 11 categories and 12 discovery sources, updated 2026-12-09.
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -23,7 +23,7 @@ Descriptions are based on each project's published documentation and source. The
 - [3D & Technical Visualization](https://arenagroove.github.io/awesome-creative-dev-tools/#3d--technical-visualization): 52 entries
 - [Design & Visual Effects](https://arenagroove.github.io/awesome-creative-dev-tools/#design--visual-effects): 48 entries
 - [Software Development & Code Quality](https://arenagroove.github.io/awesome-creative-dev-tools/#software-development--code-quality): 40 entries
-- [WordPress Development](https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-development): 18 entries
+- [WordPress Development](https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-development): 22 entries
 - [Agent Systems & Skill Management](https://arenagroove.github.io/awesome-creative-dev-tools/#agent-systems--skill-management): 20 entries
 - [Research, Learning & Communication](https://arenagroove.github.io/awesome-creative-dev-tools/#research-learning--communication): 16 entries
 - [Skill Collections & Creative Workspaces](https://arenagroove.github.io/awesome-creative-dev-tools/#skill-collections--creative-workspaces): 7 entries

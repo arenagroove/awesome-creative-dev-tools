@@ -3,16 +3,51 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-08T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-08</id>
-<title>Catalogue updated 8 December 2026</title>
-<updated>2026-12-08T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-09</id>
+<title>Catalogue updated 9 December 2026</title>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>280 resources in 11 categories, plus 12 discovery sources.</summary>
+<summary>285 resources in 11 categories, plus 12 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#abyssal-ocean</id>
+<title>ABYSSAL Ocean — 3D &amp; Technical Visualization</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#abyssal-ocean"/>
+<summary>Interactive browser application + reference implementation. Real-time spectral ocean in a single HTML file, using Three.js (r180, loaded from a CDN) and WebGL2 GLSL shaders. Builds a fetch-limited JONSWAP spectrum with TMA depth attenuation, finite-depth dispersion and adjustable directional spreading, then runs radix-2 inverse FFTs on the GPU for three cascades, producing choppy displacement, slopes and per-cascade Jacobians that drive temporally accumulated foam. Also renders an island, sky, refraction, screen-space reflections, caustics and an underwater view, with live controls and presets. Requires EXT_color_buffer_float. A linear spectral surface model with heuristic foam, shoreline and lighting, not a hydrodynamic solver; wave-height calibration and mobile support are maintainer-reported. Early-stage: three commits by one author in a single day.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#molecular-animation</id>
+<title>Molecular Animation — 3D &amp; Technical Visualization</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#molecular-animation"/>
+<summary>Python framework + Blender pipeline + Claude Code skill. Scripted Blender pipeline for scientific protein and molecule films from PDB or AlphaFold structures. A numpy science layer handles mmCIF assemblies, atom-matched states, constrained morphs, procedural membranes and ion transits, with Brownian and hydrodynamic motion from Stokes–Einstein diffusion and elastic-network normal modes. Cycles depictions use cutaways and a separate label pass. A command line runs from scaffold to rendered, FFmpeg-encoded MP4 and WebM delivery, with motion checks and a production record separating experimental from illustrative content. Requires Blender 5.2, Python 3.10+, FFmpeg and a Cycles-capable GPU; Blender MCP is optional for agent-driven work. Includes a pytest suite and CI.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-cinematic-skill-for-agents</id>
+<title>Three.js Cinematic Skill for Agents — 3D &amp; Technical Visualization</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-cinematic-skill-for-agents"/>
+<summary>Skill + Three.js example production + headless test tools. Cinematic look-development guidance for real-time Three.js scenes built from reference images, with the full source of a 64-second, 12-shot WebGL2 trailer (r187). Implements a film-style post-processing chain (shadowed volumetric in-scattering, depth-aware camera motion blur, oval bokeh, grain), raymarched clouds, procedural terrain and shot-based camera moves. Includes Playwright scripts for stills, stepped frame sequences and flicker maps, and an in-browser 4K renderer using sub-frame accumulation and WebCodecs; Chromium is required, and FFmpeg finishing is documented, not scripted. Bird motion is not deterministic. Image-model art direction and ElevenLabs music are optional paid workflows; the licensed sound effects are not included. First published December 2026, from a single production.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-devtools-mcp</id>
+<title>threejs-devtools-mcp — 3D &amp; Technical Visualization</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-devtools-mcp"/>
+<summary>MCP server + skills + Playwright helpers. Inspects and live-edits running Three.js scenes (vanilla or React Three Fiber, WebGLRenderer or WebGPURenderer) through a bridge injected into a Chrome, Edge or Chromium page, with no changes to the project: scene tree, materials, shaders, textures, animation, performance and memory. Live-preview tweaks are recorded and returned as before-and-after code to apply. Includes a web audit (pixel ratio, idle rendering, oversized or non-KTX2 textures, shadows, colour space, draw calls), frame capture with virtualised time for smooth video sequences (FFmpeg commands supplied, not run), an in-page overlay, and Playwright and Puppeteer helpers for tests. Requires Node.js 22.18+ with the browser tab kept open. Version 0.5.0, mainly one maintainer.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#unrender</id>
+<title>Unrender — 3D &amp; Technical Visualization</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#unrender"/>
+<summary>Skill + Blender Python reconstruction toolkit. Agent-guided reconstruction of reference photographs as procedural Blender Python scenes rendered in Cycles, in stages: camera and layout, geometry, materials and lighting, and camera effects. The toolkit includes line-based camera-orientation fitting, tone and noise fitting, and scripts for extra views, wireframe, contact and turntable checks. Generated images stand in for unseen sides; reconstruction networks and imported models are excluded. Three complete example scenes (a suspension bridge, a gull on a lakeside railing and a road tunnel) build on the shared library. Original photos and renders are not published, and fidelity figures are the maintainer&#x27;s. The documented workflow runs Codex CLI sessions through tmux. Requires Blender 5.1, Python 3.12 and FFmpeg; GPU rendering selects only Apple Metal, otherwise CPU.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-fable-52</id>
@@ -328,40 +363,5 @@
 <updated>2026-12-04T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ffmpeg-cheatsheet-for-video-automation"/>
 <summary>Technical reference. Categorized FFmpeg command examples and explanations for media processing and automated video workflows, with links to official documentation. Commands are described as manually tested by the maintainer; individual examples have not been independently verified.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#gl-transitions</id>
-<title>GL Transitions — Design &amp; Visual Effects</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#gl-transitions"/>
-<summary>Shader library + skill + interactive reference. Reusable image-transition shaders with configurable parameters, an interactive gallery and editor, WebGL and WebGPU implementations, shader translations, and agent guidance for integration and visual verification. Backend compatibility varies; FFmpeg integration requires a custom filter build. Most shaders are MIT licensed, with exceptions under BSD licenses.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#illustration-to-3d-scene</id>
-<title>Illustration to 3D Scene — 3D &amp; Technical Visualization</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#illustration-to-3d-scene"/>
-<summary>Skill + procedural modelling toolkit + visual verification tools. Reconstructs isometric illustrations as animated 3D environments through reference-point camera calibration, ground and path extraction, procedural geometry, coordinated motion, and rendered reference comparisons. Example uses React Three Fiber; methodology is transferable. Published demonstration uses a synthetic reference with known geometry; arbitrary illustration reconstruction remains unverified.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#lottie-render</id>
-<title>lottie-render — Video &amp; Motion Production</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#lottie-render"/>
-<summary>JavaScript library + CLI + self-hosted HTTP service. Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate. Requires Node.js 20+, Playwright Chromium, and FFmpeg; no audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#marble-drop-mv</id>
-<title>Marble Drop MV — Video &amp; Motion Production</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#marble-drop-mv"/>
-<summary>Skill + procedural video rendering toolkit. Creates music-synchronized 3D marble-drop animations with procedural objects, editable JSON scene plans, browser previews, contact sheets, and local FFmpeg rendering. Vocal timing is approximate; optional Demucs processing supports vocal isolation. Windows setup is documented; documentation is predominantly Chinese.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#runout</id>
-<title>runout — 3D &amp; Technical Visualization</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#runout"/>
-<summary>Python library + CLI. Geometry verification for mechanical assemblies using NVIDIA Warp, including clearance, collisions, overlap volumes, continuous disassembly checks, rigid-body poses, and wall thickness. GPU acceleration requires CUDA; CPU and NumPy fallbacks are available. Requires Python 3.10+ and additional dependencies for some CAD formats; does not establish structural or physical accuracy.</summary>
 </entry>
 </feed>

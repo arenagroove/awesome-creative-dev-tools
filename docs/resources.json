@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 280,
+    "resources": 285,
     "categories": 11,
     "discovery_sources": 12
   },
@@ -52,7 +52,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 46
+      "count": 51
     },
     {
       "id": "design--visual-effects",
@@ -2115,6 +2115,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#3dviz-pro-max"
     },
     {
+      "id": "abyssal-ocean",
+      "name": "ABYSSAL Ocean",
+      "url": "https://github.com/squall01337/abyssal-ocean",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Interactive browser application + reference implementation",
+      "facets": [
+        "Application",
+        "Reference"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGL",
+        "Shaders",
+        "Procedural Generation",
+        "Visual Effects"
+      ],
+      "description": "Real-time spectral ocean in a single HTML file, using Three.js (r180, loaded from a CDN) and WebGL2 GLSL shaders. Builds a fetch-limited JONSWAP spectrum with TMA depth attenuation, finite-depth dispersion and adjustable directional spreading, then runs radix-2 inverse FFTs on the GPU for three cascades, producing choppy displacement, slopes and per-cascade Jacobians that drive temporally accumulated foam. Also renders an island, sky, refraction, screen-space reflections, caustics and an underwater view, with live controls and presets. Requires EXT_color_buffer_float. A linear spectral surface model with heuristic foam, shoreline and lighting, not a hydrodynamic solver; wave-height calibration and mobile support are maintainer-reported. Early-stage: three commits by one author in a single day.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#abyssal-ocean"
+    },
+    {
       "id": "agentcad",
       "name": "agentcad",
       "url": "https://github.com/jdilla1277/agentcad",
@@ -2580,6 +2605,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#machine-skill"
     },
     {
+      "id": "molecular-animation",
+      "name": "Molecular Animation",
+      "url": "https://github.com/AmadeusBio-ai/Molecular_Animation",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Python framework + Blender pipeline + Claude Code skill",
+      "facets": [
+        "Skill",
+        "Framework",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "FFmpeg",
+        "Blender",
+        "Animation",
+        "Physics",
+        "Explainers"
+      ],
+      "description": "Scripted Blender pipeline for scientific protein and molecule films from PDB or AlphaFold structures. A numpy science layer handles mmCIF assemblies, atom-matched states, constrained morphs, procedural membranes and ion transits, with Brownian and hydrodynamic motion from Stokes–Einstein diffusion and elastic-network normal modes. Cycles depictions use cutaways and a separate label pass. A command line runs from scaffold to rendered, FFmpeg-encoded MP4 and WebM delivery, with motion checks and a production record separating experimental from illustrative content. Requires Blender 5.2, Python 3.10+, FFmpeg and a Cycles-capable GPU; Blender MCP is optional for agent-driven work. Includes a pytest suite and CI.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#molecular-animation"
+    },
+    {
       "id": "open-3d-skills",
       "name": "Open 3D Skills",
       "url": "https://github.com/Moh4696/open-3d-skills",
@@ -2947,6 +2998,33 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-architecture-effects"
     },
     {
+      "id": "threejs-cinematic-skill-for-agents",
+      "name": "Three.js Cinematic Skill for Agents",
+      "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js example production + headless test tools",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGL",
+        "Shaders",
+        "Animation",
+        "Procedural Generation",
+        "Visual Effects",
+        "Reference Reconstruction"
+      ],
+      "description": "Cinematic look-development guidance for real-time Three.js scenes built from reference images, with the full source of a 64-second, 12-shot WebGL2 trailer (r187). Implements a film-style post-processing chain (shadowed volumetric in-scattering, depth-aware camera motion blur, oval bokeh, grain), raymarched clouds, procedural terrain and shot-based camera moves. Includes Playwright scripts for stills, stepped frame sequences and flicker maps, and an in-browser 4K renderer using sub-frame accumulation and WebCodecs; Chromium is required, and FFmpeg finishing is documented, not scripted. Bird motion is not deterministic. Image-model art direction and ElevenLabs music are optional paid workflows; the licensed sound effects are not included. First published December 2026, from a single production.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-cinematic-skill-for-agents"
+    },
+    {
       "id": "threejs-game-skills",
       "name": "Three.js Game Skills",
       "url": "https://github.com/majidmanzarpour/threejs-game-skills",
@@ -3019,6 +3097,52 @@
       "added": "2026-11-30",
       "listed": "2026-11-30",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-wolffe"
+    },
+    {
+      "id": "threejs-devtools-mcp",
+      "name": "threejs-devtools-mcp",
+      "url": "https://github.com/DmitriyGolub/threejs-devtools-mcp",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "MCP server + skills + Playwright helpers",
+      "facets": [
+        "Skill collection",
+        "MCP server"
+      ],
+      "tags": [
+        "Three.js",
+        "Performance",
+        "Testing",
+        "Debugging"
+      ],
+      "description": "Inspects and live-edits running Three.js scenes (vanilla or React Three Fiber, WebGLRenderer or WebGPURenderer) through a bridge injected into a Chrome, Edge or Chromium page, with no changes to the project: scene tree, materials, shaders, textures, animation, performance and memory. Live-preview tweaks are recorded and returned as before-and-after code to apply. Includes a web audit (pixel ratio, idle rendering, oversized or non-KTX2 textures, shadows, colour space, draw calls), frame capture with virtualised time for smooth video sequences (FFmpeg commands supplied, not run), an in-page overlay, and Playwright and Puppeteer helpers for tests. Requires Node.js 22.18+ with the browser tab kept open. Version 0.5.0, mainly one maintainer.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-devtools-mcp"
+    },
+    {
+      "id": "unrender",
+      "name": "Unrender",
+      "url": "https://github.com/chingswy/unrender",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Blender Python reconstruction toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Blender",
+        "Procedural Generation",
+        "Reference Reconstruction"
+      ],
+      "description": "Agent-guided reconstruction of reference photographs as procedural Blender Python scenes rendered in Cycles, in stages: camera and layout, geometry, materials and lighting, and camera effects. The toolkit includes line-based camera-orientation fitting, tone and noise fitting, and scripts for extra views, wireframe, contact and turntable checks. Generated images stand in for unseen sides; reconstruction networks and imported models are excluded. Three complete example scenes (a suspension bridge, a gull on a lakeside railing and a road tunnel) build on the shared library. Original photos and renders are not published, and fidelity figures are the maintainer's. The documented workflow runs Codex CLI sessions through tmux. Requires Blender 5.1, Python 3.12 and FFmpeg; GPU rendering selects only Apple Metal, otherwise CPU.",
+      "added": "2026-12-09",
+      "listed": "2026-12-09",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#unrender"
     },
     {
       "id": "vgpu",

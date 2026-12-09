@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-08"
+updated: "2026-12-09"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 8 December 2026
+**Last updated:** 9 December 2026
 
 ## Contents
 
@@ -604,6 +604,12 @@ Tags: Three.js, Blender
 Added: 2026-11-21  
 GitHub: <https://github.com/viettranx/3dviz-pro-max>
 
+**ABYSSAL Ocean** · `Interactive browser application + reference implementation`  
+Real-time spectral ocean in a single HTML file, using Three.js (r180, loaded from a CDN) and WebGL2 GLSL shaders. Builds a fetch-limited JONSWAP spectrum with TMA depth attenuation, finite-depth dispersion and adjustable directional spreading, then runs radix-2 inverse FFTs on the GPU for three cascades, producing choppy displacement, slopes and per-cascade Jacobians that drive temporally accumulated foam. Also renders an island, sky, refraction, screen-space reflections, caustics and an underwater view, with live controls and presets. Requires EXT_color_buffer_float. A linear spectral surface model with heuristic foam, shoreline and lighting, not a hydrodynamic solver; wave-height calibration and mobile support are maintainer-reported. Early-stage: three commits by one author in a single day.  
+Tags: JavaScript, Three.js, WebGL, Shaders, Procedural Generation, Visual Effects  
+Added: 2026-12-09  
+GitHub: <https://github.com/squall01337/abyssal-ocean>
+
 **agentcad** · `CLI + MCP server + skill`  
 Local parametric CAD workflow using Python and build123d, with editable modeling scripts, STEP and mesh exports, geometric measurements, version comparisons, validation, and browser previews. Python 3.12 recommended; geometric validation does not establish structural strength or manufacturability. Published effectiveness results are limited to specific model and release configurations.  
 Tags: Python, Procedural Generation, CAD  
@@ -724,6 +730,12 @@ Tags: JavaScript, Three.js, Procedural Generation, Physics
 Added: 2026-11-26  
 GitHub: <https://github.com/AirsupHQ/machine-skill>
 
+**Molecular Animation** · `Python framework + Blender pipeline + Claude Code skill`  
+Scripted Blender pipeline for scientific protein and molecule films from PDB or AlphaFold structures. A numpy science layer handles mmCIF assemblies, atom-matched states, constrained morphs, procedural membranes and ion transits, with Brownian and hydrodynamic motion from Stokes–Einstein diffusion and elastic-network normal modes. Cycles depictions use cutaways and a separate label pass. A command line runs from scaffold to rendered, FFmpeg-encoded MP4 and WebM delivery, with motion checks and a production record separating experimental from illustrative content. Requires Blender 5.2, Python 3.10+, FFmpeg and a Cycles-capable GPU; Blender MCP is optional for agent-driven work. Includes a pytest suite and CI.  
+Tags: Python, FFmpeg, Blender, Animation, Physics, Explainers  
+Added: 2026-12-09  
+GitHub: <https://github.com/AmadeusBio-ai/Molecular_Animation>
+
 **Open 3D Skills** · `Skill collection + JavaScript toolkit`  
 Eight workflows for procedural Three.js scenes, scroll-controlled films, transparent video, cursor-reactive rigs, exploded views, motion assets, browser verification, and frame capture. Includes reusable implementation code and validation tools.  
 Tags: JavaScript, Three.js, Animation, Procedural Generation  
@@ -827,6 +839,12 @@ Tags: Three.js, React, Animation, Procedural Generation
 Added: 2026-11-29  
 GitHub: <https://github.com/lhlGitHub/threejs-architecture-effects>
 
+**Three.js Cinematic Skill for Agents** · `Skill + Three.js example production + headless test tools`  
+Cinematic look-development guidance for real-time Three.js scenes built from reference images, with the full source of a 64-second, 12-shot WebGL2 trailer (r187). Implements a film-style post-processing chain (shadowed volumetric in-scattering, depth-aware camera motion blur, oval bokeh, grain), raymarched clouds, procedural terrain and shot-based camera moves. Includes Playwright scripts for stills, stepped frame sequences and flicker maps, and an in-browser 4K renderer using sub-frame accumulation and WebCodecs; Chromium is required, and FFmpeg finishing is documented, not scripted. Bird motion is not deterministic. Image-model art direction and ElevenLabs music are optional paid workflows; the licensed sound effects are not included. First published December 2026, from a single production.  
+Tags: JavaScript, Three.js, WebGL, Shaders, Animation, Procedural Generation, Visual Effects, Reference Reconstruction  
+Added: 2026-12-09  
+GitHub: <https://github.com/michaelheina/threejs-cinematic-skill-for-agents>
+
 **Three.js Game Skills** · `Skill collection + TypeScript graphics toolkit`  
 Ten browser-game skills including reusable procedural textures, lightning, trails, debris, shader effects, post-processing, deterministic animation timelines, and GPU diagnostics. Visual-effects toolkit uses preallocated geometry buffers and explicit time inputs. Optional asset-generation workflows require external APIs.  
 Tags: TypeScript, Three.js, Shaders, Animation, Procedural Generation, Visual Effects, Games, Performance  
@@ -844,6 +862,18 @@ GitHub: <https://github.com/emiliodominguez/threejs-skills>
 Tags: JavaScript, Three.js, WebGPU, Shaders, Procedural Generation, Physics  
 Added: 2026-11-30  
 GitHub: <https://github.com/wolffe/three.js-skills>
+
+**threejs-devtools-mcp** · `MCP server + skills + Playwright helpers`  
+Inspects and live-edits running Three.js scenes (vanilla or React Three Fiber, WebGLRenderer or WebGPURenderer) through a bridge injected into a Chrome, Edge or Chromium page, with no changes to the project: scene tree, materials, shaders, textures, animation, performance and memory. Live-preview tweaks are recorded and returned as before-and-after code to apply. Includes a web audit (pixel ratio, idle rendering, oversized or non-KTX2 textures, shadows, colour space, draw calls), frame capture with virtualised time for smooth video sequences (FFmpeg commands supplied, not run), an in-page overlay, and Playwright and Puppeteer helpers for tests. Requires Node.js 22.18+ with the browser tab kept open. Version 0.5.0, mainly one maintainer.  
+Tags: Three.js, Performance, Testing, Debugging  
+Added: 2026-12-09  
+GitHub: <https://github.com/DmitriyGolub/threejs-devtools-mcp>
+
+**Unrender** · `Skill + Blender Python reconstruction toolkit`  
+Agent-guided reconstruction of reference photographs as procedural Blender Python scenes rendered in Cycles, in stages: camera and layout, geometry, materials and lighting, and camera effects. The toolkit includes line-based camera-orientation fitting, tone and noise fitting, and scripts for extra views, wireframe, contact and turntable checks. Generated images stand in for unseen sides; reconstruction networks and imported models are excluded. Three complete example scenes (a suspension bridge, a gull on a lakeside railing and a road tunnel) build on the shared library. Original photos and renders are not published, and fidelity figures are the maintainer's. The documented workflow runs Codex CLI sessions through tmux. Requires Blender 5.1, Python 3.12 and FFmpeg; GPU rendering selects only Apple Metal, otherwise CPU.  
+Tags: Python, Blender, Procedural Generation, Reference Reconstruction  
+Added: 2026-12-09  
+GitHub: <https://github.com/chingswy/unrender>
 
 **vgpu** · `TypeScript library + CLI + MCP server + skill`  
 WebGPU rendering and compute library with typed WGSL module imports, its own binding reflection, a WGSL standard library (noise, hashing, colour), bundler loaders and optional Three.js integration, running in the browser or headless in Node.js through Dawn for server renders and pixel readback. A CLI checks WGSL against a real Dawn device and prints reflection data; the skill and a read-only MCP server serve versioned docs and examples to agents. The mock adapter tests API usage without executing shaders, so it cannot establish rendering correctness or performance. No WebGL fallback; headless rendering requires Node.js 22, and Windows rendering is not covered by CI. Pre-1.0, first released May 2026.  

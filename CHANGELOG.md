@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 9 December 2026
+
+- 5 new resources, now 285 in 11 categories and 12 discovery sources: ABYSSAL Ocean, Molecular Animation, Three.js Cinematic Skill for Agents, threejs-devtools-mcp and Unrender. 267 resources carry tags (871 in all, from 48).
+
 ## 8 December 2026
 
 - 1 new resource, now 269 in 11 categories: Sprite Studio. 1 new discovery source, now 12: Awesome Fable 5.2. 251 resources carry tags (812 in all, from 48).

@@ -610,12 +610,6 @@ Tags: Three.js, Blender
 Added: 2026-11-21  
 GitHub: <https://github.com/viettranx/3dviz-pro-max>
 
-**ABYSSAL Ocean** · `Interactive browser application + reference implementation`  
-Real-time spectral ocean in a single HTML file, using Three.js (r180, loaded from a CDN) and WebGL2 GLSL shaders. Builds a fetch-limited JONSWAP spectrum with TMA depth attenuation, finite-depth dispersion and adjustable directional spreading, then runs radix-2 inverse FFTs on the GPU for three cascades, producing choppy displacement, slopes and per-cascade Jacobians that drive temporally accumulated foam. Also renders an island, sky, refraction, screen-space reflections, caustics and an underwater view, with live controls and presets. Requires EXT_color_buffer_float. A linear spectral surface model with heuristic foam, shoreline and lighting, not a hydrodynamic solver; wave-height calibration and mobile support are maintainer-reported. Early-stage: three commits by one author in a single day.  
-Tags: JavaScript, Three.js, WebGL, Shaders, Procedural Generation, Visual Effects  
-Added: 2026-12-09  
-GitHub: <https://github.com/squall01337/abyssal-ocean>
-
 **agentcad** · `CLI + MCP server + skill`  
 Local parametric CAD workflow using Python and build123d, with editable modeling scripts, STEP and mesh exports, geometric measurements, version comparisons, validation, and browser previews. Python 3.12 recommended; geometric validation does not establish structural strength or manufacturability. Published effectiveness results are limited to specific model and release configurations.  
 Tags: Python, Procedural Generation, CAD  

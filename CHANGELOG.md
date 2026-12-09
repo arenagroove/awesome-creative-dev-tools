@@ -6,6 +6,7 @@ Research history of the archive. Dates are when changes were published to this r
 
 - 5 new resources, now 285 in 11 categories and 12 discovery sources: ABYSSAL Ocean, Molecular Animation, Three.js Cinematic Skill for Agents, threejs-devtools-mcp and Unrender. 267 resources carry tags (871 in all, from 48).
 - 6 more resources, now 291 (11 added today): make-font (design.how), music-skill, Origami Box Pleating (bp_pipeline), Paper Unfold Mesh, photo-kit and three-avbd. 273 resources carry tags (893 in all).
+- ABYSSAL Ocean is removed, now 290 resources. 272 resources carry tags (887 in all).
 
 ## 8 December 2026
 

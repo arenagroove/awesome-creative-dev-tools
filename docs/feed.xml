@@ -12,14 +12,7 @@
 <title>Catalogue updated 9 December 2026</title>
 <updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>291 resources in 11 categories, plus 12 discovery sources.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#abyssal-ocean</id>
-<title>ABYSSAL Ocean — 3D &amp; Technical Visualization</title>
-<updated>2026-12-09T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#abyssal-ocean"/>
-<summary>Interactive browser application + reference implementation. Real-time spectral ocean in a single HTML file, using Three.js (r180, loaded from a CDN) and WebGL2 GLSL shaders. Builds a fetch-limited JONSWAP spectrum with TMA depth attenuation, finite-depth dispersion and adjustable directional spreading, then runs radix-2 inverse FFTs on the GPU for three cascades, producing choppy displacement, slopes and per-cascade Jacobians that drive temporally accumulated foam. Also renders an island, sky, refraction, screen-space reflections, caustics and an underwater view, with live controls and presets. Requires EXT_color_buffer_float. A linear spectral surface model with heuristic foam, shoreline and lighting, not a hydrodynamic solver; wave-height calibration and mobile support are maintainer-reported. Early-stage: three commits by one author in a single day.</summary>
+<summary>290 resources in 11 categories, plus 12 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#make-font-designhow</id>
@@ -363,5 +356,12 @@
 <updated>2026-12-05T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#vpype"/>
 <summary>Python library + CLI + vector graphics processing toolkit. Line-based vector graphics processing for generative art and physical pen plotting, with precise page layouts, geometric transformations, multilayer SVG processing, path optimization, procedural artwork generation, and HPGL export. Plugins extend hatching, halftoning, and pixel-art plotting. Not a general SVG renderer and does not preserve every SVG feature.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#bang-motion</id>
+<title>Bang Motion — Video &amp; Motion Production</title>
+<updated>2026-12-04T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#bang-motion"/>
+<summary>Skill + Claude plugin + HTML rendering toolkit. Browser-based motion graphics workflow with 19 opening concepts, six explainer styles, editable HTML output, and frame-by-frame MP4 rendering. Emphasizes art direction, composition, narrative, rhythm, and brand-specific motion. Some styles require supplied or externally generated assets; creative quality depends on the agent and source material.</summary>
 </entry>
 </feed>

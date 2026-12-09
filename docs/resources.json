@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 291,
+    "resources": 290,
     "categories": 11,
     "discovery_sources": 12
   },
@@ -52,7 +52,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 53
+      "count": 52
     },
     {
       "id": "design--visual-effects",
@@ -2137,31 +2137,6 @@
       "added": "2026-11-21",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#3dviz-pro-max"
-    },
-    {
-      "id": "abyssal-ocean",
-      "name": "ABYSSAL Ocean",
-      "url": "https://github.com/squall01337/abyssal-ocean",
-      "kind": "resource",
-      "category": "3D & Technical Visualization",
-      "category_id": "3d--technical-visualization",
-      "type": "Interactive browser application + reference implementation",
-      "facets": [
-        "Application",
-        "Reference"
-      ],
-      "tags": [
-        "JavaScript",
-        "Three.js",
-        "WebGL",
-        "Shaders",
-        "Procedural Generation",
-        "Visual Effects"
-      ],
-      "description": "Real-time spectral ocean in a single HTML file, using Three.js (r180, loaded from a CDN) and WebGL2 GLSL shaders. Builds a fetch-limited JONSWAP spectrum with TMA depth attenuation, finite-depth dispersion and adjustable directional spreading, then runs radix-2 inverse FFTs on the GPU for three cascades, producing choppy displacement, slopes and per-cascade Jacobians that drive temporally accumulated foam. Also renders an island, sky, refraction, screen-space reflections, caustics and an underwater view, with live controls and presets. Requires EXT_color_buffer_float. A linear spectral surface model with heuristic foam, shoreline and lighting, not a hydrodynamic solver; wave-height calibration and mobile support are maintainer-reported. Early-stage: three commits by one author in a single day.",
-      "added": "2026-12-09",
-      "listed": "2026-12-09",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#abyssal-ocean"
     },
     {
       "id": "agentcad",

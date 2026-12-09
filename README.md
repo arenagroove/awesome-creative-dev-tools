@@ -5,7 +5,7 @@
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
 Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder · Less Rain GmbH.  
-**291 resources · 11 categories · 12 discovery sources · updated 9 December 2026**
+**290 resources · 11 categories · 12 discovery sources · updated 9 December 2026**
 
 [Searchable catalogue](https://arenagroove.github.io/awesome-creative-dev-tools/) · [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json) · [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml) · [Canonical source](Development-Creative-Resources.md) · [How resources are chosen](ABOUT.md)
 
@@ -17,7 +17,7 @@ Descriptions are based on each project's published documentation and source. The
 - [Audio & Sound Design](#audio--sound-design) (6)
 - [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (27)
 - [Browser Inspection & Automation](#browser-inspection--automation) (12)
-- [3D & Technical Visualization](#3d--technical-visualization) (53)
+- [3D & Technical Visualization](#3d--technical-visualization) (52)
 - [Design & Visual Effects](#design--visual-effects) (48)
 - [Software Development & Code Quality](#software-development--code-quality) (40)
 - [WordPress Development](#wordpress-development) (18)
@@ -131,7 +131,6 @@ Descriptions are based on each project's published documentation and source. The
 ## 3D & Technical Visualization
 
 - [3Dviz Pro Max](https://github.com/viettranx/3dviz-pro-max) `Skill + Three.js toolkit` — Agent-guided 3D visualization with 22 reusable scene kits, 37 runnable Three.js studies, Blender workflows, and captured verification examples.
-- [ABYSSAL Ocean](https://github.com/squall01337/abyssal-ocean) `Interactive browser application + reference implementation` — Real-time spectral ocean in a single HTML file, using Three.js (r180, loaded from a CDN) and WebGL2 GLSL shaders. Builds a fetch-limited JONSWAP spectrum with TMA depth attenuation, finite-depth dispersion and adjustable directional spreading, then runs radix-2 inverse FFTs on the GPU for three cascades, producing choppy displacement, slopes and per-cascade Jacobians that drive temporally accumulated foam. Also renders an island, sky, refraction, screen-space reflections, caustics and an underwater view, with live controls and presets. Requires EXT_color_buffer_float. A linear spectral surface model with heuristic foam, shoreline and lighting, not a hydrodynamic solver; wave-height calibration and mobile support are maintainer-reported. Early-stage: three commits by one author in a single day.
 - [agentcad](https://github.com/jdilla1277/agentcad) `CLI + MCP server + skill` — Local parametric CAD workflow using Python and build123d, with editable modeling scripts, STEP and mesh exports, geometric measurements, version comparisons, validation, and browser previews. Python 3.12 recommended; geometric validation does not establish structural strength or manufacturability. Published effectiveness results are limited to specific model and release configurations.
 - [Anatomy](https://github.com/wheresryan22/anatomy) `Skill` — Interactive isometric illustrations of machines and systems, with SVG, optional WebGL effects, and a beta 3D mode.
 - [AnyMachine](https://github.com/apekshik/anymachine) `Experimental Blender Python toolkit + modelling and rigging reference` — Reference workflows for constructing articulated mechanical assets in Blender from procedural geometry and generated meshes, with normalized joint controls, geometry overlap and motion checks, and GLB export/reimport comparisons. Some workflows use external image-to-3D services; not an automatic machine generator, and checks do not establish physical accuracy.

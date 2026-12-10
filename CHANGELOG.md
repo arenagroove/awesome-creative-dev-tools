@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 10 December 2026
+
+- 13 new resources, now 307 in 11 categories and 12 discovery sources: a11ied, ArchLang, Dragology, Florilegium, IFClite, oidn-webgpu, Ponlai, profiler-md, riso-windowseat, TypeGPU Kit, VFX-JS, WordPress Playground MCP and WordPress Studio. 289 resources carry tags (947 in all, from 48).
+
 ## 9 December 2026
 
 - 5 new resources, now 285 in 11 categories and 12 discovery sources: ABYSSAL Ocean, Molecular Animation, Three.js Cinematic Skill for Agents, threejs-devtools-mcp and Unrender. 267 resources carry tags (871 in all, from 48).

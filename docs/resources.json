@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 294,
+    "resources": 307,
     "categories": 11,
     "discovery_sources": 12
   },
@@ -32,7 +32,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 44
+      "count": 45
     },
     {
       "id": "audio--sound-design",
@@ -42,32 +42,32 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 27
+      "count": 29
     },
     {
       "id": "browser-inspection--automation",
       "name": "Browser Inspection & Automation",
-      "count": 12
+      "count": 13
     },
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 52
+      "count": 57
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 48
+      "count": 49
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 40
+      "count": 41
     },
     {
       "id": "wordpress-development",
       "name": "WordPress Development",
-      "count": 22
+      "count": 24
     },
     {
       "id": "agent-systems--skill-management",
@@ -895,6 +895,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#riffsheet"
     },
     {
+      "id": "riso-windowseat",
+      "name": "riso-windowseat",
+      "url": "https://github.com/sevenevesai/riso-windowseat",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill collection + procedural risograph films + rendering toolkit",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "Canvas",
+        "FFmpeg",
+        "Animation",
+        "Illustration",
+        "Procedural Generation",
+        "Generative Art",
+        "Audio"
+      ],
+      "description": "Nine procedural risograph films and three print series, each a single HTML file drawn in Canvas 2D with a Web Audio score and no libraries, fonts or network requests; sampled scores embed their recordings, so some files run to several megabytes. Three Claude Code skills, craft notes and interactive studies cover simulated ink plates with halftone screens, misregistration and knockouts, procedural drawing, seekable deterministic animation and scoring synchronised to the picture. A Node.js toolkit drives Chromium and Firefox through Playwright to check frame determinism, measure loudness and encode MP4s with FFmpeg. MIT, except Window Seat's CC BY 3.0 piano recordings and Eclosion's CC BY-SA 4.0 wing geometry. Single-maintainer project completed in October 2026; the skills and tools assume this repository's layout.",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#riso-windowseat"
+    },
+    {
       "id": "shotdepth",
       "name": "ShotDepth",
       "url": "https://github.com/MlTt-Z/ShotDepth",
@@ -1366,6 +1394,28 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-gamedev-agent-skills"
+    },
+    {
+      "id": "dragology",
+      "name": "Dragology",
+      "url": "https://github.com/declarative-dragging/dragology",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "TypeScript library + interactive demo gallery",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "SVG",
+        "React",
+        "Interface Design"
+      ],
+      "description": "Research library for declarative drag-and-drop in SVG: an interface is a React function from state to SVG, and each draggable element declares the states it can move between; the library interpolates the rendering during the drag, snaps on drop and animates transitions, with operators for discrete choices, continuous parameters solved by numerical optimisation, snapping, drop targets and chaining. Over 100 demos range from sliders and reorderable lists to knots, permutations and diagrams that prove by dragging. Accompanies the UIST 2026 paper \"Declarative Dragging\". Requires React 18 or 19; documentation is limited to the paper, the demos and a guide the maintainers say is LLM-written. Pre-1.0.",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#dragology"
     },
     {
       "id": "effect-atlas",
@@ -1845,6 +1895,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tegaki"
     },
     {
+      "id": "vfx-js",
+      "name": "VFX-JS",
+      "url": "https://github.com/fand/vfx-js",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "JavaScript library + framework bindings + skill",
+      "facets": [
+        "Skill",
+        "Library",
+        "Framework"
+      ],
+      "tags": [
+        "JavaScript",
+        "WebGL",
+        "Shaders",
+        "Animation",
+        "Visual Effects"
+      ],
+      "description": "Applies WebGL shader effects to images, videos, text and other page elements, with 38 ready-made effects (glitch, bloom, halftone, dither, datamosh, fluid, particles and others), custom GLSL and multipass shaders, and page transitions that run the live page through a shader, including an adapter for GL Transitions shaders. Provides React, Vue, Svelte and Astro bindings, leaves plain HTML without WebGL, and renders nothing when reduced motion is requested. Exact capture of text and arbitrary HTML needs the experimental HTML-in-Canvas API (Chrome behind a flag); elsewhere a cloned SVG image omits web fonts, pseudo-elements and canvas content. The transitions package is new (0.1.x, November 2026).",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vfx-js"
+    },
+    {
       "id": "virtual-plotter",
       "name": "Virtual Plotter",
       "url": "https://github.com/KilledByAPixel/VirtualPlotter",
@@ -1865,6 +1940,29 @@
       "added": "2026-12-04",
       "listed": "2026-12-04",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#virtual-plotter"
+    },
+    {
+      "id": "a11ied",
+      "name": "a11ied",
+      "url": "https://github.com/hypothesi/a11ied",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "CLI + MCP server + TypeScript test library + skills",
+      "facets": [
+        "Skill collection",
+        "MCP server",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "Accessibility",
+        "Testing"
+      ],
+      "description": "Accessibility toolkit for developers and coding agents: axe scans, accessibility-tree inspection, WCAG and ARIA pattern lookups from pinned W3C data, scripted screen reader sessions with VoiceOver on macOS, NVDA on Windows, TalkBack over adb or a simulated reader on any machine, Vitest matchers for announcements, and agent-driven WCAG audits with resumable progress and HTML, Markdown and JSON reports. Setting up a real screen reader changes system settings and downloads an automation build of NVDA; Linux has only the simulated reader. Early-stage, first released November 2026; automated checks and agent judgements do not establish WCAG conformance.",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#a11ied"
     },
     {
       "id": "agent-browser",
@@ -2208,6 +2306,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anymachine"
     },
     {
+      "id": "archlang",
+      "name": "ArchLang",
+      "url": "https://github.com/ChanMeng666/archlang",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Floor-plan language + JavaScript library + CLI + MCP server + skills",
+      "facets": [
+        "Skill collection",
+        "MCP server",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "SVG",
+        "Procedural Generation",
+        "CAD"
+      ],
+      "description": "Text language and TypeScript compiler for 2D architectural floor plans: rooms, walls with joined junctions, doors, windows, stairs, furniture and dimensions, written with variables, loops and components and compiled to SVG, PNG, DXF (AutoCAD 2000 lines, arcs, text and hatches) or PDF; PNG and PDF need optional Node packages. Reports room areas and door-based reachability, with advisory lint and a coarse grid-based circulation analysis. `impact` compares two versions of a plan, and `--lock` fails when named elements change, only for elements given explicit ids on the lowest storey. Ships an npm library, a CLI, an MCP server (local, or hosted by the maintainer), five agent skills, a VS Code extension and a browser playground that compiles in the page. Not BIM or IFC, not for permit drawings, and no structural or building-regulation checks. Young project developed rapidly, largely with AI coding agents, by a single maintainer since June 2026.",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#archlang"
+    },
+    {
       "id": "blender-agent-skills",
       "name": "Blender Agent Skills",
       "url": "https://github.com/EL4CTEO/blender-skills",
@@ -2482,6 +2605,30 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#globestudio"
     },
     {
+      "id": "ifclite",
+      "name": "IFClite",
+      "url": "https://github.com/LTplus-AG/ifc-lite",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Application + TypeScript library + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "WebGPU",
+        "CAD"
+      ],
+      "description": "Toolkit and browser viewer for IFC building models (IFC2X3, IFC4, IFC4X3 and IFC5/IFCX), with a Rust parser and geometry kernel compiled to WebAssembly. Queries and edits properties, quantities and spatial structure, validates against IDS, detects clashes, compares model revisions, generates SVG plans and sections, and exports IFC, GLB, CSV, Parquet and IFCX; the CLI and MCP server run the same functions in Node.js 20+. GLB export keeps element IDs and types but not property sets. The built-in viewer requires WebGPU with no WebGL fallback; Three.js and Babylon.js examples render the extracted meshes instead. Processing runs locally without an account; cloud-storage connectors and the optional AI assistant need vendor accounts or API keys. Fast-moving, with frequent breaking major releases; performance and geometry-accuracy comparisons are maintainer-reported. MPL-2.0.",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ifclite"
+    },
+    {
       "id": "illustration-to-3d-scene",
       "name": "Illustration to 3D Scene",
       "url": "https://github.com/patrikherak/illustration-to-3d-scene",
@@ -2628,6 +2775,26 @@
       "added": "2026-12-09",
       "listed": "2026-12-09",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#molecular-animation"
+    },
+    {
+      "id": "oidn-webgpu",
+      "name": "oidn-webgpu",
+      "url": "https://github.com/pissang/oidn-webgpu",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "TypeScript library + experimental native APIs",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "WebGPU"
+      ],
+      "description": "WebGPU port of Intel Open Image Denoise that runs OIDN's U-Net networks in WGSL compute kernels and loads the official weights, which the application serves itself (about 0.6 to 7.7 MB per model). Denoises single path-traced frames, LDR or linear HDR, with optional albedo and normal guides, from ImageData, Float32Array, GPUBuffer or GPUTexture input, using overlapping tiles for large images, with cancellation and per-layer GPU timings. Used by three-gpu-pathtracer. Spatial only, with no temporal filtering, and it does not speed up rendering; detail preservation, frame-to-frame stability and speed need testing on target hardware. FP16 and the faster kernels depend on optional WebGPU features, and browser checks run in Chrome only. Experimental Rust, C and C++ APIs are GPU-tested on few configurations. MIT code with Apache 2.0 weights; pre-1.0, formerly oidn-web.",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#oidn-webgpu"
     },
     {
       "id": "open-3d-skills",
@@ -2782,6 +2949,32 @@
       "added": "2026-12-08",
       "listed": "2026-12-08",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#polystrata"
+    },
+    {
+      "id": "ponlai",
+      "name": "Ponlai",
+      "url": "https://github.com/HuberyLL/ponlai",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Render pipeline + skills + verification tools",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "tags": [
+        "TypeScript",
+        "Three.js",
+        "WebGPU",
+        "Shaders",
+        "Procedural Generation",
+        "Visual Effects",
+        "Performance"
+      ],
+      "description": "Physically based render pipeline for the three.js WebGPU renderer with shaders in TSL, demonstrated on a procedurally generated island: a multi-cascade FFT ocean with a JONSWAP spectrum in compute shaders, Hillaire-style atmosphere tables, raymarched volumetric clouds, instanced vegetation with wind, volumetric fog, temporal antialiasing based on AMD FSR 3, dynamic resolution, LUT colour grading and a frame graph. Much of the ocean, sky, cloud and post-processing code is adapted from Dan Greenheck's tidewater. Ten agent skills cover look development, fitting a look to reference images, verifying rendering changes, diagnosing visual defects and measuring performance; Playwright and Python tools capture paused frames, compare them byte for byte or within calibrated tolerances, and profile GPU time per pass. Requires Node.js 26 and WebGPU with no WebGL fallback, and pins three.js r187 with patches to its internals; the tools were written on macOS and Windows is not documented. About 13 MB of assets download from the project's GitHub release. Early-stage single-maintainer project started October 2026, with most commits AI co-authored; MIT, with CC0, public-domain and MIT third-party assets.",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ponlai"
     },
     {
       "id": "pop-up-pro",
@@ -3169,6 +3362,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-devtools-mcp"
     },
     {
+      "id": "typegpu-kit",
+      "name": "TypeGPU Kit",
+      "url": "https://github.com/software-mansion/typegpu-kit",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "TypeScript library + example scenes + skill",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "WebGPU",
+        "Shaders",
+        "Visual Effects"
+      ],
+      "description": "Composable WebGPU modules from Software Mansion, built on TypeGPU for the web and React Native: frame loops and render targets, GPU tables, sorting and readback, skinned glTF models, instancing, lines, sky, shadows and physically based materials, bloom, auto exposure, TAA and depth of field, particles and MSDF text. Modules record into the application's own command encoder, leaving it in control of the loop and pass order. Includes over 30 example scenes, tutorials, a GPU debug panel, a recording mode for tests without a GPU, and an agent skill. Requires core WebGPU with no WebGL fallback; Safari and Firefox need documented workarounds. Early-stage (0.1.x, December 2026); example models and textures are CC0.",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#typegpu-kit"
+    },
+    {
       "id": "unrender",
       "name": "Unrender",
       "url": "https://github.com/chingswy/unrender",
@@ -3488,6 +3704,28 @@
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#design-extract-designlang"
+    },
+    {
+      "id": "florilegium",
+      "name": "Florilegium",
+      "url": "https://github.com/kevinraymond/florilegium",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "LaTeX package + TikZ library + Lua SVG generator + browser playground",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "Illustration",
+        "Typography",
+        "Procedural Generation",
+        "Generative Art"
+      ],
+      "description": "Procedurally grows watercolour-style page margins for LuaLaTeX documents: plants, insect and bird visitors, shells and Gothic tracery are sampled from trait \"genomes\" and drawn as computed curves, and a greedy space-filling loop fits them around each page's text, with decorated initials, section flowers and geometric, mathematical, chemistry and shell themes. The same Lua writes standalone SVG pages and runs in a WebAssembly browser playground. The margin layout requires LuaLaTeX; the pure-TikZ species library works under pdfLaTeX but is slow and needs extra memory. Single maintainer, made with AI assistance; first released October 2026 and published on CTAN.",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#florilegium"
     },
     {
       "id": "generate-icons",
@@ -5023,6 +5261,28 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ponytail"
     },
     {
+      "id": "profiler-md",
+      "name": "profiler-md",
+      "url": "https://github.com/TomerAberbach/profiler-md",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI + TypeScript library + skill",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "Performance",
+        "Debugging"
+      ],
+      "description": "Converts CPU profiles, heap snapshots and traces from many runtimes and profilers, including Chrome and Safari DevTools, Node.js, Deno, Bun, PHP (Excimer), py-spy, pprof and perf, into Markdown with call trees, hottest functions, retainer paths and source-mapped locations, and diffs two profiles to rank regressions and improvements. Includes a profile-and-optimise skill that keeps a change only when a profile diff shows the gain. Beta; requires Node.js 22.18+, and profiles must be captured with each runtime's own profiler.",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#profiler-md"
+    },
+    {
       "id": "replica",
       "name": "Replica",
       "url": "https://github.com/Jakeschincariol/replica-skill",
@@ -5303,6 +5563,47 @@
       "added": "2026-11-30",
       "listed": "2026-11-30",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-mcp-adapter"
+    },
+    {
+      "id": "wordpress-playground-mcp",
+      "name": "WordPress Playground MCP",
+      "url": "https://github.com/WordPress/wordpress-playground/tree/trunk/packages/playground/mcp",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "MCP server",
+      "facets": [
+        "MCP server"
+      ],
+      "tags": [
+        "PHP",
+        "WordPress"
+      ],
+      "description": "Official MCP server connecting coding agents to WordPress Playground running in a browser tab, with tools to execute PHP, send HTTP requests to the site, read and write files, navigate, and save, list and export sites, plus WebMCP tools that plugins register inside the site. Needs Node.js and an open Playground tab; Playground uses SQLite, so MySQL-specific queries may behave differently, and site content can attempt prompt injection.",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-playground-mcp"
+    },
+    {
+      "id": "wordpress-studio",
+      "name": "WordPress Studio",
+      "url": "https://github.com/Automattic/studio",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Desktop application + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "WordPress"
+      ],
+      "description": "Automattic's local WordPress environment with a bundled PHP runtime and SQLite, Blueprints, WP-CLI, and site import and export, plus an MCP server (CLI 2.6, December 2026) that lets coding agents create and run local sites, run WP-CLI, validate block markup in the site's real block editor with automatic serialisation fixes, take screenshots, inspect rendered elements and computed styles, and run page performance and SEO audits. Shareable previews and publishing need a WordPress.com account; the built-in agent and image generation use WordPress.com credits or the user's own provider keys. Sends usage analytics by default, which can be turned off; SQLite can behave differently from a production MySQL database. GPL-2.0.",
+      "added": "2026-12-10",
+      "listed": "2026-12-10",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-studio"
     },
     {
       "id": "wp-security-audit",

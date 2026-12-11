@@ -62,9 +62,18 @@ def main(argv: list[str]) -> int:
         if not m.get(key):
             errors.append(f"front matter: '{key}' is missing or empty")
     try:
-        date.fromisoformat(m.get("updated", ""))
+        updated = date.fromisoformat(m.get("updated", ""))
     except ValueError:
+        updated = None
         errors.append("front matter: 'updated' is not an ISO date (YYYY-MM-DD)")
+    # The visible "Last updated" line is written by hand; keep it in step with `updated`.
+    shown = re.search(r"^\*\*Last updated:\*\*\s*(.+?)\s*$",
+                      catalogue.SOURCE.read_text(encoding="utf-8"), re.MULTILINE)
+    if shown and updated:
+        expected = f"{updated.day} {updated.strftime('%B')} {updated.year}"
+        if shown.group(1) != expected:
+            errors.append(f"'Last updated: {shown.group(1)}' does not match front matter "
+                          f"updated: {m['updated']} (expected '{expected}')")
     if m.get("title") and m["title"] != archive.title:
         errors.append(f"title mismatch: front matter '{m['title']}' vs heading '{archive.title}'")
     for key in ("repository", "site_url"):

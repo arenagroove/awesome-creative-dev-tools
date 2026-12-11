@@ -2,6 +2,11 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 11 December 2026
+
+- 10 new resources, now 317 in 11 categories and 12 discovery sources: Buggregator, powershot-threejs, Query Monitor, REDbot, Reprint, sketch-svg-match, textmode.js, TiXL, True Story Video and ZigZag. 299 resources carry tags (977 in all, from 48).
+- Maintenance: the visible "Last updated" line in the archive, which still read 9 December after the 10 December update, now matches the front matter. `validate.py` fails when the two differ, and [CLAUDE.md](CLAUDE.md) names both.
+
 ## 10 December 2026
 
 - 13 new resources, now 307 in 11 categories and 12 discovery sources: a11ied, ArchLang, Dragology, Florilegium, IFClite, oidn-webgpu, Ponlai, profiler-md, riso-windowseat, TypeGPU Kit, VFX-JS, WordPress Playground MCP and WordPress Studio. 289 resources carry tags (947 in all, from 48).

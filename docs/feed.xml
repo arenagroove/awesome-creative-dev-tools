@@ -3,16 +3,86 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-11T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-10</id>
-<title>Catalogue updated 10 December 2026</title>
-<updated>2026-12-10T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-11</id>
+<title>Catalogue updated 11 December 2026</title>
+<updated>2026-12-11T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>307 resources in 11 categories, plus 12 discovery sources.</summary>
+<summary>317 resources in 11 categories, plus 12 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#buggregator</id>
+<title>Buggregator — Software Development &amp; Code Quality</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#buggregator"/>
+<summary>Local debugging server + MCP server. Single Go binary or Docker container that collects what an application sends during development: Sentry SDK errors, traces and logs, Symfony VarDumper and Spatie Ray dumps, Monolog logs, XHProf profiles with call graphs and flame charts, mail caught by a fake SMTP server, and captured, proxied or mocked HTTP requests; an optional Xdebug proxy steps through PHP in the browser without an IDE. A built-in MCP server, off by default, lets coding agents read events, errors, dumps, profiles and traces, manage mock rules and, with the Xdebug proxy, step-debug. Listens on all network interfaces by default, and the HTTP MCP transport has no authentication unless a token is set. VarDumper is not available on native Windows. Rewritten in Go in 2026 with very frequent releases; checks GitHub for updates unless switched off. MIT; the JetBrains plugin is a separate freemium product.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#powershot-threejs</id>
+<title>powershot-threejs — Design &amp; Visual Effects</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#powershot-threejs"/>
+<summary>JavaScript library + Three.js post-processing. Camera and film emulation passes for the Three.js WebGPU renderer, written in TSL: mid-2000s digicam noise, sharpening and JPEG blocking; VHS and camcorder tape artefacts; a motion-picture negative-to-print chain with per-layer density curves, grain, halation, gate weave and four Kodak stock presets; night-vision, NightShot and near-infrared looks; and a sunlight lens-flare model traced from a lens prescription. Works on rendered scenes or on images and video used as textures. Film mode replaces tone mapping and needs scene-linear input; the full flare model needs WebGPU, with a reduced WebGL2 fallback. Stock responses are the maintainer&#x27;s models, not verified against film. Requires three r185+; single maintainer since June 2026, and the npm release lags the repository.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#query-monitor</id>
+<title>Query Monitor — WordPress Development</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#query-monitor"/>
+<summary>WordPress plugin. Developer tools panel for WordPress and WooCommerce showing, for each request, database queries with slow, duplicate and failed-query notices and per-plugin totals, PHP errors and Doing It Wrong notices with call stacks, hooks and actions, block editor blocks, enqueued scripts and styles with dependency checks, HTTP API calls, transients, capability checks and redirects, plus REST and Ajax debugging headers, logging and assertions. Version 4 (April 2026) adds a timeline of queries, HTTP calls, errors and logs and exposes the collected data on the page as a JSON object. Full query details need its db.php drop-in; output is shown only to administrators or through an authentication cookie. No AI features. GPL-2.0-or-later; maintained since 2013.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#redbot</id>
+<title>REDbot — Software Development &amp; Code Quality</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#redbot"/>
+<summary>CLI + self-hosted web interface. Lint for HTTP resources: fetches a URL and reports protocol and caching problems, including freshness and Cache-Control analysis, and actively tests compression negotiation, ETag and Last-Modified revalidation and range requests; can also check the assets an HTML page links to, with text, explained or HAR output. A public instance runs at redbot.org; a local install (pipx or container) is needed to check localhost or staging servers, and results reflect only the responses REDbot itself receives. Native Windows use is not documented. MIT; maintained since 2008.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#reprint</id>
+<title>Reprint — WordPress Development</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#reprint"/>
+<summary>WordPress plugin + CLI. Official WordPress.org tool that copies a live WordPress site&#x27;s files and database over HTTP to a local machine or another server. A plugin on the source answers an authorised command-line client (a PHP archive needing no Git or Composer) that streams data without building an archive on the source host, resumes interrupted transfers from saved state, rewrites the site address in the database and stylesheets, imports into MySQL or SQLite and can generate a PHP built-in server, nginx or Playground CLI runtime. Copies run one way and are not a coordinated snapshot: repeating a database pull replaces local changes, and the copy keeps live mail, payment and scheduled-job connections until changed. Whole multisite networks are not supported, and Cloudflare browser challenges stop a transfer. Native Windows PHP runs only the step-by-step pull commands; push and the Playground runtime need WSL, macOS or Linux. Pre-1.0, first released in 2026. GPL-2.0-or-later.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#sketch-svg-match</id>
+<title>sketch-svg-match — Design &amp; Visual Effects</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#sketch-svg-match"/>
+<summary>TypeScript library. Searches SVG icon collections by freehand sketch, by another SVG or by an already-indexed icon, using classical image descriptors rather than machine learning. A built-in TypeScript rasterizer renders a subset of SVG (paths with arcs, basic shapes, group transforms, fill rules, opacity and luminance masks; not `&lt;use&gt;`, clip paths or stylesheets) to 32×32 bitmaps, extracts outlines so filled and stroked icons compare alike, and scores them with HOG, distance-field, hybrid or dHash descriptors. Indexes build from SVG strings or Iconify JSON and save to a compact binary format; optional matching of horizontal mirrors and 90-degree rotations multiplies query time, and a Web Worker helper builds indexes off the main thread. Runs in browsers and Node.js without runtime dependencies. Extracted from and used by the Icônes icon explorer. Query times and accuracy (18 scripted test sketches) are maintainer-reported. First released December 2026 (0.1.0); single maintainer.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#textmodejs</id>
+<title>textmode.js — Design &amp; Visual Effects</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#textmodejs"/>
+<summary>JavaScript creative coding library. Real-time text-mode graphics library for the browser with a p5.js-style sketch API: per-cell glyphs, character and background colours, rotation and 2D or 3D primitives drawn on a WebGL2 glyph grid, plus layers with 14 blend modes, TTF, OTF and WOFF fonts, bitmap tilesets, image and video conversion to glyphs, custom GLSL shaders, seeded randomness and noise, and mouse, touch and gamepad input. Requires WebGL2 with no fallback. The repository publishes only minified MIT-licensed bundles and 387 example sketches; the TypeScript source is kept private. Export (PNG, SVG, GIF, MP4, text) and filters are separate MIT add-ons, and the textmode.synth.js add-on is AGPL-3.0. Single maintainer; pre-1.0, first released July 2025.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tixl</id>
+<title>TiXL — Video &amp; Motion Production</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tixl"/>
+<summary>Desktop application + realtime motion graphics toolkit. Open-source node-based tool, formerly Tooll3, for realtime motion graphics and audio-reactive visuals, combining procedural operator graphs, keyframe timelines, HLSL fragment and compute shaders, physically based rendering, MIDI, OSC and video input, and C# operators, with export as standalone executables. Version 4.4 (December 2026) renders through Vulkan and runs natively on Linux (x86-64, preview) and Apple Silicon macOS 14+ (early preview); Windows 10/11 remains the main platform, and geometry shaders, Spout, screen capture, H.264 export and executable export are missing or partial elsewhere. MIT; one bundled example font is free for personal use only, NDI needs a separately installed runtime, and the Ableton Link extension is GPL-2.0.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#true-story-video</id>
+<title>True Story Video — Video &amp; Motion Production</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#true-story-video"/>
+<summary>Skill + Python media checkers. Agent workflow for short factual films built on primary sources: open on a question the picture answers, record the locator, reuse terms and credit for each pivotal shot, write a timed treatment pairing narration with its source, label reconstructions when they first appear, and deliver the MP4 beside an editable ZIP with a clean picture, mix and stems, SRT captions, shot list, sources, credits and an assembly guide. Two Python scripts use FFmpeg to fully decode a film, check size, duration, frame cadence, audio timestamp gaps and SRT timing, extract marked review frames, and test an edit ZIP against its master (the master&#x27;s SHA-256, ZIP integrity, required files, matching picture timing and the length and non-silence of each audio layer). Sourcing, labelling and rights are instructions, not checks, and the scripts do not judge facts or whether stems match the mix. Includes no renderer or voice; the showcase films use ElevenLabs narration and one AI-generated close-up. Requires Python 3.8+ and FFmpeg; tests run on Windows, macOS and Linux. MIT; example films include CC BY and NASA images credited in their source notes. Single-maintainer project first released December 2026.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#zigzag</id>
+<title>ZigZag — Design &amp; Visual Effects</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#zigzag"/>
+<summary>Desktop application + CLI + MCP server. Open-source embroidery editor in Rust that turns SVG artwork or traced logo images into machine embroidery, with fill, satin, running, appliqué, cross-stitch and other stitch types, lettering, a stitch-out preview, worksheets, and export to PES, DST, EXP, JEF and VP3. Documents stay SVG with stitch settings stored inside. A built-in MCP server and an agent panel running Claude Code, Codex or Antigravity let agents create and edit designs. Sends to a Brother Skitch over Bluetooth through a reverse-engineered protocol; Wi-Fi sending is maintainer-reported on one Brother model and USB sending is untried on real machines. Windows, macOS and Linux; an optional zigzag.diy account adds sharing and sync. Apache-2.0 without trademark rights; Hershey fonts carry attribution conditions. Public since November 2026 and developed partly with AI coding agents.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#a11ied</id>
@@ -293,75 +363,5 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-virtual-mesh"/>
 <summary>WebGPU rendering engine + geometry processing toolkit. Experimental WebGPU engine that streams very detailed meshes from static hosting: an offline C++ compiler splits meshes into clusters of about 128 triangles with its own partitioner and simplifier, and the renderer selects levels of detail and culls on the GPU (frustum, backface cone, two-phase Hi-Z occlusion and per-triangle) into a visibility buffer, loading clusters through HTTP Range requests into a bounded GPU memory arena. Preprocessing needs g++ with C++20 and OpenMP, Node.js 20+ and Python 3 with Pillow AVIF support; build scripts assume a POSIX shell, custom meshes are imported as OBJ, and the host must support Range requests. Not a drop-in Three.js extension and not published on npm. Performance and fidelity figures are maintainer-reported on one AMD GPU, and headline triangle counts include instanced copies. First published December 2026 by a single maintainer.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills-oh-ashen-one</id>
-<title>Blender Agent Skills (oh-ashen-one) — 3D &amp; Technical Visualization</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills-oh-ashen-one"/>
-<summary>Skill collection + Blender Python reference implementations. Five project-derived skills for analytic Blender rigs, voxel dioramas, staged procedural scene construction, concept-image review gates and isolated Blender MCP sessions. Python reference implementations cover constant-arc-length folding, rigid hinge linkages, cables held to a length tolerance, baking to per-frame shape keys with bake-versus-script checks, and label anchors for a scroll-driven render-sequence website. The reference scripts depend on project files that are not included and need adapting; isolated sessions use the Blender MCP add-on. Single-commit repository with no tests and no stated minimum Blender version; numerical results are maintainer-reported.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#infinite</id>
-<title>Infinite — Skill Collections &amp; Creative Workspaces</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#infinite"/>
-<summary>Desktop audiovisual workstation + CLI + MCP server + agent skills. Native node-based audiovisual workstation with GLSL effects, video compositing, procedural geometry, particles, cloth, modular synthesis, DSP, VST3 plugin hosting (plus AU on macOS), MIDI, OSC, Syphon, Spout and NDI. Includes Field, its own kernel language whose per-pixel kernels compile to GLSL and whose per-vertex and per-sample kernels drive geometry, audio and notes, plus headless rendering, a CLI, agent skill files and a 12-tool MCP server (requires the installed app) for synthesis, shader and mesh renders, MP4 rendering, patch validation and frame comparison. The path-traced and live 3D engines are Metal-only on macOS; Linux lacks AU, Syphon/Spout and arm64 builds; Windows builds are unsigned and macOS builds are not notarised. The default Linux build is GPLv3 because it bundles GPL FFmpeg with x264. The standalone app is free; the VST3/AU plugin edition for other DAWs is paid. Exports and MCP results carry attribution by default. Single maintainer; first release October 2026.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#logo-design-skill</id>
-<title>Logo Design Skill — Design &amp; Visual Effects</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#logo-design-skill"/>
-<summary>Skill + Python toolkit + Claude plugin. Logo design guidance and SVG production utilities covering geometry, optical corrections, typography, small-size and monochrome checks, presentation sheets, and favicon and app-icon exports. Bundles 1,432 third-party SVG logos as study references. Requires Python 3.8+ (standard library only); PNG and ICO output needs cairosvg, rsvg-convert, Inkscape, a Chromium browser or macOS Quick Look. Automated checks do not establish originality, artistic quality, or trademark availability. MIT covers the skill, tools and catalogue data; the bundled logos are trademarks of their owners and the repository grants no rights to them.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#photo-retouch</id>
-<title>photo-retouch — Design &amp; Visual Effects</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#photo-retouch"/>
-<summary>Skill + Claude plugin + local AI image-processing toolkit. Local photo retouching for Claude Code: segmentation masks, object and person removal, inpainting, and lossless restoration of colour profile, bit depth and metadata. Uses SAM and LaMa for removals and SDXL inpainting (default) or FLUX.2 [klein] 4B for generative fill. Downloads are about 3 to 19 GB, plus 3.4 GB for optional SAM 3, which needs a Hugging Face account and acceptance of Meta&#x27;s gated terms; FLUX.2 needs about 16 GB of free memory, Intel Macs are unsupported, and generative fill has been tested only on Apple Silicon. SAM, LaMa and FLUX.2 [klein] 4B are Apache 2.0; SDXL inpainting carries OpenRAIL++-M use restrictions. Inference is local and needs no paid API, but the agent views the photo, masks and crops, which sends them to its model provider. Fills masked areas inside the frame; no outpainting. Early-stage.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#projection-mapper</id>
-<title>Projection Mapper — Design &amp; Visual Effects</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#projection-mapper"/>
-<summary>Browser application + skill collection. Browser-based projection mapping in plain HTML and JavaScript with WebGL2: perspective-correct corner pinning, warp grids for curved surfaces, polygon masks, camera-assisted calibration, multi-projector edge blending, and 360° mapping onto spheres across several projectors. Exports shape mattes and SVG guides for content production and can bake a projector&#x27;s output to MP4 for standalone players (Node.js, Playwright and FFmpeg). Four accompanying skills cover mapping geometry, blending, show workflow and Premiere/After Effects content. Requires Python 3 for the local server; no DMX, OSC or MIDI control, and one cue per show file. Built for a single show in October 2026; calibration and sync are maintainer-reported. Demo content is themed on Batman&#x27;s Arkham Asylum; third-party trademarks apply.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#reelreader</id>
-<title>reelreader — Video &amp; Motion Production</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#reelreader"/>
-<summary>Skill + JavaScript CLI + agent plugins. Local video analysis with contact sheets, slit-scan timelines, hard-cut and dissolve detection, camera-move, colour, palette and composition measurements, editing pace and cuts on the beat, frame-cadence faults, speech, music and loudness analysis, and comparison against a reference or an earlier version. Optional TransNet V2 cut detection runs in JavaScript and WebAssembly with 30 MB of MIT weights downloaded on first use; small face-detection models download on the first run unless disabled. Requires Node.js 20+ and FFmpeg; links need yt-dlp, YouTube refuses cloud and datacenter connections, and Vimeo is not supported. The agent describes content from the sheets; the report card is calibrated on two liquid light shows and is not a quality score. Early-stage single-maintainer project; no paid API.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#sketch-to-3d</id>
-<title>Sketch-to-3D — 3D &amp; Technical Visualization</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#sketch-to-3d"/>
-<summary>Skill + Three.js rendering toolkit. Turns 3D model files (GLB, glTF, OBJ, FBX, STL, PLY, USDZ, 3MF, DAE) or objects built in Three.js code into a marker sketch that draws itself on (circle guides, construction box, outlines, pencil and ink passes, hatched marker shading and colour), then wipes to the rendered model. Outputs MP4 with an optional transparent MOV, stage stills, a ten-frame review sheet and a self-check report, or an embeddable web player with scroll, pinned, hover or click playback and drag rotation. Requires Node.js 18+, Playwright Chromium and FFmpeg; the compact transparent HEVC export is macOS-only. Raw scans come out as scribble, and skinned parts and point clouds are not drawn. Early-stage single-maintainer project; no external API required.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#blender-to-web</id>
-<title>Blender to Web — 3D &amp; Technical Visualization</title>
-<updated>2026-12-06T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blender-to-web"/>
-<summary>Two agent skills + Blender Python and Three.js production toolkit. Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions. Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property. Published demonstration costs include rented GPU time and image-generation credits.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ibelick-skills</id>
-<title>ibelick Skills — Design &amp; Visual Effects</title>
-<updated>2026-12-06T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ibelick-skills"/>
-<summary>Skill collection. Interface and creative-production skills for software photography, demonstration films, dimensionally consistent device frames, component exploration, and visual reference analysis. Includes camera and composition guidance; primarily implementation instructions rather than a rendering engine, with photographic realism dependent on the agent’s implementation.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#lekhan</id>
-<title>Lekhan — Research, Learning &amp; Communication</title>
-<updated>2026-12-06T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#lekhan"/>
-<summary>Skill + local Python PDF rendering toolkit. Creates designed PDF documents from HTML/CSS or Markdown with Chromium print rendering, reusable examples, repeated table headers, running page numbers, and page-by-page visual verification. Requires Python 3.10+, Playwright Chromium, and PDF-processing dependencies; Windows setup is documented, while professional prepress features remain unverified.</summary>
 </entry>
 </feed>

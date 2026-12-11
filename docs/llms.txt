@@ -2,7 +2,7 @@
 
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
-Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 307 resources in 11 categories and 12 discovery sources, updated 2026-12-10.
+Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 317 resources in 11 categories and 12 discovery sources, updated 2026-12-11.
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -16,14 +16,14 @@ Descriptions are based on each project's published documentation and source. The
 
 ## Categories
 
-- [Video & Motion Production](https://arenagroove.github.io/awesome-creative-dev-tools/#video--motion-production): 45 entries
+- [Video & Motion Production](https://arenagroove.github.io/awesome-creative-dev-tools/#video--motion-production): 47 entries
 - [Audio & Sound Design](https://arenagroove.github.io/awesome-creative-dev-tools/#audio--sound-design): 6 entries
 - [Web Animation & Interactive Experiences](https://arenagroove.github.io/awesome-creative-dev-tools/#web-animation--interactive-experiences): 29 entries
 - [Browser Inspection & Automation](https://arenagroove.github.io/awesome-creative-dev-tools/#browser-inspection--automation): 13 entries
 - [3D & Technical Visualization](https://arenagroove.github.io/awesome-creative-dev-tools/#3d--technical-visualization): 57 entries
-- [Design & Visual Effects](https://arenagroove.github.io/awesome-creative-dev-tools/#design--visual-effects): 49 entries
-- [Software Development & Code Quality](https://arenagroove.github.io/awesome-creative-dev-tools/#software-development--code-quality): 41 entries
-- [WordPress Development](https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-development): 24 entries
+- [Design & Visual Effects](https://arenagroove.github.io/awesome-creative-dev-tools/#design--visual-effects): 53 entries
+- [Software Development & Code Quality](https://arenagroove.github.io/awesome-creative-dev-tools/#software-development--code-quality): 43 entries
+- [WordPress Development](https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-development): 26 entries
 - [Agent Systems & Skill Management](https://arenagroove.github.io/awesome-creative-dev-tools/#agent-systems--skill-management): 20 entries
 - [Research, Learning & Communication](https://arenagroove.github.io/awesome-creative-dev-tools/#research-learning--communication): 16 entries
 - [Skill Collections & Creative Workspaces](https://arenagroove.github.io/awesome-creative-dev-tools/#skill-collections--creative-workspaces): 7 entries

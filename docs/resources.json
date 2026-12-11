@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 307,
+    "resources": 317,
     "categories": 11,
     "discovery_sources": 12
   },
@@ -32,7 +32,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 45
+      "count": 47
     },
     {
       "id": "audio--sound-design",
@@ -57,17 +57,17 @@
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 49
+      "count": 53
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 41
+      "count": 43
     },
     {
       "id": "wordpress-development",
       "name": "WordPress Development",
-      "count": 24
+      "count": 26
     },
     {
       "id": "agent-systems--skill-management",
@@ -983,6 +983,50 @@
       "added": "2026-11-27",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stickman-video-director"
+    },
+    {
+      "id": "tixl",
+      "name": "TiXL",
+      "url": "https://github.com/tixl3d/tixl",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Desktop application + realtime motion graphics toolkit",
+      "facets": [
+        "Application",
+        "Toolkit"
+      ],
+      "tags": [
+        "Shaders",
+        "Animation",
+        "Procedural Generation",
+        "Visual Effects",
+        "Audio"
+      ],
+      "description": "Open-source node-based tool, formerly Tooll3, for realtime motion graphics and audio-reactive visuals, combining procedural operator graphs, keyframe timelines, HLSL fragment and compute shaders, physically based rendering, MIDI, OSC and video input, and C# operators, with export as standalone executables. Version 4.4 (December 2026) renders through Vulkan and runs natively on Linux (x86-64, preview) and Apple Silicon macOS 14+ (early preview); Windows 10/11 remains the main platform, and geometry shaders, Spout, screen capture, H.264 export and executable export are missing or partial elsewhere. MIT; one bundled example font is free for personal use only, NDI needs a separately installed runtime, and the Ableton Link extension is GPL-2.0.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tixl"
+    },
+    {
+      "id": "true-story-video",
+      "name": "True Story Video",
+      "url": "https://github.com/EH-bitcoin/true-story-video",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + Python media checkers",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Explainers"
+      ],
+      "description": "Agent workflow for short factual films built on primary sources: open on a question the picture answers, record the locator, reuse terms and credit for each pivotal shot, write a timed treatment pairing narration with its source, label reconstructions when they first appear, and deliver the MP4 beside an editable ZIP with a clean picture, mix and stems, SRT captions, shot list, sources, credits and an assembly guide. Two Python scripts use FFmpeg to fully decode a film, check size, duration, frame cadence, audio timestamp gaps and SRT timing, extract marked review frames, and test an edit ZIP against its master (the master's SHA-256, ZIP integrity, required files, matching picture timing and the length and non-silence of each audio layer). Sourcing, labelling and rights are instructions, not checks, and the scripts do not judge facts or whether stems match the mix. Includes no renderer or voice; the showcase films use ElevenLabs narration and one AI-generated close-up. Requires Python 3.8+ and FFmpeg; tests run on Windows, macOS and Linux. MIT; example films include CC BY and NASA images credited in their source notes. Single-maintainer project first released December 2026.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#true-story-video"
     },
     {
       "id": "ui-perspective-shots",
@@ -4158,6 +4202,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelfx"
     },
     {
+      "id": "powershot-threejs",
+      "name": "powershot-threejs",
+      "url": "https://github.com/cl0nazepamm/powershot-threejs",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "JavaScript library + Three.js post-processing",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGPU",
+        "Shaders",
+        "Visual Effects"
+      ],
+      "description": "Camera and film emulation passes for the Three.js WebGPU renderer, written in TSL: mid-2000s digicam noise, sharpening and JPEG blocking; VHS and camcorder tape artefacts; a motion-picture negative-to-print chain with per-layer density curves, grain, halation, gate weave and four Kodak stock presets; night-vision, NightShot and near-infrared looks; and a sunlight lens-flare model traced from a lens prescription. Works on rendered scenes or on images and video used as textures. Film mode replaces tone mapping and needs scene-linear input; the full flare model needs WebGPU, with a reduced WebGL2 fallback. Stock responses are the maintainer's models, not verified against film. Requires three r185+; single maintainer since June 2026, and the npm release lags the repository.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#powershot-threejs"
+    },
+    {
       "id": "procedural-art",
       "name": "Procedural Art",
       "url": "https://github.com/dogum/procedural-art",
@@ -4309,6 +4376,26 @@
       "added": "2026-12-02",
       "listed": "2026-12-02",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#shader-skills"
+    },
+    {
+      "id": "sketch-svg-match",
+      "name": "sketch-svg-match",
+      "url": "https://github.com/antfu/sketch-svg-match",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "TypeScript library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "description": "Searches SVG icon collections by freehand sketch, by another SVG or by an already-indexed icon, using classical image descriptors rather than machine learning. A built-in TypeScript rasterizer renders a subset of SVG (paths with arcs, basic shapes, group transforms, fill rules, opacity and luminance masks; not `<use>`, clip paths or stylesheets) to 32×32 bitmaps, extracts outlines so filled and stroked icons compare alike, and scores them with HOG, distance-field, hybrid or dHash descriptors. Indexes build from SVG strings or Iconify JSON and save to a compact binary format; optional matching of horizontal mirrors and 90-degree rotations multiplies query time, and a Web Worker helper builds indexes off the main thread. Runs in browsers and Node.js without runtime dependencies. Extracted from and used by the Icônes icon explorer. Query times and accuracy (18 scripted test sketches) are maintainer-reported. First released December 2026 (0.1.0); single maintainer.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sketch-svg-match"
     },
     {
       "id": "spotkit",
@@ -4516,6 +4603,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-lottie"
     },
     {
+      "id": "textmodejs",
+      "name": "textmode.js",
+      "url": "https://github.com/humanbydefinition/textmode.js",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "JavaScript creative coding library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "WebGL",
+        "Animation",
+        "Generative Art",
+        "Visual Effects"
+      ],
+      "description": "Real-time text-mode graphics library for the browser with a p5.js-style sketch API: per-cell glyphs, character and background colours, rotation and 2D or 3D primitives drawn on a WebGL2 glyph grid, plus layers with 14 blend modes, TTF, OTF and WOFF fonts, bitmap tilesets, image and video conversion to glyphs, custom GLSL shaders, seeded randomness and noise, and mouse, touch and gamepad input. Requires WebGL2 with no fallback. The repository publishes only minified MIT-licensed bundles and 387 example sketches; the TypeScript source is kept private. Export (PNG, SVG, GIF, MP4, text) and filters are separate MIT add-ons, and the textmode.synth.js add-on is AGPL-3.0. Single maintainer; pre-1.0, first released July 2025.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#textmodejs"
+    },
+    {
       "id": "texturecraft",
       "name": "TextureCraft",
       "url": "https://github.com/storytold/texturecraft",
@@ -4630,6 +4740,27 @@
       "added": "2026-12-05",
       "listed": "2026-12-05",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vpype"
+    },
+    {
+      "id": "zigzag",
+      "name": "ZigZag",
+      "url": "https://github.com/simpsoka/zigzag",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Desktop application + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "SVG"
+      ],
+      "description": "Open-source embroidery editor in Rust that turns SVG artwork or traced logo images into machine embroidery, with fill, satin, running, appliqué, cross-stitch and other stitch types, lettering, a stitch-out preview, worksheets, and export to PES, DST, EXP, JEF and VP3. Documents stay SVG with stitch settings stored inside. A built-in MCP server and an agent panel running Claude Code, Codex or Antigravity let agents create and edit designs. Sends to a Brother Skitch over Bluetooth through a reverse-engineered protocol; Wi-Fi sending is maintainer-reported on one Brother model and USB sending is untried on real machines. Windows, macOS and Linux; an optional zigzag.diy account adds sharing and sync. Apache-2.0 without trademark rights; Hershey fonts carry attribution conditions. Public since November 2026 and developed partly with AI coding agents.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#zigzag"
     },
     {
       "id": "accessibility-audit-skill",
@@ -4795,6 +4926,27 @@
       "added": "2026-12-08",
       "listed": "2026-12-08",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bug-echo"
+    },
+    {
+      "id": "buggregator",
+      "name": "Buggregator",
+      "url": "https://github.com/buggregator/server",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Local debugging server + MCP server",
+      "facets": [
+        "MCP server"
+      ],
+      "tags": [
+        "PHP",
+        "Performance",
+        "Debugging"
+      ],
+      "description": "Single Go binary or Docker container that collects what an application sends during development: Sentry SDK errors, traces and logs, Symfony VarDumper and Spatie Ray dumps, Monolog logs, XHProf profiles with call graphs and flame charts, mail caught by a fake SMTP server, and captured, proxied or mocked HTTP requests; an optional Xdebug proxy steps through PHP in the browser without an IDE. A built-in MCP server, off by default, lets coding agents read events, errors, dumps, profiles and traces, manage mock rules and, with the Xdebug proxy, step-debug. Listens on all network interfaces by default, and the HTTP MCP transport has no authentication unless a token is set. VarDumper is not available on native Windows. Rewritten in Go in 2026 with very frequent releases; checks GitHub for updates unless switched off. MIT; the JetBrains plugin is a separate freemium product.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#buggregator"
     },
     {
       "id": "caldo-skills",
@@ -5283,6 +5435,27 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#profiler-md"
     },
     {
+      "id": "redbot",
+      "name": "REDbot",
+      "url": "https://github.com/mnot/redbot",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI + self-hosted web interface",
+      "facets": [
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "Performance",
+        "Debugging"
+      ],
+      "description": "Lint for HTTP resources: fetches a URL and reports protocol and caching problems, including freshness and Cache-Control analysis, and actively tests compression negotiation, ETag and Last-Modified revalidation and range requests; can also check the assets an HTML page links to, with text, explained or HAR output. A public instance runs at redbot.org; a local install (pipx or container) is needed to check localhost or staging servers, and results reflect only the responses REDbot itself receives. Native Windows use is not documented. MIT; maintained since 2008.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#redbot"
+    },
+    {
       "id": "replica",
       "name": "Replica",
       "url": "https://github.com/Jakeschincariol/replica-skill",
@@ -5516,6 +5689,48 @@
       "added": "2026-12-02",
       "listed": "2026-12-02",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blueprint"
+    },
+    {
+      "id": "query-monitor",
+      "name": "Query Monitor",
+      "url": "https://github.com/johnbillion/query-monitor",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "WordPress plugin",
+      "facets": [
+        "Plugin"
+      ],
+      "tags": [
+        "PHP",
+        "WordPress",
+        "Performance",
+        "Debugging"
+      ],
+      "description": "Developer tools panel for WordPress and WooCommerce showing, for each request, database queries with slow, duplicate and failed-query notices and per-plugin totals, PHP errors and Doing It Wrong notices with call stacks, hooks and actions, block editor blocks, enqueued scripts and styles with dependency checks, HTTP API calls, transients, capability checks and redirects, plus REST and Ajax debugging headers, logging and assertions. Version 4 (April 2026) adds a timeline of queries, HTTP calls, errors and logs and exposes the collected data on the page as a JSON object. Full query details need its db.php drop-in; output is shown only to administrators or through an authentication cookie. No AI features. GPL-2.0-or-later; maintained since 2013.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#query-monitor"
+    },
+    {
+      "id": "reprint",
+      "name": "Reprint",
+      "url": "https://github.com/WordPress/reprint",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "WordPress plugin + CLI",
+      "facets": [
+        "CLI",
+        "Plugin"
+      ],
+      "tags": [
+        "WordPress"
+      ],
+      "description": "Official WordPress.org tool that copies a live WordPress site's files and database over HTTP to a local machine or another server. A plugin on the source answers an authorised command-line client (a PHP archive needing no Git or Composer) that streams data without building an archive on the source host, resumes interrupted transfers from saved state, rewrites the site address in the database and stylesheets, imports into MySQL or SQLite and can generate a PHP built-in server, nginx or Playground CLI runtime. Copies run one way and are not a coordinated snapshot: repeating a database pull replaces local changes, and the copy keeps live mail, payment and scheduled-job connections until changed. Whole multisite networks are not supported, and Cloudflare browser challenges stop a transfer. Native Windows PHP runs only the step-by-step pull commands; push and the Playground runtime need WSL, macOS or Linux. Pre-1.0, first released in 2026. GPL-2.0-or-later.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#reprint"
     },
     {
       "id": "wordpress-devkit",

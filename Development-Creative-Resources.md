@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-10"
+updated: "2026-12-11"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 9 December 2026
+**Last updated:** 11 December 2026
 
 ## Contents
 
@@ -287,6 +287,18 @@ Produces illustrated narrative and explanatory videos with storyboard approval, 
 Tags: Animation, Illustration, Explainers  
 Added: 2026-11-27  
 GitHub: <https://github.com/kaomei/stickman-video-director>
+
+**TiXL** · `Desktop application + realtime motion graphics toolkit`  
+Open-source node-based tool, formerly Tooll3, for realtime motion graphics and audio-reactive visuals, combining procedural operator graphs, keyframe timelines, HLSL fragment and compute shaders, physically based rendering, MIDI, OSC and video input, and C# operators, with export as standalone executables. Version 4.4 (December 2026) renders through Vulkan and runs natively on Linux (x86-64, preview) and Apple Silicon macOS 14+ (early preview); Windows 10/11 remains the main platform, and geometry shaders, Spout, screen capture, H.264 export and executable export are missing or partial elsewhere. MIT; one bundled example font is free for personal use only, NDI needs a separately installed runtime, and the Ableton Link extension is GPL-2.0.  
+Tags: Shaders, Animation, Procedural Generation, Visual Effects, Audio  
+Added: 2026-12-11  
+GitHub: <https://github.com/tixl3d/tixl>
+
+**True Story Video** · `Skill + Python media checkers`  
+Agent workflow for short factual films built on primary sources: open on a question the picture answers, record the locator, reuse terms and credit for each pivotal shot, write a timed treatment pairing narration with its source, label reconstructions when they first appear, and deliver the MP4 beside an editable ZIP with a clean picture, mix and stems, SRT captions, shot list, sources, credits and an assembly guide. Two Python scripts use FFmpeg to fully decode a film, check size, duration, frame cadence, audio timestamp gaps and SRT timing, extract marked review frames, and test an edit ZIP against its master (the master's SHA-256, ZIP integrity, required files, matching picture timing and the length and non-silence of each audio layer). Sourcing, labelling and rights are instructions, not checks, and the scripts do not judge facts or whether stems match the mix. Includes no renderer or voice; the showcase films use ElevenLabs narration and one AI-generated close-up. Requires Python 3.8+ and FFmpeg; tests run on Windows, macOS and Linux. MIT; example films include CC BY and NASA images credited in their source notes. Single-maintainer project first released December 2026.  
+Tags: FFmpeg, Explainers  
+Added: 2026-12-11  
+GitHub: <https://github.com/EH-bitcoin/true-story-video>
 
 **UI Perspective Shots** · `Skill + JavaScript rendering toolkit`  
 Creates cinematic stills and videos from existing web interfaces using their HTML, CSS, and fonts, with perspective transforms, camera motion, lighting, depth of field, and deterministic rendering. Includes reference-motion measurement and H.264 export; requires Node.js 18+, Chrome, Playwright, Python, and FFmpeg. Avoid capturing sensitive client data.  
@@ -1139,6 +1151,12 @@ Tags: JavaScript, Pixel Art, Visual Effects, Games
 Added: 2026-11-20  
 GitHub: <https://github.com/patch-gg/pixelfx>
 
+**powershot-threejs** · `JavaScript library + Three.js post-processing`  
+Camera and film emulation passes for the Three.js WebGPU renderer, written in TSL: mid-2000s digicam noise, sharpening and JPEG blocking; VHS and camcorder tape artefacts; a motion-picture negative-to-print chain with per-layer density curves, grain, halation, gate weave and four Kodak stock presets; night-vision, NightShot and near-infrared looks; and a sunlight lens-flare model traced from a lens prescription. Works on rendered scenes or on images and video used as textures. Film mode replaces tone mapping and needs scene-linear input; the full flare model needs WebGPU, with a reduced WebGL2 fallback. Stock responses are the maintainer's models, not verified against film. Requires three r185+; single maintainer since June 2026, and the npm release lags the repository.  
+Tags: JavaScript, Three.js, WebGPU, Shaders, Visual Effects  
+Added: 2026-12-11  
+GitHub: <https://github.com/cl0nazepamm/powershot-threejs>
+
 **Procedural Art** · `Skill collection + Python rendering and painting engines`  
 Code-driven landscape and painting workflows with procedural terrain, spectral pigment mixing, bristle strokes, watercolor washes, paper texture, and temporally coherent animated paintings. Includes Python implementations and rendered examples without image-generation models; physical fidelity and rendering performance remain unverified.  
 Tags: Python, Animation, Illustration, Procedural Generation, Generative Art  
@@ -1180,6 +1198,12 @@ Reusable GLSL functions, interactive WebGL2 studies, WebGPU environments, shader
 Tags: WebGL, WebGPU, Shaders, Procedural Generation, Generative Art, Visual Effects  
 Added: 2026-12-02  
 GitHub: <https://github.com/gokayfem/shader-skills>
+
+**sketch-svg-match** · `TypeScript library`  
+Searches SVG icon collections by freehand sketch, by another SVG or by an already-indexed icon, using classical image descriptors rather than machine learning. A built-in TypeScript rasterizer renders a subset of SVG (paths with arcs, basic shapes, group transforms, fill rules, opacity and luminance masks; not `<use>`, clip paths or stylesheets) to 32×32 bitmaps, extracts outlines so filled and stroked icons compare alike, and scores them with HOG, distance-field, hybrid or dHash descriptors. Indexes build from SVG strings or Iconify JSON and save to a compact binary format; optional matching of horizontal mirrors and 90-degree rotations multiplies query time, and a Web Worker helper builds indexes off the main thread. Runs in browsers and Node.js without runtime dependencies. Extracted from and used by the Icônes icon explorer. Query times and accuracy (18 scripted test sketches) are maintainer-reported. First released December 2026 (0.1.0); single maintainer.  
+Tags: JavaScript, TypeScript  
+Added: 2026-12-11  
+GitHub: <https://github.com/antfu/sketch-svg-match>
 
 **Spotkit** · `Skill`  
 Produces editable SVG spot illustrations from 12 defined layouts, with a design specification, examples, and validation scripts for consistent illustration sets.  
@@ -1235,6 +1259,12 @@ Tags: Animation
 Added: 2026-12-01  
 GitHub: <https://github.com/diffusionstudio/lottie>
 
+**textmode.js** · `JavaScript creative coding library`  
+Real-time text-mode graphics library for the browser with a p5.js-style sketch API: per-cell glyphs, character and background colours, rotation and 2D or 3D primitives drawn on a WebGL2 glyph grid, plus layers with 14 blend modes, TTF, OTF and WOFF fonts, bitmap tilesets, image and video conversion to glyphs, custom GLSL shaders, seeded randomness and noise, and mouse, touch and gamepad input. Requires WebGL2 with no fallback. The repository publishes only minified MIT-licensed bundles and 387 example sketches; the TypeScript source is kept private. Export (PNG, SVG, GIF, MP4, text) and filters are separate MIT add-ons, and the textmode.synth.js add-on is AGPL-3.0. Single maintainer; pre-1.0, first released July 2025.  
+Tags: JavaScript, WebGL, Animation, Generative Art, Visual Effects  
+Added: 2026-12-11  
+GitHub: <https://github.com/humanbydefinition/textmode.js>
+
 **TextureCraft** · `Desktop application + CLI + MCP server`  
 Rust-based 3D texture-painting application with layered PBR materials, masks, procedural brushes, UV-seam painting, map baking, model imports, and texture or textured-model exports. Supports programmatic editing through a CLI, JSON commands, and MCP. Release packages are published for Windows, macOS, Linux, and FreeBSD, with a WebAssembly browser build; GPU performance, installation, and MCP interoperability remain independently untested.  
 Tags: Procedural Generation  
@@ -1265,6 +1295,12 @@ Tags: Python, SVG, Generative Art
 Added: 2026-12-05  
 GitHub: <https://github.com/abey79/vpype>
 
+
+**ZigZag** · `Desktop application + CLI + MCP server`  
+Open-source embroidery editor in Rust that turns SVG artwork or traced logo images into machine embroidery, with fill, satin, running, appliqué, cross-stitch and other stitch types, lettering, a stitch-out preview, worksheets, and export to PES, DST, EXP, JEF and VP3. Documents stay SVG with stitch settings stored inside. A built-in MCP server and an agent panel running Claude Code, Codex or Antigravity let agents create and edit designs. Sends to a Brother Skitch over Bluetooth through a reverse-engineered protocol; Wi-Fi sending is maintainer-reported on one Brother model and USB sending is untried on real machines. Windows, macOS and Linux; an optional zigzag.diy account adds sharing and sync. Apache-2.0 without trademark rights; Hershey fonts carry attribution conditions. Public since November 2026 and developed partly with AI coding agents.  
+Tags: SVG  
+Added: 2026-12-11  
+GitHub: <https://github.com/simpsoka/zigzag>
 
 ## Software Development & Code Quality
 
@@ -1315,6 +1351,12 @@ Post-fix review workflow for Claude Code and Codex that infers the pattern of a 
 Tags: Code Quality  
 Added: 2026-12-08  
 GitHub: <https://github.com/Terryc21/bug-echo>
+
+**Buggregator** · `Local debugging server + MCP server`  
+Single Go binary or Docker container that collects what an application sends during development: Sentry SDK errors, traces and logs, Symfony VarDumper and Spatie Ray dumps, Monolog logs, XHProf profiles with call graphs and flame charts, mail caught by a fake SMTP server, and captured, proxied or mocked HTTP requests; an optional Xdebug proxy steps through PHP in the browser without an IDE. A built-in MCP server, off by default, lets coding agents read events, errors, dumps, profiles and traces, manage mock rules and, with the Xdebug proxy, step-debug. Listens on all network interfaces by default, and the HTTP MCP transport has no authentication unless a token is set. VarDumper is not available on native Windows. Rewritten in Go in 2026 with very frequent releases; checks GitHub for updates unless switched off. MIT; the JetBrains plugin is a separate freemium product.  
+Tags: PHP, Performance, Debugging  
+Added: 2026-12-11  
+GitHub: <https://github.com/buggregator/server>
 
 **Caldo Skills** · `Skill collection`  
 Two focused skills for identifying unnecessary architectural complexity and low-value tests. Use as a review workflow with explicit approval before refactoring or deleting tests.  
@@ -1454,6 +1496,12 @@ Tags: Performance, Debugging
 Added: 2026-12-10  
 GitHub: <https://github.com/TomerAberbach/profiler-md>
 
+**REDbot** · `CLI + self-hosted web interface`  
+Lint for HTTP resources: fetches a URL and reports protocol and caching problems, including freshness and Cache-Control analysis, and actively tests compression negotiation, ETag and Last-Modified revalidation and range requests; can also check the assets an HTML page links to, with text, explained or HAR output. A public instance runs at redbot.org; a local install (pipx or container) is needed to check localhost or staging servers, and results reflect only the responses REDbot itself receives. Native Windows use is not documented. MIT; maintained since 2008.  
+Tags: Performance, Debugging  
+Added: 2026-12-11  
+GitHub: <https://github.com/mnot/redbot>
+
 **Replica** · `Skill collection + Claude plugin + Python utilities`  
 Eleven skills that study an existing app from public pages, screenshots, store listings, and your own account, then plan, rebuild, test, score parity against the original, rebrand, and prepare the launch of a clean-room version. Includes standard-library Python 3.8+ tools for layout diffs, parity scores, and leftover-branding sweeps. The maintainer states that it rebuilds features and flows, not code, assets, or content; trademark and legal checks remain the user's responsibility.  
 Tags: Reference Reconstruction, Testing  
@@ -1522,6 +1570,18 @@ Official WordPress skill for creating and validating declarative JSON blueprints
 Tags: WordPress  
 Added: 2026-12-02  
 GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md>
+
+**Query Monitor** · `WordPress plugin`  
+Developer tools panel for WordPress and WooCommerce showing, for each request, database queries with slow, duplicate and failed-query notices and per-plugin totals, PHP errors and Doing It Wrong notices with call stacks, hooks and actions, block editor blocks, enqueued scripts and styles with dependency checks, HTTP API calls, transients, capability checks and redirects, plus REST and Ajax debugging headers, logging and assertions. Version 4 (April 2026) adds a timeline of queries, HTTP calls, errors and logs and exposes the collected data on the page as a JSON object. Full query details need its db.php drop-in; output is shown only to administrators or through an authentication cookie. No AI features. GPL-2.0-or-later; maintained since 2013.  
+Tags: PHP, WordPress, Performance, Debugging  
+Added: 2026-12-11  
+GitHub: <https://github.com/johnbillion/query-monitor>
+
+**Reprint** · `WordPress plugin + CLI`  
+Official WordPress.org tool that copies a live WordPress site's files and database over HTTP to a local machine or another server. A plugin on the source answers an authorised command-line client (a PHP archive needing no Git or Composer) that streams data without building an archive on the source host, resumes interrupted transfers from saved state, rewrites the site address in the database and stylesheets, imports into MySQL or SQLite and can generate a PHP built-in server, nginx or Playground CLI runtime. Copies run one way and are not a coordinated snapshot: repeating a database pull replaces local changes, and the copy keeps live mail, payment and scheduled-job connections until changed. Whole multisite networks are not supported, and Cloudflare browser challenges stop a transfer. Native Windows PHP runs only the step-by-step pull commands; push and the Playground runtime need WSL, macOS or Linux. Pre-1.0, first released in 2026. GPL-2.0-or-later.  
+Tags: WordPress  
+Added: 2026-12-11  
+GitHub: <https://github.com/WordPress/reprint>
 
 **WordPress DevKit** · `Skill collection + agent plugins + Python tooling`  
 Evidence-based WordPress engineering workflows covering ACF, administration interfaces, migrations, inherited websites, PHP analysis, performance, security, and accessibility. Separates confirmed findings from suspected problems and unexecuted checks, with approval boundaries for implementation and deployment. Published installation and runtime tests do not establish universal reliability; diagnostic tools are separate dependencies and review restrictions are procedural.  

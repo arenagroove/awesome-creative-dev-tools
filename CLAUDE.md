@@ -51,7 +51,7 @@ The curator supplies an updated copy of the archive, usually a dated file in the
 
 1. Compare it with `HEAD`: new, changed, moved and removed entries. Report changes to existing entries that the request does not mention before going on.
 2. Verify the new and changed entries and report an acceptance decision for each new resource (above). Integrate only what the curator approves.
-3. Replace `Development-Creative-Resources.md` with it, then re-apply any ordering-only fixes. Check `updated:` in the front matter.
+3. Replace `Development-Creative-Resources.md` with it, then re-apply any ordering-only fixes. Set the publication date in both places: `updated:` in the front matter and the visible `**Last updated:**` line, which is written by hand (`validate.py` fails when they differ).
 4. `python scripts/validate.py --release --expect <resources> <discovery sources>`: no errors; read the warnings.
 5. `python scripts/build.py`, then `python scripts/build.py --check`.
 6. Check the totals against the expected ones: resources, discovery sources, categories, per-category counts, tags and tag assignments, Added dates, no duplicate names or addresses. `docs/resources.json` has them all.

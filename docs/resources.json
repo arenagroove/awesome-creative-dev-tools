@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 326,
+    "resources": 327,
     "categories": 11,
     "discovery_sources": 12
   },
@@ -42,7 +42,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 29
+      "count": 30
     },
     {
       "id": "browser-inspection--automation",
@@ -1850,6 +1850,28 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#reference-to-game"
+    },
+    {
+      "id": "samnang-aing-agent-skills",
+      "name": "Samnang Aing Agent Skills",
+      "url": "https://github.com/Sam1983Aing/agent-skills",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill collection + working demos",
+      "facets": [
+        "Skill collection"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "Animation",
+        "Typography"
+      ],
+      "description": "26 skills for Claude Code and Codex, each extracted from one technique of the author's own landing pages and grouped by the part of the page it changes: kinetic headlines, 3D product scenes, scroll pacing, small interface details, a Web Audio scroll soundtrack and loaders. Examples include a luxury watch built entirely in Three.js code with no model file, a scroll-driven flight through an exploded view, a page-turning 3D book, held scroll rests between chapters and a loader that hands over to the 3D hero. Every skill has a single-file demo styled like its source page, minimal, recreate and remix prompts, and a check script that measures the mechanism in headless Chrome; a source file records how each was built and judged, including the author's blind-review scores below his own target. Skills need nothing installed; the 3D demos load three.js r180 from unpkg, and the checks need Node.js 22+ and Chrome. Most source pages are not yet published. Single author since December 2026, with every commit co-authored by Claude; layout follows Meng To Skills. MIT.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#samnang-aing-agent-skills"
     },
     {
       "id": "scroll-craft",

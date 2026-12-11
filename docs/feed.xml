@@ -12,7 +12,7 @@
 <title>Catalogue updated 11 December 2026</title>
 <updated>2026-12-11T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>326 resources in 11 categories, plus 12 discovery sources.</summary>
+<summary>327 resources in 11 categories, plus 12 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#api-anything</id>
@@ -90,6 +90,13 @@
 <updated>2026-12-11T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#reprint"/>
 <summary>WordPress plugin + CLI. Official WordPress.org tool that copies a live WordPress site&#x27;s files and database over HTTP to a local machine or another server. A plugin on the source answers an authorised command-line client (a PHP archive needing no Git or Composer) that streams data without building an archive on the source host, resumes interrupted transfers from saved state, rewrites the site address in the database and stylesheets, imports into MySQL or SQLite and can generate a PHP built-in server, nginx or Playground CLI runtime. Copies run one way and are not a coordinated snapshot: repeating a database pull replaces local changes, and the copy keeps live mail, payment and scheduled-job connections until changed. Whole multisite networks are not supported, and Cloudflare browser challenges stop a transfer. Native Windows PHP runs only the step-by-step pull commands; push and the Playground runtime need WSL, macOS or Linux. Pre-1.0, first released in 2026. GPL-2.0-or-later.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#samnang-aing-agent-skills</id>
+<title>Samnang Aing Agent Skills — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#samnang-aing-agent-skills"/>
+<summary>Skill collection + working demos. 26 skills for Claude Code and Codex, each extracted from one technique of the author&#x27;s own landing pages and grouped by the part of the page it changes: kinetic headlines, 3D product scenes, scroll pacing, small interface details, a Web Audio scroll soundtrack and loaders. Examples include a luxury watch built entirely in Three.js code with no model file, a scroll-driven flight through an exploded view, a page-turning 3D book, held scroll rests between chapters and a loader that hands over to the 3D hero. Every skill has a single-file demo styled like its source page, minimal, recreate and remix prompts, and a check script that measures the mechanism in headless Chrome; a source file records how each was built and judged, including the author&#x27;s blind-review scores below his own target. Skills need nothing installed; the 3D demos load three.js r180 from unpkg, and the checks need Node.js 22+ and Chrome. Most source pages are not yet published. Single author since December 2026, with every commit co-authored by Claude; layout follows Meng To Skills. MIT.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#sketch-svg-match</id>
@@ -356,12 +363,5 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#design-mode"/>
 <summary>Browser extension + MCP server + CLI. Browser extension for visually editing rendered websites (CSS properties, typography, spacing, layout, text, DOM elements and CSS custom-property design tokens), then handing the changes to a coding agent as selector-level old and new values through Markdown, CSS, SCSS, Tailwind or JSX exports, or MCP tools. Browser edits are previews, not source changes. Works in Chromium browsers, Firefox 140+ and Safari on Mac (temporary manual install); pop-out, Picture-in-Picture and the screen eyedropper are Chromium-only. MCP defaults to the maintainer&#x27;s hosted Cloud relay, which caps daily tool calls; Local MCP requires a repository checkout, and Copy as Prompt needs no connection. Release builds send usage analytics with a persistent installation ID, with no off switch on Chrome or Safari, and the extension can access every page.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#geolibre</id>
-<title>GeoLibre — 3D &amp; Technical Visualization</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#geolibre"/>
-<summary>Application + Python library + CLI + MCP server + skills. Open-source GIS that runs in the browser, as a Windows, macOS and Linux desktop app, on Android and iOS, and in Jupyter, with MapLibre, Cesium, Mapbox or ArcGIS rendering, over 1,000 in-browser geoprocessing tools, CityJSON city models, 3D Tiles and I3S scene layers, story maps, print layouts, and editable JSON projects with reactive parameter controls. A Python library, an MCP server and two agent skills author projects; a headless CLI renders a project&#x27;s inline GeoJSON layers (no basemap or rasters) to PNG, SVG, GeoPDF or an atlas, and diffs projects structurally or pixel by pixel. HTML export embeds the hosted or a self-hosted GeoLibre viewer in an iframe, so it needs network access. The default basemap needs no key; the Mapbox renderer needs a Mapbox token and Google 3D Tiles a Google Maps key, and the optional AI assistant needs your own provider key.</summary>
 </entry>
 </feed>

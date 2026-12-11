@@ -521,6 +521,12 @@ Tags: Three.js, Games, Reference Reconstruction
 Added: 2026-11-29  
 GitHub: <https://github.com/gokayfem/reference-to-game>
 
+**Samnang Aing Agent Skills** · `Skill collection + working demos`  
+26 skills for Claude Code and Codex, each extracted from one technique of the author's own landing pages and grouped by the part of the page it changes: kinetic headlines, 3D product scenes, scroll pacing, small interface details, a Web Audio scroll soundtrack and loaders. Examples include a luxury watch built entirely in Three.js code with no model file, a scroll-driven flight through an exploded view, a page-turning 3D book, held scroll rests between chapters and a loader that hands over to the 3D hero. Every skill has a single-file demo styled like its source page, minimal, recreate and remix prompts, and a check script that measures the mechanism in headless Chrome; a source file records how each was built and judged, including the author's blind-review scores below his own target. Skills need nothing installed; the 3D demos load three.js r180 from unpkg, and the checks need Node.js 22+ and Chrome. Most source pages are not yet published. Single author since December 2026, with every commit co-authored by Claude; layout follows Meng To Skills. MIT.  
+Tags: JavaScript, Three.js, Animation, Typography  
+Added: 2026-12-11  
+GitHub: <https://github.com/Sam1983Aing/agent-skills>
+
 **Scroll Craft** · `Skill + Claude plugin`  
 Creates scroll-driven web experiences with reusable vanilla JS/CSS techniques for pinned scenes, transitions, video scrubbing, and browser-based visual checks.  
 Tags: JavaScript, CSS, Animation  

@@ -5,7 +5,7 @@
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
 Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder · Less Rain GmbH.  
-**326 resources · 11 categories · 12 discovery sources · updated 11 December 2026**
+**327 resources · 11 categories · 12 discovery sources · updated 11 December 2026**
 
 [Searchable catalogue](https://arenagroove.github.io/awesome-creative-dev-tools/) · [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json) · [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml) · [Canonical source](Development-Creative-Resources.md) · [How resources are chosen](ABOUT.md)
 
@@ -15,7 +15,7 @@ Descriptions are based on each project's published documentation and source. The
 
 - [Video & Motion Production](#video--motion-production) (48)
 - [Audio & Sound Design](#audio--sound-design) (6)
-- [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (29)
+- [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (30)
 - [Browser Inspection & Automation](#browser-inspection--automation) (15)
 - [3D & Technical Visualization](#3d--technical-visualization) (59)
 - [Design & Visual Effects](#design--visual-effects) (54)
@@ -111,6 +111,7 @@ Descriptions are based on each project's published documentation and source. The
 - [REA Games](https://github.com/erkamyaman/rea-games) `Skill + behavioral verification toolkit` — Reverse-engineers game rules and recorded behavior into specifications and reimplementations in JavaScript, Rust, or Godot, then compares internal state to identify mismatches. Demonstrated on relatively simple games.
 - [reanimate](https://github.com/NiazMorshed2007/reanimate) `Skill` — Records a browser animation, recreates its motion in code, and compares the result frame by frame.
 - [Reference to Game](https://github.com/gokayfem/reference-to-game) `Skill + Python toolkit + Three.js examples` — Guides development of playable games from visual references, with four runnable Three.js examples, source assets, and visual comparisons. Existing examples do not require generation credentials; new asset generation may require paid fal.ai services. Not automatic image-to-game conversion.
+- [Samnang Aing Agent Skills](https://github.com/Sam1983Aing/agent-skills) `Skill collection + working demos` — 26 skills for Claude Code and Codex, each extracted from one technique of the author's own landing pages and grouped by the part of the page it changes: kinetic headlines, 3D product scenes, scroll pacing, small interface details, a Web Audio scroll soundtrack and loaders. Examples include a luxury watch built entirely in Three.js code with no model file, a scroll-driven flight through an exploded view, a page-turning 3D book, held scroll rests between chapters and a loader that hands over to the 3D hero. Every skill has a single-file demo styled like its source page, minimal, recreate and remix prompts, and a check script that measures the mechanism in headless Chrome; a source file records how each was built and judged, including the author's blind-review scores below his own target. Skills need nothing installed; the 3D demos load three.js r180 from unpkg, and the checks need Node.js 22+ and Chrome. Most source pages are not yet published. Single author since December 2026, with every commit co-authored by Claude; layout follows Meng To Skills. MIT.
 - [Scroll Craft](https://github.com/nateherkai/scroll-craft) `Skill + Claude plugin` — Creates scroll-driven web experiences with reusable vanilla JS/CSS techniques for pinned scenes, transitions, video scrubbing, and browser-based visual checks.
 - [Scroll Views](https://github.com/0x0pharaoh/scroll-view-skill) `Skill + Claude plugin` — Converts video or image sequences into scroll-controlled web presentations with FFmpeg frame preparation, frame-count checks, and a vanilla JavaScript scrub engine.
 - [Snow D3](https://github.com/jiannanya/snow-d3) `Skill` — D3.js visualization skill with 30 standalone HTML examples for interactive charts, force graphs, Sankey diagrams, Voronoi, and transitions; early-stage repository.

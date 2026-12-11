@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 317,
+    "resources": 326,
     "categories": 11,
     "discovery_sources": 12
   },
@@ -32,7 +32,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 47
+      "count": 48
     },
     {
       "id": "audio--sound-design",
@@ -47,27 +47,27 @@
     {
       "id": "browser-inspection--automation",
       "name": "Browser Inspection & Automation",
-      "count": 13
+      "count": 15
     },
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 57
+      "count": 59
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 53
+      "count": 54
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 43
+      "count": 45
     },
     {
       "id": "wordpress-development",
       "name": "WordPress Development",
-      "count": 26
+      "count": 27
     },
     {
       "id": "agent-systems--skill-management",
@@ -419,6 +419,31 @@
       "added": "2026-11-27",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#film-director"
+    },
+    {
+      "id": "higgsfield-video-engineer",
+      "name": "Higgsfield Video Engineer",
+      "url": "https://github.com/higgsfield-ai/higgsfield-video-engineer",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + WebGPU path tracer + example film",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "JavaScript",
+        "WebGPU",
+        "FFmpeg",
+        "Animation",
+        "Procedural Generation",
+        "Visual Effects",
+        "Audio"
+      ],
+      "description": "Agent skill for short films written as code: models, rigs, animation, cameras and lights are JavaScript modules, each frame a deterministic function of its number, rendered by the project's own offline WGSL path tracer in headless Chrome. The renderer has SAH BVHs, Sobol sampling with next-event estimation and multiple importance sampling, glass, fabric-sheen and translucent materials, fog and smoke volumes, depth of field, motion blur, an à-trous denoiser and AgX tone mapping; Three.js is not used. Includes a music beat-map analyser, synthesised sound effects, FFmpeg encoding and a complete 20-second example film; finished frames are kept as files, so renders resume and single frames can be redone. Runs locally without an account; optional Runpod GPU rental needs a Runpod account. The workflow uses generated concept images and music as references; the example's are not included, and it encodes with sound effects only. Requires Node.js 22.12+, Chrome with a hardware WebGPU adapter and Bash. About 43 s per 1440×1080 frame on an M4 Max is maintainer-reported; the craft materials are approximations and the denoiser is spatial only. Four commits in October 2026, none since. MIT; example font under the SIL Open Font License.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#higgsfield-video-engineer"
     },
     {
       "id": "hyperframes",
@@ -2031,6 +2056,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agent-browser"
     },
     {
+      "id": "api-anything",
+      "name": "API Anything",
+      "url": "https://github.com/goodnight000/api-anything",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "CLI + MCP server + Node.js library + skill",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Agent Efficiency"
+      ],
+      "description": "Learns reusable read operations from a website's own data requests, captured in headless Chromium for two example inputs or read from a HAR file, without a language model; calls use plain HTTP where the site allows and fall back to the browser. Operations that stop working are re-learned and kept after a successful replay, which does not prove the result correct. Generates typed TypeScript clients for reads and OpenAPI 3.1 for its own local HTTP wrapper. Signed-in use decrypts browser cookies on macOS and Linux after a first confirmation, or attaches to a running Chrome; on Windows it uses a login window. Sessions are encrypted with the OS key store. Searches go to the maintainer's shared catalogue unless local-only mode is on, and shared operations are promoted by other installs' reports rather than review. Writes are off by default. Many sites' terms restrict automated access. Requires Node.js 22.13+; CI runs on Linux only. MIT; one main maintainer since September 2026.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#api-anything"
+    },
+    {
       "id": "browser-harness",
       "name": "Browser Harness",
       "url": "https://github.com/browser-use/browser-harness",
@@ -2191,6 +2239,26 @@
       "added": "2026-12-01",
       "listed": "2026-12-01",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#public-browser"
+    },
+    {
+      "id": "trace-engine-cli",
+      "name": "trace-engine-cli",
+      "url": "https://github.com/ChromeDevTools/trace-engine-cli",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "CLI tool",
+      "facets": [
+        "CLI"
+      ],
+      "tags": [
+        "Performance",
+        "Debugging"
+      ],
+      "description": "Analyses saved Chromium performance traces with Chrome DevTools' own trace engine and returns compact summaries for coding agents: an overview with Core Web Vitals and main-thread time, then follow-up commands for DevTools insights, long tasks, CPU profiles, interactions, layout shifts, network requests and navigations, a diff of two time windows, and search across many trace files. TOON, Markdown or JSON output. Reads existing traces only; recording is done in DevTools or over CDP. Early release (0.3) from the Chrome DevTools team; requires Node.js 22.17+, Windows use is not documented, and token savings are maintainer-reported. Apache-2.0.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#trace-engine-cli"
     },
     {
       "id": "tuppence",
@@ -2795,6 +2863,28 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#machine-skill"
     },
     {
+      "id": "manifold",
+      "name": "Manifold",
+      "url": "https://github.com/elalish/manifold",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "C++ geometry library + JavaScript and Python bindings + browser modelling app",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "CAD"
+      ],
+      "description": "Geometry library for solid triangle meshes whose Boolean operations are designed to always return manifold output, with OpenSCAD-style constructors, extrusion and revolve, signed-distance level sets, hulls, Minkowski sums, slicing, smooth refinement, simplification and ray casts, and vertex properties carried through operations for materials and provenance. Ships C++, WebAssembly (manifold-3d, with TypeScript types) and Python (manifold3d) packages, and ManifoldCAD.org, a browser modelling app scripted in JavaScript or TypeScript. Used by OpenSCAD and Blender. Input meshes must already be manifold. Version 4.0 (December 2026) changes several APIs, some silently; see the migration guide. Apache-2.0.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#manifold"
+    },
+    {
       "id": "molecular-animation",
       "name": "Molecular Animation",
       "url": "https://github.com/AmadeusBio-ai/Molecular_Animation",
@@ -3257,6 +3347,27 @@
       "added": "2026-12-09",
       "listed": "2026-12-09",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#three-avbd"
+    },
+    {
+      "id": "three-gpu-pathtracer",
+      "name": "three-gpu-pathtracer",
+      "url": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "JavaScript library + React Three Fiber components",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGPU"
+      ],
+      "description": "Progressive physically based path tracer for three.js scenes, rebuilt in December 2026 on WebGPU compute with three-mesh-bvh: megakernel and wavefront modes, multiple importance sampling for environment and analytic lights, emissive geometry sampled through a light tree, MeshPhysicalMaterial features including transmission with dispersion, subsurface, clearcoat, sheen, iridescence and anisotropy, TSL node materials, depth of field and equirectangular cameras. Denoising through oidn-webgpu and FSR upscaling are optional. Requires WebGPU; version 0.0.29 removed the WebGL path tracer, and the README warns that the WebGPU version is not yet stable and depends on three-mesh-bvh APIs that may change. Pre-1.0; most recent commits are co-authored with Claude. MIT.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#three-gpu-pathtracer"
     },
     {
       "id": "threejs-architecture-effects",
@@ -4742,6 +4853,25 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vpype"
     },
     {
+      "id": "wasm-vips",
+      "name": "wasm-vips",
+      "url": "https://github.com/kleisauke/wasm-vips",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "JavaScript library (WebAssembly)",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "description": "libvips compiled to WebAssembly for browsers, Node.js and Deno: operations are chained into a pipeline that runs only when written out, streaming the image through in parallel sections instead of holding it whole in memory. Exposes libvips resizing, colour management, compositing, convolution and format conversion with TypeScript declarations; reads and writes JPEG, PNG, WebP, GIF, TIFF and Ultra HDR, with JPEG XL and AVIF/HEIF in separately loaded modules. In browsers it needs SharedArrayBuffer, so pages must be cross-origin isolated with COOP and COEP headers; memory is capped at 2 GiB. Still described as early development; single maintainer. MIT, with bundled LGPL-3.0 libraries (libvips, GLib, libheif, libexif).",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wasm-vips"
+    },
+    {
       "id": "zigzag",
       "name": "ZigZag",
       "url": "https://github.com/simpsoka/zigzag",
@@ -5311,6 +5441,27 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#mint"
     },
     {
+      "id": "mitmproxy",
+      "name": "mitmproxy",
+      "url": "https://github.com/mitmproxy/mitmproxy",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Intercepting proxy + CLI + web interface",
+      "facets": [
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "Python",
+        "Debugging"
+      ],
+      "description": "Intercepting HTTPS proxy for inspecting, modifying, replaying and scripting traffic from browsers, mobile devices and native applications, with a console interface, a command-line dumper and a web interface, HTTP/1, HTTP/2, HTTP/3 and WebSocket support, HAR export and Python addons for rewriting, mocking and analysis. Besides regular, reverse, upstream and SOCKS proxying it can capture traffic per process on the same machine, or from devices through WireGuard. HTTPS interception requires installing its certificate authority on the client. Windows installer available; local capture is unsupported under WSL. MIT; long-established and actively maintained.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#mitmproxy"
+    },
+    {
       "id": "modern-web-guidance",
       "name": "Modern Web Guidance",
       "url": "https://github.com/GoogleChrome/modern-web-guidance",
@@ -5433,6 +5584,28 @@
       "added": "2026-12-10",
       "listed": "2026-12-10",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#profiler-md"
+    },
+    {
+      "id": "psalm",
+      "name": "Psalm",
+      "url": "https://github.com/vimeo/psalm",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "PHP static analyzer + MCP server + skill + language server",
+      "facets": [
+        "Skill",
+        "MCP server"
+      ],
+      "tags": [
+        "PHP",
+        "Security",
+        "Code Quality"
+      ],
+      "description": "PHP static analyzer whose version 7 runs taint (security) analysis by default alongside type checking, with graph-based dead-code detection and taint kinds such as LLM prompt injection. Ships psalm-mcp, an MCP server that keeps the codebase in memory and gives agents checks, inferred types, references, symbol search, cross-file taint traces and issue explanations, with fixes, renames and moves returned as previews and written only through a separate apply tool; a bundled skill and agent plugins also start the language server. Requires 64-bit PHP 8.2–8.6; on Windows the MCP server handles one call at a time. No WordPress-specific support is documented. Version 7 was released in November 2026 with frequent releases since. MIT.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#psalm"
     },
     {
       "id": "redbot",
@@ -5689,6 +5862,30 @@
       "added": "2026-12-02",
       "listed": "2026-12-02",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blueprint"
+    },
+    {
+      "id": "plugin-check",
+      "name": "Plugin Check",
+      "url": "https://github.com/WordPress/plugin-check",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "WordPress plugin + WP-CLI command",
+      "facets": [
+        "CLI",
+        "Plugin"
+      ],
+      "tags": [
+        "PHP",
+        "WordPress",
+        "Performance",
+        "Security",
+        "Code Quality"
+      ],
+      "description": "Official WordPress.org tool that runs most of the automated checks used to review new plugin submissions, from the admin screen or wp plugin check: directory requirements (readme and headers, prefixing, obfuscation, direct file access, updaters, trademarks, minimum WordPress function versions), security sniffs for late escaping, nonces, database queries and redirects, internationalization, and runtime checks of enqueued scripts and styles. Optional AI review of likely false positives and an AI plugin-name checker need WordPress AI connectors and a model provider. Not a replacement for manual review or a security audit. Requires WordPress 6.3+ and PHP 7.4+. GPLv2 or later.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#plugin-check"
     },
     {
       "id": "query-monitor",

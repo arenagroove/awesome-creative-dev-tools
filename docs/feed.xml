@@ -12,7 +12,14 @@
 <title>Catalogue updated 11 December 2026</title>
 <updated>2026-12-11T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>317 resources in 11 categories, plus 12 discovery sources.</summary>
+<summary>326 resources in 11 categories, plus 12 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#api-anything</id>
+<title>API Anything — Browser Inspection &amp; Automation</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#api-anything"/>
+<summary>CLI + MCP server + Node.js library + skill. Learns reusable read operations from a website&#x27;s own data requests, captured in headless Chromium for two example inputs or read from a HAR file, without a language model; calls use plain HTTP where the site allows and fall back to the browser. Operations that stop working are re-learned and kept after a successful replay, which does not prove the result correct. Generates typed TypeScript clients for reads and OpenAPI 3.1 for its own local HTTP wrapper. Signed-in use decrypts browser cookies on macOS and Linux after a first confirmation, or attaches to a running Chrome; on Windows it uses a login window. Sessions are encrypted with the OS key store. Searches go to the maintainer&#x27;s shared catalogue unless local-only mode is on, and shared operations are promoted by other installs&#x27; reports rather than review. Writes are off by default. Many sites&#x27; terms restrict automated access. Requires Node.js 22.13+; CI runs on Linux only. MIT; one main maintainer since September 2026.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#buggregator</id>
@@ -22,11 +29,46 @@
 <summary>Local debugging server + MCP server. Single Go binary or Docker container that collects what an application sends during development: Sentry SDK errors, traces and logs, Symfony VarDumper and Spatie Ray dumps, Monolog logs, XHProf profiles with call graphs and flame charts, mail caught by a fake SMTP server, and captured, proxied or mocked HTTP requests; an optional Xdebug proxy steps through PHP in the browser without an IDE. A built-in MCP server, off by default, lets coding agents read events, errors, dumps, profiles and traces, manage mock rules and, with the Xdebug proxy, step-debug. Listens on all network interfaces by default, and the HTTP MCP transport has no authentication unless a token is set. VarDumper is not available on native Windows. Rewritten in Go in 2026 with very frequent releases; checks GitHub for updates unless switched off. MIT; the JetBrains plugin is a separate freemium product.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#higgsfield-video-engineer</id>
+<title>Higgsfield Video Engineer — Video &amp; Motion Production</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#higgsfield-video-engineer"/>
+<summary>Skill + WebGPU path tracer + example film. Agent skill for short films written as code: models, rigs, animation, cameras and lights are JavaScript modules, each frame a deterministic function of its number, rendered by the project&#x27;s own offline WGSL path tracer in headless Chrome. The renderer has SAH BVHs, Sobol sampling with next-event estimation and multiple importance sampling, glass, fabric-sheen and translucent materials, fog and smoke volumes, depth of field, motion blur, an à-trous denoiser and AgX tone mapping; Three.js is not used. Includes a music beat-map analyser, synthesised sound effects, FFmpeg encoding and a complete 20-second example film; finished frames are kept as files, so renders resume and single frames can be redone. Runs locally without an account; optional Runpod GPU rental needs a Runpod account. The workflow uses generated concept images and music as references; the example&#x27;s are not included, and it encodes with sound effects only. Requires Node.js 22.12+, Chrome with a hardware WebGPU adapter and Bash. About 43 s per 1440×1080 frame on an M4 Max is maintainer-reported; the craft materials are approximations and the denoiser is spatial only. Four commits in October 2026, none since. MIT; example font under the SIL Open Font License.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#manifold</id>
+<title>Manifold — 3D &amp; Technical Visualization</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#manifold"/>
+<summary>C++ geometry library + JavaScript and Python bindings + browser modelling app. Geometry library for solid triangle meshes whose Boolean operations are designed to always return manifold output, with OpenSCAD-style constructors, extrusion and revolve, signed-distance level sets, hulls, Minkowski sums, slicing, smooth refinement, simplification and ray casts, and vertex properties carried through operations for materials and provenance. Ships C++, WebAssembly (manifold-3d, with TypeScript types) and Python (manifold3d) packages, and ManifoldCAD.org, a browser modelling app scripted in JavaScript or TypeScript. Used by OpenSCAD and Blender. Input meshes must already be manifold. Version 4.0 (December 2026) changes several APIs, some silently; see the migration guide. Apache-2.0.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#mitmproxy</id>
+<title>mitmproxy — Software Development &amp; Code Quality</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#mitmproxy"/>
+<summary>Intercepting proxy + CLI + web interface. Intercepting HTTPS proxy for inspecting, modifying, replaying and scripting traffic from browsers, mobile devices and native applications, with a console interface, a command-line dumper and a web interface, HTTP/1, HTTP/2, HTTP/3 and WebSocket support, HAR export and Python addons for rewriting, mocking and analysis. Besides regular, reverse, upstream and SOCKS proxying it can capture traffic per process on the same machine, or from devices through WireGuard. HTTPS interception requires installing its certificate authority on the client. Windows installer available; local capture is unsupported under WSL. MIT; long-established and actively maintained.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#plugin-check</id>
+<title>Plugin Check — WordPress Development</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#plugin-check"/>
+<summary>WordPress plugin + WP-CLI command. Official WordPress.org tool that runs most of the automated checks used to review new plugin submissions, from the admin screen or wp plugin check: directory requirements (readme and headers, prefixing, obfuscation, direct file access, updaters, trademarks, minimum WordPress function versions), security sniffs for late escaping, nonces, database queries and redirects, internationalization, and runtime checks of enqueued scripts and styles. Optional AI review of likely false positives and an AI plugin-name checker need WordPress AI connectors and a model provider. Not a replacement for manual review or a security audit. Requires WordPress 6.3+ and PHP 7.4+. GPLv2 or later.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#powershot-threejs</id>
 <title>powershot-threejs — Design &amp; Visual Effects</title>
 <updated>2026-12-11T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#powershot-threejs"/>
 <summary>JavaScript library + Three.js post-processing. Camera and film emulation passes for the Three.js WebGPU renderer, written in TSL: mid-2000s digicam noise, sharpening and JPEG blocking; VHS and camcorder tape artefacts; a motion-picture negative-to-print chain with per-layer density curves, grain, halation, gate weave and four Kodak stock presets; night-vision, NightShot and near-infrared looks; and a sunlight lens-flare model traced from a lens prescription. Works on rendered scenes or on images and video used as textures. Film mode replaces tone mapping and needs scene-linear input; the full flare model needs WebGPU, with a reduced WebGL2 fallback. Stock responses are the maintainer&#x27;s models, not verified against film. Requires three r185+; single maintainer since June 2026, and the npm release lags the repository.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#psalm</id>
+<title>Psalm — Software Development &amp; Code Quality</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#psalm"/>
+<summary>PHP static analyzer + MCP server + skill + language server. PHP static analyzer whose version 7 runs taint (security) analysis by default alongside type checking, with graph-based dead-code detection and taint kinds such as LLM prompt injection. Ships psalm-mcp, an MCP server that keeps the codebase in memory and gives agents checks, inferred types, references, symbol search, cross-file taint traces and issue explanations, with fixes, renames and moves returned as previews and written only through a separate apply tool; a bundled skill and agent plugins also start the language server. Requires 64-bit PHP 8.2–8.6; on Windows the MCP server handles one call at a time. No WordPress-specific support is documented. Version 7 was released in November 2026 with frequent releases since. MIT.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#query-monitor</id>
@@ -64,6 +106,13 @@
 <summary>JavaScript creative coding library. Real-time text-mode graphics library for the browser with a p5.js-style sketch API: per-cell glyphs, character and background colours, rotation and 2D or 3D primitives drawn on a WebGL2 glyph grid, plus layers with 14 blend modes, TTF, OTF and WOFF fonts, bitmap tilesets, image and video conversion to glyphs, custom GLSL shaders, seeded randomness and noise, and mouse, touch and gamepad input. Requires WebGL2 with no fallback. The repository publishes only minified MIT-licensed bundles and 387 example sketches; the TypeScript source is kept private. Export (PNG, SVG, GIF, MP4, text) and filters are separate MIT add-ons, and the textmode.synth.js add-on is AGPL-3.0. Single maintainer; pre-1.0, first released July 2025.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#three-gpu-pathtracer</id>
+<title>three-gpu-pathtracer — 3D &amp; Technical Visualization</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#three-gpu-pathtracer"/>
+<summary>JavaScript library + React Three Fiber components. Progressive physically based path tracer for three.js scenes, rebuilt in December 2026 on WebGPU compute with three-mesh-bvh: megakernel and wavefront modes, multiple importance sampling for environment and analytic lights, emissive geometry sampled through a light tree, MeshPhysicalMaterial features including transmission with dispersion, subsurface, clearcoat, sheen, iridescence and anisotropy, TSL node materials, depth of field and equirectangular cameras. Denoising through oidn-webgpu and FSR upscaling are optional. Requires WebGPU; version 0.0.29 removed the WebGL path tracer, and the README warns that the WebGPU version is not yet stable and depends on three-mesh-bvh APIs that may change. Pre-1.0; most recent commits are co-authored with Claude. MIT.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#tixl</id>
 <title>TiXL — Video &amp; Motion Production</title>
 <updated>2026-12-11T00:00:00Z</updated>
@@ -71,11 +120,25 @@
 <summary>Desktop application + realtime motion graphics toolkit. Open-source node-based tool, formerly Tooll3, for realtime motion graphics and audio-reactive visuals, combining procedural operator graphs, keyframe timelines, HLSL fragment and compute shaders, physically based rendering, MIDI, OSC and video input, and C# operators, with export as standalone executables. Version 4.4 (December 2026) renders through Vulkan and runs natively on Linux (x86-64, preview) and Apple Silicon macOS 14+ (early preview); Windows 10/11 remains the main platform, and geometry shaders, Spout, screen capture, H.264 export and executable export are missing or partial elsewhere. MIT; one bundled example font is free for personal use only, NDI needs a separately installed runtime, and the Ableton Link extension is GPL-2.0.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#trace-engine-cli</id>
+<title>trace-engine-cli — Browser Inspection &amp; Automation</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#trace-engine-cli"/>
+<summary>CLI tool. Analyses saved Chromium performance traces with Chrome DevTools&#x27; own trace engine and returns compact summaries for coding agents: an overview with Core Web Vitals and main-thread time, then follow-up commands for DevTools insights, long tasks, CPU profiles, interactions, layout shifts, network requests and navigations, a diff of two time windows, and search across many trace files. TOON, Markdown or JSON output. Reads existing traces only; recording is done in DevTools or over CDP. Early release (0.3) from the Chrome DevTools team; requires Node.js 22.17+, Windows use is not documented, and token savings are maintainer-reported. Apache-2.0.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#true-story-video</id>
 <title>True Story Video — Video &amp; Motion Production</title>
 <updated>2026-12-11T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#true-story-video"/>
 <summary>Skill + Python media checkers. Agent workflow for short factual films built on primary sources: open on a question the picture answers, record the locator, reuse terms and credit for each pivotal shot, write a timed treatment pairing narration with its source, label reconstructions when they first appear, and deliver the MP4 beside an editable ZIP with a clean picture, mix and stems, SRT captions, shot list, sources, credits and an assembly guide. Two Python scripts use FFmpeg to fully decode a film, check size, duration, frame cadence, audio timestamp gaps and SRT timing, extract marked review frames, and test an edit ZIP against its master (the master&#x27;s SHA-256, ZIP integrity, required files, matching picture timing and the length and non-silence of each audio layer). Sourcing, labelling and rights are instructions, not checks, and the scripts do not judge facts or whether stems match the mix. Includes no renderer or voice; the showcase films use ElevenLabs narration and one AI-generated close-up. Requires Python 3.8+ and FFmpeg; tests run on Windows, macOS and Linux. MIT; example films include CC BY and NASA images credited in their source notes. Single-maintainer project first released December 2026.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wasm-vips</id>
+<title>wasm-vips — Design &amp; Visual Effects</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wasm-vips"/>
+<summary>JavaScript library (WebAssembly). libvips compiled to WebAssembly for browsers, Node.js and Deno: operations are chained into a pipeline that runs only when written out, streaming the image through in parallel sections instead of holding it whole in memory. Exposes libvips resizing, colour management, compositing, convolution and format conversion with TypeScript declarations; reads and writes JPEG, PNG, WebP, GIF, TIFF and Ultra HDR, with JPEG XL and AVIF/HEIF in separately loaded modules. In browsers it needs SharedArrayBuffer, so pages must be cross-origin isolated with COOP and COEP headers; memory is capped at 2 GiB. Still described as early development; single maintainer. MIT, with bundled LGPL-3.0 libraries (libvips, GLib, libheif, libexif).</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#zigzag</id>
@@ -300,68 +363,5 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#geolibre"/>
 <summary>Application + Python library + CLI + MCP server + skills. Open-source GIS that runs in the browser, as a Windows, macOS and Linux desktop app, on Android and iOS, and in Jupyter, with MapLibre, Cesium, Mapbox or ArcGIS rendering, over 1,000 in-browser geoprocessing tools, CityJSON city models, 3D Tiles and I3S scene layers, story maps, print layouts, and editable JSON projects with reactive parameter controls. A Python library, an MCP server and two agent skills author projects; a headless CLI renders a project&#x27;s inline GeoJSON layers (no basemap or rasters) to PNG, SVG, GeoPDF or an atlas, and diffs projects structurally or pixel by pixel. HTML export embeds the hosted or a self-hosted GeoLibre viewer in an iframe, so it needs network access. The default basemap needs no key; the Mapbox renderer needs a Mapbox token and Google 3D Tiles a Google Maps key, and the optional AI assistant needs your own provider key.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#mago</id>
-<title>Mago — Software Development &amp; Code Quality</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#mago"/>
-<summary>CLI + PHP static analysis and formatting toolchain. Rust-based PHP toolchain with a type-inferring static analyzer, a linter with 193 rules (most with safe automatic fixes), a formatter with PER-CS, PSR-12, Laravel and Drupal presets, architectural dependency rules, and Twig formatting and linting. Reads PHPStan and Psalm docblock annotations; optional framework rule sets include eight WordPress security and database rules, but no WordPress Coding Standards preset. Standalone binaries, including x86-64 Windows, need no PHP runtime; the Composer wrapper requires PHP 8.1+ and downloads the binary on first run. Targets PHP 8.0–8.6; no LSP or agent integration. Performance claims are maintainer-reported, and equivalent coverage to PHPStan or WordPress Coding Standards workflows is not established.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#openvgal</id>
-<title>OpenVGal — 3D &amp; Technical Visualization</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#openvgal"/>
-<summary>Browser application + Babylon.js gallery engine. Turns image folders into walkable 3D art galleries in the browser with Babylon.js. Artworks are packed by real-world size onto wall strips in Blender-authored room templates, across about ten styles with PBR node materials. Lighting, shadows and ambient occlusion are baked into lightmaps in the browser when a room loads. Exports a self-contained static gallery, or a lighter version that loads from the maintainer&#x27;s CDN. GLB objects are experimental, and performance on mobile and low-end devices is unverified. Building and exporting are free and need no account; paid hosting adds a permanent URL, saved hand placement and visitor statistics.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#playcanvas-web-components</id>
-<title>PlayCanvas Web Components — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#playcanvas-web-components"/>
-<summary>Web Components library. Declarative 3D for the browser: 33 custom HTML elements over the PlayCanvas engine for scenes, entities, cameras, lights, assets, materials, animation, sound, particles, 2D and 3D UI, physics and Gaussian splats, with WebXR support. Renders with WebGPU by default and falls back to WebGL2. Works without a framework or build step through a CDN import map; ships a Custom Elements Manifest with editor data and about 50 examples. Requires the MIT PlayCanvas engine; physics needs the Ammo WebAssembly module, and more complex behaviour needs scripts. Pre-1.0; example models carry their own Creative Commons licences.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#polystrata</id>
-<title>Polystrata — 3D &amp; Technical Visualization</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#polystrata"/>
-<summary>TypeScript library + Rust crate. Robust 2D polygon Boolean operations (union, intersection, difference, XOR, multi-polygon and clipping), self-intersection repair, and polygon reconstruction from unordered line segments, with configurable snap tolerance and winding rules, and GeoJSON Polygon and MultiPolygon input and output. Runs in browsers and Node.js 18+ through embedded WebAssembly with no runtime dependencies, and as a native Rust crate; browser main threads need asynchronous initialisation. Straight-line polygons only, with no offsetting. Tested against an independent exact-predicate oracle and fuzzing; maintainer-reported Node.js benchmarks against Clipper2, polygon-clipping and manifold-3d remain independently unverified. Early-stage (0.1.2, single maintainer); tolerance-based repair can change very small details.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#splattransform</id>
-<title>SplatTransform — 3D &amp; Technical Visualization</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#splattransform"/>
-<summary>CLI + TypeScript library. PlayCanvas toolkit for converting, merging, filtering, decimating and compressing 3D Gaussian splats: reads and writes PLY, compressed PLY, SOG, SPZ, GLB and CSV, also reads LCC, KSPLAT and SPLAT, and writes streamed multi-LOD SOG, sparse voxel and collision data, and single-file HTML viewers. Renders WebP stills, panoramas and camera-track frame sequences with depth of field and motion blur; beta JavaScript generator scripts create splats from code. Voxel and collision output, cluster and floater filtering, and image rendering need a WebGPU-capable GPU; SOG compression falls back to a much slower CPU path. GLB export uses the KHR_gaussian_splatting extension on point primitives, which viewers without it show as a point cloud. Requires Node.js 22+; CI runs only on Linux.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#sprite-studio</id>
-<title>Sprite Studio — Design &amp; Visual Effects</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#sprite-studio"/>
-<summary>Application + CLI + MCP server + skill. Local 2D game-asset studio for cutout bone rigs on PNG layers, with keyframe animation, IK solved with CCD and baked into keyframes, particle, trail and flipbook effects with size and alpha curves, a visual timeline, and a skill, CLI and local MCP server that edit the same project. Engine exports are baked PNG frames, atlases and JSON timing data; bones and keyframes stay editable only in its own project JSON. Effect adapters for Canvas, Phaser, Three.js, PixiJS, Unity, Cocos Creator and Godot are untested in those engines. The editor interface and most documentation are in Vietnamese; image generation relies on the host agent&#x27;s tools. Requires Node.js 22+, and Python with Pillow for the skill toolkit. Early-stage single-maintainer project; single commit and no releases at the time of review.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#undertone</id>
-<title>Undertone — Audio &amp; Sound Design</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#undertone"/>
-<summary>TypeScript library. Programmable sound and music for games and apps in TypeScript: patterns with exact rational timing, mini-notation and euclidean rhythms, scales, chords and seeded random signals drive polyphonic oscillator, noise and FM synthesis with envelopes, filters, effects and bring-your-own samples. Plays through Web Audio with stereo panning and up to 7.1 speaker placement, and renders offline to WAV (through an OfflineAudioContext, or a supplied context outside the browser). The published npm release (0.3.0) is pure TypeScript; an unreleased 0.4 rebuilds it over a Rust core compiled to WebAssembly. Automated tests compare node graphs and renders, which the maintainer reports were not listened to. Early-stage single-maintainer project.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#vgpu</id>
-<title>vgpu — 3D &amp; Technical Visualization</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#vgpu"/>
-<summary>TypeScript library + CLI + MCP server + skill. WebGPU rendering and compute library with typed WGSL module imports, its own binding reflection, a WGSL standard library (noise, hashing, colour), bundler loaders and optional Three.js integration, running in the browser or headless in Node.js through Dawn for server renders and pixel readback. A CLI checks WGSL against a real Dawn device and prints reflection data; the skill and a read-only MCP server serve versioned docs and examples to agents. The mock adapter tests API usage without executing shaders, so it cannot establish rendering correctness or performance. No WebGL fallback; headless rendering requires Node.js 22, and Windows rendering is not covered by CI. Pre-1.0, first released May 2026.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-virtual-mesh</id>
-<title>webgpu-virtual-mesh — 3D &amp; Technical Visualization</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-virtual-mesh"/>
-<summary>WebGPU rendering engine + geometry processing toolkit. Experimental WebGPU engine that streams very detailed meshes from static hosting: an offline C++ compiler splits meshes into clusters of about 128 triangles with its own partitioner and simplifier, and the renderer selects levels of detail and culls on the GPU (frustum, backface cone, two-phase Hi-Z occlusion and per-triangle) into a visibility buffer, loading clusters through HTTP Range requests into a bounded GPU memory arena. Preprocessing needs g++ with C++20 and OpenMP, Node.js 20+ and Python 3 with Pillow AVIF support; build scripts assume a POSIX shell, custom meshes are imported as OBJ, and the host must support Range requests. Not a drop-in Three.js extension and not published on npm. Performance and fidelity figures are maintainer-reported on one AMD GPU, and headline triangle counts include instanced copies. First published December 2026 by a single maintainer.</summary>
 </entry>
 </feed>

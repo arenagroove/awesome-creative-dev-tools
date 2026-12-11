@@ -145,6 +145,12 @@ Tags: Blender, Audio
 Added: 2026-11-27  
 GitHub: <https://github.com/memoryoffish/film-director-skill-plugin>
 
+**Higgsfield Video Engineer** · `Skill + WebGPU path tracer + example film`  
+Agent skill for short films written as code: models, rigs, animation, cameras and lights are JavaScript modules, each frame a deterministic function of its number, rendered by the project's own offline WGSL path tracer in headless Chrome. The renderer has SAH BVHs, Sobol sampling with next-event estimation and multiple importance sampling, glass, fabric-sheen and translucent materials, fog and smoke volumes, depth of field, motion blur, an à-trous denoiser and AgX tone mapping; Three.js is not used. Includes a music beat-map analyser, synthesised sound effects, FFmpeg encoding and a complete 20-second example film; finished frames are kept as files, so renders resume and single frames can be redone. Runs locally without an account; optional Runpod GPU rental needs a Runpod account. The workflow uses generated concept images and music as references; the example's are not included, and it encodes with sound effects only. Requires Node.js 22.12+, Chrome with a hardware WebGPU adapter and Bash. About 43 s per 1440×1080 frame on an M4 Max is maintainer-reported; the craft materials are approximations and the denoiser is spatial only. Four commits in October 2026, none since. MIT; example font under the SIL Open Font License.  
+Tags: JavaScript, WebGPU, FFmpeg, Animation, Procedural Generation, Visual Effects, Audio  
+Added: 2026-12-11  
+GitHub: <https://github.com/higgsfield-ai/higgsfield-video-engineer>
+
 **HyperFrames** · `Framework + skill collection`  
 Creates editable videos from HTML, CSS, and media with deterministic rendering and an AI-assisted studio. Includes nine published agent skills, a registry of approximately 450 editable motion components, and a reference-video reconstruction workflow with frame-by-frame comparison. The studio’s built-in agent requires a paid Pro plan, or your own Claude Code or Codex.  
 Tags: CSS, HTML, HyperFrames, Animation, Reference Reconstruction  
@@ -572,6 +578,12 @@ Tags: Performance, Accessibility, Debugging
 Added: 2026-11-26  
 GitHub: <https://github.com/vercel-labs/agent-browser>
 
+**API Anything** · `CLI + MCP server + Node.js library + skill`  
+Learns reusable read operations from a website's own data requests, captured in headless Chromium for two example inputs or read from a HAR file, without a language model; calls use plain HTTP where the site allows and fall back to the browser. Operations that stop working are re-learned and kept after a successful replay, which does not prove the result correct. Generates typed TypeScript clients for reads and OpenAPI 3.1 for its own local HTTP wrapper. Signed-in use decrypts browser cookies on macOS and Linux after a first confirmation, or attaches to a running Chrome; on Windows it uses a login window. Sessions are encrypted with the OS key store. Searches go to the maintainer's shared catalogue unless local-only mode is on, and shared operations are promoted by other installs' reports rather than review. Writes are off by default. Many sites' terms restrict automated access. Requires Node.js 22.13+; CI runs on Linux only. MIT; one main maintainer since September 2026.  
+Tags: TypeScript, Agent Efficiency  
+Added: 2026-12-11  
+GitHub: <https://github.com/goodnight000/api-anything>
+
 **Browser Harness** · `CLI + skill + browser automation engine`  
 Chrome DevTools Protocol automation with reusable Python interaction helpers and domain-specific skills; the engine is now integrated into Browser Use. Use an isolated browser profile rather than unrestricted production-session access.  
 Tags: Python  
@@ -619,6 +631,12 @@ Direct Chromium automation through the Chrome DevTools Protocol, with compact ac
 Tags: Agent Efficiency  
 Added: 2026-12-01  
 GitHub: <https://github.com/silbercue/public-browser>
+
+**trace-engine-cli** · `CLI tool`  
+Analyses saved Chromium performance traces with Chrome DevTools' own trace engine and returns compact summaries for coding agents: an overview with Core Web Vitals and main-thread time, then follow-up commands for DevTools insights, long tasks, CPU profiles, interactions, layout shifts, network requests and navigations, a diff of two time windows, and search across many trace files. TOON, Markdown or JSON output. Reads existing traces only; recording is done in DevTools or over CDP. Early release (0.3) from the Chrome DevTools team; requires Node.js 22.17+, Windows use is not documented, and token savings are maintainer-reported. Apache-2.0.  
+Tags: Performance, Debugging  
+Added: 2026-12-11  
+GitHub: <https://github.com/ChromeDevTools/trace-engine-cli>
 
 **Tuppence** · `JavaScript instrumentation library`  
 Profiles Web Component lifecycle events, custom-element registration, update causes, and execution durations in Chrome Performance tracks, with explicit instrumentation for arbitrary JavaScript operations. Automatic rendering instrumentation is richer for Lit and Stencil; plain JavaScript rendering requires explicit instrumentation.  
@@ -778,6 +796,12 @@ Tags: JavaScript, Three.js, Procedural Generation, Physics
 Added: 2026-11-26  
 GitHub: <https://github.com/AirsupHQ/machine-skill>
 
+**Manifold** · `C++ geometry library + JavaScript and Python bindings + browser modelling app`  
+Geometry library for solid triangle meshes whose Boolean operations are designed to always return manifold output, with OpenSCAD-style constructors, extrusion and revolve, signed-distance level sets, hulls, Minkowski sums, slicing, smooth refinement, simplification and ray casts, and vertex properties carried through operations for materials and provenance. Ships C++, WebAssembly (manifold-3d, with TypeScript types) and Python (manifold3d) packages, and ManifoldCAD.org, a browser modelling app scripted in JavaScript or TypeScript. Used by OpenSCAD and Blender. Input meshes must already be manifold. Version 4.0 (December 2026) changes several APIs, some silently; see the migration guide. Apache-2.0.  
+Tags: JavaScript, TypeScript, Python, CAD  
+Added: 2026-12-11  
+GitHub: <https://github.com/elalish/manifold>
+
 **Molecular Animation** · `Python framework + Blender pipeline + Claude Code skill`  
 Scripted Blender pipeline for scientific protein and molecule films from PDB or AlphaFold structures. A numpy science layer handles mmCIF assemblies, atom-matched states, constrained morphs, procedural membranes and ion transits, with Brownian and hydrodynamic motion from Stokes–Einstein diffusion and elastic-network normal modes. Cycles depictions use cutaways and a separate label pass. A command line runs from scaffold to rendered, FFmpeg-encoded MP4 and WebM delivery, with motion checks and a production record separating experimental from illustrative content. Requires Blender 5.2, Python 3.10+, FFmpeg and a Cycles-capable GPU; Blender MCP is optional for agent-driven work. Includes a pytest suite and CI.  
 Tags: Python, FFmpeg, Blender, Animation, Physics, Explainers  
@@ -904,6 +928,12 @@ GPU physics for Three.js written in TypeScript and WebGPU compute, using Augment
 Tags: TypeScript, Three.js, WebGPU, Physics  
 Added: 2026-12-09  
 GitHub: <https://github.com/sbobyn/three-avbd>
+
+**three-gpu-pathtracer** · `JavaScript library + React Three Fiber components`  
+Progressive physically based path tracer for three.js scenes, rebuilt in December 2026 on WebGPU compute with three-mesh-bvh: megakernel and wavefront modes, multiple importance sampling for environment and analytic lights, emissive geometry sampled through a light tree, MeshPhysicalMaterial features including transmission with dispersion, subsurface, clearcoat, sheen, iridescence and anisotropy, TSL node materials, depth of field and equirectangular cameras. Denoising through oidn-webgpu and FSR upscaling are optional. Requires WebGPU; version 0.0.29 removed the WebGL path tracer, and the README warns that the WebGPU version is not yet stable and depends on three-mesh-bvh APIs that may change. Pre-1.0; most recent commits are co-authored with Claude. MIT.  
+Tags: JavaScript, Three.js, WebGPU  
+Added: 2026-12-11  
+GitHub: <https://github.com/gkjohnson/three-gpu-pathtracer>
 
 **Three.js Architecture Effects** · `Skill + interactive 3D starter`  
 Creates interactive architectural miniatures with deterministic construction timelines, procedural materials, animated structural components, and camera controls. Starter uses Vite, React, and Three.js; no video export.  
@@ -1296,6 +1326,12 @@ Added: 2026-12-05
 GitHub: <https://github.com/abey79/vpype>
 
 
+**wasm-vips** · `JavaScript library (WebAssembly)`  
+libvips compiled to WebAssembly for browsers, Node.js and Deno: operations are chained into a pipeline that runs only when written out, streaming the image through in parallel sections instead of holding it whole in memory. Exposes libvips resizing, colour management, compositing, convolution and format conversion with TypeScript declarations; reads and writes JPEG, PNG, WebP, GIF, TIFF and Ultra HDR, with JPEG XL and AVIF/HEIF in separately loaded modules. In browsers it needs SharedArrayBuffer, so pages must be cross-origin isolated with COOP and COEP headers; memory is capped at 2 GiB. Still described as early development; single maintainer. MIT, with bundled LGPL-3.0 libraries (libvips, GLib, libheif, libexif).  
+Tags: JavaScript  
+Added: 2026-12-11  
+GitHub: <https://github.com/kleisauke/wasm-vips>
+
 **ZigZag** · `Desktop application + CLI + MCP server`  
 Open-source embroidery editor in Rust that turns SVG artwork or traced logo images into machine embroidery, with fill, satin, running, appliqué, cross-stitch and other stitch types, lettering, a stitch-out preview, worksheets, and export to PES, DST, EXP, JEF and VP3. Documents stay SVG with stitch settings stored inside. A built-in MCP server and an agent panel running Claude Code, Codex or Antigravity let agents create and edit designs. Sends to a Brother Skitch over Bluetooth through a reverse-engineered protocol; Wi-Fi sending is maintainer-reported on one Brother model and USB sending is untried on real machines. Windows, macOS and Linux; an optional zigzag.diy account adds sharing and sync. Apache-2.0 without trademark rights; Hershey fonts carry attribution conditions. Public since November 2026 and developed partly with AI coding agents.  
 Tags: SVG  
@@ -1460,6 +1496,12 @@ Tags: CSS, Design Systems, Code Quality
 Added: 2026-12-02  
 GitHub: <https://github.com/nujovich/mint>
 
+**mitmproxy** · `Intercepting proxy + CLI + web interface`  
+Intercepting HTTPS proxy for inspecting, modifying, replaying and scripting traffic from browsers, mobile devices and native applications, with a console interface, a command-line dumper and a web interface, HTTP/1, HTTP/2, HTTP/3 and WebSocket support, HAR export and Python addons for rewriting, mocking and analysis. Besides regular, reverse, upstream and SOCKS proxying it can capture traffic per process on the same machine, or from devices through WireGuard. HTTPS interception requires installing its certificate authority on the client. Windows installer available; local capture is unsupported under WSL. MIT; long-established and actively maintained.  
+Tags: Python, Debugging  
+Added: 2026-12-11  
+GitHub: <https://github.com/mitmproxy/mitmproxy>
+
 **Modern Web Guidance** · `Skill collection`  
 Web platform guidance for coding agents covering native CSS, browser APIs, responsive design, accessibility, performance, and compatibility, with browser-based evaluations.  
 Tags: CSS, Performance, Accessibility  
@@ -1495,6 +1537,12 @@ Converts CPU profiles, heap snapshots and traces from many runtimes and profiler
 Tags: Performance, Debugging  
 Added: 2026-12-10  
 GitHub: <https://github.com/TomerAberbach/profiler-md>
+
+**Psalm** · `PHP static analyzer + MCP server + skill + language server`  
+PHP static analyzer whose version 7 runs taint (security) analysis by default alongside type checking, with graph-based dead-code detection and taint kinds such as LLM prompt injection. Ships psalm-mcp, an MCP server that keeps the codebase in memory and gives agents checks, inferred types, references, symbol search, cross-file taint traces and issue explanations, with fixes, renames and moves returned as previews and written only through a separate apply tool; a bundled skill and agent plugins also start the language server. Requires 64-bit PHP 8.2–8.6; on Windows the MCP server handles one call at a time. No WordPress-specific support is documented. Version 7 was released in November 2026 with frequent releases since. MIT.  
+Tags: PHP, Security, Code Quality  
+Added: 2026-12-11  
+GitHub: <https://github.com/vimeo/psalm>
 
 **REDbot** · `CLI + self-hosted web interface`  
 Lint for HTTP resources: fetches a URL and reports protocol and caching problems, including freshness and Cache-Control analysis, and actively tests compression negotiation, ETag and Last-Modified revalidation and range requests; can also check the assets an HTML page links to, with text, explained or HAR output. A public instance runs at redbot.org; a local install (pipx or container) is needed to check localhost or staging servers, and results reflect only the responses REDbot itself receives. Native Windows use is not documented. MIT; maintained since 2008.  
@@ -1570,6 +1618,12 @@ Official WordPress skill for creating and validating declarative JSON blueprints
 Tags: WordPress  
 Added: 2026-12-02  
 GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md>
+
+**Plugin Check** · `WordPress plugin + WP-CLI command`  
+Official WordPress.org tool that runs most of the automated checks used to review new plugin submissions, from the admin screen or wp plugin check: directory requirements (readme and headers, prefixing, obfuscation, direct file access, updaters, trademarks, minimum WordPress function versions), security sniffs for late escaping, nonces, database queries and redirects, internationalization, and runtime checks of enqueued scripts and styles. Optional AI review of likely false positives and an AI plugin-name checker need WordPress AI connectors and a model provider. Not a replacement for manual review or a security audit. Requires WordPress 6.3+ and PHP 7.4+. GPLv2 or later.  
+Tags: PHP, WordPress, Performance, Security, Code Quality  
+Added: 2026-12-11  
+GitHub: <https://github.com/WordPress/plugin-check>
 
 **Query Monitor** · `WordPress plugin`  
 Developer tools panel for WordPress and WooCommerce showing, for each request, database queries with slow, duplicate and failed-query notices and per-plugin totals, PHP errors and Doing It Wrong notices with call stacks, hooks and actions, block editor blocks, enqueued scripts and styles with dependency checks, HTTP API calls, transients, capability checks and redirects, plus REST and Ajax debugging headers, logging and assertions. Version 4 (April 2026) adds a timeline of queries, HTTP calls, errors and logs and exposes the collected data on the page as a JSON object. Full query details need its db.php drop-in; output is shown only to administrators or through an authentication cookie. No AI features. GPL-2.0-or-later; maintained since 2013.  

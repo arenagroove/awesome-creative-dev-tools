@@ -282,6 +282,12 @@ Local 3D cinematic previsualization for scene composition and camera placement; 
 Added: 2026-11-29  
 GitHub: <https://github.com/MlTt-Z/ShotDepth>
 
+**StageCut** · `CLI + agent plugin + skills`  
+Cross-platform Rust CLI and agent plugin that records desktop, browser and DCC windows and renders declarative JSON screenplays into H.264 MP4 demos, VP9 WebM walkthroughs, and annotated PNG screenshots. The screenplay format supports multi-clip trimming, speed ramps, zoom and pan camera curves, animated cursors, callouts, privacy blur or mask rectangles, captions, and optional narration and subtitle sidecars; a reusable GitHub Actions workflow can render a demo video on pull requests. Windows and Linux capture are documented, macOS requires Screen Recording permission, and video rendering dynamically loads replaceable LGPL 2.1 FFmpeg 8.1 libraries that must be provided separately. MIT-0 covers the shipped skill instructions; screenshots-only annotation works without FFmpeg.  
+Tags: FFmpeg, Animation  
+Added: 2026-12-11  
+GitHub: <https://github.com/dcc-mcp/stagecut>
+
 **Stageshow** · `Skill`  
 Creates stylized product-interface illustrations and animated feature demonstrations with reusable React-based compositions, cursor animation, examples, and recording tools.  
 Tags: React, Animation, Illustration  
@@ -694,6 +700,12 @@ Tags: JavaScript, SVG, Procedural Generation, CAD
 Added: 2026-12-10  
 GitHub: <https://github.com/ChanMeng666/archlang>
 
+**AuroraView** · `Python library + Rust WebView framework + MCP server`  
+Rust-backed WebView framework for Python desktop applications and DCC hosts (Maya, Blender, Houdini, 3ds Max, Nuke, Unreal), using the operating system's native engine through a single PyO3 wheel with no third-party Python dependencies. Provides Python-to-JavaScript RPC, shared state and events, Qt widget or native-window embedding, an optional MCP server with screenshot and page-automation tools, and a frontend TypeScript SDK for React, Vue or vanilla HTML. Under active development with APIs that may change before v1.0.0; Windows WebView2 is the primary tested target, macOS and Linux are still being tested, and the DCC integrations depend on each host's embedded Python. MIT licensed; a Rust 1.95+ toolchain is needed to build from source.  
+Tags: TypeScript, Python, Interface Design  
+Added: 2026-12-11  
+GitHub: <https://github.com/try-auroraview/auroraview>
+
 **Blender Agent Skills** · `Skill collection`  
 28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships scripts the maintainer reports as tested in Blender and can complement Blender MCP.  
 Tags: Blender, Animation  
@@ -741,6 +753,12 @@ Agent-guided reconstruction of mechanical reference images as procedural Three.j
 Tags: JavaScript, Three.js, Animation, Procedural Generation, Reference Reconstruction  
 Added: 2026-11-26  
 GitHub: <https://github.com/Nyxera0x/cutaway>
+
+**dcc-mcp-core** · `MCP server + REST API + CLI + shared runtime`  
+Shared Rust and Python control plane that routes agent calls over MCP or REST to creative applications already running in a studio, such as Maya, Blender, Houdini, Photoshop and Unreal, executing tools inside the session that owns the scene or document. Includes a multi-instance gateway, session discovery, resumable multi-step workflows, and the official Skills over MCP extension with per-file SHA-256 verification. The `dccmcp` CLI and per-host adapters are separate projects and must be installed and running; when two copies of one application are open the caller must inspect the sessions and choose one explicitly. Python 3.7 support for embedded DCC hosts is maintained through 2026-12-31. MIT licensed; inclusion is not an execution test.  
+Tags: Python, Blender  
+Added: 2026-12-11  
+GitHub: <https://github.com/dcc-mcp/dcc-mcp-core>
 
 **Diorama** · `Skill + Three.js toolkit`  
 Builds interactive, rotatable stylized 3D dioramas using reusable Three.js components, constrained palettes, motion recipes, and per-entity frame verification; no React required.  
@@ -1818,6 +1836,12 @@ GitHub: <https://github.com/shifulegend/claude-ready>
 Distributes and versions agent skills through Composer, with package discovery, version constraints, GitHub sources, project-local skill directories, lockfiles, and agent-readable skill indexes. Requires PHP 8.2+ and Composer 2.1+; executes Composer plugin code and modifies project-level AGENTS.md. Evaluate before adopting in existing WordPress projects.  
 Added: 2026-12-03  
 GitHub: <https://github.com/lufox-digital/composer-agent-skill-plugin>
+
+**dcc-cua** · `Rust runtime + CLI + MCP server`  
+Cross-platform computer-use automation runtime and CLI built on the open-source CUA SDK, letting an agent observe and control one scoped desktop window through exact PID, window and title binding. Every mutation requires a fresh observation, input is bounded to text, keys, drags and coordinates, and requests are rejected when the target's application identity is missing or unreadable; a shared operating-system keyboard and mouse stream serializes raw actions. Windows, Linux and a packaged macOS Host are documented, macOS needs Screen Recording permission, and headless macOS sessions receive a structured readiness refusal. The Windows desktop capture fallback can include the safety banner, and agent-injected Escape is not treated as an operator stop signal. MIT licensed; the official CLI and the task-authorization MCP server are installed separately.  
+Tags: Security  
+Added: 2026-12-11  
+GitHub: <https://github.com/dcc-mcp/dcc-cua>
 
 **NVIDIA SkillEvaluator** · `Evaluation framework + CLI + skill`  
 Evaluates agent skills through static validation, redundancy detection, and live comparisons of agent performance with and without skills. Static checks can run without an LLM; semantic and live evaluation require model access, and live evaluation normally requires Docker. Additional costs may apply.  

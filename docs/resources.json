@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 327,
+    "resources": 331,
     "categories": 11,
     "discovery_sources": 12
   },
@@ -32,7 +32,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 48
+      "count": 49
     },
     {
       "id": "audio--sound-design",
@@ -52,7 +52,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 59
+      "count": 61
     },
     {
       "id": "design--visual-effects",
@@ -72,7 +72,7 @@
     {
       "id": "agent-systems--skill-management",
       "name": "Agent Systems & Skill Management",
-      "count": 20
+      "count": 21
     },
     {
       "id": "research-learning--communication",
@@ -965,6 +965,28 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#shotdepth"
+    },
+    {
+      "id": "stagecut",
+      "name": "StageCut",
+      "url": "https://github.com/dcc-mcp/stagecut",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "CLI + agent plugin + skills",
+      "facets": [
+        "Skill collection",
+        "CLI",
+        "Plugin"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Animation"
+      ],
+      "description": "Cross-platform Rust CLI and agent plugin that records desktop, browser and DCC windows and renders declarative JSON screenplays into H.264 MP4 demos, VP9 WebM walkthroughs, and annotated PNG screenshots. The screenplay format supports multi-clip trimming, speed ramps, zoom and pan camera curves, animated cursors, callouts, privacy blur or mask rectangles, captions, and optional narration and subtitle sidecars; a reusable GitHub Actions workflow can render a demo video on pull requests. Windows and Linux capture are documented, macOS requires Screen Recording permission, and video rendering dynamically loads replaceable LGPL 2.1 FFmpeg 8.1 libraries that must be provided separately. MIT-0 covers the shipped skill instructions; screenshots-only annotation works without FFmpeg.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stagecut"
     },
     {
       "id": "stageshow",
@@ -2465,6 +2487,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#archlang"
     },
     {
+      "id": "auroraview",
+      "name": "AuroraView",
+      "url": "https://github.com/try-auroraview/auroraview",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Python library + Rust WebView framework + MCP server",
+      "facets": [
+        "MCP server",
+        "Library",
+        "Framework"
+      ],
+      "tags": [
+        "TypeScript",
+        "Python",
+        "Interface Design"
+      ],
+      "description": "Rust-backed WebView framework for Python desktop applications and DCC hosts (Maya, Blender, Houdini, 3ds Max, Nuke, Unreal), using the operating system's native engine through a single PyO3 wheel with no third-party Python dependencies. Provides Python-to-JavaScript RPC, shared state and events, Qt widget or native-window embedding, an optional MCP server with screenshot and page-automation tools, and a frontend TypeScript SDK for React, Vue or vanilla HTML. Under active development with APIs that may change before v1.0.0; Windows WebView2 is the primary tested target, macOS and Linux are still being tested, and the DCC integrations depend on each host's embedded Python. MIT licensed; a Rust 1.95+ toolchain is needed to build from source.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#auroraview"
+    },
+    {
       "id": "blender-agent-skills",
       "name": "Blender Agent Skills",
       "url": "https://github.com/EL4CTEO/blender-skills",
@@ -2641,6 +2686,28 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cutaway"
+    },
+    {
+      "id": "dcc-mcp-core",
+      "name": "dcc-mcp-core",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-core",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "MCP server + REST API + CLI + shared runtime",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "Python",
+        "Blender"
+      ],
+      "description": "Shared Rust and Python control plane that routes agent calls over MCP or REST to creative applications already running in a studio, such as Maya, Blender, Houdini, Photoshop and Unreal, executing tools inside the session that owns the scene or document. Includes a multi-instance gateway, session discovery, resumable multi-step workflows, and the official Skills over MCP extension with per-file SHA-256 verification. The `dccmcp` CLI and per-host adapters are separate projects and must be installed and running; when two copies of one application are open the caller must inspect the sessions and choose one explicitly. Python 3.7 support for embedded DCC hosts is maintained through 2026-12-31. MIT licensed; inclusion is not an execution test.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-mcp-core"
     },
     {
       "id": "diorama",
@@ -6550,6 +6617,27 @@
       "added": "2026-12-03",
       "listed": "2026-12-06",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#composer-ai-agent-skill-plugin"
+    },
+    {
+      "id": "dcc-cua",
+      "name": "dcc-cua",
+      "url": "https://github.com/dcc-mcp/dcc-cua",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "Rust runtime + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "Security"
+      ],
+      "description": "Cross-platform computer-use automation runtime and CLI built on the open-source CUA SDK, letting an agent observe and control one scoped desktop window through exact PID, window and title binding. Every mutation requires a fresh observation, input is bounded to text, keys, drags and coordinates, and requests are rejected when the target's application identity is missing or unreadable; a shared operating-system keyboard and mouse stream serializes raw actions. Windows, Linux and a packaged macOS Host are documented, macOS needs Screen Recording permission, and headless macOS sessions receive a structured readiness refusal. The Windows desktop capture fallback can include the safety banner, and agent-injected Escape is not treated as an operator stop signal. MIT licensed; the official CLI and the task-authorization MCP server are installed separately.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-cua"
     },
     {
       "id": "nvidia-skillevaluator",

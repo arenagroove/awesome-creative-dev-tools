@@ -12,7 +12,7 @@
 <title>Catalogue updated 11 December 2026</title>
 <updated>2026-12-11T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>327 resources in 11 categories, plus 12 discovery sources.</summary>
+<summary>331 resources in 11 categories, plus 12 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#api-anything</id>
@@ -22,11 +22,32 @@
 <summary>CLI + MCP server + Node.js library + skill. Learns reusable read operations from a website&#x27;s own data requests, captured in headless Chromium for two example inputs or read from a HAR file, without a language model; calls use plain HTTP where the site allows and fall back to the browser. Operations that stop working are re-learned and kept after a successful replay, which does not prove the result correct. Generates typed TypeScript clients for reads and OpenAPI 3.1 for its own local HTTP wrapper. Signed-in use decrypts browser cookies on macOS and Linux after a first confirmation, or attaches to a running Chrome; on Windows it uses a login window. Sessions are encrypted with the OS key store. Searches go to the maintainer&#x27;s shared catalogue unless local-only mode is on, and shared operations are promoted by other installs&#x27; reports rather than review. Writes are off by default. Many sites&#x27; terms restrict automated access. Requires Node.js 22.13+; CI runs on Linux only. MIT; one main maintainer since September 2026.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#auroraview</id>
+<title>AuroraView — 3D &amp; Technical Visualization</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#auroraview"/>
+<summary>Python library + Rust WebView framework + MCP server. Rust-backed WebView framework for Python desktop applications and DCC hosts (Maya, Blender, Houdini, 3ds Max, Nuke, Unreal), using the operating system&#x27;s native engine through a single PyO3 wheel with no third-party Python dependencies. Provides Python-to-JavaScript RPC, shared state and events, Qt widget or native-window embedding, an optional MCP server with screenshot and page-automation tools, and a frontend TypeScript SDK for React, Vue or vanilla HTML. Under active development with APIs that may change before v1.0.0; Windows WebView2 is the primary tested target, macOS and Linux are still being tested, and the DCC integrations depend on each host&#x27;s embedded Python. MIT licensed; a Rust 1.95+ toolchain is needed to build from source.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#buggregator</id>
 <title>Buggregator — Software Development &amp; Code Quality</title>
 <updated>2026-12-11T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#buggregator"/>
 <summary>Local debugging server + MCP server. Single Go binary or Docker container that collects what an application sends during development: Sentry SDK errors, traces and logs, Symfony VarDumper and Spatie Ray dumps, Monolog logs, XHProf profiles with call graphs and flame charts, mail caught by a fake SMTP server, and captured, proxied or mocked HTTP requests; an optional Xdebug proxy steps through PHP in the browser without an IDE. A built-in MCP server, off by default, lets coding agents read events, errors, dumps, profiles and traces, manage mock rules and, with the Xdebug proxy, step-debug. Listens on all network interfaces by default, and the HTTP MCP transport has no authentication unless a token is set. VarDumper is not available on native Windows. Rewritten in Go in 2026 with very frequent releases; checks GitHub for updates unless switched off. MIT; the JetBrains plugin is a separate freemium product.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-cua</id>
+<title>dcc-cua — Agent Systems &amp; Skill Management</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-cua"/>
+<summary>Rust runtime + CLI + MCP server. Cross-platform computer-use automation runtime and CLI built on the open-source CUA SDK, letting an agent observe and control one scoped desktop window through exact PID, window and title binding. Every mutation requires a fresh observation, input is bounded to text, keys, drags and coordinates, and requests are rejected when the target&#x27;s application identity is missing or unreadable; a shared operating-system keyboard and mouse stream serializes raw actions. Windows, Linux and a packaged macOS Host are documented, macOS needs Screen Recording permission, and headless macOS sessions receive a structured readiness refusal. The Windows desktop capture fallback can include the safety banner, and agent-injected Escape is not treated as an operator stop signal. MIT licensed; the official CLI and the task-authorization MCP server are installed separately.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-mcp-core</id>
+<title>dcc-mcp-core — 3D &amp; Technical Visualization</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-mcp-core"/>
+<summary>MCP server + REST API + CLI + shared runtime. Shared Rust and Python control plane that routes agent calls over MCP or REST to creative applications already running in a studio, such as Maya, Blender, Houdini, Photoshop and Unreal, executing tools inside the session that owns the scene or document. Includes a multi-instance gateway, session discovery, resumable multi-step workflows, and the official Skills over MCP extension with per-file SHA-256 verification. The `dccmcp` CLI and per-host adapters are separate projects and must be installed and running; when two copies of one application are open the caller must inspect the sessions and choose one explicitly. Python 3.7 support for embedded DCC hosts is maintained through 2026-12-31. MIT licensed; inclusion is not an execution test.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#higgsfield-video-engineer</id>
@@ -104,6 +125,13 @@
 <updated>2026-12-11T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#sketch-svg-match"/>
 <summary>TypeScript library. Searches SVG icon collections by freehand sketch, by another SVG or by an already-indexed icon, using classical image descriptors rather than machine learning. A built-in TypeScript rasterizer renders a subset of SVG (paths with arcs, basic shapes, group transforms, fill rules, opacity and luminance masks; not `&lt;use&gt;`, clip paths or stylesheets) to 32×32 bitmaps, extracts outlines so filled and stroked icons compare alike, and scores them with HOG, distance-field, hybrid or dHash descriptors. Indexes build from SVG strings or Iconify JSON and save to a compact binary format; optional matching of horizontal mirrors and 90-degree rotations multiplies query time, and a Web Worker helper builds indexes off the main thread. Runs in browsers and Node.js without runtime dependencies. Extracted from and used by the Icônes icon explorer. Query times and accuracy (18 scripted test sketches) are maintainer-reported. First released December 2026 (0.1.0); single maintainer.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#stagecut</id>
+<title>StageCut — Video &amp; Motion Production</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#stagecut"/>
+<summary>CLI + agent plugin + skills. Cross-platform Rust CLI and agent plugin that records desktop, browser and DCC windows and renders declarative JSON screenplays into H.264 MP4 demos, VP9 WebM walkthroughs, and annotated PNG screenshots. The screenplay format supports multi-clip trimming, speed ramps, zoom and pan camera curves, animated cursors, callouts, privacy blur or mask rectangles, captions, and optional narration and subtitle sidecars; a reusable GitHub Actions workflow can render a demo video on pull requests. Windows and Linux capture are documented, macOS requires Screen Recording permission, and video rendering dynamically loads replaceable LGPL 2.1 FFmpeg 8.1 libraries that must be provided separately. MIT-0 covers the shipped skill instructions; screenshots-only annotation works without FFmpeg.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#textmodejs</id>
@@ -335,33 +363,5 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-interactivity-api"/>
 <summary>Skill. Official WordPress skill for building and debugging Interactivity API features: data-wp-* directives, @wordpress/interactivity stores, viewScriptModule integration and server-side rendering with wp_interactivity_state() and wp_interactivity_data_wp_context(), including derived state replicated in PHP to avoid hydration mismatches and layout shift. Covers WordPress 6.9 changes (data-wp-ignore deprecation, unique directive IDs, state resets during client-side navigation) and diagnostics for directives that do nothing. Targets WordPress 7.0+.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-patterns</id>
-<title>wp-patterns — WordPress Development</title>
-<updated>2026-12-09T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-patterns"/>
-<summary>Skill. Official WordPress skill for writing and reviewing block patterns, including starter pages, template patterns, template parts and Query Loop layouts. Restricts patterns to block markup with theme.json presets (no inline CSS or JavaScript), covers registration-time PHP, escaping and internationalisation, and adds design-quality and technical checklists, including accessibility checks for alt text, heading order and contrast. Verification uses WordPress Playground or the Code Editor; content already inserted does not update when a pattern changes. Targets WordPress 7.0+.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-fable-52</id>
-<title>Awesome Fable 5.2 — Discovery Sources</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-fable-52"/>
-<summary>Curated directory. Catalogue of games, 3D scenes, web pages, tools, and animations that their creators report making with Claude Fable 5.2, each credited with a link to the creator&#x27;s X post and a GIF preview; over a third are video-only posts, and a minority link source code. CC0 covers the list only, and its &quot;Get the prompt&quot; links lead to the maintainer&#x27;s paid prompt pack.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#bug-echo</id>
-<title>bug-echo — Software Development &amp; Code Quality</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#bug-echo"/>
-<summary>Skill + Claude Code plugin. Post-fix review workflow for Claude Code and Codex that infers the pattern of a just-fixed defect from the Git diff or a described pattern, checks that the search pattern matches the pre-fix file before scanning, and classifies each match from surrounding code as BUG, WATCH, OK or REVIEW; it can then apply approved fixes and commits. Uses ripgrep and optionally ast-grep; classifications are the agent&#x27;s judgement, and a clean run means no matches for that pattern, not no bugs. Less suitable for complex cross-file defects and concurrency problems. Maintainer validation covers only small Swift and TypeScript fixtures; other languages, including PHP, are untested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#design-mode</id>
-<title>Design Mode — Browser Inspection &amp; Automation</title>
-<updated>2026-12-08T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#design-mode"/>
-<summary>Browser extension + MCP server + CLI. Browser extension for visually editing rendered websites (CSS properties, typography, spacing, layout, text, DOM elements and CSS custom-property design tokens), then handing the changes to a coding agent as selector-level old and new values through Markdown, CSS, SCSS, Tailwind or JSX exports, or MCP tools. Browser edits are previews, not source changes. Works in Chromium browsers, Firefox 140+ and Safari on Mac (temporary manual install); pop-out, Picture-in-Picture and the screen eyedropper are Chromium-only. MCP defaults to the maintainer&#x27;s hosted Cloud relay, which caps daily tool calls; Local MCP requires a repository checkout, and Copy as Prompt needs no connection. Release builds send usage analytics with a persistent installation ID, with no off switch on Chrome or Safari, and the extension can access every page.</summary>
 </entry>
 </feed>

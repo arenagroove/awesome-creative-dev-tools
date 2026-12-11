@@ -694,6 +694,12 @@ Tags: JavaScript, SVG, Procedural Generation, CAD
 Added: 2026-12-10  
 GitHub: <https://github.com/ChanMeng666/archlang>
 
+**AuroraView** · `Python library + TypeScript SDK`  
+Python library, built in Rust on wry and tao, for web-based tool interfaces in standalone desktop apps and in Maya, Houdini, Nuke, 3ds Max, Blender and Unreal, using the system WebView (WebView2, WKWebView or WebKitGTK). Provides Python–JavaScript calls, events and shared state, Qt widget embedding in Qt-based hosts (Blender gets floating windows only) and a TypeScript SDK with React and Vue adapters. Alpha with APIs that may change before 1.0; Windows is the main tested platform, and only Blender among the DCC hosts runs in CI. Its MCP server is a separate Rust crate built from source, whose page tools need WebView2's DevTools protocol. MIT.  
+Tags: TypeScript, Python  
+Added: 2026-12-11  
+GitHub: <https://github.com/try-auroraview/auroraview>
+
 **Blender Agent Skills** · `Skill collection`  
 28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships scripts the maintainer reports as tested in Blender and can complement Blender MCP.  
 Tags: Blender, Animation  
@@ -741,6 +747,12 @@ Agent-guided reconstruction of mechanical reference images as procedural Three.j
 Tags: JavaScript, Three.js, Animation, Procedural Generation, Reference Reconstruction  
 Added: 2026-11-26  
 GitHub: <https://github.com/Nyxera0x/cutaway>
+
+**dcc-mcp-core** · `MCP server + REST gateway + Python library`  
+Rust and Python runtime that lets an agent or script find and run tools inside creative applications already open, through a local gateway over MCP or REST that tracks each running session; tools run in the session that owns the scene or document. Also serves Agent Skills through the official MCP Skills extension and records multi-step workflows that can be resumed when storage is configured. Each host needs its own adapter, a separate project (49 catalogued, including Maya, Blender, Houdini, Photoshop and Unreal), and the dccmcp CLI is separate too; with two copies of one application open, the caller picks the session. Pre-1.0 and changing quickly, almost entirely by one maintainer. MIT.  
+Tags: Python  
+Added: 2026-12-11  
+GitHub: <https://github.com/dcc-mcp/dcc-mcp-core>
 
 **Diorama** · `Skill + Three.js toolkit`  
 Builds interactive, rotatable stylized 3D dioramas using reusable Three.js components, constrained palettes, motion recipes, and per-entity frame verification; no React required.  
@@ -1818,6 +1830,12 @@ GitHub: <https://github.com/shifulegend/claude-ready>
 Distributes and versions agent skills through Composer, with package discovery, version constraints, GitHub sources, project-local skill directories, lockfiles, and agent-readable skill indexes. Requires PHP 8.2+ and Composer 2.1+; executes Composer plugin code and modifies project-level AGENTS.md. Evaluate before adopting in existing WordPress projects.  
 Added: 2026-12-03  
 GitHub: <https://github.com/lufox-digital/composer-agent-skill-plugin>
+
+**dcc-cua** · `Rust runtime + CLI + MCP server`  
+Computer-use runtime that lets an agent observe and operate one exact application window, bound by process, window and title, with interface profiles for Blender, Maya, 3ds Max, Houdini, Nuke and Unreal Engine, modelling skills, browser control through CDP and a browser extension, and an on-screen agent cursor with a stop banner. Every input needs a fresh observation, and terminal, login, password and security applications are refused by name. Built on the maintainer's fork of the MIT-licensed CUA SDK; installed through the dccmcp component manager or release archives for Windows, macOS and Linux (X11), with exact-window pixel capture on Windows only. Single maintainer, created August 2026, with near-daily releases. MIT.  
+Tags: Blender  
+Added: 2026-12-11  
+GitHub: <https://github.com/dcc-mcp/dcc-cua>
 
 **NVIDIA SkillEvaluator** · `Evaluation framework + CLI + skill`  
 Evaluates agent skills through static validation, redundancy detection, and live comparisons of agent performance with and without skills. Static checks can run without an LLM; semantic and live evaluation require model access, and live evaluation normally requires Docker. Additional costs may apply.  

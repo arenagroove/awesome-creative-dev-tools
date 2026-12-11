@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 327,
+    "resources": 330,
     "categories": 11,
     "discovery_sources": 12
   },
@@ -52,7 +52,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 59
+      "count": 61
     },
     {
       "id": "design--visual-effects",
@@ -72,7 +72,7 @@
     {
       "id": "agent-systems--skill-management",
       "name": "Agent Systems & Skill Management",
-      "count": 20
+      "count": 21
     },
     {
       "id": "research-learning--communication",
@@ -2465,6 +2465,26 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#archlang"
     },
     {
+      "id": "auroraview",
+      "name": "AuroraView",
+      "url": "https://github.com/try-auroraview/auroraview",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Python library + TypeScript SDK",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Python"
+      ],
+      "description": "Python library, built in Rust on wry and tao, for web-based tool interfaces in standalone desktop apps and in Maya, Houdini, Nuke, 3ds Max, Blender and Unreal, using the system WebView (WebView2, WKWebView or WebKitGTK). Provides Python–JavaScript calls, events and shared state, Qt widget embedding in Qt-based hosts (Blender gets floating windows only) and a TypeScript SDK with React and Vue adapters. Alpha with APIs that may change before 1.0; Windows is the main tested platform, and only Blender among the DCC hosts runs in CI. Its MCP server is a separate Rust crate built from source, whose page tools need WebView2's DevTools protocol. MIT.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#auroraview"
+    },
+    {
       "id": "blender-agent-skills",
       "name": "Blender Agent Skills",
       "url": "https://github.com/EL4CTEO/blender-skills",
@@ -2641,6 +2661,26 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cutaway"
+    },
+    {
+      "id": "dcc-mcp-core",
+      "name": "dcc-mcp-core",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-core",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "MCP server + REST gateway + Python library",
+      "facets": [
+        "MCP server",
+        "Library"
+      ],
+      "tags": [
+        "Python"
+      ],
+      "description": "Rust and Python runtime that lets an agent or script find and run tools inside creative applications already open, through a local gateway over MCP or REST that tracks each running session; tools run in the session that owns the scene or document. Also serves Agent Skills through the official MCP Skills extension and records multi-step workflows that can be resumed when storage is configured. Each host needs its own adapter, a separate project (49 catalogued, including Maya, Blender, Houdini, Photoshop and Unreal), and the dccmcp CLI is separate too; with two copies of one application open, the caller picks the session. Pre-1.0 and changing quickly, almost entirely by one maintainer. MIT.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-mcp-core"
     },
     {
       "id": "diorama",
@@ -6550,6 +6590,27 @@
       "added": "2026-12-03",
       "listed": "2026-12-06",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#composer-ai-agent-skill-plugin"
+    },
+    {
+      "id": "dcc-cua",
+      "name": "dcc-cua",
+      "url": "https://github.com/dcc-mcp/dcc-cua",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "Rust runtime + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "Blender"
+      ],
+      "description": "Computer-use runtime that lets an agent observe and operate one exact application window, bound by process, window and title, with interface profiles for Blender, Maya, 3ds Max, Houdini, Nuke and Unreal Engine, modelling skills, browser control through CDP and a browser extension, and an on-screen agent cursor with a stop banner. Every input needs a fresh observation, and terminal, login, password and security applications are refused by name. Built on the maintainer's fork of the MIT-licensed CUA SDK; installed through the dccmcp component manager or release archives for Windows, macOS and Linux (X11), with exact-window pixel capture on Windows only. Single maintainer, created August 2026, with near-daily releases. MIT.",
+      "added": "2026-12-11",
+      "listed": "2026-12-11",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-cua"
     },
     {
       "id": "nvidia-skillevaluator",

@@ -9,9 +9,11 @@ Open an issue with:
 - the repository or website URL,
 - what it does, in one or two sentences,
 - why it is useful for creative development, AI-assisted development or digital production,
+- whether its main feature needs an account, payment or a hosted service,
+- whether you are affiliated with it (that's fine, but say so),
 - any limitations you know of: platform support, paid APIs, licence conditions, maturity.
 
-Please say whether you have run the project yourself or are going only by its documentation.
+Please say whether you have run the project yourself or are going only by its documentation. Commercial services are included only when they add substantial technical or creative value beyond access to the service itself ([How resources are chosen](ABOUT.md#how-resources-are-chosen)).
 
 ## Report a correction
 

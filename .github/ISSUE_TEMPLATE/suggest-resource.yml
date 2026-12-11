@@ -30,6 +30,28 @@ body:
       description: For creative development, AI-assisted development or digital production.
     validations:
       required: true
+  - type: dropdown
+    id: payment
+    attributes:
+      label: Does its main feature need an account, payment or a hosted service?
+      description: Commercial services are included only when they add substantial technical or creative value beyond access to the service itself.
+      options:
+        - No, its main feature works without them
+        - Only optional extras need them
+        - Yes, its main feature needs them
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you affiliated with it?
+      description: Affiliation is fine, but please say so.
+      options:
+        - No
+        - Yes, I made it, maintain it or work for its maker
+        - Yes, I was paid or asked to suggest it
+    validations:
+      required: true
   - type: textarea
     id: limits
     attributes:

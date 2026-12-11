@@ -8,6 +8,7 @@ Research history of the archive. Dates are when changes were published to this r
 - 9 more new resources, now 326 in 11 categories and 12 discovery sources: API Anything, Higgsfield Video Engineer, Manifold, mitmproxy, Plugin Check, Psalm, three-gpu-pathtracer, trace-engine-cli and wasm-vips. 308 resources carry tags (1,006 in all, from 48).
 - 1 more new resource, now 327 in 11 categories and 12 discovery sources: Samnang Aing Agent Skills. 309 resources carry tags (1,010 in all, from 48).
 - Maintenance: the visible "Last updated" line in the archive, which still read 9 December after the 10 December update, now matches the front matter. `validate.py` fails when the two differ, and [CLAUDE.md](CLAUDE.md) names both.
+- Maintenance: the suggestion form now asks whether a resource's main feature needs an account, payment or a hosted service, and whether the person suggesting it is affiliated with it. Blank issues are turned off, so suggestions go through the form.
 
 ## 10 December 2026
 

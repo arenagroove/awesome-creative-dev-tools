@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 12 December 2026
+
+- 11 new resources, now 341 in 11 categories: Blender Game Skills, burin-map, COBE, Infection, iso-topology, Motionboard, Rector, S9 Splines, TSL Textures, WebGPU Inspector and Xdebug MCP. 1 new discovery source, now 13: Motif. 322 resources carry tags (1,054 in all, from 48).
+
 ## 11 December 2026
 
 - 10 new resources, now 317 in 11 categories and 12 discovery sources: Buggregator, powershot-threejs, Query Monitor, REDbot, Reprint, sketch-svg-match, textmode.js, TiXL, True Story Video and ZigZag. 299 resources carry tags (977 in all, from 48).

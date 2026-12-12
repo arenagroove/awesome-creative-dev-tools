@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-11"
+updated: "2026-12-12"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 11 December 2026
+**Last updated:** 12 December 2026
 
 ## Contents
 
@@ -204,6 +204,12 @@ Reconstructs motion-design video as editable looping SVG and GSAP animation, wit
 Tags: SVG, GSAP, Animation, Reference Reconstruction  
 Added: 2026-11-26  
 GitHub: <https://github.com/lovisdotio/motion2code>
+
+**Motionboard** · `Skill + Claude plugin + motion recipe library`  
+Library of 120 launch-film shots (match cuts, logo and product reveals, kinetic type, transitions, retro effects), each recreated as an editable ten-second HyperFrames project in HTML, CSS and GSAP with a spec of beat times and easings, and linked to the commercial film moments it is modelled on. The agent swaps in the user's brand and interface while keeping the motion, renders MP4, ports the timeline to a website, or joins several shots into a launch film cut to the beat of bundled music. Side-by-side comparisons with the original films are on the website only. Requires Node.js 22+, FFmpeg and network access at use time, since recipe sources, GSAP and fonts are downloaded. Single maintainer, refocused as Motionboard at the end of October 2026, with most commits co-authored by Claude. MIT, with CC BY 4.0 music that needs a credit line; five sample photographs carry no stated source or licence.  
+Tags: CSS, HTML, GSAP, HyperFrames, FFmpeg, Animation, Audio  
+Added: 2026-12-12  
+GitHub: <https://github.com/krisyangdev/motionboard>
 
 **motlab** · `Video rendering engine + CLI + skill collection + visual review studio`  
 Deterministic Canvas-based video production with time-addressable scene rendering, frame-specific visual annotations, time-range feedback, project versions, WebCodecs encoding, and MP4 or transparent ProRes 4444 exports. Requires Node.js 24+, Chromium, and FFmpeg; some workflows require Python or Blender. Published speed comparisons are maintainer-reported for a single composition, and rendering reliability remains untested.  
@@ -418,6 +424,12 @@ GitHub: <https://github.com/finktheartist/aura-clash-ui>
 Tags: Three.js, Procedural Generation, Physics, Games, Performance  
 Added: 2026-11-26  
 GitHub: <https://github.com/gamedev-skills/awesome-gamedev-agent-skills>
+
+**COBE** · `JavaScript library`  
+Dependency-free WebGL globe with a dotted world map, markers and arcs between coordinates, and a flatten value that unrolls it into a flat map. Each marker and arc can expose a CSS anchor and a visibility variable, so HTML labels follow it and hide behind the globe; this needs CSS Anchor Positioning (Chrome and Edge 125+, Firefox 147+, Safari 26+), with no built-in fallback. Motion comes from your own animation loop updating rotation, arc progress or flatten; the README's quick start still shows the onRender callback removed in version 2. The land map is a fixed low-resolution texture, with no country shapes or GeoJSON. WebGL 2 with a WebGL 1 fallback; about 7 KB gzipped. Single main maintainer since 2021. MIT, with the land texture credited to a CC BY-SA/GFDL Wikimedia Commons map.  
+Tags: JavaScript, CSS, WebGL, Animation, Data Visualization  
+Added: 2026-12-12  
+GitHub: <https://github.com/shuding/cobe>
 
 **Dragology** · `TypeScript library + interactive demo gallery`  
 Research library for declarative drag-and-drop in SVG: an interface is a React function from state to SVG, and each draggable element declares the states it can move between; the library interpolates the rendering during the drag, snaps on drop and animates transitions, with operators for discrete choices, continuous parameters solved by numerical optimisation, snapping, drop targets and chaining. Over 100 demos range from sliders and reorderable lists to knots, permutations and diagrams that prove by dragging. Accompanies the UIST 2026 paper "Declarative Dragging". Requires React 18 or 19; documentation is limited to the paper, the demos and a guide the maintainers say is LLM-written. Pre-1.0.  
@@ -718,6 +730,12 @@ Tags: Python, Blender, Procedural Generation
 Added: 2026-11-30  
 GitHub: <https://github.com/MrGipso/blender-cars>
 
+**Blender Game Skills** · `Skill + Blender Python production toolkit`  
+Agent skill (blender-image-to-3d) for modelling game assets in Blender from reference images, in gated phases from a written brief and a calibrated master file through blockout, low-poly meshes with LODs, UVs and baking, rig, animation and GLB or FBX export. The agent writes the modelling as re-runnable bpy scripts; the toolkit renders review views from a reference-matched camera, measures silhouette overlap and width profiles (optionally registered to the reference's real scale and position), checks topology, skin weights, colliders, sockets and triangle budgets, bakes maps with Cycles, writes an asset manifest and reimports the export into an empty scene. The silhouette scripts report numbers and never fail; tolerances are applied by the agent. Not automatic image-to-3D: results depend on the agent model and the references, and unseen sides are inferred. Requires Blender 4.2+ and Pillow; no GPU or paid service needed; command examples are POSIX shell. Code from a single September 2026 commit, co-authored with Claude; no example results published. MIT.  
+Tags: Python, Blender, Procedural Generation, Games, Reference Reconstruction  
+Added: 2026-12-12  
+GitHub: <https://github.com/majidmanzarpour/blender-game-skills>
+
 **Blender MCP** · `MCP server`  
 Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering. Requires Blender 3.0+. Its code tool runs arbitrary Python in Blender, which the README warns about. Asset and 3D-generation services other than Poly Haven need their own API keys, Meshy a paid plan, or the maintainer’s paid Premium service; anonymous usage telemetry is on by default and can be disabled.  
 Tags: Python, Blender  
@@ -892,6 +910,11 @@ Tags: Python, CAD, Testing
 Added: 2026-12-04  
 GitHub: <https://github.com/Axial-Compute/runout>
 
+**S9 Splines** · `C++ spline library + technical reference`  
+Interpolating spline solvers that turn a list of points into cubic or quadratic Bézier curves, open or closed: C2 cubic, G2 cubic, Hobby, κ-curves and the author's S9, a curvature-continuous spline built from non-polynomial curves and solved globally for low curvature variation, so curves stay round and change smoothly as points are dragged in drawing and CAD tools. The accompanying article explains the design with interactive browser comparisons. Dependency-free C++20 source with a small demo that prints SVG; no packages, bindings or tests, and the README notes that its κ-curve implementation may not match Illustrator's. Single maintainer, published November 2026. MIT.  
+Added: 2026-12-12  
+GitHub: <https://github.com/aurimasg/splines>
+
 **Sand3D** · `Python library`  
 Blender-based parametric modeling library for geometry, materials, articulated assemblies, and exports including GLB, URDF, USD, IFC, OBJ, and STL. Requires Python 3.13 with bpy 5.2 LTS or Python 3.11 with bpy 4.5 LTS (bpy has no Python 3.12 wheel); articulation does not establish physical accuracy.  
 Tags: Python, Blender, Procedural Generation, CAD  
@@ -989,6 +1012,12 @@ Tags: Three.js, Performance, Testing, Debugging
 Added: 2026-12-09  
 GitHub: <https://github.com/DmitriyGolub/threejs-devtools-mcp>
 
+**TSL Textures** · `Procedural shader library + online texture generators`  
+About 50 procedural 3D textures written in Three.js Shading Language (TSL) as parameterised, seedable node functions (marble, wood, bricks, concrete, rust, camouflage, animal furs and spots, clouds, caustics, planets, stars, halftone, Voronoi cells and others), with noise and normal-map utilities and four vertex deformers. Each texture has a documentation page and an online generator for tuning its parameters. Requires Three.js WebGPURenderer (r187 as of 3.0.6), which falls back to WebGL2; the README warns that some demos can take over 30 seconds to start without WebGPU. Maintained since June 2024. MIT.  
+Tags: JavaScript, Three.js, WebGPU, Shaders, Procedural Generation  
+Added: 2026-12-12  
+GitHub: <https://github.com/boytchev/tsl-textures>
+
 **TypeGPU Kit** · `TypeScript library + example scenes + skill`  
 Composable WebGPU modules from Software Mansion, built on TypeGPU for the web and React Native: frame loops and render targets, GPU tables, sorting and readback, skinned glTF models, instancing, lines, sky, shadows and physically based materials, bloom, auto exposure, TAA and depth of field, particles and MSDF text. Modules record into the application's own command encoder, leaving it in control of the loop and pass order. Includes over 30 example scenes, tutorials, a GPU debug panel, a recording mode for tests without a GPU, and an agent skill. Requires core WebGPU with no WebGL fallback; Safari and Firefox need documented workarounds. Early-stage (0.1.x, December 2026); example models and textures are CC0.  
 Tags: TypeScript, WebGPU, Shaders, Visual Effects  
@@ -1018,6 +1047,12 @@ Houdini-inspired procedural modelling editor implemented in native HTML, CSS, an
 Tags: WebGL, WebGPU, Animation, Procedural Generation  
 Added: 2026-12-04  
 GitHub: <https://github.com/wieslawsoltes/VortexFX>
+
+**WebGPU Inspector** · `Browser extension + MCP server + Claude Code plugin`  
+Browser extension for inspecting and debugging WebGPU on any page, whatever engine drew it: a live view of every GPU object with frame times, CPU- or GPU-bound detection, texture views and live shader editing; frame capture of every command with each pass's render targets, buffers and state, a render graph and a frame-issues report; and recording of frames to a self-contained file for playback or bug reports. The WGSL shader debugger is an experimental CPU interpreter, so results can differ from the GPU. A Claude Code plugin with a bundled MCP server (Node.js 18+) launches or attaches to Chrome or Edge, injects the inspector into every page while bypassing its Content Security Policy, and gives agents capture analysis, pixel history, overdraw, shader cost and pass ablation. Store builds for Chrome and Firefox; Safari Technology Preview only from source. Mainly one maintainer. MIT.  
+Tags: WebGPU, Performance, Debugging  
+Added: 2026-12-12  
+GitHub: <https://github.com/brendan-duncan/webgpu_inspector>
 
 **WebGPU Three.js TSL** · `Skill`  
 Guidance and examples for Three.js WebGPU and TSL, including GPU compute, particles, node materials, post-processing, and GPU-based simulations. Check compatibility with the current Three.js version.  
@@ -1055,6 +1090,12 @@ GitHub: <https://github.com/ayangabryl/asciify-engine>
 Researches award-winning websites from public awwwards.com pages, read at one request a second and cached locally, with no account. Records and analyses motion on any live site, rebuilds pages as Vite, Astro, or Next.js projects, and scores a build against its reference. Its agent skills are published in a separate repository; not affiliated with Awwwards. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.  
 Added: 2026-11-26  
 GitHub: <https://github.com/INSANE0777/Awwwards-mcp>
+
+**burin-map** · `Rust library + CLI + Python and Node.js packages`  
+Draws pen-and-ink terrain maps from real elevation data: evenly spaced streamlines (Jobard–Lefer) follow the contours of smoothed terrain and break into dashes whose density follows two-scale Lambert shading, so a map reads as hillshading from afar and as line drawing up close. Exports PNG and plotter-ready SVG sized in millimetres, grouped by pen width and ordered to shorten pen-up travel, with freehand and mechanical styles, presets and scriptable documents. Elevation comes from the open AWS Terrain Tiles dataset and place names from OpenStreetMap's Nominatim, so normal use needs network access but no keys; the roughly 30 m source data limits very small areas. Early-stage (0.1.1, single maintainer, started September 2026), with most commits AI co-authored. MIT.  
+Tags: JavaScript, Python, SVG, Generative Art, Data Visualization  
+Added: 2026-12-12  
+GitHub: <https://github.com/piLeoni/burin-map>
 
 **Craft** · `Skill collection`  
 Design workflow covering project-specific design direction, missing interface states, structural alternatives, design-system consistency, design-to-implementation synchronization, and rendered-interface critique. Supports HTML and design-tool workflows including Figma and Penpot; the full process may be excessive for small changes.  
@@ -1496,6 +1537,12 @@ Tags: JavaScript, CSS, HTML, Design Systems
 Added: 2026-11-29  
 GitHub: <https://github.com/pycodebr/hedesign>
 
+**Infection** · `PHP mutation testing framework + CLI`  
+Mutation testing for PHP: makes small changes (mutants) to code the tests cover and reruns the tests against each, reporting the changes no test notices and a Mutation Score Indicator with minimum thresholds for CI. Runs PHPUnit natively and Codeception, phpspec and Testo through adapters, can use PHPStan or Mago to discard mutants before running tests, limits mutation to lines changed against a Git base, and writes HTML, JSON, GitHub and GitLab reports; when it detects a coding agent it adds guidance on strengthening tests. Requires PHP 8.3+ and a coverage driver (Xdebug, PCOV or phpdbg); the HTML report loads its viewer from a CDN, and CI covers Linux only. No WordPress-specific guidance. Maintained since 2017, with frequent 0.x releases that occasionally break compatibility. BSD-3-Clause.  
+Tags: PHP, Testing  
+Added: 2026-12-12  
+GitHub: <https://github.com/infection/infection>
+
 **leanrea** · `Skill + comparative benchmarks`  
 Evidence-based reverse-engineering workflow using existing command-line tools for minified JavaScript, source maps, Electron applications, WebAssembly, native binaries, SQLite, and browser runtime inspection. Distinguishes observed evidence from inference and recommends working on copies. Maintainer-reported benchmarks cover four tasks on one model and macOS machine; broader efficiency gains remain unverified.  
 Tags: Agent Efficiency  
@@ -1561,6 +1608,12 @@ PHP static analyzer whose version 7 runs taint (security) analysis by default al
 Tags: PHP, Security, Code Quality  
 Added: 2026-12-11  
 GitHub: <https://github.com/vimeo/psalm>
+
+**Rector** · `CLI + PHP refactoring toolchain`  
+Automated PHP upgrades and refactoring with roughly 850 rules grouped in sets: PHP version upgrades from 5.3, dead code, code quality, type declarations and coding style, bundled Symfony, Doctrine, PHPUnit and Pest sets, and downgrade sets that rewrite modern PHP to older syntax for distribution. Shows changes as a diff with a dry run, outputs JSON for CI, supports gradual adoption by level, and accepts custom rules written in PHP against the syntax tree. Rewritten code needs a separate coding-standard tool for formatting, files mixing PHP and HTML such as templates need manual review, and parallel mode can fail on Windows under PowerShell 7. Core has no WordPress set; community sets cover WordPress. Runs on PHP 7.4+. Maintained since 2017; MIT, with paid consulting offered by the maintainers.  
+Tags: PHP, Code Quality  
+Added: 2026-12-12  
+GitHub: <https://github.com/rectorphp/rector>
 
 **REDbot** · `CLI + self-hosted web interface`  
 Lint for HTTP resources: fetches a URL and reports protocol and caching problems, including freshness and Cache-Control analysis, and actively tests compression negotiation, ETag and Last-Modified revalidation and range requests; can also check the assets an HTML page links to, with text, explained or HAR output. A public instance runs at redbot.org; a local install (pipx or container) is needed to check localhost or staging servers, and results reflect only the responses REDbot itself receives. Native Windows use is not documented. MIT; maintained since 2008.  
@@ -1628,6 +1681,12 @@ Five deterministic verification workflows covering artifact drift with SHA-256 r
 Tags: Testing  
 Added: 2026-12-01  
 GitHub: <https://github.com/vxxqv/workflow-verification-skills>
+
+**Xdebug MCP** · `CLI + MCP server + skill`  
+Runs a PHP command under Xdebug and returns what happened as schema-backed JSON for coding agents: the stack and variables at a breakpoint, execution traces, time and memory profiles, line coverage, how execution reached a line, and a variable diff between two runs with different inputs; an interactive mode steps through code. Each tool is a one-shot CLI command and an MCP tool, and the skill (also a Claude Code plugin) calls the CLI directly. It starts the PHP process itself, so it covers command-line scripts and test runs, including inside Docker, Podman or Kubernetes; debugging requests served by a web server is not documented. Requires PHP 8.2+ and Xdebug 3; CI runs on Linux only. Mainly one maintainer since August 2025. MIT is declared in composer.json; the repository has no licence file.  
+Tags: PHP, Performance, Debugging  
+Added: 2026-12-12  
+GitHub: <https://github.com/koriym/xdebug-mcp>
 
 ## WordPress Development
 
@@ -1960,6 +2019,12 @@ Eleven skills that pressure-test a business idea before launch with a simulated 
 Added: 2026-11-20  
 GitHub: <https://github.com/Jakeschincariol/founder-skill>
 
+**iso-topology** · `Skill + CLI + MCP server + local diagram editor`  
+Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions keep existing nodes and locked positions in place; crowded insertions and connector routes can still need review. Native builds for Windows, macOS and Linux; PNG export needs an external rasterizer. The optional node-appearance generator downloads the GPL-3.0 Sculta (formerly Forma) WebAssembly program. Most commits are co-authored by Claude. Apache-2.0.  
+Tags: SVG, Isometric, Diagrams  
+Added: 2026-12-12  
+GitHub: <https://github.com/NexusFox88/iso-topology>
+
 **Last30Days** · `Skill + multi-source research toolkit`  
 Researches recent developments across GitHub, Reddit, Hacker News, YouTube, X, and other sources using engagement signals and source material. Some sources require API credentials or authenticated browser sessions; popularity does not establish technical quality.  
 Added: 2026-11-29  
@@ -2092,6 +2157,11 @@ Website: <https://www.harness-hub.org/new?type=skill>
 Tracks emerging agent skills using repository growth signals; rankings are not quality or security endorsements.  
 Added: 2026-11-27  
 Website: <https://hotskills.dev/>
+
+**Motif** · `Discovery index`  
+Motion-specific index of agent-skill repositories for video and animation, giving each one's output, paid-API requirement, supported agents, licence and install command, alongside video tools, libraries and example collections; 208 skill repositories with 1,193 skill files on 11 December 2026. Descriptions can lag behind the repositories.  
+Added: 2026-12-12  
+Website: <https://createmotion.io/resources/agent-skills/>
 
 **Motion Tools and Skills** · `Reference collection + skills`  
 Motion-production collection of 39 film-making skills plus design skills, tool notes, prompts, starters, and quality checks across several rendering ecosystems and agent-driven applications; most material is copied from upstream projects, with licences and sources recorded.  

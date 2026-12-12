@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,9 +17,9 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 330,
+    "resources": 341,
     "categories": 11,
-    "discovery_sources": 12
+    "discovery_sources": 13
   },
   "fields": {
     "added": "Day the entry was added to the archive, from the curator's research history; null where it cannot be established.",
@@ -32,7 +32,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 48
+      "count": 49
     },
     {
       "id": "audio--sound-design",
@@ -42,7 +42,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 30
+      "count": 31
     },
     {
       "id": "browser-inspection--automation",
@@ -52,17 +52,17 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 61
+      "count": 65
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 54
+      "count": 55
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 45
+      "count": 48
     },
     {
       "id": "wordpress-development",
@@ -77,7 +77,7 @@
     {
       "id": "research-learning--communication",
       "name": "Research, Learning & Communication",
-      "count": 16
+      "count": 17
     },
     {
       "id": "skill-collections--creative-workspaces",
@@ -87,7 +87,7 @@
     {
       "id": "discovery-sources",
       "name": "Discovery Sources",
-      "count": 12
+      "count": 13
     }
   ],
   "entries": [
@@ -651,6 +651,33 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion2code"
+    },
+    {
+      "id": "motionboard",
+      "name": "Motionboard",
+      "url": "https://github.com/krisyangdev/motionboard",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + Claude plugin + motion recipe library",
+      "facets": [
+        "Skill",
+        "Plugin",
+        "Library"
+      ],
+      "tags": [
+        "CSS",
+        "HTML",
+        "GSAP",
+        "HyperFrames",
+        "FFmpeg",
+        "Animation",
+        "Audio"
+      ],
+      "description": "Library of 120 launch-film shots (match cuts, logo and product reveals, kinetic type, transitions, retro effects), each recreated as an editable ten-second HyperFrames project in HTML, CSS and GSAP with a spec of beat times and easings, and linked to the commercial film moments it is modelled on. The agent swaps in the user's brand and interface while keeping the motion, renders MP4, ports the timeline to a website, or joins several shots into a launch film cut to the beat of bundled music. Side-by-side comparisons with the original films are on the website only. Requires Node.js 22+, FFmpeg and network access at use time, since recipe sources, GSAP and fonts are downloaded. Single maintainer, refocused as Motionboard at the end of October 2026, with most commits co-authored by Claude. MIT, with CC BY 4.0 music that needs a credit line; five sample photographs carry no stated source or licence.",
+      "added": "2026-12-12",
+      "listed": "2026-12-12",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motionboard"
     },
     {
       "id": "motlab",
@@ -1463,6 +1490,29 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-gamedev-agent-skills"
+    },
+    {
+      "id": "cobe",
+      "name": "COBE",
+      "url": "https://github.com/shuding/cobe",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "JavaScript library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "CSS",
+        "WebGL",
+        "Animation",
+        "Data Visualization"
+      ],
+      "description": "Dependency-free WebGL globe with a dotted world map, markers and arcs between coordinates, and a flatten value that unrolls it into a flat map. Each marker and arc can expose a CSS anchor and a visibility variable, so HTML labels follow it and hide behind the globe; this needs CSS Anchor Positioning (Chrome and Edge 125+, Firefox 147+, Safari 26+), with no built-in fallback. Motion comes from your own animation loop updating rotation, arc progress or flatten; the README's quick start still shows the onRender callback removed in version 2. The land map is a fixed low-resolution texture, with no country shapes or GeoJSON. WebGL 2 with a WebGL 1 fallback; about 7 KB gzipped. Single main maintainer since 2021. MIT, with the land texture credited to a CC BY-SA/GFDL Wikimedia Commons map.",
+      "added": "2026-12-12",
+      "listed": "2026-12-12",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cobe"
     },
     {
       "id": "dragology",
@@ -2550,6 +2600,30 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-cars"
     },
     {
+      "id": "blender-game-skills",
+      "name": "Blender Game Skills",
+      "url": "https://github.com/majidmanzarpour/blender-game-skills",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Blender Python production toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Blender",
+        "Procedural Generation",
+        "Games",
+        "Reference Reconstruction"
+      ],
+      "description": "Agent skill (blender-image-to-3d) for modelling game assets in Blender from reference images, in gated phases from a written brief and a calibrated master file through blockout, low-poly meshes with LODs, UVs and baking, rig, animation and GLB or FBX export. The agent writes the modelling as re-runnable bpy scripts; the toolkit renders review views from a reference-matched camera, measures silhouette overlap and width profiles (optionally registered to the reference's real scale and position), checks topology, skin weights, colliders, sockets and triangle budgets, bakes maps with Cycles, writes an asset manifest and reimports the export into an empty scene. The silhouette scripts report numbers and never fail; tolerances are applied by the agent. Not automatic image-to-3D: results depend on the agent model and the references, and unseen sides are inferred. Requires Blender 4.2+ and Pillow; no GPU or paid service needed; command examples are POSIX shell. Code from a single September 2026 commit, co-authored with Claude; no example results published. MIT.",
+      "added": "2026-12-12",
+      "listed": "2026-12-12",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-game-skills"
+    },
+    {
       "id": "blender-mcp",
       "name": "Blender MCP",
       "url": "https://github.com/ahujasid/mcp-for-blender",
@@ -3216,6 +3290,24 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#runout"
     },
     {
+      "id": "s9-splines",
+      "name": "S9 Splines",
+      "url": "https://github.com/aurimasg/splines",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "C++ spline library + technical reference",
+      "facets": [
+        "Library",
+        "Reference"
+      ],
+      "tags": [],
+      "description": "Interpolating spline solvers that turn a list of points into cubic or quadratic Bézier curves, open or closed: C2 cubic, G2 cubic, Hobby, κ-curves and the author's S9, a curvature-continuous spline built from non-polynomial curves and solved globally for low curvature variation, so curves stay round and change smoothly as points are dragged in drawing and CAD tools. The accompanying article explains the design with interactive browser comparisons. Dependency-free C++20 source with a small demo that prints SVG; no packages, bindings or tests, and the README notes that its κ-curve implementation may not match Illustrator's. Single maintainer, published November 2026. MIT.",
+      "added": "2026-12-12",
+      "listed": "2026-12-12",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#s9-splines"
+    },
+    {
       "id": "sand3d",
       "name": "Sand3D",
       "url": "https://github.com/Sandflow-ai/sand3d",
@@ -3579,6 +3671,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-devtools-mcp"
     },
     {
+      "id": "tsl-textures",
+      "name": "TSL Textures",
+      "url": "https://github.com/boytchev/tsl-textures",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Procedural shader library + online texture generators",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGPU",
+        "Shaders",
+        "Procedural Generation"
+      ],
+      "description": "About 50 procedural 3D textures written in Three.js Shading Language (TSL) as parameterised, seedable node functions (marble, wood, bricks, concrete, rust, camouflage, animal furs and spots, clouds, caustics, planets, stars, halftone, Voronoi cells and others), with noise and normal-map utilities and four vertex deformers. Each texture has a documentation page and an online generator for tuning its parameters. Requires Three.js WebGPURenderer (r187 as of 3.0.6), which falls back to WebGL2; the README warns that some demos can take over 30 seconds to start without WebGPU. Maintained since June 2024. MIT.",
+      "added": "2026-12-12",
+      "listed": "2026-12-12",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tsl-textures"
+    },
+    {
       "id": "typegpu-kit",
       "name": "TypeGPU Kit",
       "url": "https://github.com/software-mansion/typegpu-kit",
@@ -3695,6 +3810,28 @@
       "added": "2026-12-04",
       "listed": "2026-12-04",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vortex-fx"
+    },
+    {
+      "id": "webgpu-inspector",
+      "name": "WebGPU Inspector",
+      "url": "https://github.com/brendan-duncan/webgpu_inspector",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Browser extension + MCP server + Claude Code plugin",
+      "facets": [
+        "MCP server",
+        "Plugin"
+      ],
+      "tags": [
+        "WebGPU",
+        "Performance",
+        "Debugging"
+      ],
+      "description": "Browser extension for inspecting and debugging WebGPU on any page, whatever engine drew it: a live view of every GPU object with frame times, CPU- or GPU-bound detection, texture views and live shader editing; frame capture of every command with each pass's render targets, buffers and state, a render graph and a frame-issues report; and recording of frames to a self-contained file for playback or bug reports. The WGSL shader debugger is an experimental CPU interpreter, so results can differ from the GPU. A Claude Code plugin with a bundled MCP server (Node.js 18+) launches or attaches to Chrome or Edge, injects the inspector into every page while bypassing its Content Security Policy, and gives agents capture analysis, pixel history, overdraw, shader cost and pass ablation. Store builds for Chrome and Firefox; Safari Technology Preview only from source. Mainly one maintainer. MIT.",
+      "added": "2026-12-12",
+      "listed": "2026-12-12",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-inspector"
     },
     {
       "id": "webgpu-threejs-tsl",
@@ -3826,6 +3963,30 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awwwards-mcp"
+    },
+    {
+      "id": "burin-map",
+      "name": "burin-map",
+      "url": "https://github.com/piLeoni/burin-map",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Rust library + CLI + Python and Node.js packages",
+      "facets": [
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Python",
+        "SVG",
+        "Generative Art",
+        "Data Visualization"
+      ],
+      "description": "Draws pen-and-ink terrain maps from real elevation data: evenly spaced streamlines (Jobard–Lefer) follow the contours of smoothed terrain and break into dashes whose density follows two-scale Lambert shading, so a map reads as hillshading from afar and as line drawing up close. Exports PNG and plotter-ready SVG sized in millimetres, grouped by pen width and ordered to shorten pen-up travel, with freehand and mechanical styles, presets and scriptable documents. Elevation comes from the open AWS Terrain Tiles dataset and place names from OpenStreetMap's Nominatim, so normal use needs network access but no keys; the roughly 30 m source data limits very small areas. Early-stage (0.1.1, single maintainer, started September 2026), with most commits AI co-authored. MIT.",
+      "added": "2026-12-12",
+      "listed": "2026-12-12",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#burin-map"
     },
     {
       "id": "craft",
@@ -5440,6 +5601,27 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hedesign"
     },
     {
+      "id": "infection",
+      "name": "Infection",
+      "url": "https://github.com/infection/infection",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "PHP mutation testing framework + CLI",
+      "facets": [
+        "CLI",
+        "Framework"
+      ],
+      "tags": [
+        "PHP",
+        "Testing"
+      ],
+      "description": "Mutation testing for PHP: makes small changes (mutants) to code the tests cover and reruns the tests against each, reporting the changes no test notices and a Mutation Score Indicator with minimum thresholds for CI. Runs PHPUnit natively and Codeception, phpspec and Testo through adapters, can use PHPStan or Mago to discard mutants before running tests, limits mutation to lines changed against a Git base, and writes HTML, JSON, GitHub and GitLab reports; when it detects a coding agent it adds guidance on strengthening tests. Requires PHP 8.3+ and a coverage driver (Xdebug, PCOV or phpdbg); the HTML report loads its viewer from a CDN, and CI covers Linux only. No WordPress-specific guidance. Maintained since 2017, with frequent 0.x releases that occasionally break compatibility. BSD-3-Clause.",
+      "added": "2026-12-12",
+      "listed": "2026-12-12",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#infection"
+    },
+    {
       "id": "leanrea",
       "name": "leanrea",
       "url": "https://github.com/aicodeking/leanrea",
@@ -5668,6 +5850,26 @@
       "added": "2026-12-11",
       "listed": "2026-12-11",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#psalm"
+    },
+    {
+      "id": "rector",
+      "name": "Rector",
+      "url": "https://github.com/rectorphp/rector",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI + PHP refactoring toolchain",
+      "facets": [
+        "CLI"
+      ],
+      "tags": [
+        "PHP",
+        "Code Quality"
+      ],
+      "description": "Automated PHP upgrades and refactoring with roughly 850 rules grouped in sets: PHP version upgrades from 5.3, dead code, code quality, type declarations and coding style, bundled Symfony, Doctrine, PHPUnit and Pest sets, and downgrade sets that rewrite modern PHP to older syntax for distribution. Shows changes as a diff with a dry run, outputs JSON for CI, supports gradual adoption by level, and accepts custom rules written in PHP against the syntax tree. Rewritten code needs a separate coding-standard tool for formatting, files mixing PHP and HTML such as templates need manual review, and parallel mode can fail on Windows under PowerShell 7. Core has no WordPress set; community sets cover WordPress. Runs on PHP 7.4+. Maintained since 2017; MIT, with paid consulting offered by the maintainers.",
+      "added": "2026-12-12",
+      "listed": "2026-12-12",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#rector"
     },
     {
       "id": "redbot",
@@ -5905,6 +6107,29 @@
       "added": "2026-12-01",
       "listed": "2026-12-01",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#workflow-verification-skills"
+    },
+    {
+      "id": "xdebug-mcp",
+      "name": "Xdebug MCP",
+      "url": "https://github.com/koriym/xdebug-mcp",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI + MCP server + skill",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI"
+      ],
+      "tags": [
+        "PHP",
+        "Performance",
+        "Debugging"
+      ],
+      "description": "Runs a PHP command under Xdebug and returns what happened as schema-backed JSON for coding agents: the stack and variables at a breakpoint, execution traces, time and memory profiles, line coverage, how execution reached a line, and a variable diff between two runs with different inputs; an interactive mode steps through code. Each tool is a one-shot CLI command and an MCP tool, and the skill (also a Claude Code plugin) calls the CLI directly. It starts the PHP process itself, so it covers command-line scripts and test runs, including inside Docker, Podman or Kubernetes; debugging requests served by a web server is not documented. Requires PHP 8.2+ and Xdebug 3; CI runs on Linux only. Mainly one maintainer since August 2025. MIT is declared in composer.json; the repository has no licence file.",
+      "added": "2026-12-12",
+      "listed": "2026-12-12",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#xdebug-mcp"
     },
     {
       "id": "blueprint",
@@ -7026,6 +7251,30 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#founder"
     },
     {
+      "id": "iso-topology",
+      "name": "iso-topology",
+      "url": "https://github.com/NexusFox88/iso-topology",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + CLI + MCP server + local diagram editor",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "SVG",
+        "Isometric",
+        "Diagrams"
+      ],
+      "description": "Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions keep existing nodes and locked positions in place; crowded insertions and connector routes can still need review. Native builds for Windows, macOS and Linux; PNG export needs an external rasterizer. The optional node-appearance generator downloads the GPL-3.0 Sculta (formerly Forma) WebAssembly program. Most commits are co-authored by Claude. Apache-2.0.",
+      "added": "2026-12-12",
+      "listed": "2026-12-12",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#iso-topology"
+    },
+    {
       "id": "last30days",
       "name": "Last30Days",
       "url": "https://github.com/mvanhorn/last30days-skill",
@@ -7469,6 +7718,23 @@
       "added": "2026-11-27",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hotskills"
+    },
+    {
+      "id": "motif",
+      "name": "Motif",
+      "url": "https://createmotion.io/resources/agent-skills/",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Discovery index",
+      "facets": [
+        "Directory"
+      ],
+      "tags": [],
+      "description": "Motion-specific index of agent-skill repositories for video and animation, giving each one's output, paid-API requirement, supported agents, licence and install command, alongside video tools, libraries and example collections; 208 skill repositories with 1,193 skill files on 11 December 2026. Descriptions can lag behind the repositories.",
+      "added": "2026-12-12",
+      "listed": "2026-12-12",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motif"
     },
     {
       "id": "motion-tools-and-skills",

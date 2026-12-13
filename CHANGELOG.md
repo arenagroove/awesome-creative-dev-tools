@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 13 December 2026
+
+- 13 new resources, now 354 in 11 categories and 13 discovery sources: Babylon.js MCP Servers, C++ 3D Styles, Gesture Lab, Human Review, liquidfun3-wasm, Motion SDK, SPX, Video to Blender, Walzer, wp-browser, wp-shakedown, xprite-phase and Yoink Skills. 335 resources carry tags (1,106 in all, from 48).
+
 ## 12 December 2026
 
 - 11 new resources, now 341 in 11 categories: Blender Game Skills, burin-map, COBE, Infection, iso-topology, Motionboard, Rector, S9 Splines, TSL Textures, WebGPU Inspector and Xdebug MCP. 1 new discovery source, now 13: Motif. 322 resources carry tags (1,054 in all, from 48).

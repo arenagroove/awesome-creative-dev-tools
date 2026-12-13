@@ -8,7 +8,7 @@ A resource is included when it does something specific and useful for creative d
 
 ## What a description tells you
 
-Each description says what the project does, then its limits:
+Each description says what the project does, then its limits. Longer entries put them in labelled lines: Limits, Requires (what it needs to run) and Status (maturity and licence). The limits include:
 
 - platform support, such as no native Windows workflow,
 - external APIs, paid services or model access it needs,

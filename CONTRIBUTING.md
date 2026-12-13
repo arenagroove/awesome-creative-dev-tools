@@ -23,15 +23,20 @@ Open an issue or a pull request that names the entry and the source showing the 
 
 Edit only `Development-Creative-Resources.md`. Everything else (README, website, JSON dataset, feed, sitemap, llms.txt files, citation file) is generated from it.
 
-Each entry is three to five lines followed by a blank line. Every line but the last ends with two spaces:
+Each entry is three to eight lines followed by a blank line. Every line but the last ends with two spaces:
 
 ```markdown
 **Name** · `Type + Type`  
-One or two sentences describing what it does, followed by any caveats.  
+One or two sentences describing what it does and how.  
+Limits: What it does not do, approximations, claims that rest on the maintainer's word.  
+Requires: Platforms, runtimes, dependencies, accounts, keys, paid services or network access it needs.  
+Status: Maturity (first release, maintainers, maintenance) and licence, with any exceptions.  
 Tags: JavaScript, SVG, Animation  
 Added: 2026-12-03  
 GitHub: <https://github.com/owner/repository>
 ```
+
+The `Limits:`, `Requires:` and `Status:` lines are optional. Use them when an entry has more to say than fits in a short description, each at most once and in that order, after the description. Each holds whole sentences that belong under its label; anything else stays in the description. A short entry can keep its caveats in the description.
 
 The `Tags:` line is optional and goes before the `Added:` line, or before the link when there is none. See [Tags](#tags).
 

@@ -129,6 +129,9 @@ def main(argv: list[str]) -> int:
                 break
         if e.description and not e.description.endswith("."):
             warnings.append(f"{where}: description does not end with a full stop")
+        for label, text in e.notes.items():
+            if text and not text.endswith("."):
+                warnings.append(f"{where}: {label} line does not end with a full stop")
 
         # Tags: controlled vocabulary (catalogue.TAG_GROUPS), resources only.
         if e.is_discovery and e.raw_tags:

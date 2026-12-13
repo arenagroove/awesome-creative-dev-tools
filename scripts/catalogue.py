@@ -74,6 +74,11 @@ TAGS_RE = re.compile(r"^Tags:\s*(?P<tags>.*?)\s*$")
 # line just before the link. Optional: left out where the day cannot be established.
 ADDED_RE = re.compile(r"^Added:\s*(?P<date>.*?)\s*$")
 
+# Optional labelled lines after the description, each at most once and in this order: what
+# limits the project, what it needs to run, and its maturity and licence.
+NOTE_LABELS = ["Limits", "Requires", "Status"]
+NOTE_RE = re.compile(r"^(?P<label>Limits|Requires|Status):\s*(?P<text>.*?)\s*$")
+
 
 @dataclass
 class Entry:
@@ -88,6 +93,12 @@ class Entry:
     raw_tags: list[str] = field(default_factory=list)  # as written on the Tags line
     added: str | None = None  # ISO date from the Added line
     listed: str | None = None  # first date the URL appears in git history
+    notes: dict[str, str] = field(default_factory=dict)  # label -> text, from the labelled lines
+
+    @property
+    def full_text(self) -> str:
+        """The description followed by its labelled lines, for plain-text outputs."""
+        return " ".join([self.description] + [f"{label}: {text}" for label, text in self.notes.items()])
 
     @property
     def tags(self) -> list[str]:
@@ -253,12 +264,18 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
     description_lines = []
     raw_tags: list[str] = []
     added = None
-    # Line order: description, Tags (optional), Added (optional), link.
+    notes: dict[str, str] = {}
+    meta_seen = False  # a Tags, Added or link line has been read
+    # Line order: description, Limits, Requires and Status (optional), Tags (optional),
+    # Added (optional), link.
     has_added = any(ADDED_RE.match(text.strip()) for text in block[1:])
     for offset, text in enumerate(block[1:], start=1):
         link = LINK_RE.match(text.strip())
         tags = TAGS_RE.match(text.strip())
         date = ADDED_RE.match(text.strip())
+        note = NOTE_RE.match(text.strip())
+        if link or tags or date:
+            meta_seen = True
         if link:
             url, label = link.group("url"), link.group("label")
             if offset != len(block) - 1:
@@ -281,7 +298,22 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
                     problems.append((line + offset, f"Added '{added}' is not written YYYY-MM-DD"))
             if offset != len(block) - 2:
                 problems.append((line + offset, "Added line is not just before the link line"))
+        elif note:
+            label = note.group("label")
+            if not note.group("text"):
+                problems.append((line + offset, f"{label} line is empty"))
+            if label in notes:
+                problems.append((line + offset, f"more than one {label} line"))
+            elif any(NOTE_LABELS.index(label) < NOTE_LABELS.index(seen) for seen in notes):
+                problems.append((line + offset, f"{label} line is out of order "
+                                 "(Limits, Requires, Status)"))
+            if meta_seen:
+                problems.append((line + offset, f"{label} line is after the Tags, Added or link line"))
+            notes[label] = note.group("text")
         else:
+            if notes:
+                problems.append((line + offset, "description continues after a Limits, Requires "
+                                 "or Status line"))
             description_lines.append(text.strip())
     return Entry(
         name=match.group("name").strip(),
@@ -294,6 +326,7 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
         raw_lines=block,
         raw_tags=raw_tags,
         added=added,
+        notes=notes,
     )
 
 

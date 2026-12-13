@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 13 December 2026
 
 - 13 new resources, now 354 in 11 categories and 13 discovery sources: Babylon.js MCP Servers, C++ 3D Styles, Gesture Lab, Human Review, liquidfun3-wasm, Motion SDK, SPX, Video to Blender, Walzer, wp-browser, wp-shakedown, xprite-phase and Yoink Skills. 335 resources carry tags (1,106 in all, from 48).
+- Maintenance: descriptions can now end in up to three labelled lines, Limits, Requires and Status, shown on their own lines on the website and included in `resources.json`. 298 entries were rearranged into them by moving their existing sentences; no facts were added or removed. [CONTRIBUTING.md](CONTRIBUTING.md#editing-the-archive) describes the format.
 
 ## 12 December 2026
 

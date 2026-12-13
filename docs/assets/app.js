@@ -47,7 +47,7 @@
 
   if (!dom.form || !dom.searchBar) return;
 
-  // Search reads what an entry shows: name, type, description, tags and address. Not the words only
+  // Search reads what an entry shows: name, type, description, labelled lines, tags and address. Not the words only
   // screen readers hear ("Type:", "Tags:", "GitHub:"), nor the Added date and Copy permalink, which
   // every entry has.
   const searchText = (el) => {
@@ -120,7 +120,7 @@
   const indexEntry = (el) => {
     if (textIndex.has(el)) return textIndex.get(el);
     const indexed = [];
-    for (const part of el.querySelectorAll(".entry-title, .entry-type, .entry-description, .entry-tags, .entry-links a:not(.entry-copy)")) {
+    for (const part of el.querySelectorAll(".entry-title, .entry-type, .entry-description, .entry-note, .entry-tags, .entry-links a:not(.entry-copy)")) {
       const walker = document.createTreeWalker(part, NodeFilter.SHOW_TEXT);
       for (let node = walker.nextNode(); node; node = walker.nextNode()) {
         if (node.parentElement.closest(".visually-hidden")) continue;

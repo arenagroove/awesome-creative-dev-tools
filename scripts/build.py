@@ -117,7 +117,7 @@ def render_readme(archive: Archive) -> str:
         if s.note:
             out += [s.note, ""]
         for e in s.entries:
-            out.append(f"- [{e.name}]({e.url}) `{e.type}` — {e.description}")
+            out.append(f"- [{e.name}]({e.url}) `{e.type}` — {e.full_text}")
         out.append("")
 
     out += [
@@ -172,6 +172,8 @@ def render_entry(e: Entry) -> str:
                   if e.added else "")
     tags = (f'<p class="entry-tags"><span class="visually-hidden">Tags: </span>'
             f'{h(", ".join(e.tags))}</p>\n' if e.tags else "")
+    notes = "".join(f'<p class="entry-note"><span class="entry-note-label">{h(label)}:</span> {h(text)}</p>\n'
+                    for label, text in e.notes.items())
     return f"""<li class="entry" id="{h(e.id)}" data-category="{h(e.section_id)}" data-facets="{h('|'.join(e.facets))}" data-tags="{h('|'.join(e.tags))}"{added}{listed}>
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="{h(e.url)}">{h(e.name)}</a></h3>
@@ -179,7 +181,7 @@ def render_entry(e: Entry) -> str:
 {added_text}</div>
 <div class="entry-body">
 <p class="entry-description">{h(e.description)}</p>
-{tags}<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
+{notes}{tags}<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
 </div>
 </li>"""
 
@@ -288,7 +290,7 @@ def json_ld_item(e) -> dict:
     item = {
         "@type": "SoftwareSourceCode" if e.url.startswith("https://github.com/") else "CreativeWork",
         "name": e.name,
-        "description": e.description,
+        "description": e.full_text,
         "url": e.url,
         "keywords": ", ".join([e.type, *e.tags]),
     }
@@ -513,6 +515,11 @@ def render_json(archive: Archive) -> str:
             "facets": "Normalised types derived from the type label for filtering.",
             "tags": "Curator-assigned tags from a controlled vocabulary; resources only, "
                     "and possibly empty.",
+            "limits": "What limits the project, from the entry's optional Limits line; null "
+                      "where the entry has none.",
+            "requires": "What the project needs to run (platforms, dependencies, accounts, "
+                        "network access), from the optional Requires line; null where none.",
+            "status": "Maturity and licence, from the optional Status line; null where none.",
         },
         "categories": [{"id": s.id, "name": s.name, "count": len(s.entries)}
                        for s in archive.sections],
@@ -528,6 +535,9 @@ def render_json(archive: Archive) -> str:
                 "facets": e.facets,
                 "tags": e.tags,
                 "description": e.description,
+                "limits": e.notes.get("Limits"),
+                "requires": e.notes.get("Requires"),
+                "status": e.notes.get("Status"),
                 "added": e.added,
                 "listed": e.listed,
                 "permalink": site(m, f"#{e.id}"),
@@ -553,7 +563,7 @@ def render_feed(archive: Archive) -> str:
     ]
     for e in recent(archive):
         items.append((site(m, f"#{e.id}"), f"{e.name} — {e.section}", day_added(e),
-                      site(m, f"#{e.id}"), f"{e.type}. {e.description}"))
+                      site(m, f"#{e.id}"), f"{e.type}. {e.full_text}"))
     feed_updated = max(i[2] for i in items)
 
     entries = "\n".join(f"""\
@@ -643,7 +653,7 @@ def render_llms_full(archive: Archive) -> str:
         out += ["", m["review_note"]]
     for sec in archive.sections:
         out += ["", f"## {sec.name}", ""]
-        out += [f"- [{e.name}]({e.url}) ({e.type}): {e.description}"
+        out += [f"- [{e.name}]({e.url}) ({e.type}): {e.full_text}"
                 + (f" Tags: {', '.join(e.tags)}." if e.tags else "")
                 + (f" Added {e.added}." if e.added else "") for e in sec.entries]
     return "\n".join(out) + "\n"

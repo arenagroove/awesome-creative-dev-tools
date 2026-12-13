@@ -624,6 +624,25 @@ button:focus-visible {
   max-inline-size: 65ch;
 }
 
+/* An entry's labelled lines (Limits, Requires, Status): part of the text, each on its own line,
+   with the label in bold. A little space sets the group apart from the description above and the
+   tags below. */
+.entry-note {
+  max-inline-size: 65ch;
+}
+
+.entry-note-label {
+  font-weight: 700;
+}
+
+.entry-description + .entry-note {
+  margin-block-start: var(--gap-unit);
+}
+
+.entry-note + .entry-tags {
+  margin-block-start: var(--gap-unit);
+}
+
 /* The search words where an entry shows them (app.js, CSS Custom Highlight API): the grey of the
    borders behind the text, which keeps full contrast. */
 ::highlight(search) {

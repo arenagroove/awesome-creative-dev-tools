@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,9 +17,9 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 354,
+    "resources": 364,
     "categories": 11,
-    "discovery_sources": 13
+    "discovery_sources": 14
   },
   "fields": {
     "added": "Day the entry was added to the archive, from the curator's research history; null where it cannot be established.",
@@ -35,7 +35,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 50
+      "count": 51
     },
     {
       "id": "audio--sound-design",
@@ -45,7 +45,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 33
+      "count": 34
     },
     {
       "id": "browser-inspection--automation",
@@ -55,17 +55,17 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 68
+      "count": 72
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 56
+      "count": 58
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 50
+      "count": 52
     },
     {
       "id": "wordpress-development",
@@ -90,7 +90,7 @@
     {
       "id": "discovery-sources",
       "name": "Discovery Sources",
-      "count": 13
+      "count": 14
     }
   ],
   "entries": [
@@ -573,6 +573,35 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#iart-motion-skills"
+    },
+    {
+      "id": "kilnframe",
+      "name": "Kilnframe",
+      "url": "https://github.com/erhanmeydan/kilnframe",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Video editor plugin + CLI + local motion graphics toolkit",
+      "facets": [
+        "CLI",
+        "Plugin",
+        "Toolkit"
+      ],
+      "tags": [
+        "CSS",
+        "HTML",
+        "GSAP",
+        "HyperFrames",
+        "Animation",
+        "Audio"
+      ],
+      "description": "Panel for Premiere Pro (UXP), DaVinci Resolve Studio (Workflow Integration) and the open-source editor FilmCraft that transcribes the speech in a marked in/out range locally, has an AI model plan and write scenes as HTML, CSS and GSAP compositions in one of eleven styles or a described one, shows a still per scene to approve or redo with a note, renders them locally through HyperFrames, and places the video with synthesized sound effects on new tracks above the range. Also makes captions, pause cuts and music, and the pipeline runs as a command-line tool without an editor.",
+      "limits": "Inserts land as rendered video clips, not editable graphics; the HyperFrames project stays in the job folder. Music uses Google Lyria (about $0.08 a section, by the maintainer's figure) or ElevenLabs on your own key, as do narration and voice cloning. The panel shows a card, which can be turned off, for the maintainer's paid Kilnframe Desktop editor.",
+      "requires": "Premiere Pro 26.2+, DaVinci Resolve Studio 21.1+ (the free Resolve does not load plugins) or FilmCraft 0.14.0+, a GPU, and Windows 10/11 or an Apple-silicon Mac. Scenes are written by Claude Code, Codex or Grok Build on your own plan, by an API key, or by a local vision model in LM Studio or Ollama. The installer adds a tray app that starts at login and updates itself; the Windows installer is not code-signed.",
+      "status": "Version 0.7.1 (23 November 2026), one maintainer, most commits co-authored with Claude. Apache-2.0, with bundled FFmpeg under GPL and GSAP under its no-charge licence.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#kilnframe"
     },
     {
       "id": "lemo-opuscar",
@@ -2397,6 +2426,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tegaki"
     },
     {
+      "id": "text-character-animations",
+      "name": "Text Character Animations",
+      "url": "https://github.com/codrops/TextCharacterAnimations",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Interactive reference collection + reusable source code",
+      "facets": [
+        "Toolkit",
+        "Reference"
+      ],
+      "tags": [
+        "JavaScript",
+        "CSS",
+        "WebGL",
+        "GSAP",
+        "Animation",
+        "Typography"
+      ],
+      "description": "Codrops demo of nineteen character-by-character text reveals, most modelled on writing and reading interfaces (typing with corrections, autocomplete, swipe and T9 keyboards, multiple cursors, live captions, voice-note transcription, speed reading, a screen-reader focus box), and four drawn by WebGL2 shaders (filament glow, photocopy, sensor noise, caustics) that hand back to the real page text when they end. Each effect is one JavaScript class and one scoped CSS file with play, reset, show and refresh methods and commented timings, and an AGENTS.md explains how to take one out.",
+      "limits": "Effects leave the text split into spans and have no destroy method. Reduced motion and the screen-reader copy of the text are handled by the demo page, so extracted effects need the same handling added. The WebGL effects show plain text without WebGL2. Browser support is not documented.",
+      "requires": "GSAP 3.15 with SplitText, plus Flip for one effect, loaded as globals.",
+      "status": "Published in November 2026 as two commits, with no releases. MIT; the bundled GSAP files are under GSAP's no-charge Standard License, which allows commercial use but not in no-code visual animation builders that compete with Webflow; bundled fonts under SIL OFL 1.1.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#text-character-animations"
+    },
+    {
       "id": "vfx-js",
       "name": "VFX-JS",
       "url": "https://github.com/fand/vfx-js",
@@ -3349,6 +3406,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#globestudio"
     },
     {
+      "id": "heightmap-level-generator",
+      "name": "Heightmap Level Generator",
+      "url": "https://github.com/m-w-marker/heightmap-level-generator",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Browser application",
+      "facets": [
+        "Application"
+      ],
+      "tags": [
+        "Three.js",
+        "WebGPU",
+        "Shaders",
+        "Procedural Generation"
+      ],
+      "description": "Generates synthetic terrain in the browser from a seed and parameters with WebGPU compute shaders: hills, mountains, cliffs and rock terraces, hydraulic erosion with virtual pipes plus thermal slumping, rivers and lakes from priority-flood drainage, and grade-limited roads between towns routed with Dijkstra. Previews in 3D with Three.js in four textured biomes and exports 16-bit PNG and .r16 heightmaps sized for Unreal, Unity, Godot or three.js with their import values, a splatmap, a colour map, slope, normal, curvature and flow maps, road, town and water masks, a 16-bit water-level map, a layout JSON of towns, roads, rivers and lakes in metres, and a GLB mesh.",
+      "limits": "Maps are 256 to 1280 m at 0.5 m per pixel, with at most 8 towns, 16 roads and 16 rivers. The GLB is the preview mesh at half the heightmap resolution with a colour texture and no water surface. The flow map is simulated before the roads are added. The generation code is not offered as a library.",
+      "requires": "A browser with WebGPU, with no WebGL fallback. Running it locally needs Node.js.",
+      "status": "Single maintainer since September 2026, no releases, developed with AI coding agents. MIT; the bundled textures are CC0 from Poly Haven and ambientCG.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#heightmap-level-generator"
+    },
+    {
       "id": "ifclite",
       "name": "IFClite",
       "url": "https://github.com/LTplus-AG/ifc-lite",
@@ -4044,6 +4126,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stack-diagram"
     },
     {
+      "id": "stepscribe-cad",
+      "name": "StepScribe CAD",
+      "url": "https://github.com/idris-botics/stepscribe-cad",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "CLI + MCP server + skills + local web app",
+      "facets": [
+        "Skill collection",
+        "MCP server",
+        "CLI"
+      ],
+      "tags": [
+        "Python",
+        "CAD",
+        "Context Engineering"
+      ],
+      "description": "Reads STEP files locally with OpenCASCADE and writes a context pack for language models: Markdown at three token budgets, a JSON report with a schema, and labelled VTK renders. Measured facts cover each part's volume, inertia and bounding boxes, holes with counterbores, countersinks and edge distances, cutouts and patterns, part positions from the assembly tree, contacts, interferences, minimum distances and planar sections. Fixed rules then add statements marked \"Likely\", each with a confidence and evidence IDs: standard screws, fastener joints, revolute and prismatic joints, mechanisms, manufacturing process, weak spots and part roles. For jointed models it also drafts URDF with per-link STL meshes. A 16-tool MCP server and a Claude Code plugin expose the same analysis.",
+      "limits": "The confidence values are hand-set per rule or derived from the deviation from a standard size, not calibrated probabilities. Holes are recognised from cylindrical and conical faces. Version comparison matches parts by name and reports changes in volume, size, holes and counts, not in position. Mass, inertia and holding torque are estimates from volume and an assumed density. The maintainer states the measurements have not yet been checked against a CAD system.",
+      "requires": "Python 3.11+ with OpenCASCADE (cadquery-ocp) and VTK; CI covers Windows, Linux and macOS. Runs offline; an optional command sends the pack to an OpenAI-compatible endpoint the user configures.",
+      "status": "Single maintainer, started October 2026; 2.1.0 on PyPI and a 2.2.0 release candidate; more than half the commits AI co-authored. AGPL-3.0, with a paid commercial licence for closed-source products or hosted services; the name is a trademark.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stepscribe-cad"
+    },
+    {
       "id": "system-atlas",
       "name": "System Atlas",
       "url": "https://github.com/inkboard/system-atlas",
@@ -4306,6 +4414,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-devtools-mcp"
     },
     {
+      "id": "tiny-nedo",
+      "name": "Tiny-NeDO",
+      "url": "https://github.com/wrong-nebula/tinyNeDO",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "WebGPU physics engine + Three.js adapter + native backends",
+      "facets": [
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGPU",
+        "Physics"
+      ],
+      "description": "Cloth and soft-body simulation in WebGPU compute shaders based on NeDO (Neural Deformable Optimizer). Each implicit time step minimises an energy made of inertia, stable Neo-Hookean membranes and tetrahedra, hinge bending, wind and penalty contact, and a 13,384-weight graph network with a three-level coarse hierarchy turns the gradient and its history into the update direction and step size for a fixed number of iterations, with distance-aware truncation for contact. A Three.js WebGPU adapter builds cloth from an indexed BufferGeometry, with sphere, capsule and box colliders, and copies positions and normals into StorageBufferAttributes without CPU readback. The repository also holds the PyTorch trainers and weights, Vulkan, Metal and CUDA ports, Unity, Godot and Unreal integrations, and a conformance suite that compares backends against recorded results.",
+      "limits": "The iteration count is fixed with no convergence check; convergence and frame-rate figures are maintainer-reported. Rods, tearing, two-way rigid coupling, mesh-to-SDF colliders and the folding policy exist only in the demo, not in the engine or the adapter. The demo's 64³ SDF baker keeps at most about 1,536 triangles of a mesh. The adapter uses internals of the Three.js WebGPU backend, and its example pins three.js r174. The v1 checkpoint the trainers start from is not in the repository.",
+      "requires": "WebGPU, with no WebGL fallback.",
+      "status": "Published December 2026, one main maintainer, about half the commits AI co-authored. Tagged v0.3.0; the adapter is loaded from jsDelivr and is not on npm. Apache-2.0, like the original NeDO.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tiny-nedo"
+    },
+    {
       "id": "tsl-textures",
       "name": "TSL Textures",
       "url": "https://github.com/boytchev/tsl-textures",
@@ -4356,6 +4489,32 @@
       "added": "2026-12-10",
       "listed": "2026-12-10",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#typegpu-kit"
+    },
+    {
+      "id": "ultra-text",
+      "name": "ultra-text",
+      "url": "https://github.com/Makio64/ultra-text",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "TypeScript library + agent skill",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Three.js",
+        "WebGPU",
+        "Typography"
+      ],
+      "description": "Renders live HTML, or strings styled with CSS, as text in Three.js WebGPU scenes. The browser lays out the text, so web fonts, CSS layout, colour emoji, right-to-left and CJK scripts keep working and the HTML stays accessible, while the glyphs are drawn as instanced geometry, in one draw call for a plain paragraph. Glyphs come from a single-channel SDF atlas built at runtime with WebGPU compute or on CPU workers, or from analytic Slug curves that stay sharp at any zoom. TSL hooks take custom fill and vertex shaders, and outlines and shadows can be captured from CSS. Also renders batched billboard labels, has entry points for raw WebGPU without Three.js, and ships an agent skill with guides by renderer.",
+      "limits": "Rebuilds text only, not general HTML: CSS gradients, filters, blend modes, masks, borders and CSS transforms are left out, form controls and selectable text stay in the DOM, and arbitrary OpenType features are unsupported. Matching of font weight is calibrated on Chrome for macOS only. Comparisons with other 3D text libraries are the maintainer's own. Some CPU paths run embedded WebAssembly whose source is not in the repository.",
+      "requires": "Three.js r187 with WebGPURenderer; WebGLRenderer is unsupported. Slug needs WebGPU; on WebGL2 it falls back to SDF.",
+      "status": "Single maintainer; on npm since November 2026 (1.6.0, 14 December 2026), with a public commit history from 10 December 2026. MIT; the parts adapted from Windfoil are Apache-2.0, and the showcase site's scenes are all rights reserved.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ultra-text"
     },
     {
       "id": "unrender",
@@ -5153,6 +5312,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#meng-to-skills"
     },
     {
+      "id": "mesh-avatar-studio",
+      "name": "Mesh Avatar Studio",
+      "url": "https://github.com/shinshin86/mesh-avatar-studio",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + local rig editor + Web Component + JavaScript runtime",
+      "facets": [
+        "Skill",
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Web Components",
+        "WebGL",
+        "Animation",
+        "Illustration"
+      ],
+      "description": "Turns one character illustration into an animated 2D avatar. An agent places a rig (head and face areas, eye outlines, mouth line, hair-strand lines, body areas) by reading zoomed coordinate grids, a local Python builder cuts the image into hair, eye, lid, hand and accessory layers, and a WebGL2 runtime deforms grid meshes over them for head turns, blinking, gaze, expressions, breathing, lip sync from kana text or audio, and spring-driven hair and accessory sway. A local editor drags the rig points with a live preview and rebuilds the layers, drives webcam face tracking and microphone lip sync for OBS, and exports .mavatar files that a <mesh-avatar> Web Component or React wrapper plays.",
+      "limits": "Made for human characters in roughly front-facing head-and-shoulders images; three-quarter views, hands or objects over the face and heavy hair overlap reduce quality, and hats, glasses and held objects move rigidly. The layer builder isolates red accessories only. Without drawn closed-eye and mouth variants, eyes and mouth move by mesh deformation alone; the variants come from an image generator, which receives the illustration. The agent's coordinate-reading check is self-scored. Full-body tracking, arms, legs, cloth and the native Rust runtime are experimental.",
+      "requires": "A coding agent with strong vision for the guided workflow, or placing the rig by hand. Node.js 22.17+; Python 3.10+ with uv to build layers; Playwright Chromium for the pose review; WebGL2 in the browser. Windows setup is documented; CI runs on Linux and macOS.",
+      "status": "First commit October 2026; one main maintainer, with many commits co-authored by AI coding assistants; npm packages mesh-avatar 0.10.0 and mesh-avatar-element 0.6.0 at the time of review. MIT; the Miko sample character has its own usage guidelines (no standalone redistribution), and the bundled MediaPipe models are Apache 2.0.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#mesh-avatar-studio"
+    },
+    {
       "id": "paper-unfold-mesh",
       "name": "Paper Unfold Mesh",
       "url": "https://github.com/OpenRootdev/paper-unfold-mesh",
@@ -5226,6 +5413,29 @@
       "added": "2026-12-07",
       "listed": "2026-12-07",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#photo-retouch"
+    },
+    {
+      "id": "pixel-snapper",
+      "name": "Pixel Snapper",
+      "url": "https://github.com/Hugo-Dz/spritefusion-pixel-snapper",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "CLI + WebAssembly library",
+      "facets": [
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "Pixel Art"
+      ],
+      "description": "Repairs pixel art made by image models, whose pixels vary in size and drift off the grid. It first reduces the image to a palette with seeded k-means, then finds the hidden pixel size from peaks in the horizontal and vertical gradient profiles, places the grid lines on both axes, and redraws each cell in its most common colour, optionally mapped to a fixed hex palette. A Rust command-line tool that also processes whole folders, with a WebAssembly build for the browser.",
+      "limits": "Uses one estimated pixel size for both axes, and falls back to a fixed number of segments when it finds no grid.",
+      "requires": "Rust (Cargo) or Homebrew for the CLI; wasm-pack to build the WebAssembly module.",
+      "status": "First published in November 2025; 1.0.0 on crates.io (July 2026). Main maintainer from Sprite Fusion, with three outside contributors. MIT; a paid desktop edition is optional.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-snapper"
     },
     {
       "id": "pixel2motion",
@@ -7033,6 +7243,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#spx"
     },
     {
+      "id": "tally",
+      "name": "Tally",
+      "url": "https://github.com/phpstan/tally",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "PHP benchmarking framework + agent skill",
+      "facets": [
+        "Skill",
+        "Framework"
+      ],
+      "tags": [
+        "PHP",
+        "Performance",
+        "Testing"
+      ],
+      "description": "Benchmarks PHP by counting executed instructions, estimated CPU cycles and memory instead of measuring time, so results are stable enough to check in CI. Each benchmark runs once under CodSpeed's CPU simulation, built on Valgrind, which Tally starts itself without a CodSpeed account or upload. Expected numbers live in attributes that tally accept rewrites. Complexity attributes (constant, logarithmic, linear, quadratic and others, or a custom formula) check how the instruction count grows with the size of the data instead of fixed numbers. The tally-rewind skill turns a project's past performance fixes into benchmarks, replays them across releases and looks for improvements that also hold in wall time.",
+      "limits": "Counts depend on the PHP build and system libraries, so expected numbers should come from the CI machine. The simulation runs PHP 50 to 200 times slower than native, according to the maintainer.",
+      "requires": "Linux on x86_64 or aarch64 and PHP 8.2+ with the POSIX extension; other systems need a Linux container. Releases include prebuilt Valgrind and a PHP extension for PHP 8.2 to 8.6.",
+      "status": "From PHPStan s.r.o., first released in November 2026 (1.0.2, 19 November 2026). MIT; the bundled Valgrind build is GPL-3.0-or-later.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tally"
+    },
+    {
       "id": "tray-ui",
       "name": "Tray UI",
       "url": "https://github.com/VladislavKorzh/trayui",
@@ -7057,6 +7292,29 @@
       "added": "2026-11-27",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tray-ui"
+    },
+    {
+      "id": "turbocov",
+      "name": "turbocov",
+      "url": "https://github.com/shipmonk-rnd/turbocov",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "PHP runtime extension",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "PHP",
+        "Testing"
+      ],
+      "description": "Collects line and branch code coverage for PHPUnit at a small fraction of the usual cost. Xdebug and PCOV do work for every instruction PHP executes. turbocov instead replaces the handler of the first opcode of each line with a probe that records the line once and puts the original back, so code runs without probes after its first execution, and files outside the configured paths get none. The paths can come from a list file, such as the files a branch changed, for coverage of a pull request only. A build that poses as PCOV works with older PHPUnit versions.",
+      "limits": "The speed figures are the maintainers' single run on one machine: 14 to 68 times less added time than PCOV and 122 to 421 times less than Xdebug across three test suites. No path coverage. Cannot run with Xdebug or PCOV, or with OPcache optimisation, JIT, file cache or preloading on the CLI.",
+      "requires": "PHP 8.4 to 8.6 on the command line; no Windows, PHP-FPM or web servers. PHPUnit 13.3+ for the native driver. Installed with PIE.",
+      "status": "Early (0.1.3, 4 December 2026), from ShipMonk since November 2026. MIT.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#turbocov"
     },
     {
       "id": "uxui-studio",
@@ -9064,6 +9322,26 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-motion-design-agent-skills"
+    },
+    {
+      "id": "codrops-discover",
+      "name": "Codrops Discover",
+      "url": "https://tympanus.net/codrops/discover/",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Curated directory",
+      "facets": [
+        "Directory"
+      ],
+      "tags": [],
+      "description": "Codrops' hand-reviewed directory of tools, libraries, agent skills, shaders, fonts and other resources for the creative web, in 29 topics, each entry with a permanent page, plus a weekly roundup and newsletter; launched on 10 December 2026, following the Codrops Collective link digest.",
+      "limits": "Free and open-source projects are listed free; paid and freemium products pay a one-time fee to be included, and listings do not show which ones paid. Review judges quality and presentation, not whether tools work.",
+      "requires": null,
+      "status": null,
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#codrops-discover"
     },
     {
       "id": "harness-hub",

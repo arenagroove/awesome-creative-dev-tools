@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-13"
+updated: "2026-12-14"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 13 December 2026
+**Last updated:** 14 December 2026
 
 ## Contents
 
@@ -195,6 +195,15 @@ Collection of 56 motion-design skills covering typography, data visualization, e
 Tags: WebGL, Animation, Typography, Procedural Generation, Data Visualization, Explainers  
 Added: 2026-11-26  
 GitHub: <https://github.com/iart-ai/motion-skills>
+
+**Kilnframe** · `Video editor plugin + CLI + local motion graphics toolkit`  
+Panel for Premiere Pro (UXP), DaVinci Resolve Studio (Workflow Integration) and the open-source editor FilmCraft that transcribes the speech in a marked in/out range locally, has an AI model plan and write scenes as HTML, CSS and GSAP compositions in one of eleven styles or a described one, shows a still per scene to approve or redo with a note, renders them locally through HyperFrames, and places the video with synthesized sound effects on new tracks above the range. Also makes captions, pause cuts and music, and the pipeline runs as a command-line tool without an editor.  
+Limits: Inserts land as rendered video clips, not editable graphics; the HyperFrames project stays in the job folder. Music uses Google Lyria (about $0.08 a section, by the maintainer's figure) or ElevenLabs on your own key, as do narration and voice cloning. The panel shows a card, which can be turned off, for the maintainer's paid Kilnframe Desktop editor.  
+Requires: Premiere Pro 26.2+, DaVinci Resolve Studio 21.1+ (the free Resolve does not load plugins) or FilmCraft 0.14.0+, a GPU, and Windows 10/11 or an Apple-silicon Mac. Scenes are written by Claude Code, Codex or Grok Build on your own plan, by an API key, or by a local vision model in LM Studio or Ollama. The installer adds a tray app that starts at login and updates itself; the Windows installer is not code-signed.  
+Status: Version 0.7.1 (23 November 2026), one maintainer, most commits co-authored with Claude. Apache-2.0, with bundled FFmpeg under GPL and GSAP under its no-charge licence.  
+Tags: CSS, HTML, GSAP, HyperFrames, Animation, Audio  
+Added: 2026-12-14  
+GitHub: <https://github.com/erhanmeydan/kilnframe>
 
 **Lemo-Opuscar** · `Skill + procedural filmmaking toolkit`  
 Library of 99 code-driven film styles across 15 categories, with demonstration films and style-specific instructions for procedural animation, Three.js, Canvas, WebGL, and Blender.  
@@ -729,6 +738,15 @@ Tags: JavaScript, Web Components, Animation, Typography
 Added: 2026-11-26  
 GitHub: <https://github.com/gkurt/tegaki>
 
+**Text Character Animations** · `Interactive reference collection + reusable source code`  
+Codrops demo of nineteen character-by-character text reveals, most modelled on writing and reading interfaces (typing with corrections, autocomplete, swipe and T9 keyboards, multiple cursors, live captions, voice-note transcription, speed reading, a screen-reader focus box), and four drawn by WebGL2 shaders (filament glow, photocopy, sensor noise, caustics) that hand back to the real page text when they end. Each effect is one JavaScript class and one scoped CSS file with play, reset, show and refresh methods and commented timings, and an AGENTS.md explains how to take one out.  
+Limits: Effects leave the text split into spans and have no destroy method. Reduced motion and the screen-reader copy of the text are handled by the demo page, so extracted effects need the same handling added. The WebGL effects show plain text without WebGL2. Browser support is not documented.  
+Requires: GSAP 3.15 with SplitText, plus Flip for one effect, loaded as globals.  
+Status: Published in November 2026 as two commits, with no releases. MIT; the bundled GSAP files are under GSAP's no-charge Standard License, which allows commercial use but not in no-code visual animation builders that compete with Webflow; bundled fonts under SIL OFL 1.1.  
+Tags: JavaScript, CSS, WebGL, GSAP, Animation, Typography  
+Added: 2026-12-14  
+GitHub: <https://github.com/codrops/TextCharacterAnimations>
+
 **VFX-JS** · `JavaScript library + framework bindings + skill`  
 Applies WebGL shader effects to images, videos, text and other page elements, with 38 ready-made effects (glitch, bloom, halftone, dither, datamosh, fluid, particles and others), custom GLSL and multipass shaders, and page transitions that run the live page through a shader, including an adapter for GL Transitions shaders. Provides React, Vue, Svelte and Astro bindings, leaves plain HTML without WebGL, and renders nothing when reduced motion is requested.  
 Limits: Exact capture of text and arbitrary HTML needs the experimental HTML-in-Canvas API (Chrome behind a flag). Elsewhere a cloned SVG image omits web fonts, pseudo-elements and canvas content.  
@@ -1021,6 +1039,15 @@ Tags: SVG, Web Components, Animation, Data Visualization
 Added: 2026-11-30  
 GitHub: <https://github.com/alevizio/globestudio>
 
+**Heightmap Level Generator** · `Browser application`  
+Generates synthetic terrain in the browser from a seed and parameters with WebGPU compute shaders: hills, mountains, cliffs and rock terraces, hydraulic erosion with virtual pipes plus thermal slumping, rivers and lakes from priority-flood drainage, and grade-limited roads between towns routed with Dijkstra. Previews in 3D with Three.js in four textured biomes and exports 16-bit PNG and .r16 heightmaps sized for Unreal, Unity, Godot or three.js with their import values, a splatmap, a colour map, slope, normal, curvature and flow maps, road, town and water masks, a 16-bit water-level map, a layout JSON of towns, roads, rivers and lakes in metres, and a GLB mesh.  
+Limits: Maps are 256 to 1280 m at 0.5 m per pixel, with at most 8 towns, 16 roads and 16 rivers. The GLB is the preview mesh at half the heightmap resolution with a colour texture and no water surface. The flow map is simulated before the roads are added. The generation code is not offered as a library.  
+Requires: A browser with WebGPU, with no WebGL fallback. Running it locally needs Node.js.  
+Status: Single maintainer since September 2026, no releases, developed with AI coding agents. MIT; the bundled textures are CC0 from Poly Haven and ambientCG.  
+Tags: Three.js, WebGPU, Shaders, Procedural Generation  
+Added: 2026-12-14  
+GitHub: <https://github.com/m-w-marker/heightmap-level-generator>
+
 **IFClite** · `Application + TypeScript library + CLI + MCP server`  
 Toolkit and browser viewer for IFC building models (IFC2X3, IFC4, IFC4X3 and IFC5/IFCX), with a Rust parser and geometry kernel compiled to WebAssembly. Queries and edits properties, quantities and spatial structure, validates against IDS, detects clashes, compares model revisions, generates SVG plans and sections, and exports IFC, GLB, CSV, Parquet and IFCX.  
 Limits: GLB export keeps element IDs and types but not property sets. Performance and geometry-accuracy comparisons are maintainer-reported.  
@@ -1231,6 +1258,15 @@ Tags: Diagrams
 Added: 2026-11-20  
 GitHub: <https://github.com/caru-ini/stack-diagram>
 
+**StepScribe CAD** · `CLI + MCP server + skills + local web app`  
+Reads STEP files locally with OpenCASCADE and writes a context pack for language models: Markdown at three token budgets, a JSON report with a schema, and labelled VTK renders. Measured facts cover each part's volume, inertia and bounding boxes, holes with counterbores, countersinks and edge distances, cutouts and patterns, part positions from the assembly tree, contacts, interferences, minimum distances and planar sections. Fixed rules then add statements marked "Likely", each with a confidence and evidence IDs: standard screws, fastener joints, revolute and prismatic joints, mechanisms, manufacturing process, weak spots and part roles. For jointed models it also drafts URDF with per-link STL meshes. A 16-tool MCP server and a Claude Code plugin expose the same analysis.  
+Limits: The confidence values are hand-set per rule or derived from the deviation from a standard size, not calibrated probabilities. Holes are recognised from cylindrical and conical faces. Version comparison matches parts by name and reports changes in volume, size, holes and counts, not in position. Mass, inertia and holding torque are estimates from volume and an assumed density. The maintainer states the measurements have not yet been checked against a CAD system.  
+Requires: Python 3.11+ with OpenCASCADE (cadquery-ocp) and VTK; CI covers Windows, Linux and macOS. Runs offline; an optional command sends the pack to an OpenAI-compatible endpoint the user configures.  
+Status: Single maintainer, started October 2026; 2.1.0 on PyPI and a 2.2.0 release candidate; more than half the commits AI co-authored. AGPL-3.0, with a paid commercial licence for closed-source products or hosted services; the name is a trademark.  
+Tags: Python, CAD, Context Engineering  
+Added: 2026-12-14  
+GitHub: <https://github.com/idris-botics/stepscribe-cad>
+
 **System Atlas** · `Skill`  
 Generates an interactive isometric architecture map and SYSTEM.md from shared structured data, with inspectable data flows and progressive disclosure. Exports self-contained HTML.  
 Limits: Accuracy depends on the source architecture.  
@@ -1307,6 +1343,15 @@ Tags: Three.js, Performance, Testing, Debugging
 Added: 2026-12-09  
 GitHub: <https://github.com/DmitriyGolub/threejs-devtools-mcp>
 
+**Tiny-NeDO** · `WebGPU physics engine + Three.js adapter + native backends`  
+Cloth and soft-body simulation in WebGPU compute shaders based on NeDO (Neural Deformable Optimizer). Each implicit time step minimises an energy made of inertia, stable Neo-Hookean membranes and tetrahedra, hinge bending, wind and penalty contact, and a 13,384-weight graph network with a three-level coarse hierarchy turns the gradient and its history into the update direction and step size for a fixed number of iterations, with distance-aware truncation for contact. A Three.js WebGPU adapter builds cloth from an indexed BufferGeometry, with sphere, capsule and box colliders, and copies positions and normals into StorageBufferAttributes without CPU readback. The repository also holds the PyTorch trainers and weights, Vulkan, Metal and CUDA ports, Unity, Godot and Unreal integrations, and a conformance suite that compares backends against recorded results.  
+Limits: The iteration count is fixed with no convergence check; convergence and frame-rate figures are maintainer-reported. Rods, tearing, two-way rigid coupling, mesh-to-SDF colliders and the folding policy exist only in the demo, not in the engine or the adapter. The demo's 64³ SDF baker keeps at most about 1,536 triangles of a mesh. The adapter uses internals of the Three.js WebGPU backend, and its example pins three.js r174. The v1 checkpoint the trainers start from is not in the repository.  
+Requires: WebGPU, with no WebGL fallback.  
+Status: Published December 2026, one main maintainer, about half the commits AI co-authored. Tagged v0.3.0; the adapter is loaded from jsDelivr and is not on npm. Apache-2.0, like the original NeDO.  
+Tags: JavaScript, Three.js, WebGPU, Physics  
+Added: 2026-12-14  
+GitHub: <https://github.com/wrong-nebula/tinyNeDO>
+
 **TSL Textures** · `Procedural shader library + online texture generators`  
 About 50 procedural 3D textures written in Three.js Shading Language (TSL) as parameterised, seedable node functions (marble, wood, bricks, concrete, rust, camouflage, animal furs and spots, clouds, caustics, planets, stars, halftone, Voronoi cells and others), with noise and normal-map utilities and four vertex deformers. Each texture has a documentation page and an online generator for tuning its parameters.  
 Limits: The README warns that some demos can take over 30 seconds to start without WebGPU.  
@@ -1323,6 +1368,15 @@ Status: Early-stage (0.1.x, December 2026); example models and textures are CC0.
 Tags: TypeScript, WebGPU, Shaders, Visual Effects  
 Added: 2026-12-10  
 GitHub: <https://github.com/software-mansion/typegpu-kit>
+
+**ultra-text** · `TypeScript library + agent skill`  
+Renders live HTML, or strings styled with CSS, as text in Three.js WebGPU scenes. The browser lays out the text, so web fonts, CSS layout, colour emoji, right-to-left and CJK scripts keep working and the HTML stays accessible, while the glyphs are drawn as instanced geometry, in one draw call for a plain paragraph. Glyphs come from a single-channel SDF atlas built at runtime with WebGPU compute or on CPU workers, or from analytic Slug curves that stay sharp at any zoom. TSL hooks take custom fill and vertex shaders, and outlines and shadows can be captured from CSS. Also renders batched billboard labels, has entry points for raw WebGPU without Three.js, and ships an agent skill with guides by renderer.  
+Limits: Rebuilds text only, not general HTML: CSS gradients, filters, blend modes, masks, borders and CSS transforms are left out, form controls and selectable text stay in the DOM, and arbitrary OpenType features are unsupported. Matching of font weight is calibrated on Chrome for macOS only. Comparisons with other 3D text libraries are the maintainer's own. Some CPU paths run embedded WebAssembly whose source is not in the repository.  
+Requires: Three.js r187 with WebGPURenderer; WebGLRenderer is unsupported. Slug needs WebGPU; on WebGL2 it falls back to SDF.  
+Status: Single maintainer; on npm since November 2026 (1.6.0, 14 December 2026), with a public commit history from 10 December 2026. MIT; the parts adapted from Windfoil are Apache-2.0, and the showcase site's scenes are all rights reserved.  
+Tags: TypeScript, Three.js, WebGPU, Typography  
+Added: 2026-12-14  
+GitHub: <https://github.com/Makio64/ultra-text>
 
 **Unrender** · `Skill + Blender Python reconstruction toolkit`  
 Agent-guided reconstruction of reference photographs as procedural Blender Python scenes rendered in Cycles, in stages: camera and layout, geometry, materials and lighting, and camera effects. The toolkit includes line-based camera-orientation fitting, tone and noise fitting, and scripts for extra views, wireframe, contact and turntable checks. Generated images stand in for unseen sides; reconstruction networks and imported models are excluded. Three complete example scenes (a suspension bridge, a gull on a lakeside railing and a road tunnel) build on the shared library.  
@@ -1557,6 +1611,15 @@ Tags: SVG, Shaders, Illustration, Generative Art, Visual Effects
 Added: 2026-11-26  
 GitHub: <https://github.com/MengTo/skills>
 
+**Mesh Avatar Studio** · `Skill + local rig editor + Web Component + JavaScript runtime`  
+Turns one character illustration into an animated 2D avatar. An agent places a rig (head and face areas, eye outlines, mouth line, hair-strand lines, body areas) by reading zoomed coordinate grids, a local Python builder cuts the image into hair, eye, lid, hand and accessory layers, and a WebGL2 runtime deforms grid meshes over them for head turns, blinking, gaze, expressions, breathing, lip sync from kana text or audio, and spring-driven hair and accessory sway. A local editor drags the rig points with a live preview and rebuilds the layers, drives webcam face tracking and microphone lip sync for OBS, and exports .mavatar files that a <mesh-avatar> Web Component or React wrapper plays.  
+Limits: Made for human characters in roughly front-facing head-and-shoulders images; three-quarter views, hands or objects over the face and heavy hair overlap reduce quality, and hats, glasses and held objects move rigidly. The layer builder isolates red accessories only. Without drawn closed-eye and mouth variants, eyes and mouth move by mesh deformation alone; the variants come from an image generator, which receives the illustration. The agent's coordinate-reading check is self-scored. Full-body tracking, arms, legs, cloth and the native Rust runtime are experimental.  
+Requires: A coding agent with strong vision for the guided workflow, or placing the rig by hand. Node.js 22.17+; Python 3.10+ with uv to build layers; Playwright Chromium for the pose review; WebGL2 in the browser. Windows setup is documented; CI runs on Linux and macOS.  
+Status: First commit October 2026; one main maintainer, with many commits co-authored by AI coding assistants; npm packages mesh-avatar 0.10.0 and mesh-avatar-element 0.6.0 at the time of review. MIT; the Miko sample character has its own usage guidelines (no standalone redistribution), and the bundled MediaPipe models are Apache 2.0.  
+Tags: JavaScript, Web Components, WebGL, Animation, Illustration  
+Added: 2026-12-14  
+GitHub: <https://github.com/shinshin86/mesh-avatar-studio>
+
 **Paper Unfold Mesh** · `Skill + Canvas animation implementation`  
 Procedural paper that unfolds from crumpled balls, accordions, folded notes and scrolls, frame by frame, in Canvas 2D: triangulated sheets, crease fields, perspective projection, depth-sorted facets, affine per-triangle texture mapping, separate shading buffers, torn edges and seeded stop-motion jitter. The reference implementation is a nine-scene HyperFrames composition timed by a paused GSAP timeline; seven scenes are procedural, and two play frames from an image model. Production notes cover seams and shading.  
 Limits: Paper, desk, font, audio and generated-frame assets are not included, and without them the paper grain is not applied. A visual approximation, not physical simulation.  
@@ -1580,6 +1643,15 @@ Requires: Downloads are about 3 to 19 GB, plus 3.4 GB for optional SAM 3, which 
 Status: SAM, LaMa and FLUX.2 [klein] 4B are Apache 2.0; SDXL inpainting carries OpenRAIL++-M use restrictions. Early-stage.  
 Added: 2026-12-07  
 GitHub: <https://github.com/jlange91/photo-retouch>
+
+**Pixel Snapper** · `CLI + WebAssembly library`  
+Repairs pixel art made by image models, whose pixels vary in size and drift off the grid. It first reduces the image to a palette with seeded k-means, then finds the hidden pixel size from peaks in the horizontal and vertical gradient profiles, places the grid lines on both axes, and redraws each cell in its most common colour, optionally mapped to a fixed hex palette. A Rust command-line tool that also processes whole folders, with a WebAssembly build for the browser.  
+Limits: Uses one estimated pixel size for both axes, and falls back to a fixed number of segments when it finds no grid.  
+Requires: Rust (Cargo) or Homebrew for the CLI; wasm-pack to build the WebAssembly module.  
+Status: First published in November 2025; 1.0.0 on crates.io (July 2026). Main maintainer from Sprite Fusion, with three outside contributors. MIT; a paid desktop edition is optional.  
+Tags: Pixel Art  
+Added: 2026-12-14  
+GitHub: <https://github.com/Hugo-Dz/spritefusion-pixel-snapper>
 
 **Pixel2Motion** · `Skill + Python verification toolkit`  
 Reconstructs raster logos as editable SVG and creates animated brand identities, separating static vector reconstruction from motion choreography. Includes geometric overlay comparisons, Bézier inspection, deterministic frame capture, and continuity checks; exports HTML, SVG, and CSS.  
@@ -2123,12 +2195,30 @@ Tags: PHP, Performance, Debugging
 Added: 2026-12-13  
 GitHub: <https://github.com/NoiseByNorthwest/php-spx>
 
+**Tally** · `PHP benchmarking framework + agent skill`  
+Benchmarks PHP by counting executed instructions, estimated CPU cycles and memory instead of measuring time, so results are stable enough to check in CI. Each benchmark runs once under CodSpeed's CPU simulation, built on Valgrind, which Tally starts itself without a CodSpeed account or upload. Expected numbers live in attributes that tally accept rewrites. Complexity attributes (constant, logarithmic, linear, quadratic and others, or a custom formula) check how the instruction count grows with the size of the data instead of fixed numbers. The tally-rewind skill turns a project's past performance fixes into benchmarks, replays them across releases and looks for improvements that also hold in wall time.  
+Limits: Counts depend on the PHP build and system libraries, so expected numbers should come from the CI machine. The simulation runs PHP 50 to 200 times slower than native, according to the maintainer.  
+Requires: Linux on x86_64 or aarch64 and PHP 8.2+ with the POSIX extension; other systems need a Linux container. Releases include prebuilt Valgrind and a PHP extension for PHP 8.2 to 8.6.  
+Status: From PHPStan s.r.o., first released in November 2026 (1.0.2, 19 November 2026). MIT; the bundled Valgrind build is GPL-3.0-or-later.  
+Tags: PHP, Performance, Testing  
+Added: 2026-12-14  
+GitHub: <https://github.com/phpstan/tally>
+
 **Tray UI** · `Design system + CLI + skill`  
 Framework-independent design system with reusable HTML/CSS components, page blocks, themes, a small JavaScript runtime, agent-readable documentation, and CLI markup validation. React integration is optional.  
 Status: Early-stage adoption.  
 Tags: CSS, HTML, Design Systems  
 Added: 2026-11-27  
 GitHub: <https://github.com/VladislavKorzh/trayui>
+
+**turbocov** · `PHP runtime extension`  
+Collects line and branch code coverage for PHPUnit at a small fraction of the usual cost. Xdebug and PCOV do work for every instruction PHP executes. turbocov instead replaces the handler of the first opcode of each line with a probe that records the line once and puts the original back, so code runs without probes after its first execution, and files outside the configured paths get none. The paths can come from a list file, such as the files a branch changed, for coverage of a pull request only. A build that poses as PCOV works with older PHPUnit versions.  
+Limits: The speed figures are the maintainers' single run on one machine: 14 to 68 times less added time than PCOV and 122 to 421 times less than Xdebug across three test suites. No path coverage. Cannot run with Xdebug or PCOV, or with OPcache optimisation, JIT, file cache or preloading on the CLI.  
+Requires: PHP 8.4 to 8.6 on the command line; no Windows, PHP-FPM or web servers. PHPUnit 13.3+ for the native driver. Installed with PIE.  
+Status: Early (0.1.3, 4 December 2026), from ShipMonk since November 2026. MIT.  
+Tags: PHP, Testing  
+Added: 2026-12-14  
+GitHub: <https://github.com/shipmonk-rnd/turbocov>
 
 **UXUI Studio** · `Skill collection + browser auditing CLI`  
 Design and interface auditing toolkit combining static analysis with live Chromium inspection of computed contrast, overflow, alignment, keyboard focus, and desktop/mobile and light/dark states, with annotated screenshots.  
@@ -2758,6 +2848,12 @@ GitHub: <https://github.com/fengyiqicoder/awesome-fable-5.2>
 Motion-specific catalogue covering web animation, video, Lottie, Rive, and motion QA.  
 Added: 2026-11-26  
 GitHub: <https://github.com/frankxai/awesome-motion-design-agent-skills>
+
+**Codrops Discover** · `Curated directory`  
+Codrops' hand-reviewed directory of tools, libraries, agent skills, shaders, fonts and other resources for the creative web, in 29 topics, each entry with a permanent page, plus a weekly roundup and newsletter; launched on 10 December 2026, following the Codrops Collective link digest.  
+Limits: Free and open-source projects are listed free; paid and freemium products pay a one-time fee to be included, and listings do not show which ones paid. Review judges quality and presentation, not whether tools work.  
+Added: 2026-12-14  
+Website: <https://tympanus.net/codrops/discover/>
 
 **Harness Hub** · `Discovery index`  
 Indexes recent skill, plugin, and framework releases for agent harnesses.  

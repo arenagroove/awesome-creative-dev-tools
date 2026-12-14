@@ -12,7 +12,7 @@
 <title>Catalogue updated 14 December 2026</title>
 <updated>2026-12-14T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>364 resources in 11 categories, plus 14 discovery sources.</summary>
+<summary>368 resources in 11 categories, plus 14 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#codrops-discover</id>
@@ -36,6 +36,13 @@
 <summary>Video editor plugin + CLI + local motion graphics toolkit. Panel for Premiere Pro (UXP), DaVinci Resolve Studio (Workflow Integration) and the open-source editor FilmCraft that transcribes the speech in a marked in/out range locally, has an AI model plan and write scenes as HTML, CSS and GSAP compositions in one of eleven styles or a described one, shows a still per scene to approve or redo with a note, renders them locally through HyperFrames, and places the video with synthesized sound effects on new tracks above the range. Also makes captions, pause cuts and music, and the pipeline runs as a command-line tool without an editor. Limits: Inserts land as rendered video clips, not editable graphics; the HyperFrames project stays in the job folder. Music uses Google Lyria (about $0.08 a section, by the maintainer&#x27;s figure) or ElevenLabs on your own key, as do narration and voice cloning. The panel shows a card, which can be turned off, for the maintainer&#x27;s paid Kilnframe Desktop editor. Requires: Premiere Pro 26.2+, DaVinci Resolve Studio 21.1+ (the free Resolve does not load plugins) or FilmCraft 0.14.0+, a GPU, and Windows 10/11 or an Apple-silicon Mac. Scenes are written by Claude Code, Codex or Grok Build on your own plan, by an API key, or by a local vision model in LM Studio or Ollama. The installer adds a tray app that starts at login and updates itself; the Windows installer is not code-signed. Status: Version 0.7.1 (23 November 2026), one maintainer, most commits co-authored with Claude. Apache-2.0, with bundled FFmpeg under GPL and GSAP under its no-charge licence.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#libvips-skill</id>
+<title>libvips-skill — Design &amp; Visual Effects</title>
+<updated>2026-12-14T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#libvips-skill"/>
+<summary>Skill + Python image-processing toolkit + MCP server. Seventeen agent tools over local libvips: probing, thumbnails, conversion with an optional target file size, smart crop, fit and pad, watermarks, avatars, animated GIF/WebP, PDF and SVG rasterising, metadata edits, upload validation and contact sheets; responsive AVIF/WebP/JPEG width sets with a &lt;picture&gt; snippet and JSON manifest; tile pyramids (DeepZoom, Zoomify, Google, IIIF 2/3, pyramidal TIFF); and before/after comparison with RMSE, PSNR and CIEDE2000. Every tool has a dry run and one JSON result shape, refuses to overwrite without a flag and re-opens its outputs before reporting success; the MCP server is generated from the same argument definitions. Reference notes cover writing pyvips, ruby-vips, C and vips CLI code. Limits: Delivery outputs are 8-bit sRGB. The comparison converts both images to 8-bit sRGB and flattens transparency onto white, so it cannot show alpha or high-bit-depth differences. Target file size searches encoder quality from 30 to 95 and fails rather than shrinking the image. Requires: libvips as a system library, Python 3.9+ and pyvips; AVIF output needs libheif with an AV1 encoder. When pyvips is missing and uv is installed, the tools download pyvips from PyPI through uv. Install instructions and CI cover macOS and Ubuntu only; no native Windows instructions. Status: First released December 2026 (0.1.2); single maintainer. MIT; libvips is LGPL 2.1.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#mesh-avatar-studio</id>
 <title>Mesh Avatar Studio — Design &amp; Visual Effects</title>
 <updated>2026-12-14T00:00:00Z</updated>
@@ -48,6 +55,13 @@
 <updated>2026-12-14T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-snapper"/>
 <summary>CLI + WebAssembly library. Repairs pixel art made by image models, whose pixels vary in size and drift off the grid. It first reduces the image to a palette with seeded k-means, then finds the hidden pixel size from peaks in the horizontal and vertical gradient profiles, places the grid lines on both axes, and redraws each cell in its most common colour, optionally mapped to a fixed hex palette. A Rust command-line tool that also processes whole folders, with a WebAssembly build for the browser. Limits: Uses one estimated pixel size for both axes, and falls back to a fixed number of segments when it finds no grid. Requires: Rust (Cargo) or Homebrew for the CLI; wasm-pack to build the WebAssembly module. Status: First published in November 2025; 1.0.0 on crates.io (July 2026). Main maintainer from Sprite Fusion, with three outside contributors. MIT; a paid desktop edition is optional.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixijs-skills</id>
+<title>PixiJS Skills — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-14T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixijs-skills"/>
+<summary>Skill collection. Official agent skills for PixiJS v8, its 3D extension PixiJS 3D and PixiJS Sound, synced from each library&#x27;s repository at release. The main skill routes the agent to topic files on application setup, the scene graph, sprites, graphics, text, assets, events, filters, custom rendering, performance and migration from v7, and lists mistakes that run without errors but draw the wrong thing. The 3D skill maps Three.js names to their PixiJS 3D equivalents. Limits: Reference guidance only, without scripts or checks; for options it does not cover, the agent fetches the online API pages. PixiJS 3D is at 0.1.0 (November 2026). Status: Maintained by the PixiJS team since April 2026; the sound skill was added in December 2026. MIT.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#stepscribe-cad</id>
@@ -71,6 +85,13 @@
 <summary>Interactive reference collection + reusable source code. Codrops demo of nineteen character-by-character text reveals, most modelled on writing and reading interfaces (typing with corrections, autocomplete, swipe and T9 keyboards, multiple cursors, live captions, voice-note transcription, speed reading, a screen-reader focus box), and four drawn by WebGL2 shaders (filament glow, photocopy, sensor noise, caustics) that hand back to the real page text when they end. Each effect is one JavaScript class and one scoped CSS file with play, reset, show and refresh methods and commented timings, and an AGENTS.md explains how to take one out. Limits: Effects leave the text split into spans and have no destroy method. Reduced motion and the screen-reader copy of the text are handled by the demo page, so extracted effects need the same handling added. The WebGL effects show plain text without WebGL2. Browser support is not documented. Requires: GSAP 3.15 with SplitText, plus Flip for one effect, loaded as globals. Status: Published in November 2026 as two commits, with no releases. MIT; the bundled GSAP files are under GSAP&#x27;s no-charge Standard License, which allows commercial use but not in no-code visual animation builders that compete with Webflow; bundled fonts under SIL OFL 1.1.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-cad</id>
+<title>text-to-cad — 3D &amp; Technical Visualization</title>
+<updated>2026-12-14T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-cad"/>
+<summary>Skill collection + CLI + MCP server + agent plugin. Nine agent skills around a local cad command and live browser viewer: parametric parts and assemblies written as build123d Python on OpenCASCADE and exported as STEP, STL, 3MF, GLB or DXF flat patterns; manufacturability checks; dimensioned PDF drawings; stress checks with CalculiX; Blender renders and turntables; KiCad circuit boards with ERC and DRC; slicing with OrcaSlicer; a preflight against SendCutSend&#x27;s ordering guide; and robot descriptions for ROS, MoveIt and MuJoCo. Implicit (signed-distance) models are drawn live with a slider per parameter. Limits: Implicit models have no Windows build. Printing and ordering hand off to the user&#x27;s own slicer, printer app or fabrication service. Requires: uv and Python 3.11+. The installer adds cad to the PATH and turns on automatic updates; the mesher, solver and Blender&#x27;s Python module download on first use. Usage statistics and crash reports are sent by default, without files, paths or prompts according to the maintainer; cad telemetry off or DO_NOT_TRACK=1 turns them off. Status: Developed since April 2026 by Thompson Labs, mostly co-authored with Claude; cad 0.11.25 on PyPI (December 2026); its terms of service govern use. MIT; fetched tools such as KiCad and CalculiX keep their own licences.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#tiny-nedo</id>
 <title>Tiny-NeDO — 3D &amp; Technical Visualization</title>
 <updated>2026-12-14T00:00:00Z</updated>
@@ -90,6 +111,13 @@
 <updated>2026-12-14T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ultra-text"/>
 <summary>TypeScript library + agent skill. Renders live HTML, or strings styled with CSS, as text in Three.js WebGPU scenes. The browser lays out the text, so web fonts, CSS layout, colour emoji, right-to-left and CJK scripts keep working and the HTML stays accessible, while the glyphs are drawn as instanced geometry, in one draw call for a plain paragraph. Glyphs come from a single-channel SDF atlas built at runtime with WebGPU compute or on CPU workers, or from analytic Slug curves that stay sharp at any zoom. TSL hooks take custom fill and vertex shaders, and outlines and shadows can be captured from CSS. Also renders batched billboard labels, has entry points for raw WebGPU without Three.js, and ships an agent skill with guides by renderer. Limits: Rebuilds text only, not general HTML: CSS gradients, filters, blend modes, masks, borders and CSS transforms are left out, form controls and selectable text stay in the DOM, and arbitrary OpenType features are unsupported. Matching of font weight is calibrated on Chrome for macOS only. Comparisons with other 3D text libraries are the maintainer&#x27;s own. Some CPU paths run embedded WebAssembly whose source is not in the repository. Requires: Three.js r187 with WebGPURenderer; WebGLRenderer is unsupported. Slug needs WebGPU; on WebGL2 it falls back to SDF. Status: Single maintainer; on npm since November 2026 (1.6.0, 14 December 2026), with a public commit history from 10 December 2026. MIT; the parts adapted from Windfoil are Apache-2.0, and the showcase site&#x27;s scenes are all rights reserved.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#vrd-visual-requirements-doc</id>
+<title>VRD (Visual Requirements Doc) — Research, Learning &amp; Communication</title>
+<updated>2026-12-14T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#vrd-visual-requirements-doc"/>
+<summary>Skill + HTML template + JavaScript CLI + Claude plugin. Has a coding agent draw a proposed feature as one self-contained HTML page: web, iOS and Android screen mockups in story order, a player that steps through each role&#x27;s journey, per-screen change lists, decisions, open questions, and the existing features the new one overlaps with. The project&#x27;s design tokens and component shapes are copied once into a shared theme.js; a Node script creates pages from the template, moves them to newer templates while keeping each page&#x27;s feature data, and checks that the data is consistent and every mock runs. Limits: Screens are drawn with the kit&#x27;s generic components in the app&#x27;s colours, fonts and corner radii, with emoji in place of images, so they approximate the app rather than reuse its components. Reading the code and finding overlaps are instructions to the agent; the check validates structure, not that screens or overlaps match the code. Requires: Node.js 18+ for the script; pages need Chrome 123, Safari 17.5 or Firefox 126 or newer, and load a web font from the internet only when the theme names one. Status: Early-stage: first commit 10 December 2026, version 0.8.0 the next day, one maintainer, commits co-authored by Claude. MIT.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#babylonjs-mcp-servers</id>
@@ -335,33 +363,5 @@
 <updated>2026-12-11T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#powershot-threejs"/>
 <summary>JavaScript library + Three.js post-processing. Camera and film emulation passes for the Three.js WebGPU renderer, written in TSL: mid-2000s digicam noise, sharpening and JPEG blocking; VHS and camcorder tape artefacts; a motion-picture negative-to-print chain with per-layer density curves, grain, halation, gate weave and four Kodak stock presets; night-vision, NightShot and near-infrared looks; and a sunlight lens-flare model traced from a lens prescription. Works on rendered scenes or on images and video used as textures. Limits: Stock responses are the maintainer&#x27;s models, not verified against film. Requires: Film mode replaces tone mapping and needs scene-linear input; the full flare model needs WebGPU, with a reduced WebGL2 fallback. three r185+. Status: Single maintainer since June 2026, and the npm release lags the repository.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#psalm</id>
-<title>Psalm — Software Development &amp; Code Quality</title>
-<updated>2026-12-11T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#psalm"/>
-<summary>PHP static analyzer + MCP server + skill + language server. PHP static analyzer whose version 7 runs taint (security) analysis by default alongside type checking, with graph-based dead-code detection and taint kinds such as LLM prompt injection. Ships psalm-mcp, an MCP server that keeps the codebase in memory and gives agents checks, inferred types, references, symbol search, cross-file taint traces and issue explanations, with fixes, renames and moves returned as previews and written only through a separate apply tool; a bundled skill and agent plugins also start the language server. Limits: No WordPress-specific support is documented. Requires: 64-bit PHP 8.2–8.6; on Windows the MCP server handles one call at a time. Status: Version 7 was released in November 2026 with frequent releases since. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#query-monitor</id>
-<title>Query Monitor — WordPress Development</title>
-<updated>2026-12-11T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#query-monitor"/>
-<summary>WordPress plugin. Developer tools panel for WordPress and WooCommerce showing, for each request, database queries with slow, duplicate and failed-query notices and per-plugin totals, PHP errors and Doing It Wrong notices with call stacks, hooks and actions, block editor blocks, enqueued scripts and styles with dependency checks, HTTP API calls, transients, capability checks and redirects, plus REST and Ajax debugging headers, logging and assertions. Version 4 (April 2026) adds a timeline of queries, HTTP calls, errors and logs and exposes the collected data on the page as a JSON object. Limits: No AI features. Requires: Full query details need its db.php drop-in; output is shown only to administrators or through an authentication cookie. Status: GPL-2.0-or-later; maintained since 2013.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#redbot</id>
-<title>REDbot — Software Development &amp; Code Quality</title>
-<updated>2026-12-11T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#redbot"/>
-<summary>CLI + self-hosted web interface. Lint for HTTP resources: fetches a URL and reports protocol and caching problems, including freshness and Cache-Control analysis, and actively tests compression negotiation, ETag and Last-Modified revalidation and range requests; can also check the assets an HTML page links to, with text, explained or HAR output. A public instance runs at redbot.org. Requires: A local install (pipx or container) is needed to check localhost or staging servers, and results reflect only the responses REDbot itself receives. Native Windows use is not documented. Status: MIT; maintained since 2008.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#reprint</id>
-<title>Reprint — WordPress Development</title>
-<updated>2026-12-11T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#reprint"/>
-<summary>WordPress plugin + CLI. Official WordPress.org tool that copies a live WordPress site&#x27;s files and database over HTTP to a local machine or another server. A plugin on the source answers an authorised command-line client (a PHP archive needing no Git or Composer) that streams data without building an archive on the source host, resumes interrupted transfers from saved state, rewrites the site address in the database and stylesheets, imports into MySQL or SQLite and can generate a PHP built-in server, nginx or Playground CLI runtime. Limits: Copies run one way and are not a coordinated snapshot: repeating a database pull replaces local changes, and the copy keeps live mail, payment and scheduled-job connections until changed. Whole multisite networks are not supported, and Cloudflare browser challenges stop a transfer. Requires: Native Windows PHP runs only the step-by-step pull commands; push and the Playground runtime need WSL, macOS or Linux. Status: Pre-1.0, first released in 2026. GPL-2.0-or-later.</summary>
 </entry>
 </feed>

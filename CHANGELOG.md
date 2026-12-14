@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 14 December 2026
 
 - 10 new resources, now 364 in 11 categories: Heightmap Level Generator, Kilnframe, Mesh Avatar Studio, Pixel Snapper, StepScribe CAD, Tally, Text Character Animations, Tiny-NeDO, turbocov and ultra-text. 1 new discovery source, now 14: Codrops Discover. 345 resources carry tags (1,144 in all, from 48).
+- 4 new resources, now 368 in 11 categories: libvips-skill, PixiJS Skills, text-to-cad and VRD (Visual Requirements Doc). 349 resources carry tags (1,156 in all, from 48).
 
 ## 13 December 2026
 

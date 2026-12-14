@@ -669,6 +669,14 @@ Tags: JavaScript, WebGL, Animation, Procedural Generation, Pixel Art, Visual Eff
 Added: 2026-12-05  
 GitHub: <https://github.com/xikhar/pixelcore>
 
+**PixiJS Skills** · `Skill collection`  
+Official agent skills for PixiJS v8, its 3D extension PixiJS 3D and PixiJS Sound, synced from each library's repository at release. The main skill routes the agent to topic files on application setup, the scene graph, sprites, graphics, text, assets, events, filters, custom rendering, performance and migration from v7, and lists mistakes that run without errors but draw the wrong thing. The 3D skill maps Three.js names to their PixiJS 3D equivalents.  
+Limits: Reference guidance only, without scripts or checks; for options it does not cover, the agent fetches the online API pages. PixiJS 3D is at 0.1.0 (November 2026).  
+Status: Maintained by the PixiJS team since April 2026; the sound skill was added in December 2026. MIT.  
+Tags: JavaScript, WebGL, WebGPU  
+Added: 2026-12-14  
+GitHub: <https://github.com/pixijs/pixijs-skills>
+
 **PlayCanvas Web Components** · `Web Components library`  
 Declarative 3D for the browser: 33 custom HTML elements over the PlayCanvas engine for scenes, entities, cameras, lights, assets, materials, animation, sound, particles, 2D and 3D UI, physics and Gaussian splats, with WebXR support. Renders with WebGPU by default and falls back to WebGL2. Ships a Custom Elements Manifest with editor data and about 50 examples.  
 Requires: Works without a framework or build step through a CDN import map. The MIT PlayCanvas engine; physics needs the Ammo WebAssembly module, and more complex behaviour needs scripts.  
@@ -1281,6 +1289,15 @@ Added: 2026-11-20
 GitHub: <https://github.com/elvarofficial/teardown>
 
 
+**text-to-cad** · `Skill collection + CLI + MCP server + agent plugin`  
+Nine agent skills around a local cad command and live browser viewer: parametric parts and assemblies written as build123d Python on OpenCASCADE and exported as STEP, STL, 3MF, GLB or DXF flat patterns; manufacturability checks; dimensioned PDF drawings; stress checks with CalculiX; Blender renders and turntables; KiCad circuit boards with ERC and DRC; slicing with OrcaSlicer; a preflight against SendCutSend's ordering guide; and robot descriptions for ROS, MoveIt and MuJoCo. Implicit (signed-distance) models are drawn live with a slider per parameter.  
+Limits: Implicit models have no Windows build. Printing and ordering hand off to the user's own slicer, printer app or fabrication service.  
+Requires: uv and Python 3.11+. The installer adds cad to the PATH and turns on automatic updates; the mesher, solver and Blender's Python module download on first use. Usage statistics and crash reports are sent by default, without files, paths or prompts according to the maintainer; cad telemetry off or DO_NOT_TRACK=1 turns them off.  
+Status: Developed since April 2026 by Thompson Labs, mostly co-authored with Claude; cad 0.11.25 on PyPI (December 2026); its terms of service govern use. MIT; fetched tools such as KiCad and CalculiX keep their own licences.  
+Tags: Python, Blender, Procedural Generation, CAD  
+Added: 2026-12-14  
+GitHub: <https://github.com/earthtojake/text-to-cad>
+
 **three-avbd** · `TypeScript library + demo gallery`  
 GPU physics for Three.js written in TypeScript and WebGPU compute, using Augmented Vertex Block Descent; the solvers port Chris Giles's reference C++ demos and are tested against them. Supports boxes, spheres, capsules, convex hulls, compounds, static meshes and heightfields, with friction, joints, hinges and breakable structures, plus particles and cloth. Tetrahedral soft bodies are on the main branch, and non-convex SDF collisions are experimental. Includes a demo gallery with side-by-side Rapier comparisons, scene files, sensors, save and restore, CPU and GPU test suites and dated measurement records.  
 Limits: Restitution is not supported, measurements come from one Apple M4 Max, and cross-device determinism is not promised.  
@@ -1586,6 +1603,15 @@ Animated icon library and custom icon creation workflow with object-specific mot
 Tags: JavaScript, SVG, Web Components, Animation, Illustration  
 Added: 2026-11-27  
 GitHub: <https://github.com/kubai087/kubai-icons>
+
+**libvips-skill** · `Skill + Python image-processing toolkit + MCP server`  
+Seventeen agent tools over local libvips: probing, thumbnails, conversion with an optional target file size, smart crop, fit and pad, watermarks, avatars, animated GIF/WebP, PDF and SVG rasterising, metadata edits, upload validation and contact sheets; responsive AVIF/WebP/JPEG width sets with a <picture> snippet and JSON manifest; tile pyramids (DeepZoom, Zoomify, Google, IIIF 2/3, pyramidal TIFF); and before/after comparison with RMSE, PSNR and CIEDE2000. Every tool has a dry run and one JSON result shape, refuses to overwrite without a flag and re-opens its outputs before reporting success; the MCP server is generated from the same argument definitions. Reference notes cover writing pyvips, ruby-vips, C and vips CLI code.  
+Limits: Delivery outputs are 8-bit sRGB. The comparison converts both images to 8-bit sRGB and flattens transparency onto white, so it cannot show alpha or high-bit-depth differences. Target file size searches encoder quality from 30 to 95 and fails rather than shrinking the image.  
+Requires: libvips as a system library, Python 3.9+ and pyvips; AVIF output needs libheif with an AV1 encoder. When pyvips is missing and uv is installed, the tools download pyvips from PyPI through uv. Install instructions and CI cover macOS and Ubuntu only; no native Windows instructions.  
+Status: First released December 2026 (0.1.2); single maintainer. MIT; libvips is LGPL 2.1.  
+Tags: Python, Performance  
+Added: 2026-12-14  
+GitHub: <https://github.com/nejdetkadir/libvips-skill>
 
 **Logo Design Skill** · `Skill + Python toolkit + Claude plugin`  
 Logo design guidance and SVG production utilities covering geometry, optical corrections, typography, small-size and monochrome checks, presentation sheets, and favicon and app-icon exports. Bundles 1,432 third-party SVG logos as study references.  
@@ -2755,6 +2781,15 @@ Creates structured HTML technical reports and presentations with responsive navi
 Tags: HTML, Diagrams, Explainers  
 Added: 2026-11-27  
 GitHub: <https://github.com/nicobailon/visual-explainer>
+
+**VRD (Visual Requirements Doc)** · `Skill + HTML template + JavaScript CLI + Claude plugin`  
+Has a coding agent draw a proposed feature as one self-contained HTML page: web, iOS and Android screen mockups in story order, a player that steps through each role's journey, per-screen change lists, decisions, open questions, and the existing features the new one overlaps with. The project's design tokens and component shapes are copied once into a shared theme.js; a Node script creates pages from the template, moves them to newer templates while keeping each page's feature data, and checks that the data is consistent and every mock runs.  
+Limits: Screens are drawn with the kit's generic components in the app's colours, fonts and corner radii, with emoji in place of images, so they approximate the app rather than reuse its components. Reading the code and finding overlaps are instructions to the agent; the check validates structure, not that screens or overlaps match the code.  
+Requires: Node.js 18+ for the script; pages need Chrome 123, Safari 17.5 or Firefox 126 or newer, and load a web font from the internet only when the theme names one.  
+Status: Early-stage: first commit 10 December 2026, version 0.8.0 the next day, one maintainer, commits co-authored by Claude. MIT.  
+Tags: HTML, Interface Design, Documentation  
+Added: 2026-12-14  
+GitHub: <https://github.com/getdiby/agent-skills>
 
 
 ## Skill Collections & Creative Workspaces

@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 364,
+    "resources": 368,
     "categories": 11,
     "discovery_sources": 14
   },
@@ -45,7 +45,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 34
+      "count": 35
     },
     {
       "id": "browser-inspection--automation",
@@ -55,12 +55,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 72
+      "count": 73
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 58
+      "count": 59
     },
     {
       "id": "software-development--code-quality",
@@ -80,7 +80,7 @@
     {
       "id": "research-learning--communication",
       "name": "Research, Learning & Communication",
-      "count": 17
+      "count": 18
     },
     {
       "id": "skill-collections--creative-workspaces",
@@ -2175,6 +2175,30 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelcore"
     },
     {
+      "id": "pixijs-skills",
+      "name": "PixiJS Skills",
+      "url": "https://github.com/pixijs/pixijs-skills",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "tags": [
+        "JavaScript",
+        "WebGL",
+        "WebGPU"
+      ],
+      "description": "Official agent skills for PixiJS v8, its 3D extension PixiJS 3D and PixiJS Sound, synced from each library's repository at release. The main skill routes the agent to topic files on application setup, the scene graph, sprites, graphics, text, assets, events, filters, custom rendering, performance and migration from v7, and lists mistakes that run without errors but draw the wrong thing. The 3D skill maps Three.js names to their PixiJS 3D equivalents.",
+      "limits": "Reference guidance only, without scripts or checks; for options it does not cover, the agent fetches the online API pages. PixiJS 3D is at 0.1.0 (November 2026).",
+      "requires": null,
+      "status": "Maintained by the PixiJS team since April 2026; the sound skill was added in December 2026. MIT.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixijs-skills"
+    },
+    {
       "id": "playcanvas-web-components",
       "name": "PlayCanvas Web Components",
       "url": "https://github.com/playcanvas/web-components",
@@ -4200,6 +4224,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#teardown"
     },
     {
+      "id": "text-to-cad",
+      "name": "text-to-cad",
+      "url": "https://github.com/earthtojake/text-to-cad",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill collection + CLI + MCP server + agent plugin",
+      "facets": [
+        "Skill collection",
+        "MCP server",
+        "CLI",
+        "Plugin"
+      ],
+      "tags": [
+        "Python",
+        "Blender",
+        "Procedural Generation",
+        "CAD"
+      ],
+      "description": "Nine agent skills around a local cad command and live browser viewer: parametric parts and assemblies written as build123d Python on OpenCASCADE and exported as STEP, STL, 3MF, GLB or DXF flat patterns; manufacturability checks; dimensioned PDF drawings; stress checks with CalculiX; Blender renders and turntables; KiCad circuit boards with ERC and DRC; slicing with OrcaSlicer; a preflight against SendCutSend's ordering guide; and robot descriptions for ROS, MoveIt and MuJoCo. Implicit (signed-distance) models are drawn live with a slider per parameter.",
+      "limits": "Implicit models have no Windows build. Printing and ordering hand off to the user's own slicer, printer app or fabrication service.",
+      "requires": "uv and Python 3.11+. The installer adds cad to the PATH and turns on automatic updates; the mesher, solver and Blender's Python module download on first use. Usage statistics and crash reports are sent by default, without files, paths or prompts according to the maintainer; cad telemetry off or DO_NOT_TRACK=1 turns them off.",
+      "status": "Developed since April 2026 by Thompson Labs, mostly co-authored with Claude; cad 0.11.25 on PyPI (December 2026); its terms of service govern use. MIT; fetched tools such as KiCad and CalculiX keep their own licences.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-cad"
+    },
+    {
       "id": "three-avbd",
       "name": "three-avbd",
       "url": "https://github.com/sbobyn/three-avbd",
@@ -5235,6 +5287,31 @@
       "added": "2026-11-27",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#kubai-icons"
+    },
+    {
+      "id": "libvips-skill",
+      "name": "libvips-skill",
+      "url": "https://github.com/nejdetkadir/libvips-skill",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Python image-processing toolkit + MCP server",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Performance"
+      ],
+      "description": "Seventeen agent tools over local libvips: probing, thumbnails, conversion with an optional target file size, smart crop, fit and pad, watermarks, avatars, animated GIF/WebP, PDF and SVG rasterising, metadata edits, upload validation and contact sheets; responsive AVIF/WebP/JPEG width sets with a <picture> snippet and JSON manifest; tile pyramids (DeepZoom, Zoomify, Google, IIIF 2/3, pyramidal TIFF); and before/after comparison with RMSE, PSNR and CIEDE2000. Every tool has a dry run and one JSON result shape, refuses to overwrite without a flag and re-opens its outputs before reporting success; the MCP server is generated from the same argument definitions. Reference notes cover writing pyvips, ruby-vips, C and vips CLI code.",
+      "limits": "Delivery outputs are 8-bit sRGB. The comparison converts both images to 8-bit sRGB and flattens transparency onto white, so it cannot show alpha or high-bit-depth differences. Target file size searches encoder quality from 30 to 95 and fails rather than shrinking the image.",
+      "requires": "libvips as a system library, Python 3.9+ and pyvips; AVIF output needs libheif with an AV1 encoder. When pyvips is missing and uv is installed, the tools download pyvips from PyPI through uv. Install instructions and CI cover macOS and Ubuntu only; no native Windows instructions.",
+      "status": "First released December 2026 (0.1.2); single maintainer. MIT; libvips is LGPL 2.1.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#libvips-skill"
     },
     {
       "id": "logo-design-skill",
@@ -9030,6 +9107,33 @@
       "added": "2026-11-27",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#visual-explainer"
+    },
+    {
+      "id": "vrd-visual-requirements-doc",
+      "name": "VRD (Visual Requirements Doc)",
+      "url": "https://github.com/getdiby/agent-skills",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + HTML template + JavaScript CLI + Claude plugin",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Plugin",
+        "Toolkit"
+      ],
+      "tags": [
+        "HTML",
+        "Interface Design",
+        "Documentation"
+      ],
+      "description": "Has a coding agent draw a proposed feature as one self-contained HTML page: web, iOS and Android screen mockups in story order, a player that steps through each role's journey, per-screen change lists, decisions, open questions, and the existing features the new one overlaps with. The project's design tokens and component shapes are copied once into a shared theme.js; a Node script creates pages from the template, moves them to newer templates while keeping each page's feature data, and checks that the data is consistent and every mock runs.",
+      "limits": "Screens are drawn with the kit's generic components in the app's colours, fonts and corner radii, with emoji in place of images, so they approximate the app rather than reuse its components. Reading the code and finding overlaps are instructions to the agent; the check validates structure, not that screens or overlaps match the code.",
+      "requires": "Node.js 18+ for the script; pages need Chrome 123, Safari 17.5 or Firefox 126 or newer, and load a web font from the internet only when the theme names one.",
+      "status": "Early-stage: first commit 10 December 2026, version 0.8.0 the next day, one maintainer, commits co-authored by Claude. MIT.",
+      "added": "2026-12-14",
+      "listed": "2026-12-14",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vrd-visual-requirements-doc"
     },
     {
       "id": "anthropic-skills",

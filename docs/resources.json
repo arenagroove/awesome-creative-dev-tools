@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 372,
+    "resources": 374,
     "categories": 11,
     "discovery_sources": 14
   },
@@ -45,7 +45,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 36
+      "count": 37
     },
     {
       "id": "browser-inspection--automation",
@@ -55,7 +55,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 74
+      "count": 75
     },
     {
       "id": "design--visual-effects",
@@ -1754,6 +1754,34 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-gamedev-agent-skills"
+    },
+    {
+      "id": "charai",
+      "name": "CharAI",
+      "url": "https://github.com/riponcm/CharAI",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "JavaScript animation engine + Web Component + skill",
+      "facets": [
+        "Skill",
+        "Library",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "SVG",
+        "Web Components",
+        "Animation",
+        "Illustration"
+      ],
+      "description": "2D character animation engine in which a person or animal is a small data file on a skeletal rig and a `.char` script directs it: walks and runs with moods, gestures, speech with lip sync, hugs and other two-character actions, props, and hair and cloth that settle after movement. New actions are short key-pose files. Seeking is deterministic, and checkers catch script, skin and action errors. Renders in a page through the `<char-stage>` Web Component, or to MP4, transparent WebM, ProRes, PNG frames or animated SVG. On Windows, a tool makes a voice track with system speech.",
+      "limits": "Side view only, characters only (no scenery or 3D). The Remotion, HyperFrames and GSAP snippets are untested. Token and time savings are single runs reported by the maintainer, including one comparison it lost.",
+      "requires": "Node.js 18+. Chrome or Edge to render frames, and FFmpeg for MP4.",
+      "status": "Single maintainer since 25 November 2026 (v1.1.0, 14 December). Apache-2.0.",
+      "added": "2026-12-15",
+      "listed": "2026-12-15",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#charai"
     },
     {
       "id": "cobe",
@@ -4540,6 +4568,31 @@
       "added": "2026-12-14",
       "listed": "2026-12-14",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tiny-nedo"
+    },
+    {
+      "id": "treegen-studio-procthreetree",
+      "name": "TreeGen Studio (ProcThreeTree)",
+      "url": "https://github.com/SamG-Coder/ProcThreeTree",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Browser application + engine plugins",
+      "facets": [
+        "Plugin",
+        "Application"
+      ],
+      "tags": [
+        "Three.js",
+        "WebGL",
+        "Procedural Generation"
+      ],
+      "description": "Generates trees and other plants in the browser from 1,365 presets, with branch drawing, a material and shader graph (realistic and anime styles), LODs, impostors, wind data, seasons and damage effects, rocks and ground tiles. Exports GLB, OBJ and its own format for the included Unity, Unreal, Godot and Blender plugins, and sprite sheets for 2D engines. A 655 KB model fine-tuned from BERT-Tiny runs in the browser and turns an English description into tree settings, with no network inference.",
+      "limits": "The engine plugins and exports were not tested in the engines. The description model is evaluated on synthetic descriptions only.",
+      "requires": "A browser with WebGL2; an offline ZIP is available.",
+      "status": "Built from 12 to 15 December 2026 with 34 tagged releases (v2.15.0), so it changes quickly. MIT.",
+      "added": "2026-12-15",
+      "listed": "2026-12-15",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#treegen-studio-procthreetree"
     },
     {
       "id": "tsl-textures",

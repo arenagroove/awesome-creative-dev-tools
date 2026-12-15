@@ -12,7 +12,14 @@
 <title>Catalogue updated 15 December 2026</title>
 <updated>2026-12-15T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>372 resources in 11 categories, plus 14 discovery sources.</summary>
+<summary>374 resources in 11 categories, plus 14 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#charai</id>
+<title>CharAI — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-15T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#charai"/>
+<summary>JavaScript animation engine + Web Component + skill. 2D character animation engine in which a person or animal is a small data file on a skeletal rig and a `.char` script directs it: walks and runs with moods, gestures, speech with lip sync, hugs and other two-character actions, props, and hair and cloth that settle after movement. New actions are short key-pose files. Seeking is deterministic, and checkers catch script, skin and action errors. Renders in a page through the `&lt;char-stage&gt;` Web Component, or to MP4, transparent WebM, ProRes, PNG frames or animated SVG. On Windows, a tool makes a voice track with system speech. Limits: Side view only, characters only (no scenery or 3D). The Remotion, HyperFrames and GSAP snippets are untested. Token and time savings are single runs reported by the maintainer, including one comparison it lost. Requires: Node.js 18+. Chrome or Edge to render frames, and FFmpeg for MP4. Status: Single maintainer since 25 November 2026 (v1.1.0, 14 December). Apache-2.0.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#openvibemodel</id>
@@ -41,6 +48,13 @@
 <updated>2026-12-15T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tear"/>
 <summary>Testing framework + CLI + skill. Property-based and model-based testing toolkit from Anomaly. Property tests run in Bun, Vitest, Jest, node:test, cargo test and Swift Testing. Model tests drive a real app, a system of processes or a browser component through seeded sequences of actions. They can run actions concurrently, choose the order of async tasks, and stand in for external services. Failures shrink to a minimal case and come with a replay token, and `tear view` steps through recorded runs. Determinism comes from an OS sandbox, a native shim injected into the process for clocks, entropy and file system calls, and runtime flags. The skill starts with one small test, proves that it catches a planted bug, and stops for the user before going further. Limits: Replay is exact on the same OS and engine; cross-OS parity is not a goal. No PHP or Python. The documentation on the default `dev` branch is ahead of the latest release. Requires: Node.js 18+ for the npm CLI, with binaries for Windows, macOS and Linux. TypeScript model tests need Bun on PATH. Rust, Swift and Kotlin hosts are also available. Status: Pre-1.0 (0.3.1, 10 December 2026); on npm since 1 December. MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#treegen-studio-procthreetree</id>
+<title>TreeGen Studio (ProcThreeTree) — 3D &amp; Technical Visualization</title>
+<updated>2026-12-15T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#treegen-studio-procthreetree"/>
+<summary>Browser application + engine plugins. Generates trees and other plants in the browser from 1,365 presets, with branch drawing, a material and shader graph (realistic and anime styles), LODs, impostors, wind data, seasons and damage effects, rocks and ground tiles. Exports GLB, OBJ and its own format for the included Unity, Unreal, Godot and Blender plugins, and sprite sheets for 2D engines. A 655 KB model fine-tuned from BERT-Tiny runs in the browser and turns an English description into tree settings, with no network inference. Limits: The engine plugins and exports were not tested in the engines. The description model is evaluated on synthetic descriptions only. Requires: A browser with WebGL2; an offline ZIP is available. Status: Built from 12 to 15 December 2026 with 34 tagged releases (v2.15.0), so it changes quickly. MIT.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#codrops-discover</id>
@@ -349,19 +363,5 @@
 <updated>2026-12-11T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-cua"/>
 <summary>Rust runtime + CLI + MCP server. Computer-use runtime that lets an agent observe and operate one exact application window, bound by process, window and title, with interface profiles for Blender, Maya, 3ds Max, Houdini, Nuke and Unreal Engine, modelling skills, browser control through CDP and a browser extension, and an on-screen agent cursor with a stop banner. Every input needs a fresh observation, and terminal, login, password and security applications are refused by name. Built on the maintainer&#x27;s fork of the MIT-licensed CUA SDK. Requires: Installed through the dccmcp component manager or release archives for Windows, macOS and Linux (X11), with exact-window pixel capture on Windows only. Status: Single maintainer, created August 2026, with near-daily releases. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-mcp-core</id>
-<title>dcc-mcp-core — 3D &amp; Technical Visualization</title>
-<updated>2026-12-11T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-mcp-core"/>
-<summary>MCP server + REST gateway + Python library. Rust and Python runtime that lets an agent or script find and run tools inside creative applications already open, through a local gateway over MCP or REST that tracks each running session; tools run in the session that owns the scene or document. Also serves Agent Skills through the official MCP Skills extension and records multi-step workflows that can be resumed when storage is configured. With two copies of one application open, the caller picks the session. Requires: Each host needs its own adapter, a separate project (49 catalogued, including Maya, Blender, Houdini, Photoshop and Unreal), and the dccmcp CLI is separate too. Status: Pre-1.0 and changing quickly, almost entirely by one maintainer. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#higgsfield-video-engineer</id>
-<title>Higgsfield Video Engineer — Video &amp; Motion Production</title>
-<updated>2026-12-11T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#higgsfield-video-engineer"/>
-<summary>Skill + WebGPU path tracer + example film. Agent skill for short films written as code: models, rigs, animation, cameras and lights are JavaScript modules, each frame a deterministic function of its number, rendered by the project&#x27;s own offline WGSL path tracer in headless Chrome. The renderer has SAH BVHs, Sobol sampling with next-event estimation and multiple importance sampling, glass, fabric-sheen and translucent materials, fog and smoke volumes, depth of field, motion blur, an à-trous denoiser and AgX tone mapping; Three.js is not used. Includes a music beat-map analyser, synthesised sound effects, FFmpeg encoding and a complete 20-second example film; finished frames are kept as files, so renders resume and single frames can be redone. Limits: The workflow uses generated concept images and music as references; the example&#x27;s are not included, and it encodes with sound effects only. About 43 s per 1440×1080 frame on an M4 Max is maintainer-reported; the craft materials are approximations and the denoiser is spatial only. Requires: Runs locally without an account; optional Runpod GPU rental needs a Runpod account. Node.js 22.12+, Chrome with a hardware WebGPU adapter and Bash. Status: Four commits in October 2026, none since. MIT; example font under the SIL Open Font License.</summary>
 </entry>
 </feed>

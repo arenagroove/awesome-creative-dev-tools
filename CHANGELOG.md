@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 15 December 2026
 
 - 4 new resources, now 372 in 11 categories: OpenVibeModel, Pivxel, PortalGL and Tear. 353 resources carry tags (1,170 in all, from 48).
+- 2 new resources, now 374 in 11 categories: CharAI and TreeGen Studio (ProcThreeTree). 355 resources carry tags (1,178 in all, from 48).
 
 ## 14 December 2026
 

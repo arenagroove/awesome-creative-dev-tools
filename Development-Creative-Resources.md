@@ -549,6 +549,15 @@ Tags: Three.js, Procedural Generation, Physics, Games, Performance
 Added: 2026-11-26  
 GitHub: <https://github.com/gamedev-skills/awesome-gamedev-agent-skills>
 
+**CharAI** · `JavaScript animation engine + Web Component + skill`  
+2D character animation engine in which a person or animal is a small data file on a skeletal rig and a `.char` script directs it: walks and runs with moods, gestures, speech with lip sync, hugs and other two-character actions, props, and hair and cloth that settle after movement. New actions are short key-pose files. Seeking is deterministic, and checkers catch script, skin and action errors. Renders in a page through the `<char-stage>` Web Component, or to MP4, transparent WebM, ProRes, PNG frames or animated SVG. On Windows, a tool makes a voice track with system speech.  
+Limits: Side view only, characters only (no scenery or 3D). The Remotion, HyperFrames and GSAP snippets are untested. Token and time savings are single runs reported by the maintainer, including one comparison it lost.  
+Requires: Node.js 18+. Chrome or Edge to render frames, and FFmpeg for MP4.  
+Status: Single maintainer since 25 November 2026 (v1.1.0, 14 December). Apache-2.0.  
+Tags: JavaScript, SVG, Web Components, Animation, Illustration  
+Added: 2026-12-15  
+GitHub: <https://github.com/riponcm/CharAI>
+
 **COBE** · `JavaScript library`  
 Dependency-free WebGL globe with a dotted world map, markers and arcs between coordinates, and a flatten value that unrolls it into a flat map. Each marker and arc can expose a CSS anchor and a visibility variable, so HTML labels follow it and hide behind the globe; this needs CSS Anchor Positioning (Chrome and Edge 125+, Firefox 147+, Safari 26+), with no built-in fallback. Motion comes from your own animation loop updating rotation, arc progress or flatten. About 7 KB gzipped.  
 Limits: The README's quick start still shows the onRender callback removed in version 2. The land map is a fixed low-resolution texture, with no country shapes or GeoJSON.  
@@ -1386,6 +1395,15 @@ Status: Published December 2026, one main maintainer, about half the commits AI 
 Tags: JavaScript, Three.js, WebGPU, Physics  
 Added: 2026-12-14  
 GitHub: <https://github.com/wrong-nebula/tinyNeDO>
+
+**TreeGen Studio (ProcThreeTree)** · `Browser application + engine plugins`  
+Generates trees and other plants in the browser from 1,365 presets, with branch drawing, a material and shader graph (realistic and anime styles), LODs, impostors, wind data, seasons and damage effects, rocks and ground tiles. Exports GLB, OBJ and its own format for the included Unity, Unreal, Godot and Blender plugins, and sprite sheets for 2D engines. A 655 KB model fine-tuned from BERT-Tiny runs in the browser and turns an English description into tree settings, with no network inference.  
+Limits: The engine plugins and exports were not tested in the engines. The description model is evaluated on synthetic descriptions only.  
+Requires: A browser with WebGL2; an offline ZIP is available.  
+Status: Built from 12 to 15 December 2026 with 34 tagged releases (v2.15.0), so it changes quickly. MIT.  
+Tags: Three.js, WebGL, Procedural Generation  
+Added: 2026-12-15  
+GitHub: <https://github.com/SamG-Coder/ProcThreeTree>
 
 **TSL Textures** · `Procedural shader library + online texture generators`  
 About 50 procedural 3D textures written in Three.js Shading Language (TSL) as parameterised, seedable node functions (marble, wood, bricks, concrete, rust, camouflage, animal furs and spots, clouds, caustics, planets, stars, halftone, Voronoi cells and others), with noise and normal-map utilities and four vertex deformers. Each texture has a documentation page and an online generator for tuning its parameters.  

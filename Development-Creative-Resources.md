@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-14"
+updated: "2026-12-15"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 14 December 2026
+**Last updated:** 15 December 2026
 
 ## Contents
 
@@ -685,6 +685,15 @@ Tags: HTML, Web Components, WebGL, WebGPU
 Added: 2026-12-08  
 GitHub: <https://github.com/playcanvas/web-components>
 
+**PortalGL** · `TypeScript library + Three.js integration`  
+Keeps Three.js content aligned with elements in an ordinary HTML layout as the page scrolls. It tracks element boxes, positions a shared canvas, projects 3D objects and image planes onto their elements, clips them, and suspends views that are off screen. Your code keeps its own scenes, renderer and render loop. Views render on WebGPU with one canvas each, or on a shared WebGL2 canvas that composites overlapping views from per-view render targets. Fixed and sticky hosts and per-view post-processing are supported, and the core import tracks elements without Three.js. It is framework-independent and needs no React.  
+Limits: Each view on the WebGL2 path costs a render target's memory. Tracked objects must sit directly under an untransformed scene root. Its browser tests run in Chromium only.  
+Requires: Three.js r184+ as a peer for the Three.js integration.  
+Status: Six npm releases since 30 September 2026 (0.2.1, 7 December), from JOYCO Studio. ISC; it bundles JOYCO's Metri measurement library (ISC).  
+Tags: TypeScript, Three.js, WebGL, WebGPU  
+Added: 2026-12-15  
+GitHub: <https://github.com/joyco-studio/portalgl>
+
 **REA Games** · `Skill + behavioral verification toolkit`  
 Reverse-engineers game rules and recorded behavior into specifications and reimplementations in JavaScript, Rust, or Godot, then compares internal state to identify mismatches.  
 Limits: Demonstrated on relatively simple games.  
@@ -1157,6 +1166,15 @@ Requires: Building and exporting are free and need no account; paid hosting adds
 Tags: JavaScript, HTML, WebGL  
 Added: 2026-12-08  
 GitHub: <https://github.com/lbartworks/openvgal>
+
+**OpenVibeModel** · `Skill collection + Blender Python modelling and diagnostics scripts`  
+Seven skills for modelling editable characters in Blender from a concept sheet as a native quad control cage. The agent builds the cage point by point, edge by edge and face by face with bpy and bmesh, without generation or sculpting. The skills cover reference reading, topology planning, head and face loops, body, hands, tails and clothing, joint topology, rigging and pose tests, review against the reference, and a teaching mode. Three headless scripts also work on their own. `check_mesh.py` reports open, wire and non-manifold geometry, inconsistent winding, tiny and non-convex faces and islands, for the cage and the modifier-evaluated mesh. `pose_audit.py` checks weight sums, mirror symmetry of positions, edges and left/right weights, edge stretch across frames, anchor drift and self-overlap candidates, and it refuses index comparisons when the evaluated topology changes. `cage.py` builds quad rows and rejects repeated faces and edges.  
+Limits: The skills and most documentation are in Chinese, and the READMEs are translated. Hands-on experience comes from one bipedal feline character; the other face types are untested guides. No .blend example is included. Only the cage builder's tests run in CI, and `pose_audit.py` has none.  
+Requires: Blender (the example was made in 5.4 alpha). Live editing is optional through the official Blender MCP (5.1+) and the community Blender MCP.  
+Status: 14 commits on 13–14 December 2026. MIT; the example images are CC BY-NC-SA.  
+Tags: Python, Blender, Procedural Generation, Reference Reconstruction  
+Added: 2026-12-15  
+GitHub: <https://github.com/Somiona/OpenVibeModel>
 
 **Origami Box Pleating (bp_pipeline)** · `Python library + CLI + browser applications + skill collection`  
 Google DeepMind research code (COrigami) for designing box-pleated origami from 3D tree-shaped stick figures. It packs flaps and rivers on an integer grid, assigns mountain and valley folds, checks global flat-foldability with a port of Jason S. Ku's Flat-Folder, then shapes and poses a 3D model. Exports SVG, FOLD, .cp and Box Pleating Studio files. A Three.js studio plays and records folding sequences graded by an eight-metric scorecard; a separate browser editor runs the pipeline locally in Pyodide, loaded from a CDN. The six agent skills are written guides.  
@@ -1669,6 +1687,15 @@ Requires: Downloads are about 3 to 19 GB, plus 3.4 GB for optional SAM 3, which 
 Status: SAM, LaMa and FLUX.2 [klein] 4B are Apache 2.0; SDXL inpainting carries OpenRAIL++-M use restrictions. Early-stage.  
 Added: 2026-12-07  
 GitHub: <https://github.com/jlange91/photo-retouch>
+
+**Pivxel** · `Desktop application + CLI + MCP server`  
+A Rust and wgpu pixel-art editor in which a coding agent and the artist work on the same open document. The agent draws through MCP tools for pixel coordinates, shapes, mirroring, outlines, colour ramps, text maps, selections, palette remapping and directional shading. It checks its work with a `preview` image that has a grid and rulers, and with a `lint` tool for stray pixels, doubled corners and near-duplicate colours. The editor has layers, frames with their own durations, tags, onion skins, tilemaps, drawing symmetry, and 2.5D sprite stacking with turntable sheets. An audio track with a waveform helps time the frames. It imports Aseprite files and .gpl, .pal and .hex palettes, and exports PNG, sprite sheets, GIF and Windows cursors. A window-free CLI and sandboxed Luau mods use the same tools.  
+Limits: Aseprite group nesting and tilemap layers are not imported, and five blend modes become Normal.  
+Requires: The prebuilt installer and zip are for Windows x64 only; other systems build from source with Rust. The MCP server listens on 127.0.0.1 with a per-session token, and agents attach to the open window through a stdio bridge.  
+Status: Six tagged releases from 3 to 15 December 2026 (v0.7.0), two contributors. MIT.  
+Tags: Animation, Pixel Art, Games  
+Added: 2026-12-15  
+GitHub: <https://github.com/Pivxel/Pivxel>
 
 **Pixel Snapper** · `CLI + WebAssembly library`  
 Repairs pixel art made by image models, whose pixels vary in size and drift off the grid. It first reduces the image to a palette with seeded k-means, then finds the hidden pixel size from peaks in the horizontal and vertical gradient profiles, places the grid lines on both axes, and redraws each cell in its most common colour, optionally mapped to a fixed hex palette. A Rust command-line tool that also processes whole folders, with a WebAssembly build for the browser.  
@@ -2229,6 +2256,15 @@ Status: From PHPStan s.r.o., first released in November 2026 (1.0.2, 19 November
 Tags: PHP, Performance, Testing  
 Added: 2026-12-14  
 GitHub: <https://github.com/phpstan/tally>
+
+**Tear** · `Testing framework + CLI + skill`  
+Property-based and model-based testing toolkit from Anomaly. Property tests run in Bun, Vitest, Jest, node:test, cargo test and Swift Testing. Model tests drive a real app, a system of processes or a browser component through seeded sequences of actions. They can run actions concurrently, choose the order of async tasks, and stand in for external services. Failures shrink to a minimal case and come with a replay token, and `tear view` steps through recorded runs. Determinism comes from an OS sandbox, a native shim injected into the process for clocks, entropy and file system calls, and runtime flags. The skill starts with one small test, proves that it catches a planted bug, and stops for the user before going further.  
+Limits: Replay is exact on the same OS and engine; cross-OS parity is not a goal. No PHP or Python. The documentation on the default `dev` branch is ahead of the latest release.  
+Requires: Node.js 18+ for the npm CLI, with binaries for Windows, macOS and Linux. TypeScript model tests need Bun on PATH. Rust, Swift and Kotlin hosts are also available.  
+Status: Pre-1.0 (0.3.1, 10 December 2026); on npm since 1 December. MIT.  
+Tags: TypeScript, Testing, Debugging  
+Added: 2026-12-15  
+GitHub: <https://github.com/anomalyco/tear>
 
 **Tray UI** · `Design system + CLI + skill`  
 Framework-independent design system with reusable HTML/CSS components, page blocks, themes, a small JavaScript runtime, agent-readable documentation, and CLI markup validation. React integration is optional.  

@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 15 December 2026
+
+- 4 new resources, now 372 in 11 categories: OpenVibeModel, Pivxel, PortalGL and Tear. 353 resources carry tags (1,170 in all, from 48).
+
 ## 14 December 2026
 
 - 10 new resources, now 364 in 11 categories: Heightmap Level Generator, Kilnframe, Mesh Avatar Studio, Pixel Snapper, StepScribe CAD, Tally, Text Character Animations, Tiny-NeDO, turbocov and ultra-text. 1 new discovery source, now 14: Codrops Discover. 345 resources carry tags (1,144 in all, from 48).

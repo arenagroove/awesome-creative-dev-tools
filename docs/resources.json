@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 368,
+    "resources": 372,
     "categories": 11,
     "discovery_sources": 14
   },
@@ -45,7 +45,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 35
+      "count": 36
     },
     {
       "id": "browser-inspection--automation",
@@ -55,17 +55,17 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 73
+      "count": 74
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 59
+      "count": 60
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 52
+      "count": 53
     },
     {
       "id": "wordpress-development",
@@ -2224,6 +2224,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#playcanvas-web-components"
     },
     {
+      "id": "portalgl",
+      "name": "PortalGL",
+      "url": "https://github.com/joyco-studio/portalgl",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "TypeScript library + Three.js integration",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Three.js",
+        "WebGL",
+        "WebGPU"
+      ],
+      "description": "Keeps Three.js content aligned with elements in an ordinary HTML layout as the page scrolls. It tracks element boxes, positions a shared canvas, projects 3D objects and image planes onto their elements, clips them, and suspends views that are off screen. Your code keeps its own scenes, renderer and render loop. Views render on WebGPU with one canvas each, or on a shared WebGL2 canvas that composites overlapping views from per-view render targets. Fixed and sticky hosts and per-view post-processing are supported, and the core import tracks elements without Three.js. It is framework-independent and needs no React.",
+      "limits": "Each view on the WebGL2 path costs a render target's memory. Tracked objects must sit directly under an untransformed scene root. Its browser tests run in Chromium only.",
+      "requires": "Three.js r184+ as a peer for the Three.js integration.",
+      "status": "Six npm releases since 30 September 2026 (0.2.1, 7 December), from JOYCO Studio. ISC; it bundles JOYCO's Metri measurement library (ISC).",
+      "added": "2026-12-15",
+      "listed": "2026-12-15",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#portalgl"
+    },
+    {
       "id": "rea-games",
       "name": "REA Games",
       "url": "https://github.com/erkamyaman/rea-games",
@@ -3800,6 +3825,32 @@
       "added": "2026-12-08",
       "listed": "2026-12-08",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openvgal"
+    },
+    {
+      "id": "openvibemodel",
+      "name": "OpenVibeModel",
+      "url": "https://github.com/Somiona/OpenVibeModel",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill collection + Blender Python modelling and diagnostics scripts",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Blender",
+        "Procedural Generation",
+        "Reference Reconstruction"
+      ],
+      "description": "Seven skills for modelling editable characters in Blender from a concept sheet as a native quad control cage. The agent builds the cage point by point, edge by edge and face by face with bpy and bmesh, without generation or sculpting. The skills cover reference reading, topology planning, head and face loops, body, hands, tails and clothing, joint topology, rigging and pose tests, review against the reference, and a teaching mode. Three headless scripts also work on their own. `check_mesh.py` reports open, wire and non-manifold geometry, inconsistent winding, tiny and non-convex faces and islands, for the cage and the modifier-evaluated mesh. `pose_audit.py` checks weight sums, mirror symmetry of positions, edges and left/right weights, edge stretch across frames, anchor drift and self-overlap candidates, and it refuses index comparisons when the evaluated topology changes. `cage.py` builds quad rows and rejects repeated faces and edges.",
+      "limits": "The skills and most documentation are in Chinese, and the READMEs are translated. Hands-on experience comes from one bipedal feline character; the other face types are untested guides. No .blend example is included. Only the cage builder's tests run in CI, and `pose_audit.py` has none.",
+      "requires": "Blender (the example was made in 5.4 alpha). Live editing is optional through the official Blender MCP (5.1+) and the community Blender MCP.",
+      "status": "14 commits on 13–14 December 2026. MIT; the example images are CC BY-NC-SA.",
+      "added": "2026-12-15",
+      "listed": "2026-12-15",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openvibemodel"
     },
     {
       "id": "origami-box-pleating-bp_pipeline",
@@ -5490,6 +5541,32 @@
       "added": "2026-12-07",
       "listed": "2026-12-07",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#photo-retouch"
+    },
+    {
+      "id": "pivxel",
+      "name": "Pivxel",
+      "url": "https://github.com/Pivxel/Pivxel",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Desktop application + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "Animation",
+        "Pixel Art",
+        "Games"
+      ],
+      "description": "A Rust and wgpu pixel-art editor in which a coding agent and the artist work on the same open document. The agent draws through MCP tools for pixel coordinates, shapes, mirroring, outlines, colour ramps, text maps, selections, palette remapping and directional shading. It checks its work with a `preview` image that has a grid and rulers, and with a `lint` tool for stray pixels, doubled corners and near-duplicate colours. The editor has layers, frames with their own durations, tags, onion skins, tilemaps, drawing symmetry, and 2.5D sprite stacking with turntable sheets. An audio track with a waveform helps time the frames. It imports Aseprite files and .gpl, .pal and .hex palettes, and exports PNG, sprite sheets, GIF and Windows cursors. A window-free CLI and sandboxed Luau mods use the same tools.",
+      "limits": "Aseprite group nesting and tilemap layers are not imported, and five blend modes become Normal.",
+      "requires": "The prebuilt installer and zip are for Windows x64 only; other systems build from source with Rust. The MCP server listens on 127.0.0.1 with a per-session token, and agents attach to the open window through a stdio bridge.",
+      "status": "Six tagged releases from 3 to 15 December 2026 (v0.7.0), two contributors. MIT.",
+      "added": "2026-12-15",
+      "listed": "2026-12-15",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pivxel"
     },
     {
       "id": "pixel-snapper",
@@ -7343,6 +7420,32 @@
       "added": "2026-12-14",
       "listed": "2026-12-14",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tally"
+    },
+    {
+      "id": "tear",
+      "name": "Tear",
+      "url": "https://github.com/anomalyco/tear",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Testing framework + CLI + skill",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Framework"
+      ],
+      "tags": [
+        "TypeScript",
+        "Testing",
+        "Debugging"
+      ],
+      "description": "Property-based and model-based testing toolkit from Anomaly. Property tests run in Bun, Vitest, Jest, node:test, cargo test and Swift Testing. Model tests drive a real app, a system of processes or a browser component through seeded sequences of actions. They can run actions concurrently, choose the order of async tasks, and stand in for external services. Failures shrink to a minimal case and come with a replay token, and `tear view` steps through recorded runs. Determinism comes from an OS sandbox, a native shim injected into the process for clocks, entropy and file system calls, and runtime flags. The skill starts with one small test, proves that it catches a planted bug, and stops for the user before going further.",
+      "limits": "Replay is exact on the same OS and engine; cross-OS parity is not a goal. No PHP or Python. The documentation on the default `dev` branch is ahead of the latest release.",
+      "requires": "Node.js 18+ for the npm CLI, with binaries for Windows, macOS and Linux. TypeScript model tests need Bun on PATH. Rust, Swift and Kotlin hosts are also available.",
+      "status": "Pre-1.0 (0.3.1, 10 December 2026); on npm since 1 December. MIT.",
+      "added": "2026-12-15",
+      "listed": "2026-12-15",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tear"
     },
     {
       "id": "tray-ui",

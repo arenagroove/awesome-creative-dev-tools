@@ -3,16 +3,44 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-15T00:00:00Z</updated>
+<updated>2026-12-16T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-15</id>
-<title>Catalogue updated 15 December 2026</title>
-<updated>2026-12-15T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-16</id>
+<title>Catalogue updated 16 December 2026</title>
+<updated>2026-12-16T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>374 resources in 11 categories, plus 14 discovery sources.</summary>
+<summary>378 resources in 11 categories, plus 14 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#arachne</id>
+<title>Arachne — 3D &amp; Technical Visualization</title>
+<updated>2026-12-16T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#arachne"/>
+<summary>Desktop application + Rust CLI + built-in agent. Open-source 3D content-creation application in which a person and a coding agent edit the same project: mesh modelling and UV editing, layered PBR painting across texture sets and UDIM tiles, 2D vector and pixel drawing with text layers, keyframe and skeletal animation, and a native path tracer with Open Image Denoise. Agents work through a Rust CLI with offline self-describing schemas, revision-checked writes that refuse to overwrite concurrent edits, JSON receipts, previews and undo, while the workbench shows the changes live. A plugin declared once appears in the interface, the CLI, the built-in agent and MCP clients; an optional bridge runs Blender operators. Imports GLB and OBJ. Limits: The maintainer&#x27;s comparison with Blender MCP is a single run with one model. Most documentation is in Chinese; the README, the manual and part of the docs are in English. Four releases in four days, so it changes quickly. Requires: Windows x64 (unsigned installer or portable zip) or macOS 14+ on Apple Silicon (not notarised); other systems run from source with Node.js 24 and Rust. The built-in agent is off by default and uses an OpenAI-compatible endpoint, which can be local. Status: Early-stage (0.3.0, 15 December 2026), developed since November 2026 by one main author and five contributors. GPL-3.0-only.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#drawland</id>
+<title>draw.land — Design &amp; Visual Effects</title>
+<updated>2026-12-16T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#drawland"/>
+<summary>Rust library + CLI + Python and Node.js packages + remote MCP server. Draws maps of any place from OpenStreetMap data, vector tiles and elevation as plotter-ready SVG in paper millimetres, one group per pen: hatched buildings, stippled parks, waves on water, roads at their real width, contours, depth soundings and single-stroke labels that clear what they cross. A style is a short JavaScript or TypeScript profile, or the same library called from Python, Node or Rust, that builds a graph of data, areas, fills, masks and labels; the Rust engine runs it, so the same style draws the same map everywhere. Projections include web Mercator, UTM, any PROJ string and warps written in the script. Exports one SVG per pen and posters cut into sheets; an experimental mode paints 1-bit bitmaps and terminal text. A remote MCP server lets an agent look up the library, check a style in a sandbox and return a link that the draw.land web editor draws. Pen-and-ink terrain comes from burin-map. Limits: Map data come from public services (OpenFreeMap, Overpass, Nominatim, AWS terrain tiles). Layers that need Overpass can take minutes or fail. The README does not mention the OpenStreetMap attribution maps need. The web editor is not in this repository. Run by Claude on Windows: a tiles-only profile drew a five-pen SVG in under a second; the built-in postcard style, which also queries Overpass, did not finish within five minutes. Requires: Network access, no keys. Prebuilt Python wheels for Windows, macOS and Linux; also on crates.io and npm. Status: Single maintainer since November 2026 (0.6.1, 11 December). MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#drawn-by-code</id>
+<title>Drawn by Code — Video &amp; Motion Production</title>
+<updated>2026-12-16T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#drawn-by-code"/>
+<summary>Skill collection + animation engine + style libraries. Animation lab for short films written in JavaScript with Claude: each frame is a function of time, drawn in Canvas 2D or WebGL2 in headless Chromium and encoded with FFmpeg. Its 22 styles are reusable renderers with a template scene and a skill of rules and checks each, among them WebGL2 raymarchers for needle-felted wool, plasticine and tabletop figures over a transparent background, goldwork embroidery, copper engraving, sumi-e, risograph, paper cut-out and pixel art. A review script makes contact sheets and checks errors, frame determinism, motion, flashes, transparent holes and cuts against the beat; legibility and style are judged by looking. 24 dated example films keep their briefs, scenes and review notes. Limits: Six styles are marked as in testing. The engine and skills assume this repository&#x27;s layout. Two studies recreate another artist&#x27;s films and are not original designs. Requires: Node.js 20+ with Playwright, Chrome or Chromium, and FFmpeg. Opening the repository in Claude Code runs a hook that installs its npm packages. Status: Built from September to December 2026, most commits authored by Claude. MIT code; OFL fonts; the bundled ElevenLabs sound effects need a paid ElevenLabs plan for commercial use, and the rendered films are for viewing only.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tabretake</id>
+<title>TabRetake — Browser Inspection &amp; Automation</title>
+<updated>2026-12-16T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tabretake"/>
+<summary>CLI + skill + browser recording toolkit. Records a walkthrough of a web app as an editable JSON story and replays it with Playwright to export a README GIF under a size target, 16:9 and 9:16 MP4s and posters, with a drawn cursor, camera moves that frame each target, captions, themes and end cards. Steps find controls by role and accessible name or text before a CSS selector, so the same story can be retaken after a redesign. Supports variables for fresh data, logins, file uploads approved one by one, review sheets with the first and last frames, and a JSON report with warnings. Mark Studio adds zooms and captions to an existing MP4 or WebM. A skill lets Claude Code, Codex or Cursor plan and run stories. Limits: Output videos are silent. Renamed controls still need their steps edited. Recordings can show private data, so use disposable demo data and check exports before sharing. Requires: Node.js 22 or 24 and Chrome or Edge. FFmpeg comes from npm installer packages. Runs on Windows, macOS and Linux. Status: Pre-1.0 (0.7.1, 16 December 2026), on npm since November 2026. MIT; the bundled FFmpeg binaries keep their own licences.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#charai</id>
@@ -335,33 +363,5 @@
 <updated>2026-12-12T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#xdebug-mcp"/>
 <summary>CLI + MCP server + skill. Runs a PHP command under Xdebug and returns what happened as schema-backed JSON for coding agents: the stack and variables at a breakpoint, execution traces, time and memory profiles, line coverage, how execution reached a line, and a variable diff between two runs with different inputs; an interactive mode steps through code. Each tool is a one-shot CLI command and an MCP tool, and the skill (also a Claude Code plugin) calls the CLI directly. It starts the PHP process itself, so it covers command-line scripts and test runs, including inside Docker, Podman or Kubernetes. Limits: Debugging requests served by a web server is not documented. Requires: PHP 8.2+ and Xdebug 3; CI runs on Linux only. Status: Mainly one maintainer since August 2025. MIT is declared in composer.json; the repository has no licence file.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#api-anything</id>
-<title>API Anything — Browser Inspection &amp; Automation</title>
-<updated>2026-12-11T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#api-anything"/>
-<summary>CLI + MCP server + Node.js library + skill. Learns reusable read operations from a website&#x27;s own data requests, captured in headless Chromium for two example inputs or read from a HAR file, without a language model; calls use plain HTTP where the site allows and fall back to the browser. Operations that stop working are re-learned and kept after a successful replay, which does not prove the result correct. Generates typed TypeScript clients for reads and OpenAPI 3.1 for its own local HTTP wrapper. Signed-in use decrypts browser cookies on macOS and Linux after a first confirmation, or attaches to a running Chrome; on Windows it uses a login window. Sessions are encrypted with the OS key store. Writes are off by default. Limits: Shared operations are promoted by other installs&#x27; reports rather than review. Many sites&#x27; terms restrict automated access. Requires: Searches go to the maintainer&#x27;s shared catalogue unless local-only mode is on. Node.js 22.13+; CI runs on Linux only. Status: MIT; one main maintainer since September 2026.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#auroraview</id>
-<title>AuroraView — 3D &amp; Technical Visualization</title>
-<updated>2026-12-11T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#auroraview"/>
-<summary>Python library + TypeScript SDK. Python library, built in Rust on wry and tao, for web-based tool interfaces in standalone desktop apps and in Maya, Houdini, Nuke, 3ds Max, Blender and Unreal, using the system WebView (WebView2, WKWebView or WebKitGTK). Provides Python–JavaScript calls, events and shared state, Qt widget embedding in Qt-based hosts (Blender gets floating windows only) and a TypeScript SDK with React and Vue adapters. Requires: Windows is the main tested platform, and only Blender among the DCC hosts runs in CI. Its MCP server is a separate Rust crate built from source, whose page tools need WebView2&#x27;s DevTools protocol. Status: Alpha with APIs that may change before 1.0. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#buggregator</id>
-<title>Buggregator — Software Development &amp; Code Quality</title>
-<updated>2026-12-11T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#buggregator"/>
-<summary>Local debugging server + MCP server. Single Go binary or Docker container that collects what an application sends during development: Sentry SDK errors, traces and logs, Symfony VarDumper and Spatie Ray dumps, Monolog logs, XHProf profiles with call graphs and flame charts, mail caught by a fake SMTP server, and captured, proxied or mocked HTTP requests; an optional Xdebug proxy steps through PHP in the browser without an IDE. A built-in MCP server, off by default, lets coding agents read events, errors, dumps, profiles and traces, manage mock rules and, with the Xdebug proxy, step-debug. Limits: Listens on all network interfaces by default, and the HTTP MCP transport has no authentication unless a token is set. Requires: VarDumper is not available on native Windows. Checks GitHub for updates unless switched off. Status: Rewritten in Go in 2026 with very frequent releases. MIT; the JetBrains plugin is a separate freemium product.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-cua</id>
-<title>dcc-cua — Agent Systems &amp; Skill Management</title>
-<updated>2026-12-11T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-cua"/>
-<summary>Rust runtime + CLI + MCP server. Computer-use runtime that lets an agent observe and operate one exact application window, bound by process, window and title, with interface profiles for Blender, Maya, 3ds Max, Houdini, Nuke and Unreal Engine, modelling skills, browser control through CDP and a browser extension, and an on-screen agent cursor with a stop banner. Every input needs a fresh observation, and terminal, login, password and security applications are refused by name. Built on the maintainer&#x27;s fork of the MIT-licensed CUA SDK. Requires: Installed through the dccmcp component manager or release archives for Windows, macOS and Linux (X11), with exact-window pixel capture on Windows only. Status: Single maintainer, created August 2026, with near-daily releases. MIT.</summary>
 </entry>
 </feed>

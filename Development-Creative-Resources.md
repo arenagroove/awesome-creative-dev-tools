@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-15"
+updated: "2026-12-16"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 15 December 2026
+**Last updated:** 16 December 2026
 
 ## Contents
 
@@ -136,6 +136,15 @@ Status: Early-stage; PolyForm Shield 1.0.0 permits client work subject to restri
 Tags: HTML, SVG, Animation, Explainers  
 Added: 2026-12-04  
 GitHub: <https://github.com/jangtrinh/design-os-svg-animation>
+
+**Drawn by Code** · `Skill collection + animation engine + style libraries`  
+Animation lab for short films written in JavaScript with Claude: each frame is a function of time, drawn in Canvas 2D or WebGL2 in headless Chromium and encoded with FFmpeg. Its 22 styles are reusable renderers with a template scene and a skill of rules and checks each, among them WebGL2 raymarchers for needle-felted wool, plasticine and tabletop figures over a transparent background, goldwork embroidery, copper engraving, sumi-e, risograph, paper cut-out and pixel art. A review script makes contact sheets and checks errors, frame determinism, motion, flashes, transparent holes and cuts against the beat; legibility and style are judged by looking. 24 dated example films keep their briefs, scenes and review notes.  
+Limits: Six styles are marked as in testing. The engine and skills assume this repository's layout. Two studies recreate another artist's films and are not original designs.  
+Requires: Node.js 20+ with Playwright, Chrome or Chromium, and FFmpeg. Opening the repository in Claude Code runs a hook that installs its npm packages.  
+Status: Built from September to December 2026, most commits authored by Claude. MIT code; OFL fonts; the bundled ElevenLabs sound effects need a paid ElevenLabs plan for commercial use, and the rendered films are for viewing only.  
+Tags: JavaScript, Canvas, WebGL, FFmpeg, Animation, Illustration, Procedural Generation  
+Added: 2026-12-16  
+GitHub: <https://github.com/illodev/drawn-by-code>
 
 **Editly** · `JavaScript library + CLI + video editing framework`  
 Declarative video editing with editable JSON or JavaScript compositions, layered footage, images and titles, custom Canvas graphics, GLSL transitions, audio mixing and ducking, and low-resolution previews.  
@@ -871,6 +880,15 @@ Tags: Agent Efficiency
 Added: 2026-12-01  
 GitHub: <https://github.com/silbercue/public-browser>
 
+**TabRetake** · `CLI + skill + browser recording toolkit`  
+Records a walkthrough of a web app as an editable JSON story and replays it with Playwright to export a README GIF under a size target, 16:9 and 9:16 MP4s and posters, with a drawn cursor, camera moves that frame each target, captions, themes and end cards. Steps find controls by role and accessible name or text before a CSS selector, so the same story can be retaken after a redesign. Supports variables for fresh data, logins, file uploads approved one by one, review sheets with the first and last frames, and a JSON report with warnings. Mark Studio adds zooms and captions to an existing MP4 or WebM. A skill lets Claude Code, Codex or Cursor plan and run stories.  
+Limits: Output videos are silent. Renamed controls still need their steps edited. Recordings can show private data, so use disposable demo data and check exports before sharing.  
+Requires: Node.js 22 or 24 and Chrome or Edge. FFmpeg comes from npm installer packages. Runs on Windows, macOS and Linux.  
+Status: Pre-1.0 (0.7.1, 16 December 2026), on npm since November 2026. MIT; the bundled FFmpeg binaries keep their own licences.  
+Tags: FFmpeg, Documentation  
+Added: 2026-12-16  
+GitHub: <https://github.com/gnawbit/tabretake>
+
 **trace-engine-cli** · `CLI tool`  
 Analyses saved Chromium performance traces with Chrome DevTools' own trace engine and returns compact summaries for coding agents: an overview with Core Web Vitals and main-thread time, then follow-up commands for DevTools insights, long tasks, CPU profiles, interactions, layout shifts, network requests and navigations, a diff of two time windows, and search across many trace files. TOON, Markdown or JSON output.  
 Limits: Reads existing traces only; recording is done in DevTools or over CDP. Token savings are maintainer-reported.  
@@ -932,6 +950,15 @@ Requires: Some workflows use external image-to-3D services.
 Tags: Python, Blender, Animation, Procedural Generation, Reference Reconstruction  
 Added: 2026-12-03  
 GitHub: <https://github.com/apekshik/anymachine>
+
+**Arachne** · `Desktop application + Rust CLI + built-in agent`  
+Open-source 3D content-creation application in which a person and a coding agent edit the same project: mesh modelling and UV editing, layered PBR painting across texture sets and UDIM tiles, 2D vector and pixel drawing with text layers, keyframe and skeletal animation, and a native path tracer with Open Image Denoise. Agents work through a Rust CLI with offline self-describing schemas, revision-checked writes that refuse to overwrite concurrent edits, JSON receipts, previews and undo, while the workbench shows the changes live. A plugin declared once appears in the interface, the CLI, the built-in agent and MCP clients; an optional bridge runs Blender operators. Imports GLB and OBJ.  
+Limits: The maintainer's comparison with Blender MCP is a single run with one model. Most documentation is in Chinese; the README, the manual and part of the docs are in English. Four releases in four days, so it changes quickly.  
+Requires: Windows x64 (unsigned installer or portable zip) or macOS 14+ on Apple Silicon (not notarised); other systems run from source with Node.js 24 and Rust. The built-in agent is off by default and uses an OpenAI-compatible endpoint, which can be local.  
+Status: Early-stage (0.3.0, 15 December 2026), developed since November 2026 by one main author and five contributors. GPL-3.0-only.  
+Tags: Three.js  
+Added: 2026-12-16  
+GitHub: <https://github.com/AvroraCL/arachne>
 
 **ArchLang** · `Floor-plan language + JavaScript library + CLI + MCP server + skills`  
 Text language and TypeScript compiler for 2D architectural floor plans: rooms, walls with joined junctions, doors, windows, stairs, furniture and dimensions, written with variables, loops and components and compiled to SVG, PNG, DXF (AutoCAD 2000 lines, arcs, text and hatches) or PDF. Reports room areas and door-based reachability, with advisory lint and a coarse grid-based circulation analysis. `impact` compares two versions of a plan, and `--lock` fails when named elements change, only for elements given explicit ids on the lowest storey. Ships an npm library, a CLI, an MCP server (local, or hosted by the maintainer), five agent skills, a VS Code extension and a browser playground that compiles in the page.  
@@ -1561,6 +1588,15 @@ Scans live websites to extract design tokens, typography, layouts, responsive be
 Tags: Typography, Design Systems, Accessibility  
 Added: 2026-11-20  
 GitHub: <https://github.com/Manavarya09/design-extract>
+
+**draw.land** · `Rust library + CLI + Python and Node.js packages + remote MCP server`  
+Draws maps of any place from OpenStreetMap data, vector tiles and elevation as plotter-ready SVG in paper millimetres, one group per pen: hatched buildings, stippled parks, waves on water, roads at their real width, contours, depth soundings and single-stroke labels that clear what they cross. A style is a short JavaScript or TypeScript profile, or the same library called from Python, Node or Rust, that builds a graph of data, areas, fills, masks and labels; the Rust engine runs it, so the same style draws the same map everywhere. Projections include web Mercator, UTM, any PROJ string and warps written in the script. Exports one SVG per pen and posters cut into sheets; an experimental mode paints 1-bit bitmaps and terminal text. A remote MCP server lets an agent look up the library, check a style in a sandbox and return a link that the draw.land web editor draws. Pen-and-ink terrain comes from burin-map.  
+Limits: Map data come from public services (OpenFreeMap, Overpass, Nominatim, AWS terrain tiles). Layers that need Overpass can take minutes or fail. The README does not mention the OpenStreetMap attribution maps need. The web editor is not in this repository. Run by Claude on Windows: a tiles-only profile drew a five-pen SVG in under a second; the built-in postcard style, which also queries Overpass, did not finish within five minutes.  
+Requires: Network access, no keys. Prebuilt Python wheels for Windows, macOS and Linux; also on crates.io and npm.  
+Status: Single maintainer since November 2026 (0.6.1, 11 December). MIT.  
+Tags: JavaScript, Python, SVG, Generative Art, Data Visualization  
+Added: 2026-12-16  
+GitHub: <https://github.com/piLeoni/drawland>
 
 **Florilegium** · `LaTeX package + TikZ library + Lua SVG generator + browser playground`  
 Procedurally grows watercolour-style page margins for LuaLaTeX documents: plants, insect and bird visitors, shells and Gothic tracery are sampled from trait "genomes" and drawn as computed curves, and a greedy space-filling loop fits them around each page's text, with decorated initials, section flowers and geometric, mathematical, chemistry and shell themes. The same Lua writes standalone SVG pages and runs in a WebAssembly browser playground.  

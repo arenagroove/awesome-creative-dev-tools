@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 374,
+    "resources": 378,
     "categories": 11,
     "discovery_sources": 14
   },
@@ -35,7 +35,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 51
+      "count": 52
     },
     {
       "id": "audio--sound-design",
@@ -50,17 +50,17 @@
     {
       "id": "browser-inspection--automation",
       "name": "Browser Inspection & Automation",
-      "count": 15
+      "count": 16
     },
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 75
+      "count": 76
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 60
+      "count": 61
     },
     {
       "id": "software-development--code-quality",
@@ -368,6 +368,35 @@
       "added": "2026-12-04",
       "listed": "2026-12-04",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#designos-svg-animation"
+    },
+    {
+      "id": "drawn-by-code",
+      "name": "Drawn by Code",
+      "url": "https://github.com/illodev/drawn-by-code",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill collection + animation engine + style libraries",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Canvas",
+        "WebGL",
+        "FFmpeg",
+        "Animation",
+        "Illustration",
+        "Procedural Generation"
+      ],
+      "description": "Animation lab for short films written in JavaScript with Claude: each frame is a function of time, drawn in Canvas 2D or WebGL2 in headless Chromium and encoded with FFmpeg. Its 22 styles are reusable renderers with a template scene and a skill of rules and checks each, among them WebGL2 raymarchers for needle-felted wool, plasticine and tabletop figures over a transparent background, goldwork embroidery, copper engraving, sumi-e, risograph, paper cut-out and pixel art. A review script makes contact sheets and checks errors, frame determinism, motion, flashes, transparent holes and cuts against the beat; legibility and style are judged by looking. 24 dated example films keep their briefs, scenes and review notes.",
+      "limits": "Six styles are marked as in testing. The engine and skills assume this repository's layout. Two studies recreate another artist's films and are not original designs.",
+      "requires": "Node.js 20+ with Playwright, Chrome or Chromium, and FFmpeg. Opening the repository in Claude Code runs a hook that installs its npm packages.",
+      "status": "Built from September to December 2026, most commits authored by Claude. MIT code; OFL fonts; the bundled ElevenLabs sound effects need a paid ElevenLabs plan for commercial use, and the rendered films are for viewing only.",
+      "added": "2026-12-16",
+      "listed": "2026-12-16",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#drawn-by-code"
     },
     {
       "id": "editly",
@@ -2847,6 +2876,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#public-browser"
     },
     {
+      "id": "tabretake",
+      "name": "TabRetake",
+      "url": "https://github.com/gnawbit/tabretake",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "CLI + skill + browser recording toolkit",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Toolkit"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Documentation"
+      ],
+      "description": "Records a walkthrough of a web app as an editable JSON story and replays it with Playwright to export a README GIF under a size target, 16:9 and 9:16 MP4s and posters, with a drawn cursor, camera moves that frame each target, captions, themes and end cards. Steps find controls by role and accessible name or text before a CSS selector, so the same story can be retaken after a redesign. Supports variables for fresh data, logins, file uploads approved one by one, review sheets with the first and last frames, and a JSON report with warnings. Mark Studio adds zooms and captions to an existing MP4 or WebM. A skill lets Claude Code, Codex or Cursor plan and run stories.",
+      "limits": "Output videos are silent. Renamed controls still need their steps edited. Recordings can show private data, so use disposable demo data and check exports before sharing.",
+      "requires": "Node.js 22 or 24 and Chrome or Edge. FFmpeg comes from npm installer packages. Runs on Windows, macOS and Linux.",
+      "status": "Pre-1.0 (0.7.1, 16 December 2026), on npm since November 2026. MIT; the bundled FFmpeg binaries keep their own licences.",
+      "added": "2026-12-16",
+      "listed": "2026-12-16",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tabretake"
+    },
+    {
       "id": "trace-engine-cli",
       "name": "trace-engine-cli",
       "url": "https://github.com/ChromeDevTools/trace-engine-cli",
@@ -3046,6 +3100,29 @@
       "added": "2026-12-03",
       "listed": "2026-12-03",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anymachine"
+    },
+    {
+      "id": "arachne",
+      "name": "Arachne",
+      "url": "https://github.com/AvroraCL/arachne",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Desktop application + Rust CLI + built-in agent",
+      "facets": [
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "Three.js"
+      ],
+      "description": "Open-source 3D content-creation application in which a person and a coding agent edit the same project: mesh modelling and UV editing, layered PBR painting across texture sets and UDIM tiles, 2D vector and pixel drawing with text layers, keyframe and skeletal animation, and a native path tracer with Open Image Denoise. Agents work through a Rust CLI with offline self-describing schemas, revision-checked writes that refuse to overwrite concurrent edits, JSON receipts, previews and undo, while the workbench shows the changes live. A plugin declared once appears in the interface, the CLI, the built-in agent and MCP clients; an optional bridge runs Blender operators. Imports GLB and OBJ.",
+      "limits": "The maintainer's comparison with Blender MCP is a single run with one model. Most documentation is in Chinese; the README, the manual and part of the docs are in English. Four releases in four days, so it changes quickly.",
+      "requires": "Windows x64 (unsigned installer or portable zip) or macOS 14+ on Apple Silicon (not notarised); other systems run from source with Node.js 24 and Rust. The built-in agent is off by default and uses an OpenAI-compatible endpoint, which can be local.",
+      "status": "Early-stage (0.3.0, 15 December 2026), developed since November 2026 by one main author and five contributors. GPL-3.0-only.",
+      "added": "2026-12-16",
+      "listed": "2026-12-16",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#arachne"
     },
     {
       "id": "archlang",
@@ -5113,6 +5190,34 @@
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#design-extract-designlang"
+    },
+    {
+      "id": "drawland",
+      "name": "draw.land",
+      "url": "https://github.com/piLeoni/drawland",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Rust library + CLI + Python and Node.js packages + remote MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Python",
+        "SVG",
+        "Generative Art",
+        "Data Visualization"
+      ],
+      "description": "Draws maps of any place from OpenStreetMap data, vector tiles and elevation as plotter-ready SVG in paper millimetres, one group per pen: hatched buildings, stippled parks, waves on water, roads at their real width, contours, depth soundings and single-stroke labels that clear what they cross. A style is a short JavaScript or TypeScript profile, or the same library called from Python, Node or Rust, that builds a graph of data, areas, fills, masks and labels; the Rust engine runs it, so the same style draws the same map everywhere. Projections include web Mercator, UTM, any PROJ string and warps written in the script. Exports one SVG per pen and posters cut into sheets; an experimental mode paints 1-bit bitmaps and terminal text. A remote MCP server lets an agent look up the library, check a style in a sandbox and return a link that the draw.land web editor draws. Pen-and-ink terrain comes from burin-map.",
+      "limits": "Map data come from public services (OpenFreeMap, Overpass, Nominatim, AWS terrain tiles). Layers that need Overpass can take minutes or fail. The README does not mention the OpenStreetMap attribution maps need. The web editor is not in this repository. Run by Claude on Windows: a tiles-only profile drew a five-pen SVG in under a second; the built-in postcard style, which also queries Overpass, did not finish within five minutes.",
+      "requires": "Network access, no keys. Prebuilt Python wheels for Windows, macOS and Linux; also on crates.io and npm.",
+      "status": "Single maintainer since November 2026 (0.6.1, 11 December). MIT.",
+      "added": "2026-12-16",
+      "listed": "2026-12-16",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#drawland"
     },
     {
       "id": "florilegium",

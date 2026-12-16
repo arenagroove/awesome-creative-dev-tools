@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 16 December 2026
+
+- 4 new resources, now 378 in 11 categories: Arachne, draw.land, Drawn by Code and TabRetake. 359 resources carry tags (1,193 in all, from 48).
+
 ## 15 December 2026
 
 - 4 new resources, now 372 in 11 categories: OpenVibeModel, Pivxel, PortalGL and Tear. 353 resources carry tags (1,170 in all, from 48).

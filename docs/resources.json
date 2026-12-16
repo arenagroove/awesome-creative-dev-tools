@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 378,
+    "resources": 380,
     "categories": 11,
     "discovery_sources": 14
   },
@@ -35,7 +35,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 52
+      "count": 53
     },
     {
       "id": "audio--sound-design",
@@ -75,7 +75,7 @@
     {
       "id": "agent-systems--skill-management",
       "name": "Agent Systems & Skill Management",
-      "count": 21
+      "count": 22
     },
     {
       "id": "research-learning--communication",
@@ -313,6 +313,33 @@
       "added": "2026-12-04",
       "listed": "2026-12-04",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cadra"
+    },
+    {
+      "id": "cozyclay",
+      "name": "CozyClay",
+      "url": "https://github.com/HaD0Yun/CozyClay",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Browser application + CLI + MCP server + skills",
+      "facets": [
+        "Skill collection",
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "Three.js",
+        "Animation",
+        "Physics"
+      ],
+      "description": "Local browser studio for previsualizing shots before AI video generation: build a set from blocks, props and lights, add rigged cube-figure actors, describe an action, then place shots, camera rails and cuts on a timeline. Motion is compiled, not generated: a spec of skills, poses and goals becomes deterministic keyframes on the rig, and a QA pass measures foot sliding, feet passing into scene geometry, balance over the support, hands leaving held objects, finger and wrist limits and ballistic phases. Exports MP4, a depth video, keyframe packs with depth and normal stills, a storyboard sheet, an OTIO cut list and an AI-video reference (a masked reference video and a per-shot prompt). An agent drives the open studio through 27 MCP tools, a JSON CLI or the built-in agent panel. Other humanoid rigs (UE5, VRM, Rigify, CC4, Daz, Unity) can be mapped onto its Mixamo-style skeleton.",
+      "limits": "MCP and the CLI use the original motion compiler; the agent panel's newer motion workflow has a second model write the motion and needs a model sign-in or API key. The npm studio sends anonymous usage telemetry by default (`cclay telemetry off` disables it).",
+      "requires": "Node.js 22.19+ and a Chromium browser; no GPU or model download. Desktop builds for macOS and Windows (unsigned).",
+      "status": "Developed since July 2026 (3.3.10, 14 December 2026); the motion engine last changed in early December. AGPL-3.0-or-later, with a contributor licence agreement.",
+      "added": "2026-12-16",
+      "listed": "2026-12-16",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cozyclay"
     },
     {
       "id": "cutvoke",
@@ -8566,6 +8593,31 @@
       "added": "2026-11-25",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agenttrace"
+    },
+    {
+      "id": "autorag-agent",
+      "name": "AutoRAG Agent",
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "CLI + MCP server + TypeScript library + skills",
+      "facets": [
+        "Skill collection",
+        "MCP server",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "Context Engineering"
+      ],
+      "description": "Local document search for coding agents, from the AutoRAG team (the original Python RAG optimiser is kept in `legacy/`). Lite mode indexes approved folders of Markdown, text, PDF, Office, CSV, HWP and email files incrementally, and its MCP server gives Claude Code, Codex or Cursor ranked search with source locations, file-name search, reads of the parsed text and duplicate detection, without a generative model. Optional datasources add Slack, Teams, Discord, mail, Notion, GitHub, Obsidian, browser history and past coding-agent sessions through separate crawler tools. The full librarian adds model-written answers with citations, messenger bots and folder automations.",
+      "limits": "The index follows the hardware: without a discrete GPU on Windows or Linux, or with under 16 GB RAM, search is keyword-only (BM25); semantic vectors need Apple Silicon or a CUDA GPU. Its setup skill configures every mail and messenger source it finds without asking, so set sources by hand. Retrieved passages go to whichever model the calling agent uses.",
+      "requires": "Node.js 24+ and at least 8 GB RAM, on Windows, macOS or Linux. The full librarian needs a chat model and a decision model, from your own keys or the maintainers' hosted plan.",
+      "status": "AutoRAG 2.x since July 2026 (2.17.5, 13 December 2026), several maintainers. Apache-2.0.",
+      "added": "2026-12-16",
+      "listed": "2026-12-16",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#autorag-agent"
     },
     {
       "id": "chisle",

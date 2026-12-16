@@ -12,7 +12,7 @@
 <title>Catalogue updated 16 December 2026</title>
 <updated>2026-12-16T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>378 resources in 11 categories, plus 14 discovery sources.</summary>
+<summary>380 resources in 11 categories, plus 14 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#arachne</id>
@@ -20,6 +20,20 @@
 <updated>2026-12-16T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#arachne"/>
 <summary>Desktop application + Rust CLI + built-in agent. Open-source 3D content-creation application in which a person and a coding agent edit the same project: mesh modelling and UV editing, layered PBR painting across texture sets and UDIM tiles, 2D vector and pixel drawing with text layers, keyframe and skeletal animation, and a native path tracer with Open Image Denoise. Agents work through a Rust CLI with offline self-describing schemas, revision-checked writes that refuse to overwrite concurrent edits, JSON receipts, previews and undo, while the workbench shows the changes live. A plugin declared once appears in the interface, the CLI, the built-in agent and MCP clients; an optional bridge runs Blender operators. Imports GLB and OBJ. Limits: The maintainer&#x27;s comparison with Blender MCP is a single run with one model. Most documentation is in Chinese; the README, the manual and part of the docs are in English. Four releases in four days, so it changes quickly. Requires: Windows x64 (unsigned installer or portable zip) or macOS 14+ on Apple Silicon (not notarised); other systems run from source with Node.js 24 and Rust. The built-in agent is off by default and uses an OpenAI-compatible endpoint, which can be local. Status: Early-stage (0.3.0, 15 December 2026), developed since November 2026 by one main author and five contributors. GPL-3.0-only.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#autorag-agent</id>
+<title>AutoRAG Agent — Agent Systems &amp; Skill Management</title>
+<updated>2026-12-16T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#autorag-agent"/>
+<summary>CLI + MCP server + TypeScript library + skills. Local document search for coding agents, from the AutoRAG team (the original Python RAG optimiser is kept in `legacy/`). Lite mode indexes approved folders of Markdown, text, PDF, Office, CSV, HWP and email files incrementally, and its MCP server gives Claude Code, Codex or Cursor ranked search with source locations, file-name search, reads of the parsed text and duplicate detection, without a generative model. Optional datasources add Slack, Teams, Discord, mail, Notion, GitHub, Obsidian, browser history and past coding-agent sessions through separate crawler tools. The full librarian adds model-written answers with citations, messenger bots and folder automations. Limits: The index follows the hardware: without a discrete GPU on Windows or Linux, or with under 16 GB RAM, search is keyword-only (BM25); semantic vectors need Apple Silicon or a CUDA GPU. Its setup skill configures every mail and messenger source it finds without asking, so set sources by hand. Retrieved passages go to whichever model the calling agent uses. Requires: Node.js 24+ and at least 8 GB RAM, on Windows, macOS or Linux. The full librarian needs a chat model and a decision model, from your own keys or the maintainers&#x27; hosted plan. Status: AutoRAG 2.x since July 2026 (2.17.5, 13 December 2026), several maintainers. Apache-2.0.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cozyclay</id>
+<title>CozyClay — Video &amp; Motion Production</title>
+<updated>2026-12-16T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cozyclay"/>
+<summary>Browser application + CLI + MCP server + skills. Local browser studio for previsualizing shots before AI video generation: build a set from blocks, props and lights, add rigged cube-figure actors, describe an action, then place shots, camera rails and cuts on a timeline. Motion is compiled, not generated: a spec of skills, poses and goals becomes deterministic keyframes on the rig, and a QA pass measures foot sliding, feet passing into scene geometry, balance over the support, hands leaving held objects, finger and wrist limits and ballistic phases. Exports MP4, a depth video, keyframe packs with depth and normal stills, a storyboard sheet, an OTIO cut list and an AI-video reference (a masked reference video and a per-shot prompt). An agent drives the open studio through 27 MCP tools, a JSON CLI or the built-in agent panel. Other humanoid rigs (UE5, VRM, Rigify, CC4, Daz, Unity) can be mapped onto its Mixamo-style skeleton. Limits: MCP and the CLI use the original motion compiler; the agent panel&#x27;s newer motion workflow has a second model write the motion and needs a model sign-in or API key. The npm studio sends anonymous usage telemetry by default (`cclay telemetry off` disables it). Requires: Node.js 22.19+ and a Chromium browser; no GPU or model download. Desktop builds for macOS and Windows (unsigned). Status: Developed since July 2026 (3.3.10, 14 December 2026); the motion engine last changed in early December. AGPL-3.0-or-later, with a contributor licence agreement.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#drawland</id>
@@ -349,19 +363,5 @@
 <updated>2026-12-12T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tsl-textures"/>
 <summary>Procedural shader library + online texture generators. About 50 procedural 3D textures written in Three.js Shading Language (TSL) as parameterised, seedable node functions (marble, wood, bricks, concrete, rust, camouflage, animal furs and spots, clouds, caustics, planets, stars, halftone, Voronoi cells and others), with noise and normal-map utilities and four vertex deformers. Each texture has a documentation page and an online generator for tuning its parameters. Limits: The README warns that some demos can take over 30 seconds to start without WebGPU. Requires: Three.js WebGPURenderer (r187 as of 3.0.6), which falls back to WebGL2. Status: Maintained since June 2024. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-inspector</id>
-<title>WebGPU Inspector — 3D &amp; Technical Visualization</title>
-<updated>2026-12-12T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-inspector"/>
-<summary>Browser extension + MCP server + Claude Code plugin. Browser extension for inspecting and debugging WebGPU on any page, whatever engine drew it: a live view of every GPU object with frame times, CPU- or GPU-bound detection, texture views and live shader editing; frame capture of every command with each pass&#x27;s render targets, buffers and state, a render graph and a frame-issues report; and recording of frames to a self-contained file for playback or bug reports. A Claude Code plugin with a bundled MCP server (Node.js 18+) launches or attaches to Chrome or Edge, injects the inspector into every page while bypassing its Content Security Policy, and gives agents capture analysis, pixel history, overdraw, shader cost and pass ablation. Limits: The WGSL shader debugger is an experimental CPU interpreter, so results can differ from the GPU. Requires: Store builds for Chrome and Firefox; Safari Technology Preview only from source. Status: Mainly one maintainer. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#xdebug-mcp</id>
-<title>Xdebug MCP — Software Development &amp; Code Quality</title>
-<updated>2026-12-12T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#xdebug-mcp"/>
-<summary>CLI + MCP server + skill. Runs a PHP command under Xdebug and returns what happened as schema-backed JSON for coding agents: the stack and variables at a breakpoint, execution traces, time and memory profiles, line coverage, how execution reached a line, and a variable diff between two runs with different inputs; an interactive mode steps through code. Each tool is a one-shot CLI command and an MCP tool, and the skill (also a Claude Code plugin) calls the CLI directly. It starts the PHP process itself, so it covers command-line scripts and test runs, including inside Docker, Podman or Kubernetes. Limits: Debugging requests served by a web server is not documented. Requires: PHP 8.2+ and Xdebug 3; CI runs on Linux only. Status: Mainly one maintainer since August 2025. MIT is declared in composer.json; the repository has no licence file.</summary>
 </entry>
 </feed>

@@ -122,6 +122,15 @@ Tags: TypeScript, Three.js, WebGL, WebGPU, Animation, Audio
 Added: 2026-12-04  
 GitHub: <https://github.com/YASSERRMD/Cadra>
 
+**CozyClay** · `Browser application + CLI + MCP server + skills`  
+Local browser studio for previsualizing shots before AI video generation: build a set from blocks, props and lights, add rigged cube-figure actors, describe an action, then place shots, camera rails and cuts on a timeline. Motion is compiled, not generated: a spec of skills, poses and goals becomes deterministic keyframes on the rig, and a QA pass measures foot sliding, feet passing into scene geometry, balance over the support, hands leaving held objects, finger and wrist limits and ballistic phases. Exports MP4, a depth video, keyframe packs with depth and normal stills, a storyboard sheet, an OTIO cut list and an AI-video reference (a masked reference video and a per-shot prompt). An agent drives the open studio through 27 MCP tools, a JSON CLI or the built-in agent panel. Other humanoid rigs (UE5, VRM, Rigify, CC4, Daz, Unity) can be mapped onto its Mixamo-style skeleton.  
+Limits: MCP and the CLI use the original motion compiler; the agent panel's newer motion workflow has a second model write the motion and needs a model sign-in or API key. The npm studio sends anonymous usage telemetry by default (`cclay telemetry off` disables it).  
+Requires: Node.js 22.19+ and a Chromium browser; no GPU or model download. Desktop builds for macOS and Windows (unsigned).  
+Status: Developed since July 2026 (3.3.10, 14 December 2026); the motion engine last changed in early December. AGPL-3.0-or-later, with a contributor licence agreement.  
+Tags: Three.js, Animation, Physics  
+Added: 2026-12-16  
+GitHub: <https://github.com/HaD0Yun/CozyClay>
+
 **CutVoke** · `Application + CLI + MCP server + skill`  
 Local-first, non-destructive multitrack video editor whose MCP server, CLI and HTTP API edit the same timeline as its desktop interface, with transcript-based cuts, editable captions, keyframes, masks and compositing, reusable effect recipes, audio mixing and ducking, and FFmpeg export. Agent edits are checked against the current project revision, and the editor can take over from an agent at any time.  
 Limits: Intermittent playback timeouts and keyframe misalignment after some trims remain, macOS packages are not notarized, and real MCP-client installation is not yet validated.  
@@ -2621,6 +2630,15 @@ Audits local coding-agent session logs across Claude Code, Codex, and other agen
 Tags: Debugging, Agent Efficiency  
 Added: 2026-11-25  
 GitHub: <https://github.com/luoyuctl/agenttrace>
+
+**AutoRAG Agent** · `CLI + MCP server + TypeScript library + skills`  
+Local document search for coding agents, from the AutoRAG team (the original Python RAG optimiser is kept in `legacy/`). Lite mode indexes approved folders of Markdown, text, PDF, Office, CSV, HWP and email files incrementally, and its MCP server gives Claude Code, Codex or Cursor ranked search with source locations, file-name search, reads of the parsed text and duplicate detection, without a generative model. Optional datasources add Slack, Teams, Discord, mail, Notion, GitHub, Obsidian, browser history and past coding-agent sessions through separate crawler tools. The full librarian adds model-written answers with citations, messenger bots and folder automations.  
+Limits: The index follows the hardware: without a discrete GPU on Windows or Linux, or with under 16 GB RAM, search is keyword-only (BM25); semantic vectors need Apple Silicon or a CUDA GPU. Its setup skill configures every mail and messenger source it finds without asking, so set sources by hand. Retrieved passages go to whichever model the calling agent uses.  
+Requires: Node.js 24+ and at least 8 GB RAM, on Windows, macOS or Linux. The full librarian needs a chat model and a decision model, from your own keys or the maintainers' hosted plan.  
+Status: AutoRAG 2.x since July 2026 (2.17.5, 13 December 2026), several maintainers. Apache-2.0.  
+Tags: Context Engineering  
+Added: 2026-12-16  
+GitHub: <https://github.com/Marker-Inc-Korea/AutoRAG>
 
 **Chisle** · `Agent plugin + CLI`  
 Reduces agent verbosity, implementation complexity, and repetitive terminal or MCP output; publishes benchmarks and raw transcripts, including regressions.  

@@ -12,7 +12,7 @@
 <title>Catalogue updated 16 December 2026</title>
 <updated>2026-12-16T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>380 resources in 11 categories, plus 14 discovery sources.</summary>
+<summary>384 resources in 11 categories, plus 14 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#arachne</id>
@@ -27,6 +27,13 @@
 <updated>2026-12-16T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#autorag-agent"/>
 <summary>CLI + MCP server + TypeScript library + skills. Local document search for coding agents, from the AutoRAG team (the original Python RAG optimiser is kept in `legacy/`). Lite mode indexes approved folders of Markdown, text, PDF, Office, CSV, HWP and email files incrementally, and its MCP server gives Claude Code, Codex or Cursor ranked search with source locations, file-name search, reads of the parsed text and duplicate detection, without a generative model. Optional datasources add Slack, Teams, Discord, mail, Notion, GitHub, Obsidian, browser history and past coding-agent sessions through separate crawler tools. The full librarian adds model-written answers with citations, messenger bots and folder automations. Limits: The index follows the hardware: without a discrete GPU on Windows or Linux, or with under 16 GB RAM, search is keyword-only (BM25); semantic vectors need Apple Silicon or a CUDA GPU. Its setup skill configures every mail and messenger source it finds without asking, so set sources by hand. Retrieved passages go to whichever model the calling agent uses. The sparse semantic upgrade is slow on an ordinary laptop: tested on four Markdown files on a 16 GB Windows laptop, it had not finished after 20 minutes, while keyword search was ready in seconds. The install, index binary and model took about 1.7 GB. Requires: Node.js 24+ and at least 8 GB RAM, on Windows, macOS or Linux. The full librarian needs a chat model and a decision model, from your own keys or the maintainers&#x27; hosted plan. Status: AutoRAG 2.x since July 2026 (2.17.5, 13 December 2026), several maintainers. Apache-2.0.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cadground</id>
+<title>CADground — 3D &amp; Technical Visualization</title>
+<updated>2026-12-16T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cadground"/>
+<summary>Browser application + CLI + MCP server + skill. 3D workspace in which a coding agent inspects real-world scans: it flies a virtual drone camera through a point cloud or scanned mesh, takes pictures, resolves chosen pixels to source vertices for distance and height measurements, and builds editable CAD parts with OpenCascade that are checked against the scan. Reads phone scans, E57 and LAZ/COPC, and opens STEP, IFC, OBJ, STL and GLB models as references; exports GLB, STEP, STL, CSV and dimensioned views. Agents work through a local MCP server, a skill, or built-in chat connected to your own model provider. Limits: Measurement and reconstruction accuracy are maintainer-reported. Prompts, pictures and tool results go to whichever model provider you connect. The browser needs working WebGL2. Requires: Node.js 24 (`npx cadground`). Status: Developed since November 2026 by Optelos and Flatlogic (0.4.0, 14 December 2026). GPL-3.0-only. The local editor is free; CADground Cloud is a separate hosted service with free and paid plans. The demo scans are CC BY 4.0 and CC BY-SA 4.0.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#cozyclay</id>
@@ -50,11 +57,32 @@
 <summary>Skill collection + animation engine + style libraries. Animation lab for short films written in JavaScript with Claude: each frame is a function of time, drawn in Canvas 2D or WebGL2 in headless Chromium and encoded with FFmpeg. Its 22 styles are reusable renderers with a template scene and a skill of rules and checks each, among them WebGL2 raymarchers for needle-felted wool, plasticine and tabletop figures over a transparent background, goldwork embroidery, copper engraving, sumi-e, risograph, paper cut-out and pixel art. A review script makes contact sheets and checks errors, frame determinism, motion, flashes, transparent holes and cuts against the beat; legibility and style are judged by looking. 24 dated example films keep their briefs, scenes and review notes. Limits: Six styles are marked as in testing. The engine and skills assume this repository&#x27;s layout. Two studies recreate another artist&#x27;s films and are not original designs. Requires: Node.js 20+ with Playwright, Chrome or Chromium, and FFmpeg. Opening the repository in Claude Code runs a hook that installs its npm packages. Status: Built from September to December 2026, most commits authored by Claude. MIT code; OFL fonts; the bundled ElevenLabs sound effects need a paid ElevenLabs plan for commercial use, and the rendered films are for viewing only.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#greenware</id>
+<title>Greenware — 3D &amp; Technical Visualization</title>
+<updated>2026-12-16T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#greenware"/>
+<summary>Python SDK + CLI + MCP server + skills. Builds 3D game assets from Python programs kept in Git. A program declares parts and how they relate, so changing a parameter moves supports, attachment points and collision with it. A build writes a GLB with material, joint, collision and attachment data, a sheet of views and a report. Checks compare versions from matching cameras, measure gaps and enforce triangle budgets, keeping the last good bundle when a build fails. Includes rigging, retopology and UV unwrapping, importers for Blender, Godot, Unity, Unreal, Roblox and Three.js that keep in-engine edits across revisions, and skills for authoring, refining, checking and remixing assets. Limits: Rendered views need a WebGPU driver. The maintainers list Mac editor imports and Linux Unity and Unreal imports as unverified. From the makers of Kiln, which covers similar ground in TypeScript. Requires: Python 3.11+; native wheels for x86-64 Windows and Linux, a portable wheel elsewhere. Status: On GitHub and PyPI since 15 December 2026 (0.1.3, 16 December). Apache-2.0; the Blender add-on is GPL-3.0-or-later; the showcase art is CC0, except fan art of third-party characters.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#openpiano</id>
+<title>OpenPiano — 3D &amp; Technical Visualization</title>
+<updated>2026-12-16T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#openpiano"/>
+<summary>Browser application + CLI + MCP server. Plays any piano MIDI file, or one of 332 bundled classical works, on a Three.js open-front upright piano with animated hands, keys, wippens and hammers and 48 kHz sampled audio. A fingering planner assigns both hands&#x27; fingers with a pruned search over hand poses, then drives wrist paths and finger placement; an automatic camera cuts at phrase ends. Exports MP4 or WebM up to 4K in the browser with WebCodecs. Agents play notes, chords, ABC notation or MIDI and control playback through eight tools, over WebMCP in the page or MCP over stdio or HTTP through a local bridge. Limits: Arms and elbows are placed by tuned formulas, not a general IK solver. The bundled MIDI files (CC BY-SA 3.0 DE) and piano samples (CC BY 3.0) keep their licences, which can apply to exported videos. The hosted site includes Vercel Analytics. Requires: A WebGL 2 browser; to run it locally, Node.js 22.12+ and pnpm 10. Status: Published 14–15 December 2026 by a single maintainer (npm 1.1.1). MIT code; other assets as listed in its NOTICE.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#tabretake</id>
 <title>TabRetake — Browser Inspection &amp; Automation</title>
 <updated>2026-12-16T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tabretake"/>
 <summary>CLI + skill + browser recording toolkit. Records a walkthrough of a web app as an editable JSON story and replays it with Playwright to export a README GIF under a size target, 16:9 and 9:16 MP4s and posters, with a drawn cursor, camera moves that frame each target, captions, themes and end cards. Steps find controls by role and accessible name or text before a CSS selector, so the same story can be retaken after a redesign. Supports variables for fresh data, logins, file uploads approved one by one, review sheets with the first and last frames, and a JSON report with warnings. Mark Studio adds zooms and captions to an existing MP4 or WebM. A skill lets Claude Code, Codex or Cursor plan and run stories. Limits: Output videos are silent. Renamed controls still need their steps edited. Recordings can show private data, so use disposable demo data and check exports before sharing. Requires: Node.js 22 or 24 and Chrome or Edge. FFmpeg comes from npm installer packages. Runs on Windows, macOS and Linux. Status: Pre-1.0 (0.7.1, 16 December 2026), on npm since November 2026. MIT; the bundled FFmpeg binaries keep their own licences.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#web-audio-studio</id>
+<title>Web Audio Studio — Audio &amp; Sound Design</title>
+<updated>2026-12-16T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#web-audio-studio"/>
+<summary>Browser application. Browser playground for native Web Audio API code: write JavaScript, with AudioWorklet processors in their own tabs, and it draws the audio graph the code builds. Every AudioParam becomes a live knob, modulation shows as dashed connections, nodes can be bypassed, and an analyser can be inserted on any connection to show its waveform or spectrum. About 25 templates cover synthesis, effects, 3D panning, microphone input and worklets; patches can be shared by link. Limits: Closed source and hosted only, with no published terms or licence. Shared patches are stored on its server. The app loads PostHog analytics, including its session-recording script, which its privacy policy does not mention. Status: By Alex Griss; public since at least March 2026. Free, without an account.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#charai</id>
@@ -335,33 +363,5 @@
 <updated>2026-12-12T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#motif"/>
 <summary>Discovery index. Motion-specific index of agent-skill repositories for video and animation, giving each one&#x27;s output, paid-API requirement, supported agents, licence and install command, alongside video tools, libraries and example collections; 208 skill repositories with 1,193 skill files on 11 December 2026. Limits: Descriptions can lag behind the repositories.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#motionboard</id>
-<title>Motionboard — Video &amp; Motion Production</title>
-<updated>2026-12-12T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#motionboard"/>
-<summary>Skill + Claude plugin + motion recipe library. Library of 120 launch-film shots (match cuts, logo and product reveals, kinetic type, transitions, retro effects), each recreated as an editable ten-second HyperFrames project in HTML, CSS and GSAP with a spec of beat times and easings, and linked to the commercial film moments it is modelled on. The agent swaps in the user&#x27;s brand and interface while keeping the motion, renders MP4, ports the timeline to a website, or joins several shots into a launch film cut to the beat of bundled music. Limits: Side-by-side comparisons with the original films are on the website only. Requires: Node.js 22+, FFmpeg and network access at use time, since recipe sources, GSAP and fonts are downloaded. Status: Single maintainer, refocused as Motionboard at the end of October 2026, with most commits co-authored by Claude. MIT, with CC BY 4.0 music that needs a credit line; five sample photographs carry no stated source or licence.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#rector</id>
-<title>Rector — Software Development &amp; Code Quality</title>
-<updated>2026-12-12T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#rector"/>
-<summary>CLI + PHP refactoring toolchain. Automated PHP upgrades and refactoring with roughly 850 rules grouped in sets: PHP version upgrades from 5.3, dead code, code quality, type declarations and coding style, bundled Symfony, Doctrine, PHPUnit and Pest sets, and downgrade sets that rewrite modern PHP to older syntax for distribution. Shows changes as a diff with a dry run, outputs JSON for CI, supports gradual adoption by level, and accepts custom rules written in PHP against the syntax tree. Limits: Rewritten code needs a separate coding-standard tool for formatting, files mixing PHP and HTML such as templates need manual review, and parallel mode can fail on Windows under PowerShell 7. Core has no WordPress set; community sets cover WordPress. Requires: Runs on PHP 7.4+. Status: Maintained since 2017; MIT, with paid consulting offered by the maintainers.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#s9-splines</id>
-<title>S9 Splines — 3D &amp; Technical Visualization</title>
-<updated>2026-12-12T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#s9-splines"/>
-<summary>C++ spline library + technical reference. Interpolating spline solvers that turn a list of points into cubic or quadratic Bézier curves, open or closed: C2 cubic, G2 cubic, Hobby, κ-curves and the author&#x27;s S9, a curvature-continuous spline built from non-polynomial curves and solved globally for low curvature variation, so curves stay round and change smoothly as points are dragged in drawing and CAD tools. The accompanying article explains the design with interactive browser comparisons. Dependency-free C++20 source with a small demo that prints SVG. Limits: No packages, bindings or tests, and the README notes that its κ-curve implementation may not match Illustrator&#x27;s. Status: Single maintainer, published November 2026. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tsl-textures</id>
-<title>TSL Textures — 3D &amp; Technical Visualization</title>
-<updated>2026-12-12T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tsl-textures"/>
-<summary>Procedural shader library + online texture generators. About 50 procedural 3D textures written in Three.js Shading Language (TSL) as parameterised, seedable node functions (marble, wood, bricks, concrete, rust, camouflage, animal furs and spots, clouds, caustics, planets, stars, halftone, Voronoi cells and others), with noise and normal-map utilities and four vertex deformers. Each texture has a documentation page and an online generator for tuning its parameters. Limits: The README warns that some demos can take over 30 seconds to start without WebGPU. Requires: Three.js WebGPURenderer (r187 as of 3.0.6), which falls back to WebGL2. Status: Maintained since June 2024. MIT.</summary>
 </entry>
 </feed>

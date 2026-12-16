@@ -529,6 +529,14 @@ Tags: JavaScript, Audio
 Added: 2026-12-13  
 GitHub: <https://github.com/DominikScholz/walzer>
 
+**Web Audio Studio** · `Browser application`  
+Browser playground for native Web Audio API code: write JavaScript, with AudioWorklet processors in their own tabs, and it draws the audio graph the code builds. Every AudioParam becomes a live knob, modulation shows as dashed connections, nodes can be bypassed, and an analyser can be inserted on any connection to show its waveform or spectrum. About 25 templates cover synthesis, effects, 3D panning, microphone input and worklets; patches can be shared by link.  
+Limits: Closed source and hosted only, with no published terms or licence. Shared patches are stored on its server. The app loads PostHog analytics, including its session-recording script, which its privacy policy does not mention.  
+Status: By Alex Griss; public since at least March 2026. Free, without an account.  
+Tags: JavaScript, Audio, Debugging  
+Added: 2026-12-16  
+Website: <https://webaudio.studio/>
+
 ## Web Animation & Interactive Experiences
 
 **Agentic Gamedev Skills** · `Skill collection + game development and verification resources`  
@@ -1057,6 +1065,15 @@ Tags: JavaScript, HTML, Three.js, Procedural Generation, Reference Reconstructio
 Added: 2026-12-01  
 GitHub: <https://github.com/Wangtielong/cad-to-3d>
 
+**CADground** · `Browser application + CLI + MCP server + skill`  
+3D workspace in which a coding agent inspects real-world scans: it flies a virtual drone camera through a point cloud or scanned mesh, takes pictures, resolves chosen pixels to source vertices for distance and height measurements, and builds editable CAD parts with OpenCascade that are checked against the scan. Reads phone scans, E57 and LAZ/COPC, and opens STEP, IFC, OBJ, STL and GLB models as references; exports GLB, STEP, STL, CSV and dimensioned views. Agents work through a local MCP server, a skill, or built-in chat connected to your own model provider.  
+Limits: Measurement and reconstruction accuracy are maintainer-reported. Prompts, pictures and tool results go to whichever model provider you connect. The browser needs working WebGL2.  
+Requires: Node.js 24 (`npx cadground`).  
+Status: Developed since November 2026 by Optelos and Flatlogic (0.4.0, 14 December 2026). GPL-3.0-only. The local editor is free; CADground Cloud is a separate hosted service with free and paid plans. The demo scans are CC BY 4.0 and CC BY-SA 4.0.  
+Tags: Three.js, CAD  
+Added: 2026-12-16  
+GitHub: <https://github.com/flatlogic/cadground>
+
 **Cutaway** · `Skill + Three.js toolkit`  
 Agent-guided reconstruction of mechanical reference images as procedural Three.js geometry, with animated disassembly, still-image approval, reference comparisons, and video export.  
 Limits: Does not guarantee accurate image-to-3D conversion.  
@@ -1100,6 +1117,15 @@ Limits: SVG/GLB cannot preserve every shader or animation.
 Tags: SVG, Web Components, Animation, Data Visualization  
 Added: 2026-11-30  
 GitHub: <https://github.com/alevizio/globestudio>
+
+**Greenware** · `Python SDK + CLI + MCP server + skills`  
+Builds 3D game assets from Python programs kept in Git. A program declares parts and how they relate, so changing a parameter moves supports, attachment points and collision with it. A build writes a GLB with material, joint, collision and attachment data, a sheet of views and a report. Checks compare versions from matching cameras, measure gaps and enforce triangle budgets, keeping the last good bundle when a build fails. Includes rigging, retopology and UV unwrapping, importers for Blender, Godot, Unity, Unreal, Roblox and Three.js that keep in-engine edits across revisions, and skills for authoring, refining, checking and remixing assets.  
+Limits: Rendered views need a WebGPU driver. The maintainers list Mac editor imports and Linux Unity and Unreal imports as unverified. From the makers of Kiln, which covers similar ground in TypeScript.  
+Requires: Python 3.11+; native wheels for x86-64 Windows and Linux, a portable wheel elsewhere.  
+Status: On GitHub and PyPI since 15 December 2026 (0.1.3, 16 December). Apache-2.0; the Blender add-on is GPL-3.0-or-later; the showcase art is CC0, except fan art of third-party characters.  
+Tags: Python, Procedural Generation, Games  
+Added: 2026-12-16  
+GitHub: <https://github.com/instruktlabs/greenware>
 
 **Heightmap Level Generator** · `Browser application`  
 Generates synthetic terrain in the browser from a seed and parameters with WebGPU compute shaders: hills, mountains, cliffs and rock terraces, hydraulic erosion with virtual pipes plus thermal slumping, rivers and lakes from priority-flood drainage, and grade-limited roads between towns routed with Dijkstra. Previews in 3D with Three.js in four textured biomes and exports 16-bit PNG and .r16 heightmaps sized for Unreal, Unity, Godot or three.js with their import values, a splatmap, a colour map, slope, normal, curvature and flow maps, road, town and water masks, a 16-bit water-level map, a layout JSON of towns, roads, rivers and lakes in metres, and a GLB mesh.  
@@ -1194,6 +1220,15 @@ Eight workflows for procedural Three.js scenes, scroll-controlled films, transpa
 Tags: JavaScript, Three.js, Animation, Procedural Generation  
 Added: 2026-11-26  
 GitHub: <https://github.com/Moh4696/open-3d-skills>
+
+**OpenPiano** · `Browser application + CLI + MCP server`  
+Plays any piano MIDI file, or one of 332 bundled classical works, on a Three.js open-front upright piano with animated hands, keys, wippens and hammers and 48 kHz sampled audio. A fingering planner assigns both hands' fingers with a pruned search over hand poses, then drives wrist paths and finger placement; an automatic camera cuts at phrase ends. Exports MP4 or WebM up to 4K in the browser with WebCodecs. Agents play notes, chords, ABC notation or MIDI and control playback through eight tools, over WebMCP in the page or MCP over stdio or HTTP through a local bridge.  
+Limits: Arms and elbows are placed by tuned formulas, not a general IK solver. The bundled MIDI files (CC BY-SA 3.0 DE) and piano samples (CC BY 3.0) keep their licences, which can apply to exported videos. The hosted site includes Vercel Analytics.  
+Requires: A WebGL 2 browser; to run it locally, Node.js 22.12+ and pnpm 10.  
+Status: Published 14–15 December 2026 by a single maintainer (npm 1.1.1). MIT code; other assets as listed in its NOTICE.  
+Tags: Three.js, Animation, Audio  
+Added: 2026-12-16  
+GitHub: <https://github.com/qiao/openpiano>
 
 **OpenSCAD CAD Skills** · `Skill collection + validation toolkit`  
 Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges.  

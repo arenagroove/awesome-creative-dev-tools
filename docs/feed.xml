@@ -3,16 +3,44 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-16T00:00:00Z</updated>
+<updated>2026-12-17T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-16</id>
-<title>Catalogue updated 16 December 2026</title>
-<updated>2026-12-16T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-17</id>
+<title>Catalogue updated 17 December 2026</title>
+<updated>2026-12-17T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>384 resources in 11 categories, plus 14 discovery sources.</summary>
+<summary>388 resources in 11 categories, plus 14 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#blender-anything</id>
+<title>Blender Anything — 3D &amp; Technical Visualization</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blender-anything"/>
+<summary>Skill + Python toolkit. Rebuilds real places filmed on a phone as editable Blender scenes at real size. The agent marks points across frames; a NumPy solver places cameras, flat surfaces and points together with a standard error for each, then measurements, phone LiDAR or RealityScan scans set the scale, and a scene kit builds the geometry. Every object is recorded as measured, estimated or guessed, with its error, in an evidence table delivered with the .blend. Limits: Not one-click: the agent marks points and iterates, and a detailed room can take an hour or more. Published accuracy comes from two synthetic test films; the real-footage demo was also corrected by hand. Trees, water, glass and crowds work badly. Requires: Blender 5, FFmpeg and Python 3.10+ with NumPy, SciPy and Pillow. Status: Beta (0.1.0, 16 December 2026), single maintainer. MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#everyinfra-seo-skills</id>
+<title>EveryInfra SEO Skills — Software Development &amp; Code Quality</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#everyinfra-seo-skills"/>
+<summary>Skill + Python toolkit. SEO audit skill with 104 standard-library Python scripts: hreflang clusters, head, sitemap and redirect checks, link graphs and backlink import, `llms.txt`, IndexNow, field Core Web Vitals, Search Console and GA4 import, monitoring and a GitHub Action for CI regression gates. Reference material for 18 language markets and workflows for launches, site moves and weekly reports. Limits: Search Console and GA4 need your own Google OAuth setup. The README promotes the maintainer&#x27;s paid search and data API, which the scripts do not require. Requires: Python 3; the one-line installer is a bash script. Status: Developed since September 2026 (0.48.5, 14 December 2026); many commits are automated. Apache-2.0.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#research-toolkit</id>
+<title>Research Toolkit — Research, Learning &amp; Communication</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#research-toolkit"/>
+<summary>Skill + Python toolkit + CLI + plugins. Research and writing workflow in which an agent gathers primary sources and counterevidence and then has independent, non-author reviewers check the result. Local standard-library tools lock reviewed versions by fingerprint, keep a ledger of calculations and flag conflicting figures, units and directions, reuse reviews of unchanged sections, and validate a whole delivery before marking it complete. Routes for deep research, writing from fixed materials and review only. Limits: The default deep route uses three reviewer groups across seven perspectives, which is costly for small tasks. Reviewer contexts come from the host agent or model backends you configure. Requires: Python 3.10+ and a host agent with web search. Status: Developed since June 2026 (4.4.0, 17 December 2026). MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#yanshi</id>
+<title>Yanshi — Design &amp; Visual Effects</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#yanshi"/>
+<summary>Painting engine + MCP server + skills. Headless painting engine in which an agent paints through MCP tools: brush strokes with pressure, layers, blending media and vector tracing, each edit an atom appended to a log so the picture is the fold of that log and a `.yanshi` package rebuilds it elsewhere. One Rust kernel renders natively and as WebAssembly in the browser viewer, with oil, watercolour, pencil, marker, pixel and ink media, 211 brushes, RAW photo development and timelapse output. Skills cover painting, photo styling, vector tracing and font identification. Limits: Tool counts differ between its documents (151 core, 234 with every group). Most commits are automated. The gallery is a showcase, not acceptance evidence. Requires: Prebuilt binaries for macOS, Linux and Windows (an MSI in the nightly); no paid service. An access key is needed only when serving beyond localhost. Status: Developed since September 2026; stable 0.3.2 (31 October 2026) and a nightly build (17 December 2026). MIT; brushes and textures CC0, a lens-data subset CC BY-SA 3.0.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#arachne</id>
@@ -335,33 +363,5 @@
 <updated>2026-12-12T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#burin-map"/>
 <summary>Rust library + CLI + Python and Node.js packages. Draws pen-and-ink terrain maps from real elevation data: evenly spaced streamlines (Jobard–Lefer) follow the contours of smoothed terrain and break into dashes whose density follows two-scale Lambert shading, so a map reads as hillshading from afar and as line drawing up close. Exports PNG and plotter-ready SVG sized in millimetres, grouped by pen width and ordered to shorten pen-up travel, with freehand and mechanical styles, presets and scriptable documents. Limits: The roughly 30 m source data limits very small areas. Requires: Elevation comes from the open AWS Terrain Tiles dataset and place names from OpenStreetMap&#x27;s Nominatim, so normal use needs network access but no keys. Status: Early-stage (0.1.1, single maintainer, started September 2026), with most commits AI co-authored. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cobe</id>
-<title>COBE — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-12T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cobe"/>
-<summary>JavaScript library. Dependency-free WebGL globe with a dotted world map, markers and arcs between coordinates, and a flatten value that unrolls it into a flat map. Each marker and arc can expose a CSS anchor and a visibility variable, so HTML labels follow it and hide behind the globe; this needs CSS Anchor Positioning (Chrome and Edge 125+, Firefox 147+, Safari 26+), with no built-in fallback. Motion comes from your own animation loop updating rotation, arc progress or flatten. About 7 KB gzipped. Limits: The README&#x27;s quick start still shows the onRender callback removed in version 2. The land map is a fixed low-resolution texture, with no country shapes or GeoJSON. Requires: WebGL 2 with a WebGL 1 fallback. Status: Single main maintainer since 2021. MIT, with the land texture credited to a CC BY-SA/GFDL Wikimedia Commons map.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#infection</id>
-<title>Infection — Software Development &amp; Code Quality</title>
-<updated>2026-12-12T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#infection"/>
-<summary>PHP mutation testing framework + CLI. Mutation testing for PHP: makes small changes (mutants) to code the tests cover and reruns the tests against each, reporting the changes no test notices and a Mutation Score Indicator with minimum thresholds for CI. Runs PHPUnit natively and Codeception, phpspec and Testo through adapters, can use PHPStan or Mago to discard mutants before running tests, limits mutation to lines changed against a Git base, and writes HTML, JSON, GitHub and GitLab reports; when it detects a coding agent it adds guidance on strengthening tests. Limits: No WordPress-specific guidance. Requires: PHP 8.3+ and a coverage driver (Xdebug, PCOV or phpdbg); the HTML report loads its viewer from a CDN, and CI covers Linux only. Status: Maintained since 2017, with frequent 0.x releases that occasionally break compatibility. BSD-3-Clause.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#iso-topology</id>
-<title>iso-topology — Research, Learning &amp; Communication</title>
-<updated>2026-12-12T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#iso-topology"/>
-<summary>Skill + CLI + MCP server + local diagram editor. Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions keep existing nodes and locked positions in place. Limits: Crowded insertions and connector routes can still need review. Requires: Native builds for Windows, macOS and Linux; PNG export needs an external rasterizer. The optional node-appearance generator downloads the GPL-3.0 Sculta (formerly Forma) WebAssembly program. Status: Most commits are co-authored by Claude. Apache-2.0.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#motif</id>
-<title>Motif — Discovery Sources</title>
-<updated>2026-12-12T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#motif"/>
-<summary>Discovery index. Motion-specific index of agent-skill repositories for video and animation, giving each one&#x27;s output, paid-API requirement, supported agents, licence and install command, alongside video tools, libraries and example collections; 208 skill repositories with 1,193 skill files on 11 December 2026. Limits: Descriptions can lag behind the repositories.</summary>
 </entry>
 </feed>

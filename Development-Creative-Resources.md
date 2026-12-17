@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-16"
+updated: "2026-12-17"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 16 December 2026
+**Last updated:** 17 December 2026
 
 ## Contents
 
@@ -1017,6 +1017,15 @@ Status: Single-commit repository with no tests and no stated minimum Blender ver
 Tags: Python, Blender, Animation, Procedural Generation  
 Added: 2026-12-07  
 GitHub: <https://github.com/oh-ashen-one/blender-agent-skills>
+
+**Blender Anything** · `Skill + Python toolkit`  
+Rebuilds real places filmed on a phone as editable Blender scenes at real size. The agent marks points across frames; a NumPy solver places cameras, flat surfaces and points together with a standard error for each, then measurements, phone LiDAR or RealityScan scans set the scale, and a scene kit builds the geometry. Every object is recorded as measured, estimated or guessed, with its error, in an evidence table delivered with the .blend.  
+Limits: Not one-click: the agent marks points and iterates, and a detailed room can take an hour or more. Published accuracy comes from two synthetic test films; the real-footage demo was also corrected by hand. Trees, water, glass and crowds work badly.  
+Requires: Blender 5, FFmpeg and Python 3.10+ with NumPy, SciPy and Pillow.  
+Status: Beta (0.1.0, 16 December 2026), single maintainer. MIT.  
+Tags: Python, Blender, Reference Reconstruction  
+Added: 2026-12-17  
+GitHub: <https://github.com/TiElixir/blender-anything>
 
 **Blender Cars** · `Skill + procedural modeling templates`  
 Parametric vehicle and mechanical modeling workflow using Blender Python, with project scaffolding, reference research, subsystem documentation, geometry checks, control renders, and smoke tests.  
@@ -2020,6 +2029,15 @@ Tags: TypeScript, Procedural Generation, Pixel Art, Visual Effects
 Added: 2026-12-13  
 GitHub: <https://github.com/rhinoc/xprite-phase>
 
+**Yanshi** · `Painting engine + MCP server + skills`  
+Headless painting engine in which an agent paints through MCP tools: brush strokes with pressure, layers, blending media and vector tracing, each edit an atom appended to a log so the picture is the fold of that log and a `.yanshi` package rebuilds it elsewhere. One Rust kernel renders natively and as WebAssembly in the browser viewer, with oil, watercolour, pencil, marker, pixel and ink media, 211 brushes, RAW photo development and timelapse output. Skills cover painting, photo styling, vector tracing and font identification.  
+Limits: Tool counts differ between its documents (151 core, 234 with every group). Most commits are automated. The gallery is a showcase, not acceptance evidence.  
+Requires: Prebuilt binaries for macOS, Linux and Windows (an MSI in the nightly); no paid service. An access key is needed only when serving beyond localhost.  
+Status: Developed since September 2026; stable 0.3.2 (31 October 2026) and a nightly build (17 December 2026). MIT; brushes and textures CC0, a lens-data subset CC BY-SA 3.0.  
+Tags: WebGPU, Illustration  
+Added: 2026-12-17  
+GitHub: <https://github.com/gradetwo/yanshi>
+
 **ZigZag** · `Desktop application + CLI + MCP server`  
 Open-source embroidery editor in Rust that turns SVG artwork or traced logo images into machine embroidery, with fill, satin, running, appliqué, cross-stitch and other stitch types, lettering, a stitch-out preview, worksheets, and export to PES, DST, EXP, JEF and VP3. Documents stay SVG with stitch settings stored inside. A built-in MCP server and an agent panel running Claude Code, Codex or Antigravity let agents create and edit designs. Sends to a Brother Skitch over Bluetooth through a reverse-engineered protocol.  
 Limits: Wi-Fi sending is maintainer-reported on one Brother model and USB sending is untried on real machines.  
@@ -2137,6 +2155,15 @@ Limits: Application-layer guidance primarily targets JavaScript and TypeScript l
 Tags: Performance, Security, Code Quality  
 Added: 2026-12-05  
 GitHub: <https://github.com/reylosql/database-deslop>
+
+**EveryInfra SEO Skills** · `Skill + Python toolkit`  
+SEO audit skill with 104 standard-library Python scripts: hreflang clusters, head, sitemap and redirect checks, link graphs and backlink import, `llms.txt`, IndexNow, field Core Web Vitals, Search Console and GA4 import, monitoring and a GitHub Action for CI regression gates. Reference material for 18 language markets and workflows for launches, site moves and weekly reports.  
+Limits: Search Console and GA4 need your own Google OAuth setup. The README promotes the maintainer's paid search and data API, which the scripts do not require.  
+Requires: Python 3; the one-line installer is a bash script.  
+Status: Developed since September 2026 (0.48.5, 14 December 2026); many commits are automated. Apache-2.0.  
+Tags: Python  
+Added: 2026-12-17  
+GitHub: <https://github.com/everyinfra/seo-skills>
 
 **fast-anything** · `Skill + CLI + MCP server`  
 Profiles computational bottlenecks, captures function inputs and outputs, selectively ports hot functions to Rust, and verifies equivalence and performance with replay benchmarks and fallback.  
@@ -2899,6 +2926,15 @@ Requires: Python 3.12+, Node.js, and Playwright.
 Tags: HTML, Reference Reconstruction  
 Added: 2026-11-29  
 GitHub: <https://github.com/forguse/ref-to-pptx-skill>
+
+**Research Toolkit** · `Skill + Python toolkit + CLI + plugins`  
+Research and writing workflow in which an agent gathers primary sources and counterevidence and then has independent, non-author reviewers check the result. Local standard-library tools lock reviewed versions by fingerprint, keep a ledger of calculations and flag conflicting figures, units and directions, reuse reviews of unchanged sections, and validate a whole delivery before marking it complete. Routes for deep research, writing from fixed materials and review only.  
+Limits: The default deep route uses three reviewer groups across seven perspectives, which is costly for small tasks. Reviewer contexts come from the host agent or model backends you configure.  
+Requires: Python 3.10+ and a host agent with web search.  
+Status: Developed since June 2026 (4.4.0, 17 December 2026). MIT.  
+Tags: Python  
+Added: 2026-12-17  
+GitHub: <https://github.com/rrrrrredy/research-toolkit>
 
 **Service Blueprint Brainstorm** · `Skill + standalone HTML template`  
 Creates interactive service blueprints with service layers, actor filtering, stage inspection, alternative process branches, bottleneck analysis, and inventory mapping. Includes a standalone HTML implementation without CDN dependencies.  

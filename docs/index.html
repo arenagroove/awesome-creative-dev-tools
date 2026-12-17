@@ -22,8 +22,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Development &amp; Creative Resources: A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/styles.css?v=c017733fe1">
-<script src="assets/app.js?v=bd937fc445" defer></script>
+<link rel="stylesheet" href="assets/styles.css?v=13aa317b84">
+<script src="assets/app.js?v=bece89d9e9" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -5270,7 +5270,7 @@
 </dl>
 <div class="masthead-meta">
 <p>Curated by Luis Alberto Martinez Riancho · Technical Director &amp; Creative Coder · Less Rain GmbH</p>
-<p>Updated <time datetime="2026-12-17">17 December 2026</time></p>
+<p>Updated <time datetime="2026-12-17">17 December 2026</time> · <a class="state-link" href="?sort=newest#catalogue">4 new entries</a></p>
 <p><a href="#about">How resources are chosen</a></p>
 </div>
 <p class="masthead-note">Descriptions are based on each project&#x27;s published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.</p>
@@ -5410,6 +5410,8 @@
 <div class="category-heading">
 <h2 class="category-title" id="video--motion-production-title">Video &amp; Motion Production</h2>
 <p class="count">53 entries</p>
+<p class="label" id="video--motion-production-topics">Topics</p>
+<ul class="topics" aria-labelledby="video--motion-production-topics"><li><a class="state-link" href="?category=video--motion-production&amp;tag=Audio#video--motion-production">Audio</a><span class="count">25</span></li><li><a class="state-link" href="?category=video--motion-production&amp;tag=FFmpeg#video--motion-production">FFmpeg</a><span class="count">19</span></li><li><a class="state-link" href="?category=video--motion-production&amp;tag=Procedural%20Generation#video--motion-production">Procedural Generation</a><span class="count">11</span></li><li><a class="state-link" href="?category=video--motion-production&amp;tag=Canvas#video--motion-production">Canvas</a><span class="count">9</span></li><li><a class="state-link" href="?category=video--motion-production&amp;tag=Visual%20Effects#video--motion-production">Visual Effects</a><span class="count">9</span></li><li><a class="state-link" href="?category=video--motion-production&amp;tag=Explainers#video--motion-production">Explainers</a><span class="count">8</span></li></ul>
 </div>
 <ol class="entries">
 <li class="entry" id="animate" data-category="video--motion-production" data-facets="Skill|Toolkit" data-tags="Canvas|FFmpeg|Animation|Audio" data-added="2026-11-26" data-listed="2026-11-29">
@@ -5692,8 +5694,8 @@
 <p class="entry-added">Added <time datetime="2026-12-14">14 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Panel for Premiere Pro (UXP), DaVinci Resolve Studio (Workflow Integration) and the open-source editor FilmCraft that transcribes the speech in a marked in/out range locally, has an AI model plan and write scenes as HTML, CSS and GSAP compositions in one of eleven styles or a described one, shows a still per scene to approve or redo with a note, renders them locally through HyperFrames, and places the video with synthesized sound effects on new tracks above the range. Also makes captions, pause cuts and music, and the pipeline runs as a command-line tool without an editor.</p>
-<p class="entry-note"><span class="entry-note-label">Limits:</span> Inserts land as rendered video clips, not editable graphics; the HyperFrames project stays in the job folder. Music uses Google Lyria (about $0.08 a section, by the maintainer&#x27;s figure) or ElevenLabs on your own key, as do narration and voice cloning. The panel shows a card, which can be turned off, for the maintainer&#x27;s paid Kilnframe Desktop editor.</p>
+<p class="entry-description">Panel for Premiere Pro (UXP), DaVinci Resolve Studio (Workflow Integration) and the open-source editor FilmCraft that transcribes the speech in a marked in/out range locally, has an AI model plan and write scenes as HTML, CSS and GSAP compositions in one of eleven styles or a described one, shows a still per scene to approve or redo with a note, renders them locally through <a class="entry-ref" href="#hyperframes">HyperFrames</a>, and places the video with synthesized sound effects on new tracks above the range. Also makes captions, pause cuts and music, and the pipeline runs as a command-line tool without an editor.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Inserts land as rendered video clips, not editable graphics; the <a class="entry-ref" href="#hyperframes">HyperFrames</a> project stays in the job folder. Music uses Google Lyria (about $0.08 a section, by the maintainer&#x27;s figure) or ElevenLabs on your own key, as do narration and voice cloning. The panel shows a card, which can be turned off, for the maintainer&#x27;s paid Kilnframe Desktop editor.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Premiere Pro 26.2+, DaVinci Resolve Studio 21.1+ (the free Resolve does not load plugins) or FilmCraft 0.14.0+, a GPU, and Windows 10/11 or an Apple-silicon Mac. Scenes are written by Claude Code, Codex or Grok Build on your own plan, by an API key, or by a local vision model in LM Studio or Ollama. The installer adds a tray app that starts at login and updates itself; the Windows installer is not code-signed.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Version 0.7.1 (23 November 2026), one maintainer, most commits co-authored with Claude. Apache-2.0, with bundled FFmpeg under GPL and GSAP under its no-charge licence.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>CSS, HTML, GSAP, HyperFrames, Animation, Audio</p>
@@ -5792,7 +5794,7 @@
 <p class="entry-added">Added <time datetime="2026-11-26">26 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Reconstructs motion-design video as editable looping SVG and GSAP animation, with source-frame comparison and loop validation. Evaluate alongside reanimate and HyperFrames.</p>
+<p class="entry-description">Reconstructs motion-design video as editable looping SVG and GSAP animation, with source-frame comparison and loop validation. Evaluate alongside <a class="entry-ref" href="#reanimate">reanimate</a> and <a class="entry-ref" href="#hyperframes">HyperFrames</a>.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>SVG, GSAP, Animation, Reference Reconstruction</p>
 <p class="entry-links"><a href="https://github.com/lovisdotio/motion2code"><span class="visually-hidden">GitHub: </span>github.com/lovisdotio/motion2code</a> <a class="entry-copy" href="#motion2code"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Motion2Code</span></a></p>
 </div>
@@ -5804,7 +5806,7 @@
 <p class="entry-added">Added <time datetime="2026-12-12">12 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Library of 120 launch-film shots (match cuts, logo and product reveals, kinetic type, transitions, retro effects), each recreated as an editable ten-second HyperFrames project in HTML, CSS and GSAP with a spec of beat times and easings, and linked to the commercial film moments it is modelled on. The agent swaps in the user&#x27;s brand and interface while keeping the motion, renders MP4, ports the timeline to a website, or joins several shots into a launch film cut to the beat of bundled music.</p>
+<p class="entry-description">Library of 120 launch-film shots (match cuts, logo and product reveals, kinetic type, transitions, retro effects), each recreated as an editable ten-second <a class="entry-ref" href="#hyperframes">HyperFrames</a> project in HTML, CSS and GSAP with a spec of beat times and easings, and linked to the commercial film moments it is modelled on. The agent swaps in the user&#x27;s brand and interface while keeping the motion, renders MP4, ports the timeline to a website, or joins several shots into a launch film cut to the beat of bundled music.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> Side-by-side comparisons with the original films are on the website only.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Node.js 22+, FFmpeg and network access at use time, since recipe sources, GSAP and fonts are downloaded.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Single maintainer, refocused as Motionboard at the end of October 2026, with most commits co-authored by Claude. MIT, with CC BY 4.0 music that needs a credit line; five sample photographs carry no stated source or licence.</p>
@@ -5847,7 +5849,7 @@
 <p class="entry-added">Added <time datetime="2026-11-20">20 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Open-source, agent-assisted motion-design studio for turning reference videos into editable motion graphics and exporting finished videos. Scenes are HTML, CSS, and GSAP compositions on a pinned HyperFrames engine, edited in the studio or by an agent through MCP (hosted or local), and HyperFrames projects can be imported.</p>
+<p class="entry-description">Open-source, agent-assisted motion-design studio for turning reference videos into editable motion graphics and exporting finished videos. Scenes are HTML, CSS, and GSAP compositions on a pinned <a class="entry-ref" href="#hyperframes">HyperFrames</a> engine, edited in the studio or by an agent through MCP (hosted or local), and <a class="entry-ref" href="#hyperframes">HyperFrames</a> projects can be imported.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Image, video, music, and voice generation is optional and billed to your own provider accounts; source installs need Node.js 22.18+, Chromium, and FFmpeg, and desktop apps are available for macOS and Windows.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>CSS, HTML, GSAP, HyperFrames, Animation, Reference Reconstruction</p>
 <p class="entry-links"><a href="https://github.com/nexu-io/openmotion"><span class="visually-hidden">GitHub: </span>github.com/nexu-io/openmotion</a> <a class="entry-copy" href="#openmotion"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to OpenMotion</span></a></p>
@@ -5888,7 +5890,7 @@
 <p class="entry-added">Added <time datetime="2026-12-03">3 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Agent-driven video production from existing footage and HTML/CSS motion graphics, with local transcription, editable scene timelines, captions, narration fitting, audio mixing and checked MP4 delivery, rendered through HyperFrames and FFmpeg; also built into the Orkas desktop app.</p>
+<p class="entry-description">Agent-driven video production from existing footage and HTML/CSS motion graphics, with local transcription, editable scene timelines, captions, narration fitting, audio mixing and checked MP4 delivery, rendered through <a class="entry-ref" href="#hyperframes">HyperFrames</a> and FFmpeg; also built into the Orkas desktop app.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> Every change re-renders the full video, and caption edits do not re-voice narration.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Editing, motion graphics, captions and transcription need no API keys; image, video and speech generation use your own provider accounts and ask before each paid request. Installs from source (Node.js 22+, pnpm, FFmpeg).</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>CSS, HTML, HyperFrames, FFmpeg, Animation, Audio</p>
@@ -6092,7 +6094,7 @@
 <p class="entry-added">Added <time datetime="2026-11-27">27 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Creates narrated explainer videos from documents, websites, and codebases using HyperFrames, motion, illustration, and Three.js rendering engines, frame-level review, and automated quality checks. Voice-over is optional: local Kokoro, Gemini TTS with a billed API key, your own recording, or none; music and sound effects are synthesized locally or made with Gemini Lyria.</p>
+<p class="entry-description">Creates narrated explainer videos from documents, websites, and codebases using <a class="entry-ref" href="#hyperframes">HyperFrames</a>, motion, illustration, and Three.js rendering engines, frame-level review, and automated quality checks. Voice-over is optional: local Kokoro, Gemini TTS with a billed API key, your own recording, or none; music and sound effects are synthesized locally or made with Gemini Lyria.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Node.js 22+, Python 3.10+, and FFmpeg; multi-agent review may be resource-intensive.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Three.js, HyperFrames, Animation, Illustration, Audio, Explainers</p>
 <p class="entry-links"><a href="https://github.com/petergyang/video-explainer"><span class="visually-hidden">GitHub: </span>github.com/petergyang/video-explainer</a> <a class="entry-copy" href="#video-explainer"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Video Explainer</span></a></p>
@@ -6264,6 +6266,8 @@
 <div class="category-heading">
 <h2 class="category-title" id="web-animation--interactive-experiences-title">Web Animation &amp; Interactive Experiences</h2>
 <p class="count">37 entries</p>
+<p class="label" id="web-animation--interactive-experiences-topics">Topics</p>
+<ul class="topics" aria-labelledby="web-animation--interactive-experiences-topics"><li><a class="state-link" href="?category=web-animation--interactive-experiences&amp;tag=Animation#web-animation--interactive-experiences">Animation</a><span class="count">26</span></li><li><a class="state-link" href="?category=web-animation--interactive-experiences&amp;tag=Games#web-animation--interactive-experiences">Games</a><span class="count">10</span></li><li><a class="state-link" href="?category=web-animation--interactive-experiences&amp;tag=WebGL#web-animation--interactive-experiences">WebGL</a><span class="count">9</span></li><li><a class="state-link" href="?category=web-animation--interactive-experiences&amp;tag=Three.js#web-animation--interactive-experiences">Three.js</a><span class="count">8</span></li><li><a class="state-link" href="?category=web-animation--interactive-experiences&amp;tag=Visual%20Effects#web-animation--interactive-experiences">Visual Effects</a><span class="count">8</span></li><li><a class="state-link" href="?category=web-animation--interactive-experiences&amp;tag=Procedural%20Generation#web-animation--interactive-experiences">Procedural Generation</a><span class="count">6</span></li></ul>
 </div>
 <ol class="entries">
 <li class="entry" id="agentic-gamedev-skills" data-category="web-animation--interactive-experiences" data-facets="Skill collection" data-tags="Animation|Audio|Games|Testing" data-added="2026-12-05" data-listed="2026-12-05">
@@ -6340,7 +6344,7 @@
 </div>
 <div class="entry-body">
 <p class="entry-description">2D character animation engine in which a person or animal is a small data file on a skeletal rig and a `.char` script directs it: walks and runs with moods, gestures, speech with lip sync, hugs and other two-character actions, props, and hair and cloth that settle after movement. New actions are short key-pose files. Seeking is deterministic, and checkers catch script, skin and action errors. Renders in a page through the `&lt;char-stage&gt;` Web Component, or to MP4, transparent WebM, ProRes, PNG frames or animated SVG. On Windows, a tool makes a voice track with system speech.</p>
-<p class="entry-note"><span class="entry-note-label">Limits:</span> Side view only, characters only (no scenery or 3D). The Remotion, HyperFrames and GSAP snippets are untested. Token and time savings are single runs reported by the maintainer, including one comparison it lost.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Side view only, characters only (no scenery or 3D). The Remotion, <a class="entry-ref" href="#hyperframes">HyperFrames</a> and GSAP snippets are untested. Token and time savings are single runs reported by the maintainer, including one comparison it lost.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Node.js 18+. Chrome or Edge to render frames, and FFmpeg for MP4.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Single maintainer since 25 November 2026 (v1.1.0, 14 December). Apache-2.0.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>JavaScript, SVG, Web Components, Animation, Illustration</p>
@@ -6652,7 +6656,7 @@
 <p class="entry-added">Added <time datetime="2026-12-11">11 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">26 skills for Claude Code and Codex, each extracted from one technique of the author&#x27;s own landing pages and grouped by the part of the page it changes: kinetic headlines, 3D product scenes, scroll pacing, small interface details, a Web Audio scroll soundtrack and loaders. Examples include a luxury watch built entirely in Three.js code with no model file, a scroll-driven flight through an exploded view, a page-turning 3D book, held scroll rests between chapters and a loader that hands over to the 3D hero. Every skill has a single-file demo styled like its source page, minimal, recreate and remix prompts, and a check script that measures the mechanism in headless Chrome. Layout follows Meng To Skills.</p>
+<p class="entry-description">26 skills for Claude Code and Codex, each extracted from one technique of the author&#x27;s own landing pages and grouped by the part of the page it changes: kinetic headlines, 3D product scenes, scroll pacing, small interface details, a Web Audio scroll soundtrack and loaders. Examples include a luxury watch built entirely in Three.js code with no model file, a scroll-driven flight through an exploded view, a page-turning 3D book, held scroll rests between chapters and a loader that hands over to the 3D hero. Every skill has a single-file demo styled like its source page, minimal, recreate and remix prompts, and a check script that measures the mechanism in headless Chrome. Layout follows <a class="entry-ref" href="#meng-to-skills">Meng To Skills</a>.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> A source file records how each was built and judged, including the author&#x27;s blind-review scores below his own target. Most source pages are not yet published.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Skills need nothing installed; the 3D demos load three.js r180 from unpkg, and the checks need Node.js 22+ and Chrome.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Single author since December 2026, with every commit co-authored by Claude. MIT.</p>
@@ -6743,7 +6747,7 @@
 <p class="entry-added">Added <time datetime="2026-12-10">10 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Applies WebGL shader effects to images, videos, text and other page elements, with 38 ready-made effects (glitch, bloom, halftone, dither, datamosh, fluid, particles and others), custom GLSL and multipass shaders, and page transitions that run the live page through a shader, including an adapter for GL Transitions shaders. Provides React, Vue, Svelte and Astro bindings, leaves plain HTML without WebGL, and renders nothing when reduced motion is requested.</p>
+<p class="entry-description">Applies WebGL shader effects to images, videos, text and other page elements, with 38 ready-made effects (glitch, bloom, halftone, dither, datamosh, fluid, particles and others), custom GLSL and multipass shaders, and page transitions that run the live page through a shader, including an adapter for <a class="entry-ref" href="#gl-transitions">GL Transitions</a> shaders. Provides React, Vue, Svelte and Astro bindings, leaves plain HTML without WebGL, and renders nothing when reduced motion is requested.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> Exact capture of text and arbitrary HTML needs the experimental HTML-in-Canvas API (Chrome behind a flag). Elsewhere a cloned SVG image omits web fonts, pseudo-elements and canvas content.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> The transitions package is new (0.1.x, November 2026).</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>JavaScript, WebGL, Shaders, Animation, Visual Effects</p>
@@ -6834,7 +6838,7 @@
 <p class="entry-added">Added <time datetime="2026-11-26">26 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Browser-native Chrome debugging and automation with computed CSS inspection, network and console diagnostics, performance tracing, request mocking, and screenshots; complements Firefox MCP and Playwright MCP.</p>
+<p class="entry-description">Browser-native Chrome debugging and automation with computed CSS inspection, network and console diagnostics, performance tracing, request mocking, and screenshots; complements <a class="entry-ref" href="#firefox-mcp">Firefox MCP</a> and <a class="entry-ref" href="#playwright-mcp">Playwright MCP</a>.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Performance, Debugging</p>
 <p class="entry-links"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp"><span class="visually-hidden">GitHub: </span>github.com/ChromeDevTools/chrome-devtools-mcp</a> <a class="entry-copy" href="#chrome-devtools-mcp"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Chrome DevTools MCP</span></a></p>
 </div>
@@ -6910,7 +6914,7 @@
 </div>
 <div class="entry-body">
 <p class="entry-description">Direct Chromium automation through the Chrome DevTools Protocol, with compact accessibility snapshots, stable element references, incremental DOM updates, and batched interactions.</p>
-<p class="entry-note"><span class="entry-note-label">Limits:</span> Reported token and time savings come from a maintainer-designed September 2026 benchmark against Agent Browser 0.38.1; broader efficiency gains and subscription savings are unverified.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Reported token and time savings come from a maintainer-designed September 2026 benchmark against <a class="entry-ref" href="#agent-browser">Agent Browser</a> 0.38.1; broader efficiency gains and subscription savings are unverified.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Node.js 20+ and a Chromium browser.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Agent Efficiency</p>
 <p class="entry-links"><a href="https://github.com/silbercue/public-browser"><span class="visually-hidden">GitHub: </span>github.com/silbercue/public-browser</a> <a class="entry-copy" href="#public-browser"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Public Browser</span></a></p>
@@ -6993,6 +6997,8 @@
 <div class="category-heading">
 <h2 class="category-title" id="3d--technical-visualization-title">3D &amp; Technical Visualization</h2>
 <p class="count">80 entries</p>
+<p class="label" id="3d--technical-visualization-topics">Topics</p>
+<ul class="topics" aria-labelledby="3d--technical-visualization-topics"><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Procedural%20Generation#3d--technical-visualization">Procedural Generation</a><span class="count">37</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Three.js#3d--technical-visualization">Three.js</a><span class="count">33</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Animation#3d--technical-visualization">Animation</a><span class="count">22</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=WebGPU#3d--technical-visualization">WebGPU</a><span class="count">19</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Blender#3d--technical-visualization">Blender</a><span class="count">18</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Shaders#3d--technical-visualization">Shaders</a><span class="count">14</span></li></ul>
 </div>
 <ol class="entries">
 <li class="entry" id="3dviz-pro-max" data-category="3d--technical-visualization" data-facets="Skill|Toolkit" data-tags="Three.js|Blender" data-added="2026-11-21" data-listed="2026-11-29">
@@ -7055,7 +7061,7 @@
 </div>
 <div class="entry-body">
 <p class="entry-description">Open-source 3D content-creation application in which a person and a coding agent edit the same project: mesh modelling and UV editing, layered PBR painting across texture sets and UDIM tiles, 2D vector and pixel drawing with text layers, keyframe and skeletal animation, and a native path tracer with Open Image Denoise. Agents work through a Rust CLI with offline self-describing schemas, revision-checked writes that refuse to overwrite concurrent edits, JSON receipts, previews and undo, while the workbench shows the changes live. A plugin declared once appears in the interface, the CLI, the built-in agent and MCP clients; an optional bridge runs Blender operators. Imports GLB and OBJ.</p>
-<p class="entry-note"><span class="entry-note-label">Limits:</span> The maintainer&#x27;s comparison with Blender MCP is a single run with one model. Most documentation is in Chinese; the README, the manual and part of the docs are in English. Four releases in four days, so it changes quickly.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> The maintainer&#x27;s comparison with <a class="entry-ref" href="#blender-mcp">Blender MCP</a> is a single run with one model. Most documentation is in Chinese; the README, the manual and part of the docs are in English. Four releases in four days, so it changes quickly.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Windows x64 (unsigned installer or portable zip) or macOS 14+ on Apple Silicon (not notarised); other systems run from source with Node.js 24 and Rust. The built-in agent is off by default and uses an OpenAI-compatible endpoint, which can be local.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Early-stage (0.3.0, 15 December 2026), developed since November 2026 by one main author and five contributors. GPL-3.0-only.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Three.js</p>
@@ -7113,7 +7119,7 @@
 <p class="entry-added">Added <time datetime="2026-11-21">21 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships scripts the maintainer reports as tested in Blender and can complement Blender MCP.</p>
+<p class="entry-description">28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships scripts the maintainer reports as tested in Blender and can complement <a class="entry-ref" href="#blender-mcp">Blender MCP</a>.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Blender, Animation</p>
 <p class="entry-links"><a href="https://github.com/EL4CTEO/blender-skills"><span class="visually-hidden">GitHub: </span>github.com/EL4CTEO/blender-skills</a> <a class="entry-copy" href="#blender-agent-skills"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Blender Agent Skills</span></a></p>
 </div>
@@ -7125,9 +7131,9 @@
 <p class="entry-added">Added <time datetime="2026-12-07">7 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Five project-derived skills for analytic Blender rigs, voxel dioramas, staged procedural scene construction, concept-image review gates and isolated Blender MCP sessions. Python reference implementations cover constant-arc-length folding, rigid hinge linkages, cables held to a length tolerance, baking to per-frame shape keys with bake-versus-script checks, and label anchors for a scroll-driven render-sequence website.</p>
+<p class="entry-description">Five project-derived skills for analytic Blender rigs, voxel dioramas, staged procedural scene construction, concept-image review gates and isolated <a class="entry-ref" href="#blender-mcp">Blender MCP</a> sessions. Python reference implementations cover constant-arc-length folding, rigid hinge linkages, cables held to a length tolerance, baking to per-frame shape keys with bake-versus-script checks, and label anchors for a scroll-driven render-sequence website.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> The reference scripts depend on project files that are not included and need adapting. Numerical results are maintainer-reported.</p>
-<p class="entry-note"><span class="entry-note-label">Requires:</span> Isolated sessions use the Blender MCP add-on.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Isolated sessions use the <a class="entry-ref" href="#blender-mcp">Blender MCP</a> add-on.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Single-commit repository with no tests and no stated minimum Blender version.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Python, Blender, Animation, Procedural Generation</p>
 <p class="entry-links"><a href="https://github.com/oh-ashen-one/blender-agent-skills"><span class="visually-hidden">GitHub: </span>github.com/oh-ashen-one/blender-agent-skills</a> <a class="entry-copy" href="#blender-agent-skills-oh-ashen-one"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Blender Agent Skills (oh-ashen-one)</span></a></p>
@@ -7198,7 +7204,7 @@
 </div>
 <div class="entry-body">
 <p class="entry-description">Collection of 94 Blender skills with particular emphasis on art direction, reference-image matching, composition, cinematography, lighting, architectural visualization, and material consistency. Reference comparisons separate camera, geometry, materials, and lighting. Select individual skills rather than installing the entire collection.</p>
-<p class="entry-note"><span class="entry-note-label">Requires:</span> Execution workflow requires Blender MCP.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Execution workflow requires <a class="entry-ref" href="#blender-mcp">Blender MCP</a>.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Blender, Reference Reconstruction</p>
 <p class="entry-links"><a href="https://github.com/arjun988/blender-skills"><span class="visually-hidden">GitHub: </span>github.com/arjun988/blender-skills</a> <a class="entry-copy" href="#blender-skills-arjun"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Blender Skills (Arjun)</span></a></p>
 </div>
@@ -7460,7 +7466,7 @@
 </div>
 <div class="entry-body">
 <p class="entry-description">Scripted Blender pipeline for scientific protein and molecule films from PDB or AlphaFold structures. A numpy science layer handles mmCIF assemblies, atom-matched states, constrained morphs, procedural membranes and ion transits, with Brownian and hydrodynamic motion from Stokes–Einstein diffusion and elastic-network normal modes. Cycles depictions use cutaways and a separate label pass. A command line runs from scaffold to rendered, FFmpeg-encoded MP4 and WebM delivery, with motion checks and a production record separating experimental from illustrative content. Includes a pytest suite and CI.</p>
-<p class="entry-note"><span class="entry-note-label">Requires:</span> Blender 5.2, Python 3.10+, FFmpeg and a Cycles-capable GPU; Blender MCP is optional for agent-driven work.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Blender 5.2, Python 3.10+, FFmpeg and a Cycles-capable GPU; <a class="entry-ref" href="#blender-mcp">Blender MCP</a> is optional for agent-driven work.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Python, FFmpeg, Blender, Animation, Physics, Explainers</p>
 <p class="entry-links"><a href="https://github.com/AmadeusBio-ai/Molecular_Animation"><span class="visually-hidden">GitHub: </span>github.com/AmadeusBio-ai/Molecular_Animation</a> <a class="entry-copy" href="#molecular-animation"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Molecular Animation</span></a></p>
 </div>
@@ -7487,7 +7493,7 @@
 <p class="entry-added">Added <time datetime="2026-12-10">10 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">WebGPU port of Intel Open Image Denoise that runs OIDN&#x27;s U-Net networks in WGSL compute kernels and loads the official weights, which the application serves itself (about 0.6 to 7.7 MB per model). Denoises single path-traced frames, LDR or linear HDR, with optional albedo and normal guides, from ImageData, Float32Array, GPUBuffer or GPUTexture input, using overlapping tiles for large images, with cancellation and per-layer GPU timings. Used by three-gpu-pathtracer.</p>
+<p class="entry-description">WebGPU port of Intel Open Image Denoise that runs OIDN&#x27;s U-Net networks in WGSL compute kernels and loads the official weights, which the application serves itself (about 0.6 to 7.7 MB per model). Denoises single path-traced frames, LDR or linear HDR, with optional albedo and normal guides, from ImageData, Float32Array, GPUBuffer or GPUTexture input, using overlapping tiles for large images, with cancellation and per-layer GPU timings. Used by <a class="entry-ref" href="#three-gpu-pathtracer">three-gpu-pathtracer</a>.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> Spatial only, with no temporal filtering, and it does not speed up rendering; detail preservation, frame-to-frame stability and speed need testing on target hardware. Experimental Rust, C and C++ APIs are GPU-tested on few configurations.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> FP16 and the faster kernels depend on optional WebGPU features, and browser checks run in Chrome only.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> MIT code with Apache 2.0 weights; pre-1.0, formerly oidn-web.</p>
@@ -7560,7 +7566,7 @@
 <div class="entry-body">
 <p class="entry-description">Seven skills for modelling editable characters in Blender from a concept sheet as a native quad control cage. The agent builds the cage point by point, edge by edge and face by face with bpy and bmesh, without generation or sculpting. The skills cover reference reading, topology planning, head and face loops, body, hands, tails and clothing, joint topology, rigging and pose tests, review against the reference, and a teaching mode. Three headless scripts also work on their own. `check_mesh.py` reports open, wire and non-manifold geometry, inconsistent winding, tiny and non-convex faces and islands, for the cage and the modifier-evaluated mesh. `pose_audit.py` checks weight sums, mirror symmetry of positions, edges and left/right weights, edge stretch across frames, anchor drift and self-overlap candidates, and it refuses index comparisons when the evaluated topology changes. `cage.py` builds quad rows and rejects repeated faces and edges.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> The skills and most documentation are in Chinese, and the READMEs are translated. Hands-on experience comes from one bipedal feline character; the other face types are untested guides. No .blend example is included. Only the cage builder&#x27;s tests run in CI, and `pose_audit.py` has none.</p>
-<p class="entry-note"><span class="entry-note-label">Requires:</span> Blender (the example was made in 5.4 alpha). Live editing is optional through the official Blender MCP (5.1+) and the community Blender MCP.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Blender (the example was made in 5.4 alpha). Live editing is optional through the official <a class="entry-ref" href="#blender-mcp">Blender MCP</a> (5.1+) and the community <a class="entry-ref" href="#blender-mcp">Blender MCP</a>.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> 14 commits on 13–14 December 2026. MIT; the example images are CC BY-NC-SA.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Python, Blender, Procedural Generation, Reference Reconstruction</p>
 <p class="entry-links"><a href="https://github.com/Somiona/OpenVibeModel"><span class="visually-hidden">GitHub: </span>github.com/Somiona/OpenVibeModel</a> <a class="entry-copy" href="#openvibemodel"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to OpenVibeModel</span></a></p>
@@ -7725,9 +7731,9 @@
 <p class="entry-added">Added <time datetime="2026-12-05">5 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Creates cinematic walkthrough videos from existing 3D Gaussian splat scans using Remotion, HyperFrames, or PlayCanvas, with camera choreography, focus, exposure, spatial graphics, and scan-quality inspection.</p>
+<p class="entry-description">Creates cinematic walkthrough videos from existing 3D Gaussian splat scans using Remotion, <a class="entry-ref" href="#hyperframes">HyperFrames</a>, or PlayCanvas, with camera choreography, focus, exposure, spatial graphics, and scan-quality inspection.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> Does not generate the scans themselves.</p>
-<p class="entry-note"><span class="entry-note-label">Requires:</span> Python 3.12, Node.js, FFmpeg, and adequate GPU memory; large scans can be resource-intensive. Windows and Apple silicon testing is documented; Linux remains untested. Remotion, the default engine, requires a paid company licence for for-profit organisations with more than three employees; HyperFrames and PlayCanvas are open-source alternatives.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Python 3.12, Node.js, FFmpeg, and adequate GPU memory; large scans can be resource-intensive. Windows and Apple silicon testing is documented; Linux remains untested. Remotion, the default engine, requires a paid company licence for for-profit organisations with more than three employees; <a class="entry-ref" href="#hyperframes">HyperFrames</a> and PlayCanvas are open-source alternatives.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Three.js, WebGL, Animation, Visual Effects</p>
 <p class="entry-links"><a href="https://github.com/michaelrubloff/splat-walkthrough"><span class="visually-hidden">GitHub: </span>github.com/michaelrubloff/splat-walkthrough</a> <a class="entry-copy" href="#splat-walkthrough"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Splat Walkthrough</span></a></p>
 </div>
@@ -7835,7 +7841,7 @@
 <p class="entry-added">Added <time datetime="2026-12-11">11 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Progressive physically based path tracer for three.js scenes, rebuilt in December 2026 on WebGPU compute with three-mesh-bvh: megakernel and wavefront modes, multiple importance sampling for environment and analytic lights, emissive geometry sampled through a light tree, MeshPhysicalMaterial features including transmission with dispersion, subsurface, clearcoat, sheen, iridescence and anisotropy, TSL node materials, depth of field and equirectangular cameras. Denoising through oidn-webgpu and FSR upscaling are optional.</p>
+<p class="entry-description">Progressive physically based path tracer for three.js scenes, rebuilt in December 2026 on WebGPU compute with three-mesh-bvh: megakernel and wavefront modes, multiple importance sampling for environment and analytic lights, emissive geometry sampled through a light tree, MeshPhysicalMaterial features including transmission with dispersion, subsurface, clearcoat, sheen, iridescence and anisotropy, TSL node materials, depth of field and equirectangular cameras. Denoising through <a class="entry-ref" href="#oidn-webgpu">oidn-webgpu</a> and FSR upscaling are optional.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> WebGPU.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Version 0.0.29 removed the WebGL path tracer, and the README warns that the WebGPU version is not yet stable and depends on three-mesh-bvh APIs that may change. Pre-1.0; most recent commits are co-authored with Claude. MIT.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>JavaScript, Three.js, WebGPU</p>
@@ -8118,6 +8124,8 @@
 <div class="category-heading">
 <h2 class="category-title" id="design--visual-effects-title">Design &amp; Visual Effects</h2>
 <p class="count">62 entries</p>
+<p class="label" id="design--visual-effects-topics">Topics</p>
+<ul class="topics" aria-labelledby="design--visual-effects-topics"><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Animation#design--visual-effects">Animation</a><span class="count">23</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=SVG#design--visual-effects">SVG</a><span class="count">21</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Illustration#design--visual-effects">Illustration</a><span class="count">17</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Visual%20Effects#design--visual-effects">Visual Effects</a><span class="count">16</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Generative%20Art#design--visual-effects">Generative Art</a><span class="count">14</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Procedural%20Generation#design--visual-effects">Procedural Generation</a><span class="count">14</span></li></ul>
 </div>
 <ol class="entries">
 <li class="entry" id="32-ui-design-styles" data-category="design--visual-effects" data-facets="Skill|CLI" data-tags="CSS|HTML|Interface Design|Design Systems" data-added="2026-11-27" data-listed="2026-11-29">
@@ -8243,7 +8251,7 @@
 <p class="entry-added">Added <time datetime="2026-12-16">16 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Draws maps of any place from OpenStreetMap data, vector tiles and elevation as plotter-ready SVG in paper millimetres, one group per pen: hatched buildings, stippled parks, waves on water, roads at their real width, contours, depth soundings and single-stroke labels that clear what they cross. A style is a short JavaScript or TypeScript profile, or the same library called from Python, Node or Rust, that builds a graph of data, areas, fills, masks and labels; the Rust engine runs it, so the same style draws the same map everywhere. Projections include web Mercator, UTM, any PROJ string and warps written in the script. Exports one SVG per pen and posters cut into sheets; an experimental mode paints 1-bit bitmaps and terminal text. A remote MCP server lets an agent look up the library, check a style in a sandbox and return a link that the draw.land web editor draws. Pen-and-ink terrain comes from burin-map.</p>
+<p class="entry-description">Draws maps of any place from OpenStreetMap data, vector tiles and elevation as plotter-ready SVG in paper millimetres, one group per pen: hatched buildings, stippled parks, waves on water, roads at their real width, contours, depth soundings and single-stroke labels that clear what they cross. A style is a short JavaScript or TypeScript profile, or the same library called from Python, Node or Rust, that builds a graph of data, areas, fills, masks and labels; the Rust engine runs it, so the same style draws the same map everywhere. Projections include web Mercator, UTM, any PROJ string and warps written in the script. Exports one SVG per pen and posters cut into sheets; an experimental mode paints 1-bit bitmaps and terminal text. A remote MCP server lets an agent look up the library, check a style in a sandbox and return a link that the draw.land web editor draws. Pen-and-ink terrain comes from <a class="entry-ref" href="#burin-map">burin-map</a>.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> Map data come from public services (OpenFreeMap, Overpass, Nominatim, AWS terrain tiles). Layers that need Overpass can take minutes or fail. The README does not mention the OpenStreetMap attribution maps need. The web editor is not in this repository. Run by Claude on Windows: a tiles-only profile drew a five-pen SVG in under a second; the built-in postcard style, which also queries Overpass, did not finish within five minutes.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Network access, no keys. Prebuilt Python wheels for Windows, macOS and Linux; also on crates.io and npm.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Single maintainer since November 2026 (0.6.1, 11 December). MIT.</p>
@@ -8299,7 +8307,7 @@
 <p class="entry-added">Added <time datetime="2026-12-03">3 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Collection of over 450 procedural shader studies with GLSL source and rendered previews, covering terrain, water, atmospheric optics, volumetric effects, textiles, minerals, vegetation, and materials. Complements Shader Skills as a source of reusable implementations.</p>
+<p class="entry-description">Collection of over 450 procedural shader studies with GLSL source and rendered previews, covering terrain, water, atmospheric optics, volumetric effects, textiles, minerals, vegetation, and materials. Complements <a class="entry-ref" href="#shader-skills">Shader Skills</a> as a source of reusable implementations.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> Rendering performance and suitability for specific projects require testing.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>WebGL, Shaders, Procedural Generation, Visual Effects</p>
 <p class="entry-links"><a href="https://github.com/gokayfem/glsl-studies"><span class="visually-hidden">GitHub: </span>github.com/gokayfem/glsl-studies</a> <a class="entry-copy" href="#glsl-studies"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to GLSL Studies</span></a></p>
@@ -8474,7 +8482,7 @@
 <p class="entry-added">Added <time datetime="2026-12-09">9 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Procedural paper that unfolds from crumpled balls, accordions, folded notes and scrolls, frame by frame, in Canvas 2D: triangulated sheets, crease fields, perspective projection, depth-sorted facets, affine per-triangle texture mapping, separate shading buffers, torn edges and seeded stop-motion jitter. The reference implementation is a nine-scene HyperFrames composition timed by a paused GSAP timeline; seven scenes are procedural, and two play frames from an image model. Production notes cover seams and shading.</p>
+<p class="entry-description">Procedural paper that unfolds from crumpled balls, accordions, folded notes and scrolls, frame by frame, in Canvas 2D: triangulated sheets, crease fields, perspective projection, depth-sorted facets, affine per-triangle texture mapping, separate shading buffers, torn edges and seeded stop-motion jitter. The reference implementation is a nine-scene <a class="entry-ref" href="#hyperframes">HyperFrames</a> composition timed by a paused GSAP timeline; seven scenes are procedural, and two play frames from an image model. Production notes cover seams and shading.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> Paper, desk, font, audio and generated-frame assets are not included, and without them the paper grain is not applied. A visual approximation, not physical simulation.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Early-stage, single maintainer; MIT licensed.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>JavaScript, Canvas, HyperFrames, Animation, Procedural Generation, Visual Effects</p>
@@ -8964,6 +8972,8 @@
 <div class="category-heading">
 <h2 class="category-title" id="software-development--code-quality-title">Software Development &amp; Code Quality</h2>
 <p class="count">53 entries</p>
+<p class="label" id="software-development--code-quality-topics">Topics</p>
+<ul class="topics" aria-labelledby="software-development--code-quality-topics"><li><a class="state-link" href="?category=software-development--code-quality&amp;tag=Code%20Quality#software-development--code-quality">Code Quality</a><span class="count">21</span></li><li><a class="state-link" href="?category=software-development--code-quality&amp;tag=Performance#software-development--code-quality">Performance</a><span class="count">14</span></li><li><a class="state-link" href="?category=software-development--code-quality&amp;tag=Testing#software-development--code-quality">Testing</a><span class="count">13</span></li><li><a class="state-link" href="?category=software-development--code-quality&amp;tag=Debugging#software-development--code-quality">Debugging</a><span class="count">10</span></li><li><a class="state-link" href="?category=software-development--code-quality&amp;tag=Accessibility#software-development--code-quality">Accessibility</a><span class="count">6</span></li><li><a class="state-link" href="?category=software-development--code-quality&amp;tag=Design%20Systems#software-development--code-quality">Design Systems</a><span class="count">4</span></li></ul>
 </div>
 <ol class="entries">
 <li class="entry" id="accessibility-audit-skill" data-category="software-development--code-quality" data-facets="Skill|CLI" data-tags="Accessibility|Testing" data-added="2026-11-26" data-listed="2026-11-29">
@@ -9065,7 +9075,7 @@
 <div class="entry-body">
 <p class="entry-description">Post-fix review workflow for Claude Code and Codex that infers the pattern of a just-fixed defect from the Git diff or a described pattern, checks that the search pattern matches the pre-fix file before scanning, and classifies each match from surrounding code as BUG, WATCH, OK or REVIEW; it can then apply approved fixes and commits.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> Classifications are the agent&#x27;s judgement, and a clean run means no matches for that pattern, not no bugs. Less suitable for complex cross-file defects and concurrency problems. Maintainer validation covers only small Swift and TypeScript fixtures; other languages, including PHP, are untested.</p>
-<p class="entry-note"><span class="entry-note-label">Requires:</span> Uses ripgrep and optionally ast-grep.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Uses ripgrep and optionally <a class="entry-ref" href="#ast-grep">ast-grep</a>.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Code Quality</p>
 <p class="entry-links"><a href="https://github.com/Terryc21/bug-echo"><span class="visually-hidden">GitHub: </span>github.com/Terryc21/bug-echo</a> <a class="entry-copy" href="#bug-echo"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to bug-echo</span></a></p>
 </div>
@@ -9314,7 +9324,7 @@
 <p class="entry-added">Added <time datetime="2026-12-08">8 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Rust-based PHP toolchain with a type-inferring static analyzer, a linter with 193 rules (most with safe automatic fixes), a formatter with PER-CS, PSR-12, Laravel and Drupal presets, architectural dependency rules, and Twig formatting and linting. Reads PHPStan and Psalm docblock annotations; optional framework rule sets include eight WordPress security and database rules, but no WordPress Coding Standards preset. Targets PHP 8.0–8.6.</p>
+<p class="entry-description">Rust-based PHP toolchain with a type-inferring static analyzer, a linter with 193 rules (most with safe automatic fixes), a formatter with PER-CS, PSR-12, Laravel and Drupal presets, architectural dependency rules, and Twig formatting and linting. Reads PHPStan and <a class="entry-ref" href="#psalm">Psalm</a> docblock annotations; optional framework rule sets include eight WordPress security and database rules, but no WordPress Coding Standards preset. Targets PHP 8.0–8.6.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> No LSP or agent integration. Performance claims are maintainer-reported, and equivalent coverage to PHPStan or WordPress Coding Standards workflows is not established.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Standalone binaries, including x86-64 Windows, need no PHP runtime; the Composer wrapper requires PHP 8.1+ and downloads the binary on first run.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>PHP, Code Quality</p>
@@ -9368,7 +9378,7 @@
 <p class="entry-added">Added <time datetime="2026-11-26">26 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Specialized PHP engineering skills for custom Rector rules, PHPStan extensions, Composer dependency upgrades, type safety, and GritQL structural transformations. Select individual skills.</p>
+<p class="entry-description">Specialized PHP engineering skills for custom <a class="entry-ref" href="#rector">Rector</a> rules, PHPStan extensions, Composer dependency upgrades, type safety, and GritQL structural transformations. Select individual skills.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Adoption is relatively limited.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>PHP, Code Quality</p>
 <p class="entry-links"><a href="https://github.com/peterfox/agent-skills"><span class="visually-hidden">GitHub: </span>github.com/peterfox/agent-skills</a> <a class="entry-copy" href="#peter-fox-agent-skills"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Peter Fox Agent Skills</span></a></p>
@@ -9381,7 +9391,7 @@
 <p class="entry-added">Added <time datetime="2026-11-26">26 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Guides PHP 8.0–8.5 modernization through project inspection, static analysis, dry-run refactoring, and verification using PHPStan, Rector, PHP-CS-Fixer, PHPat, and Composer auditing. Adapt generic PHP conventions to WordPress projects; use working copies for legacy archives.</p>
+<p class="entry-description">Guides PHP 8.0–8.5 modernization through project inspection, static analysis, dry-run refactoring, and verification using PHPStan, <a class="entry-ref" href="#rector">Rector</a>, PHP-CS-Fixer, PHPat, and Composer auditing. Adapt generic PHP conventions to WordPress projects; use working copies for legacy archives.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>PHP, Code Quality</p>
 <p class="entry-links"><a href="https://github.com/lufox-digital/php-modernization-skill"><span class="visually-hidden">GitHub: </span>github.com/lufox-digital/php-modernization-skill</a> <a class="entry-copy" href="#php-modernization-skill"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to PHP Modernization Skill</span></a></p>
 </div>
@@ -9643,7 +9653,7 @@
 <p class="entry-added">Added <time datetime="2026-11-26">26 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Addy Osmani’s framework-independent collection for web performance, Core Web Vitals, accessibility, SEO, and browser-based quality diagnostics. Distinct from the general Addy Osmani Agent Skills collection.</p>
+<p class="entry-description">Addy Osmani’s framework-independent collection for web performance, Core Web Vitals, accessibility, SEO, and browser-based quality diagnostics. Distinct from the general <a class="entry-ref" href="#addy-osmani-agent-skills">Addy Osmani Agent Skills</a> collection.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Performance, Accessibility</p>
 <p class="entry-links"><a href="https://github.com/addyosmani/web-quality-skills"><span class="visually-hidden">GitHub: </span>github.com/addyosmani/web-quality-skills</a> <a class="entry-copy" href="#web-quality-skills"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Web Quality Skills</span></a></p>
 </div>
@@ -9682,6 +9692,8 @@
 <div class="category-heading">
 <h2 class="category-title" id="wordpress-development-title">WordPress Development</h2>
 <p class="count">29 entries</p>
+<p class="label" id="wordpress-development-topics">Topics</p>
+<ul class="topics" aria-labelledby="wordpress-development-topics"><li><a class="state-link" href="?category=wordpress-development&amp;tag=Code%20Quality#wordpress-development">Code Quality</a><span class="count">7</span></li><li><a class="state-link" href="?category=wordpress-development&amp;tag=Security#wordpress-development">Security</a><span class="count">6</span></li><li><a class="state-link" href="?category=wordpress-development&amp;tag=Performance#wordpress-development">Performance</a><span class="count">4</span></li><li><a class="state-link" href="?category=wordpress-development&amp;tag=Testing#wordpress-development">Testing</a><span class="count">4</span></li><li><a class="state-link" href="?category=wordpress-development&amp;tag=Debugging#wordpress-development">Debugging</a><span class="count">3</span></li></ul>
 </div>
 <ol class="entries">
 <li class="entry" id="blueprint" data-category="wordpress-development" data-facets="Skill" data-tags="WordPress" data-added="2026-12-02" data-listed="2026-12-02">
@@ -9691,7 +9703,7 @@
 <p class="entry-added">Added <time datetime="2026-12-02">2 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements wp-playground by defining the environment rather than operating it.</p>
+<p class="entry-description">Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements <a class="entry-ref" href="#wp-playground">wp-playground</a> by defining the environment rather than operating it.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Targets WordPress 7.0+.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>WordPress</p>
 <p class="entry-links"><a href="https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md"><span class="visually-hidden">GitHub: </span>github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md</a> <a class="entry-copy" href="#blueprint"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to blueprint</span></a></p>
@@ -9832,7 +9844,7 @@
 </div>
 <div class="entry-body">
 <p class="entry-description">Official WordPress skill for auditing existing plugin REST controllers, routes, callbacks, and permissions before proposing Abilities API exposure, with source references and structured Markdown planning output.</p>
-<p class="entry-note"><span class="entry-note-label">Requires:</span> Preliminary wp-project-triage and an existing plugin with REST controllers; targets WordPress 7.0+.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Preliminary <a class="entry-ref" href="#wp-project-triage">wp-project-triage</a> and an existing plugin with REST controllers; targets WordPress 7.0+.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>PHP, WordPress, Code Quality</p>
 <p class="entry-links"><a href="https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-audit/SKILL.md"><span class="visually-hidden">GitHub: </span>github.com/WordPress/agent-skills/blob/trunk/skills/wp-abilities-audit/SKILL.md</a> <a class="entry-copy" href="#wp-abilities-audit"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to wp-abilities-audit</span></a></p>
 </div>
@@ -9911,7 +9923,7 @@
 <p class="entry-added">Added <time datetime="2026-12-09">9 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Official WordPress skill for setting up and troubleshooting @wordpress/env, the Docker-based local WordPress environment: .wp-env.json configuration, WP-CLI, PHPUnit and MySQL through wp-env run, Xdebug, multisite and automatic port selection. Recommends the wp-playground skill unless a real database, shell commands or an existing wp-env configuration are needed.</p>
+<p class="entry-description">Official WordPress skill for setting up and troubleshooting @wordpress/env, the Docker-based local WordPress environment: .wp-env.json configuration, WP-CLI, PHPUnit and MySQL through wp-env run, Xdebug, multisite and automatic port selection. Recommends the <a class="entry-ref" href="#wp-playground">wp-playground</a> skill unless a real database, shell commands or an existing wp-env configuration are needed.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Docker; the skill states Node.js 18.12+, but @wordpress/env 12.3.0 requires Node.js 22.13+. Targets WordPress 7.0+.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>WordPress, Testing</p>
 <p class="entry-links"><a href="https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-env/SKILL.md"><span class="visually-hidden">GitHub: </span>github.com/WordPress/agent-skills/blob/trunk/skills/wp-env/SKILL.md</a> <a class="entry-copy" href="#wp-env"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to wp-env</span></a></p>
@@ -10003,9 +10015,9 @@
 <p class="entry-added">Added <time datetime="2026-12-01">1 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Official WordPress skill for reviewing plugins against WordPress.org directory guidelines, including GPL compatibility, bundled libraries, plugin naming, trademarks, freemium restrictions, and evidence-based Plugin Check validation.</p>
+<p class="entry-description">Official WordPress skill for reviewing plugins against WordPress.org directory guidelines, including GPL compatibility, bundled libraries, plugin naming, trademarks, freemium restrictions, and evidence-based <a class="entry-ref" href="#plugin-check">Plugin Check</a> validation.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> Directory compliance does not establish application security.</p>
-<p class="entry-note"><span class="entry-note-label">Requires:</span> Targets WordPress 7.0+; automated checks require a local WordPress environment, WP-CLI, and Plugin Check.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Targets WordPress 7.0+; automated checks require a local WordPress environment, WP-CLI, and <a class="entry-ref" href="#plugin-check">Plugin Check</a>.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>PHP, WordPress, Code Quality</p>
 <p class="entry-links"><a href="https://github.com/WordPress/agent-skills/blob/trunk/skills/wp-plugin-directory-guidelines/SKILL.md"><span class="visually-hidden">GitHub: </span>github.com/WordPress/agent-skills/blob/trunk/skills/wp-plugin-directory-guidelines/SKILL.md</a> <a class="entry-copy" href="#wp-plugin-directory-guidelines"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to wp-plugin-directory-guidelines</span></a></p>
 </div>
@@ -10043,7 +10055,7 @@
 <p class="entry-added">Added <time datetime="2026-12-13">13 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Runs the usual WordPress checks on a theme, a plugin or a whole WordPress folder in one command and merges them into one report, keeping past runs for comparison. Theme and plugin folders get PHP linting, Theme Check, PHP_CodeSniffer with the WordPress Coding Standards and Plugin Check sniffs, PHPCompatibilityWP, PHPStan with the WordPress extension, theme.json and block.json validation, ESLint and Stylelint, and its own directory-review rules; a WordPress folder gets checksum comparison, outdated and abandoned software, known vulnerabilities, risky settings, web-shell patterns and Site Health through WP-CLI. Checks that need code reading (escaping, nonces and capabilities, prepared queries, uninstall cleanup) are listed as prompts for the connected agent over MCP. Also runs as a GitHub Action and Docker image.</p>
+<p class="entry-description">Runs the usual WordPress checks on a theme, a plugin or a whole WordPress folder in one command and merges them into one report, keeping past runs for comparison. Theme and plugin folders get PHP linting, Theme Check, PHP_CodeSniffer with the WordPress Coding Standards and <a class="entry-ref" href="#plugin-check">Plugin Check</a> sniffs, PHPCompatibilityWP, PHPStan with the WordPress extension, theme.json and block.json validation, ESLint and Stylelint, and its own directory-review rules; a WordPress folder gets checksum comparison, outdated and abandoned software, known vulnerabilities, risky settings, web-shell patterns and Site Health through WP-CLI. Checks that need code reading (escaping, nonces and capabilities, prepared queries, uninstall cleanup) are listed as prompts for the connected agent over MCP. Also runs as a GitHub Action and Docker image.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Node.js 22.18+ and PHP with Composer; the first run downloads pinned PHP and JavaScript tools (about 240 MB). Site checks query WordPress.org and wpvulnerability.net; Wordfence Intelligence needs a key.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Created November 2026, version 0.4.0, one maintainer, mostly written with AI agents. GPL-2.0-or-later.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>PHP, WordPress, Security, Code Quality</p>
@@ -10116,7 +10128,7 @@
 <p class="entry-added">Added <time datetime="2026-11-25">25 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Audits local coding-agent session logs across Claude Code, Codex, and other agents to examine tokens, estimated costs, latency, retries, failures, and slow tasks; produces diagnostic reports. Complements TokBurn with cross-agent session analysis.</p>
+<p class="entry-description">Audits local coding-agent session logs across Claude Code, Codex, and other agents to examine tokens, estimated costs, latency, retries, failures, and slow tasks; produces diagnostic reports. Complements <a class="entry-ref" href="#tokburn">TokBurn</a> with cross-agent session analysis.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Debugging, Agent Efficiency</p>
 <p class="entry-links"><a href="https://github.com/luoyuctl/agenttrace"><span class="visually-hidden">GitHub: </span>github.com/luoyuctl/agenttrace</a> <a class="entry-copy" href="#agenttrace"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to AgentTrace</span></a></p>
 </div>
@@ -10429,7 +10441,7 @@
 <p class="entry-added">Added <time datetime="2026-12-03">3 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Port of Diagram Design for native editable draw.io documents, with reusable brand profiles, diagram examples, connector routing, structural validation, and preview rendering.</p>
+<p class="entry-description">Port of <a class="entry-ref" href="#diagram-design">Diagram Design</a> for native editable draw.io documents, with reusable brand profiles, diagram examples, connector routing, structural validation, and preview rendering.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Python 3.10+; PNG, SVG, and PDF exports additionally require draw.io Desktop and relevant fonts.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Diagrams</p>
 <p class="entry-links"><a href="https://github.com/MitchStares/drawio-design"><span class="visually-hidden">GitHub: </span>github.com/MitchStares/drawio-design</a> <a class="entry-copy" href="#drawio-design"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to drawio-design</span></a></p>
@@ -10709,7 +10721,7 @@
 <p class="entry-added">Added <time datetime="2026-11-30">30 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Agent-assisted creative workspace for HTML prototypes, design systems, presentations, images, and HyperFrames motion graphics, with reusable templates and coding-agent integrations.</p>
+<p class="entry-description">Agent-assisted creative workspace for HTML prototypes, design systems, presentations, images, and <a class="entry-ref" href="#hyperframes">HyperFrames</a> motion graphics, with reusable templates and coding-agent integrations.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> Subscription-only Claude Max compatibility remains unverified.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Some image-generation and cloud workflows require external services.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>HTML, HyperFrames, Animation, Design Systems</p>

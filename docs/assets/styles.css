@@ -589,6 +589,28 @@ button:focus-visible {
   row-gap: var(--gap-items);
 }
 
+/* A large category's topics: its most used tags as links, in a row that wraps. */
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-tight) var(--gap-box);
+  margin: calc(var(--gap-tight) - var(--gap-unit)) 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-small);
+  line-height: var(--line-height-heading);
+}
+
+.topics .count {
+  margin-inline-start: var(--gap-tight);
+}
+
+/* The topic the filters show now: bold, without the underline of a link to follow. */
+.topics a[aria-current] {
+  font-weight: 700;
+  text-decoration-line: none;
+}
+
 /* By date added: a day's heading as far from the day before as one category is from the next. */
 .entry:not([hidden]) ~ .day-heading {
   margin-block-start: calc(var(--gap-blocks) - var(--gap-items));

@@ -16,7 +16,7 @@ import sys
 from datetime import date
 from html import escape
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import catalogue  # noqa: E402
@@ -163,7 +163,26 @@ def filter_chips(name: str, options: list, checked: str | None = None) -> str:
     return "\n".join(out)
 
 
-def render_entry(e: Entry) -> str:
+# Names of other entries in an entry's text link to those entries. Names of four letters or fewer
+# (Kiln, Mint, Tear) are also ordinary words, so they stay plain.
+REF_MIN_LENGTH = 5
+
+
+def reference_linker(entries: list[Entry]):
+    """A function that escapes text and links the names of other entries in it."""
+    by_name = {h(e.name): e.id for e in entries if len(e.name) >= REF_MIN_LENGTH}
+    names = sorted(by_name, key=len, reverse=True)
+    pattern = re.compile(r"(?<![\w-])(" + "|".join(re.escape(n) for n in names) + r")(?![\w-])")
+
+    def link(text: str, own_id: str) -> str:
+        def repl(m: re.Match) -> str:
+            target = by_name[m.group(1)]
+            return m.group(1) if target == own_id else f'<a class="entry-ref" href="#{h(target)}">{m.group(1)}</a>'
+        return pattern.sub(repl, h(text))
+    return link
+
+
+def render_entry(e: Entry, link=lambda text, own_id: h(text)) -> str:
     parts = urlsplit(e.url)
     shown = parts.netloc.removeprefix("www.") + parts.path.rstrip("/")
     listed = f' data-listed="{h(e.listed)}"' if e.listed else ""
@@ -172,7 +191,7 @@ def render_entry(e: Entry) -> str:
                   if e.added else "")
     tags = (f'<p class="entry-tags"><span class="visually-hidden">Tags: </span>'
             f'{h(", ".join(e.tags))}</p>\n' if e.tags else "")
-    notes = "".join(f'<p class="entry-note"><span class="entry-note-label">{h(label)}:</span> {h(text)}</p>\n'
+    notes = "".join(f'<p class="entry-note"><span class="entry-note-label">{h(label)}:</span> {link(text, e.id)}</p>\n'
                     for label, text in e.notes.items())
     return f"""<li class="entry" id="{h(e.id)}" data-category="{h(e.section_id)}" data-facets="{h('|'.join(e.facets))}" data-tags="{h('|'.join(e.tags))}"{added}{listed}>
 <div class="entry-heading">
@@ -180,7 +199,7 @@ def render_entry(e: Entry) -> str:
 <p class="entry-type"><span class="visually-hidden">Type: </span>{h(e.type)}</p>
 {added_text}</div>
 <div class="entry-body">
-<p class="entry-description">{h(e.description)}</p>
+<p class="entry-description">{link(e.description, e.id)}</p>
 {notes}{tags}<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
 </div>
 </li>"""
@@ -301,6 +320,35 @@ def json_ld_item(e) -> dict:
     return item
 
 
+# Topics: under the heading of a large category, its most used tags, each a link that shows the
+# category's entries with that tag. Tags on nearly every entry of the category narrow nothing, and
+# languages say how a resource is built, not what it is for.
+TOPIC_MIN_ENTRIES = 25
+TOPIC_COUNT = 6
+TOPIC_MAX_SHARE = 0.75
+
+
+def render_topics(s) -> str:
+    if len(s.entries) < TOPIC_MIN_ENTRIES:
+        return ""
+    counts: dict[str, int] = {}
+    for e in s.entries:
+        for tag in e.tags:
+            if tag not in catalogue.TAG_GROUPS["Languages"]:
+                counts[tag] = counts.get(tag, 0) + 1
+    useful = [t for t, n in counts.items() if 3 <= n <= TOPIC_MAX_SHARE * len(s.entries)]
+    useful.sort(key=lambda t: (-counts[t], t.lower()))
+    if not useful:
+        return ""
+    items = "".join(
+        f'<li><a class="state-link" href="?category={quote(s.id)}&amp;tag={quote(t)}#{h(s.id)}">{h(t)}</a>'
+        f'<span class="count">{counts[t]}</span></li>'
+        for t in useful[:TOPIC_COUNT]
+    )
+    return (f'<p class="label" id="{h(s.id)}-topics">Topics</p>\n'
+            f'<ul class="topics" aria-labelledby="{h(s.id)}-topics">{items}</ul>\n')
+
+
 def render_html(archive: Archive) -> str:
     m, c = archive.meta, counts(archive)
     title = "Agent Skills, MCP Servers & Creative Coding Tools"  # under the ~60 characters results show
@@ -313,15 +361,17 @@ def render_html(archive: Archive) -> str:
     )
 
     sections = []
+    link = reference_linker(archive.entries)
     for s in archive.sections:
         note = f'<p class="category-note">{h(s.note)}</p>\n' if s.note else ""
-        entries = "\n".join(render_entry(e) for e in s.entries)
+        entries = "\n".join(render_entry(e, link) for e in s.entries)
+        topics = render_topics(s)
         sections.append(f"""\
 <section class="category" id="{h(s.id)}" aria-labelledby="{h(s.id)}-title">
 <div class="category-heading">
 <h2 class="category-title" id="{h(s.id)}-title">{h(s.name)}</h2>
 <p class="count">{len(s.entries)} {"entry" if len(s.entries) == 1 else "entries"}</p>
-{note}</div>
+{note}{topics}</div>
 <ol class="entries">
 {entries}
 </ol>
@@ -349,6 +399,15 @@ def render_html(archive: Archive) -> str:
     review = f'<p class="masthead-note">{h(m["review_note"])}</p>\n' if m.get("review_note") else ""
     contact = (f'<li><a href="mailto:{h(m["contact"])}">{h(m["contact"])}</a></li>\n'
                if m.get("contact") else "")
+    # Beside the Updated date: how many entries the latest day added, linking to Recently added.
+    latest_day = max((day_added(e) for e in archive.entries if day_added(e)), default=None)
+    latest = ""
+    if latest_day:
+        n = sum(1 for e in archive.entries if day_added(e) == latest_day)
+        words = f'{n} new {"entry" if n == 1 else "entries"}'
+        if latest_day != m["updated"]:
+            words += f' on {long_date(latest_day)}'
+        latest = f' · <a class="state-link" href="?sort=newest#catalogue">{h(words)}</a>'
     about_link_line = ('<p><a href="#about">How resources are chosen</a></p>\n'
                        if ABOUT.exists() else "")
     about_footer = '<li><a href="#about">About this archive</a></li>\n' if ABOUT.exists() else ""
@@ -406,7 +465,7 @@ def render_html(archive: Archive) -> str:
 </dl>
 <div class="masthead-meta">
 <p>{byline}</p>
-<p>Updated <time datetime="{h(m['updated'])}">{h(long_date(m['updated']))}</time></p>
+<p>Updated <time datetime="{h(m['updated'])}">{h(long_date(m['updated']))}</time>{latest}</p>
 {about_link_line}</div>
 {review}</header>
 <nav class="toc" aria-labelledby="toc_title">

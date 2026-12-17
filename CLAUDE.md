@@ -62,6 +62,10 @@ The curator supplies an updated copy of the archive, usually a dated file in the
 11. Verify the live site without caches (GitHub Pages serves `max-age=600`): fetch each generated file with a `Cache-Control: no-cache` header and a unique query string and compare it byte for byte with `docs/`.
 12. Report the totals, the verification findings, any fixes made and anything not verified. If the published Markdown differs from the curator's copy, remind them to copy it back to their master copy.
 
+## Monthly link check
+
+Once a month, fetch every address in `docs/resources.json` with a script kept outside the repository (standard library, a few requests at a time). Report addresses that fail, that redirect to a new address, and GitHub repositories showing "This repository was archived by the owner". Check each finding by hand before reporting it. Remove entries or change addresses only with the curator's approval, and record the change in `CHANGELOG.md`. A changed address resets that entry's `listed` date to the day it is published; its Added date stays.
+
 ## Rules
 
 - Commit and push only when the curator asks. A request to publish an update counts.

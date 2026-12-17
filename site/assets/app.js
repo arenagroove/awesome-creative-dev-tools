@@ -79,6 +79,7 @@
     "name-desc": [...byName].reverse(),
   };
   const total = entries.length;
+  const topicLinks = [...document.querySelectorAll(".topics a")];
 
   const inputsOf = (name) => [...dom.form.querySelectorAll(`input[name="${name}"]`)];
   const chips = FILTERS.flatMap((name) =>
@@ -288,6 +289,15 @@
     } else {
       dom.status.textContent = plural(total, "entry", "entries");
     }
+
+    // A category's topic is current while the filters are exactly that category and that tag.
+    for (const link of topicLinks) {
+      const params = new URL(link.href).searchParams;
+      const current = !state.query && !state.type.length &&
+        state.category.join() === params.get("category") && state.tag.join() === params.get("tag");
+      if (current) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    }
   };
 
   const syncControls = () => {
@@ -436,6 +446,33 @@
       update({ query: "" });
       syncControls();
     }
+  });
+
+  // Links that set the filters or the order (the masthead's new entries, a category's topics):
+  // applied in place, as the controls would be, instead of loading the page again. The order of
+  // the page stays as chosen unless the link sets one.
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest("a.state-link");
+    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    // A current topic clicked again: clear it, as its chips would be.
+    if (link.getAttribute("aria-current")) {
+      update({ ...emptyState(), sort: state.sort });
+      syncControls();
+      return;
+    }
+    const params = new URL(link.href).searchParams;
+    const changes = emptyState();
+    for (const name of FILTERS) {
+      const known = inputsOf(name).map((input) => input.value);
+      changes[name] = params.getAll(name).filter((value) => known.includes(value));
+    }
+    const sort = params.get("sort");
+    changes.sort = inputsOf("sort").some((input) => input.value === sort) ? sort : state.sort;
+    update(changes);
+    syncControls();
+    history.replaceState(null, "", `${location.pathname}${location.search}${link.hash}`);
+    document.getElementById(decodeURIComponent(link.hash.slice(1)))?.scrollIntoView();
   });
 
   window.addEventListener("hashchange", () => revealTarget(false));

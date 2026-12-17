@@ -525,7 +525,7 @@ GitHub: <https://github.com/liminal-hq/undertone>
 **Walzer** · `JavaScript music library + browser editor + Rust engine`  
 Songs written as short JavaScript modules, with mini-notation strings for notes and plain method calls for scales, chord voicings, sampled and synthesised instruments, filters, reverb and sidechain ducking, compiled to a portable JSON score that one Rust engine plays, as WebAssembly in an AudioWorklet or natively as a Rust crate, C library or CLI that renders WAV. Bundles CC0, Unlicense and MIT samples, including a grand piano, orchestral percussion and a drum kit; opt-in community packs without a verified licence are never bundled and trigger warnings on export. Songs loop seamlessly, with an intensity control that fades layers in for games and apps; the browser editor applies edits at the next bar.  
 Status: Created December 2026 and developed with AI coding agents; the language and notation may still change. MIT.  
-Tags: JavaScript, Audio  
+Tags: JavaScript, Rust, Audio  
 Added: 2026-12-13  
 GitHub: <https://github.com/DominikScholz/walzer>
 
@@ -589,7 +589,7 @@ Dependency-free WebGL globe with a dotted world map, markers and arcs between co
 Limits: The README's quick start still shows the onRender callback removed in version 2. The land map is a fixed low-resolution texture, with no country shapes or GeoJSON.  
 Requires: WebGL 2 with a WebGL 1 fallback.  
 Status: Single main maintainer since 2021. MIT, with the land texture credited to a CC BY-SA/GFDL Wikimedia Commons map.  
-Tags: JavaScript, CSS, WebGL, Animation, Data Visualization  
+Tags: JavaScript, CSS, WebGL, Animation, Data Visualization, Maps  
 Added: 2026-12-12  
 GitHub: <https://github.com/shuding/cobe>
 
@@ -1108,7 +1108,7 @@ GitHub: <https://github.com/sloemo01/diorama>
 **GeoLibre** · `Application + Python library + CLI + MCP server + skills`  
 Open-source GIS that runs in the browser, as a Windows, macOS and Linux desktop app, on Android and iOS, and in Jupyter, with MapLibre, Cesium, Mapbox or ArcGIS rendering, over 1,000 in-browser geoprocessing tools, CityJSON city models, 3D Tiles and I3S scene layers, story maps, print layouts, and editable JSON projects with reactive parameter controls. A Python library, an MCP server and two agent skills author projects; a headless CLI renders a project's inline GeoJSON layers (no basemap or rasters) to PNG, SVG, GeoPDF or an atlas, and diffs projects structurally or pixel by pixel.  
 Requires: HTML export embeds the hosted or a self-hosted GeoLibre viewer in an iframe, so it needs network access. The default basemap needs no key; the Mapbox renderer needs a Mapbox token and Google 3D Tiles a Google Maps key, and the optional AI assistant needs your own provider key.  
-Tags: Python, Data Visualization  
+Tags: Python, Data Visualization, Maps  
 Added: 2026-12-08  
 GitHub: <https://github.com/opengeos/GeoLibre>
 
@@ -1123,7 +1123,7 @@ GitHub: <https://github.com/nicksonthc/ghibli-threejs>
 **Globestudio** · `Application + Web Component + MCP server + skill`  
 Design studio for stylized maps and animated globes with 21 visual styles, geographic selections, GeoJSON overlays, network connections, and flat-to-sphere transitions. Exports SVG, GLB, PNG, video, GIF, and JSON. Framework-independent embedding is available.  
 Limits: SVG/GLB cannot preserve every shader or animation.  
-Tags: SVG, Web Components, Animation, Data Visualization  
+Tags: SVG, Web Components, Animation, Data Visualization, Maps  
 Added: 2026-11-30  
 GitHub: <https://github.com/alevizio/globestudio>
 
@@ -1293,7 +1293,7 @@ Robust 2D polygon Boolean operations (union, intersection, difference, XOR, mult
 Limits: Straight-line polygons only, with no offsetting. Maintainer-reported Node.js benchmarks against Clipper2, polygon-clipping and manifold-3d remain independently unverified. Tolerance-based repair can change very small details.  
 Requires: Runs in browsers and Node.js 18+ through embedded WebAssembly with no runtime dependencies, and as a native Rust crate; browser main threads need asynchronous initialisation.  
 Status: Early-stage (0.1.2, single maintainer).  
-Tags: JavaScript, TypeScript  
+Tags: JavaScript, TypeScript, Rust  
 Added: 2026-12-08  
 GitHub: <https://github.com/pboyer/polystrata>
 
@@ -1611,7 +1611,7 @@ Draws pen-and-ink terrain maps from real elevation data: evenly spaced streamlin
 Limits: The roughly 30 m source data limits very small areas.  
 Requires: Elevation comes from the open AWS Terrain Tiles dataset and place names from OpenStreetMap's Nominatim, so normal use needs network access but no keys.  
 Status: Early-stage (0.1.1, single maintainer, started September 2026), with most commits AI co-authored. MIT.  
-Tags: JavaScript, Python, SVG, Generative Art, Data Visualization  
+Tags: JavaScript, Python, Rust, SVG, Generative Art, Data Visualization, Maps  
 Added: 2026-12-12  
 GitHub: <https://github.com/piLeoni/burin-map>
 
@@ -1647,7 +1647,7 @@ Draws maps of any place from OpenStreetMap data, vector tiles and elevation as p
 Limits: Map data come from public services (OpenFreeMap, Overpass, Nominatim, AWS terrain tiles). Layers that need Overpass can take minutes or fail. The README does not mention the OpenStreetMap attribution maps need. The web editor is not in this repository. Run by Claude on Windows: a tiles-only profile drew a five-pen SVG in under a second; the built-in postcard style, which also queries Overpass, did not finish within five minutes.  
 Requires: Network access, no keys. Prebuilt Python wheels for Windows, macOS and Linux; also on crates.io and npm.  
 Status: Single maintainer since November 2026 (0.6.1, 11 December). MIT.  
-Tags: JavaScript, Python, SVG, Generative Art, Data Visualization  
+Tags: JavaScript, Python, Rust, SVG, Generative Art, Data Visualization, Maps  
 Added: 2026-12-16  
 GitHub: <https://github.com/piLeoni/drawland>
 
@@ -1734,7 +1734,7 @@ Seventeen agent tools over local libvips: probing, thumbnails, conversion with a
 Limits: Delivery outputs are 8-bit sRGB. The comparison converts both images to 8-bit sRGB and flattens transparency onto white, so it cannot show alpha or high-bit-depth differences. Target file size searches encoder quality from 30 to 95 and fails rather than shrinking the image.  
 Requires: libvips as a system library, Python 3.9+ and pyvips; AVIF output needs libheif with an AV1 encoder. When pyvips is missing and uv is installed, the tools download pyvips from PyPI through uv. Install instructions and CI cover macOS and Ubuntu only; no native Windows instructions.  
 Status: First released December 2026 (0.1.2); single maintainer. MIT; libvips is LGPL 2.1.  
-Tags: Python, Performance  
+Tags: Python, Image Processing, Performance  
 Added: 2026-12-14  
 GitHub: <https://github.com/nejdetkadir/libvips-skill>
 
@@ -1783,7 +1783,7 @@ GitHub: <https://github.com/OpenRootdev/paper-unfold-mesh>
 Deterministic batch preparation of existing photographs for ads, social posts and websites: white balance, levels, automatic converging-vertical correction, detail-weighted crops to Google Ads, Business Profile and LinkedIn sizes, and optional branded cards. A web profile writes AVIF, WebP and JPEG width sets with srcset strings and flags files over a byte budget. Strips metadata and verifies exports; outputs are untagged 8-bit sRGB. JSON overrides allow per-photo reruns, and the agent views small review sheets. report.json records local source paths.  
 Requires: Python 3.10+, OpenCV and Pillow; HEIC needs the optional pillow-heif. The browser version runs locally on Pyodide loaded from a CDN, without AVIF.  
 Status: MIT; single maintainer, December 2026.  
-Tags: Python, Performance  
+Tags: Python, Image Processing, Performance  
 Added: 2026-12-09  
 GitHub: <https://github.com/R3app3r/photo-kit>
 
@@ -1809,7 +1809,7 @@ Repairs pixel art made by image models, whose pixels vary in size and drift off 
 Limits: Uses one estimated pixel size for both axes, and falls back to a fixed number of segments when it finds no grid.  
 Requires: Rust (Cargo) or Homebrew for the CLI; wasm-pack to build the WebAssembly module.  
 Status: First published in November 2025; 1.0.0 on crates.io (July 2026). Main maintainer from Sprite Fusion, with three outside contributors. MIT; a paid desktop edition is optional.  
-Tags: Pixel Art  
+Tags: Pixel Art, Image Processing  
 Added: 2026-12-14  
 GitHub: <https://github.com/Hugo-Dz/spritefusion-pixel-snapper>
 
@@ -2018,7 +2018,7 @@ libvips compiled to WebAssembly for browsers, Node.js and Deno: operations are c
 Limits: Memory is capped at 2 GiB.  
 Requires: In browsers it needs SharedArrayBuffer, so pages must be cross-origin isolated with COOP and COEP headers.  
 Status: Still described as early development; single maintainer. MIT, with bundled LGPL-3.0 libraries (libvips, GLib, libheif, libexif).  
-Tags: JavaScript  
+Tags: JavaScript, Image Processing  
 Added: 2026-12-11  
 GitHub: <https://github.com/kleisauke/wasm-vips>
 

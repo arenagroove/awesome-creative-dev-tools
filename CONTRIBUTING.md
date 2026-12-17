@@ -65,6 +65,7 @@ Tags say what a resource works with, makes or is for, so readers can find it by 
 - **JavaScript**: You write, read or get JavaScript with it (libraries, browser code, generated code). Not when Node.js is only needed to run its tooling.
 - **TypeScript**: You write, read or get TypeScript with it.
 - **Python**: You write or script in Python with it (including Blender Python), or it is a Python toolkit you call. Not when Python only runs a helper.
+- **Rust**: You use it as a Rust crate or library. Not when Rust is only the language it is written in.
 - **PHP**: PHP code is what it works on.
 - **CSS**: CSS is a main part of what it uses, teaches or produces.
 - **HTML**: Standalone HTML is a defining output or the material it works from. Not for an HTML report beside the main output.
@@ -101,6 +102,7 @@ Tags say what a resource works with, makes or is for, so readers can find it by 
 - **Generative Art**: Creative coding as an art practice: visual pieces produced by code-driven systems.
 - **Pixel Art**: Creates pixel-art graphics or effects.
 - **Visual Effects**: Creates graphical effects: particles, distortion, lighting, compositing, post-processing, shader effects.
+- **Image Processing**: Edits, converts or repairs existing photographs or raster images, producing raster images, as a main purpose: resizing, colour correction, retouching, format conversion. Not for tracing images into vectors.
 - **Isometric**: Creates or works with isometric visuals.
 - **Physics**: Simulates physical behaviour (bodies, collisions, cloth, mechanisms). Not when the entry says it is not a physics simulator.
 - **Audio**: Generates, synchronises to or analyses sound or music. Not for narration recorded by another tool.
@@ -110,6 +112,7 @@ Tags say what a resource works with, makes or is for, so readers can find it by 
 - **Games**: Builds games or game systems.
 - **Diagrams**: Creates or reads technical, architecture or process diagrams.
 - **Data Visualization**: Charts, maps or other graphics of data.
+- **Maps**: Draws or works with geographic maps or globes as a main output. Such entries keep Data Visualization where they show data.
 - **Explainers**: Explains a topic, system or document to a reader or viewer (explainer videos, explanatory pages, illustrated systems).
 - **Interface Design**: Designs, reviews or improves user interfaces.
 - **Design Systems**: Builds, extracts or keeps a design system: tokens, components, consistency.

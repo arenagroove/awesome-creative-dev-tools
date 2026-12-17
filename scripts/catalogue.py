@@ -54,14 +54,14 @@ FACET_ORDER = [
 # Definitions and inclusion rules are in CONTRIBUTING.md; validate.py rejects any
 # tag not listed here. Discovery sources are not tagged.
 TAG_GROUPS: dict[str, list[str]] = {
-    "Languages": ["JavaScript", "TypeScript", "Python", "PHP", "CSS", "HTML"],
+    "Languages": ["JavaScript", "TypeScript", "Python", "Rust", "PHP", "CSS", "HTML"],
     "Web graphics": ["SVG", "Canvas", "Web Components", "Three.js", "WebGL", "WebGPU", "Shaders"],
     "Motion and video tools": ["GSAP", "Remotion", "HyperFrames", "FFmpeg"],
     "Applications and platforms": ["Blender", "WordPress", "React"],
     "Creative techniques": ["Animation", "Illustration", "Typography", "Procedural Generation",
-                            "Generative Art", "Pixel Art", "Visual Effects", "Isometric",
+                            "Generative Art", "Pixel Art", "Visual Effects", "Image Processing", "Isometric",
                             "Physics", "Audio"],
-    "What it makes": ["Games", "Diagrams", "Data Visualization", "Explainers",
+    "What it makes": ["Games", "Diagrams", "Data Visualization", "Maps", "Explainers",
                       "Interface Design", "Design Systems", "Reference Reconstruction", "CAD"],
     "Development": ["Performance", "Accessibility", "Security", "Testing", "Debugging",
                     "Code Quality", "Documentation"],

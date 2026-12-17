@@ -1673,6 +1673,7 @@
       ],
       "tags": [
         "JavaScript",
+        "Rust",
         "Audio"
       ],
       "description": "Songs written as short JavaScript modules, with mini-notation strings for notes and plain method calls for scales, chord voicings, sampled and synthesised instruments, filters, reverb and sidechain ducking, compiled to a portable JSON score that one Rust engine plays, as WebAssembly in an AudioWorklet or natively as a Rust crate, C library or CLI that renders WAV. Bundles CC0, Unlicense and MIT samples, including a grand piano, orchestral percussion and a drum kit; opt-in community packs without a verified licence are never bundled and trigger warnings on export. Songs loop seamlessly, with an intensity control that fades layers in for games and apps; the browser editor applies edits at the next bar.",
@@ -1879,7 +1880,8 @@
         "CSS",
         "WebGL",
         "Animation",
-        "Data Visualization"
+        "Data Visualization",
+        "Maps"
       ],
       "description": "Dependency-free WebGL globe with a dotted world map, markers and arcs between coordinates, and a flatten value that unrolls it into a flat map. Each marker and arc can expose a CSS anchor and a visibility variable, so HTML labels follow it and hide behind the globe; this needs CSS Anchor Positioning (Chrome and Edge 125+, Firefox 147+, Safari 26+), with no built-in fallback. Motion comes from your own animation loop updating rotation, arc progress or flatten. About 7 KB gzipped.",
       "limits": "The README's quick start still shows the onRender callback removed in version 2. The land map is a fixed low-resolution texture, with no country shapes or GeoJSON.",
@@ -3595,7 +3597,8 @@
       ],
       "tags": [
         "Python",
-        "Data Visualization"
+        "Data Visualization",
+        "Maps"
       ],
       "description": "Open-source GIS that runs in the browser, as a Windows, macOS and Linux desktop app, on Android and iOS, and in Jupyter, with MapLibre, Cesium, Mapbox or ArcGIS rendering, over 1,000 in-browser geoprocessing tools, CityJSON city models, 3D Tiles and I3S scene layers, story maps, print layouts, and editable JSON projects with reactive parameter controls. A Python library, an MCP server and two agent skills author projects; a headless CLI renders a project's inline GeoJSON layers (no basemap or rasters) to PNG, SVG, GeoPDF or an atlas, and diffs projects structurally or pixel by pixel.",
       "limits": null,
@@ -3651,7 +3654,8 @@
         "SVG",
         "Web Components",
         "Animation",
-        "Data Visualization"
+        "Data Visualization",
+        "Maps"
       ],
       "description": "Design studio for stylized maps and animated globes with 21 visual styles, geographic selections, GeoJSON overlays, network connections, and flat-to-sphere transitions. Exports SVG, GLB, PNG, video, GIF, and JSON. Framework-independent embedding is available.",
       "limits": "SVG/GLB cannot preserve every shader or animation.",
@@ -4202,7 +4206,8 @@
       ],
       "tags": [
         "JavaScript",
-        "TypeScript"
+        "TypeScript",
+        "Rust"
       ],
       "description": "Robust 2D polygon Boolean operations (union, intersection, difference, XOR, multi-polygon and clipping), self-intersection repair, and polygon reconstruction from unordered line segments, with configurable snap tolerance and winding rules, and GeoJSON Polygon and MultiPolygon input and output. Tested against an independent exact-predicate oracle and fuzzing.",
       "limits": "Straight-line polygons only, with no offsetting. Maintainer-reported Node.js benchmarks against Clipper2, polygon-clipping and manifold-3d remain independently unverified. Tolerance-based repair can change very small details.",
@@ -5227,9 +5232,11 @@
       "tags": [
         "JavaScript",
         "Python",
+        "Rust",
         "SVG",
         "Generative Art",
-        "Data Visualization"
+        "Data Visualization",
+        "Maps"
       ],
       "description": "Draws pen-and-ink terrain maps from real elevation data: evenly spaced streamlines (Jobard–Lefer) follow the contours of smoothed terrain and break into dashes whose density follows two-scale Lambert shading, so a map reads as hillshading from afar and as line drawing up close. Exports PNG and plotter-ready SVG sized in millimetres, grouped by pen width and ordered to shorten pen-up travel, with freehand and mechanical styles, presets and scriptable documents.",
       "limits": "The roughly 30 m source data limits very small areas.",
@@ -5362,9 +5369,11 @@
       "tags": [
         "JavaScript",
         "Python",
+        "Rust",
         "SVG",
         "Generative Art",
-        "Data Visualization"
+        "Data Visualization",
+        "Maps"
       ],
       "description": "Draws maps of any place from OpenStreetMap data, vector tiles and elevation as plotter-ready SVG in paper millimetres, one group per pen: hatched buildings, stippled parks, waves on water, roads at their real width, contours, depth soundings and single-stroke labels that clear what they cross. A style is a short JavaScript or TypeScript profile, or the same library called from Python, Node or Rust, that builds a graph of data, areas, fills, masks and labels; the Rust engine runs it, so the same style draws the same map everywhere. Projections include web Mercator, UTM, any PROJ string and warps written in the script. Exports one SVG per pen and posters cut into sheets; an experimental mode paints 1-bit bitmaps and terminal text. A remote MCP server lets an agent look up the library, check a style in a sandbox and return a link that the draw.land web editor draws. Pen-and-ink terrain comes from burin-map.",
       "limits": "Map data come from public services (OpenFreeMap, Overpass, Nominatim, AWS terrain tiles). Layers that need Overpass can take minutes or fail. The README does not mention the OpenStreetMap attribution maps need. The web editor is not in this repository. Run by Claude on Windows: a tiles-only profile drew a five-pen SVG in under a second; the built-in postcard style, which also queries Overpass, did not finish within five minutes.",
@@ -5667,6 +5676,7 @@
       ],
       "tags": [
         "Python",
+        "Image Processing",
         "Performance"
       ],
       "description": "Seventeen agent tools over local libvips: probing, thumbnails, conversion with an optional target file size, smart crop, fit and pad, watermarks, avatars, animated GIF/WebP, PDF and SVG rasterising, metadata edits, upload validation and contact sheets; responsive AVIF/WebP/JPEG width sets with a <picture> snippet and JSON manifest; tile pyramids (DeepZoom, Zoomify, Google, IIIF 2/3, pyramidal TIFF); and before/after comparison with RMSE, PSNR and CIEDE2000. Every tool has a dry run and one JSON result shape, refuses to overwrite without a flag and re-opens its outputs before reporting success; the MCP server is generated from the same argument definitions. Reference notes cover writing pyvips, ruby-vips, C and vips CLI code.",
@@ -5823,6 +5833,7 @@
       ],
       "tags": [
         "Python",
+        "Image Processing",
         "Performance"
       ],
       "description": "Deterministic batch preparation of existing photographs for ads, social posts and websites: white balance, levels, automatic converging-vertical correction, detail-weighted crops to Google Ads, Business Profile and LinkedIn sizes, and optional branded cards. A web profile writes AVIF, WebP and JPEG width sets with srcset strings and flags files over a byte budget. Strips metadata and verifies exports; outputs are untagged 8-bit sRGB. JSON overrides allow per-photo reruns, and the agent views small review sheets. report.json records local source paths.",
@@ -5894,7 +5905,8 @@
         "Library"
       ],
       "tags": [
-        "Pixel Art"
+        "Pixel Art",
+        "Image Processing"
       ],
       "description": "Repairs pixel art made by image models, whose pixels vary in size and drift off the grid. It first reduces the image to a palette with seeded k-means, then finds the hidden pixel size from peaks in the horizontal and vertical gradient profiles, places the grid lines on both axes, and redraws each cell in its most common colour, optionally mapped to a fixed hex palette. A Rust command-line tool that also processes whole folders, with a WebAssembly build for the browser.",
       "limits": "Uses one estimated pixel size for both axes, and falls back to a fixed number of segments when it finds no grid.",
@@ -6612,7 +6624,8 @@
         "Library"
       ],
       "tags": [
-        "JavaScript"
+        "JavaScript",
+        "Image Processing"
       ],
       "description": "libvips compiled to WebAssembly for browsers, Node.js and Deno: operations are chained into a pipeline that runs only when written out, streaming the image through in parallel sections instead of holding it whole in memory. Exposes libvips resizing, colour management, compositing, convolution and format conversion with TypeScript declarations; reads and writes JPEG, PNG, WebP, GIF, TIFF and Ultra HDR, with JPEG XL and AVIF/HEIF in separately loaded modules.",
       "limits": "Memory is capped at 2 GiB.",

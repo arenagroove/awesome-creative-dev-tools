@@ -9,6 +9,7 @@ Research history of the archive. Dates are when changes were published to this r
 - Moved repositories: Stickman Video Director, img-auto-parallax and sketch-svg-match link to their new addresses.
 - Website: Recently added and Oldest added show a heading for each day, with how many entries it holds.
 - Website: beside the Updated date, a link to the latest day's new entries. Categories of 25 entries or more list their six most used topic tags (languages left out); each shows the category's entries with that tag, and a second click clears it. Names of other entries in descriptions and labelled lines link to those entries.
+- New tags: Image Processing (libvips-skill, photo-kit, Pixel Snapper and wasm-vips), Maps (burin-map, COBE, draw.land, GeoLibre and Globestudio) and Rust (burin-map, draw.land, Polystrata and Walzer). 368 resources carry tags (1,223 in all, from 51).
 
 ## 16 December 2026
 

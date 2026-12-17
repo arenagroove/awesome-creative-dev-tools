@@ -589,6 +589,11 @@ button:focus-visible {
   row-gap: var(--gap-items);
 }
 
+/* By date added: a day's heading as far from the day before as one category is from the next. */
+.entry:not([hidden]) ~ .day-heading {
+  margin-block-start: calc(var(--gap-blocks) - var(--gap-items));
+}
+
 /* Title and types beside the description from md; one above the other below it. */
 .entry {
   display: grid;

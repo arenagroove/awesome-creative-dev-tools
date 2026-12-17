@@ -191,9 +191,36 @@
 
   // Rendering
 
+  // By date added: a heading above each day, built like a category's, with a count of its entries.
+  const BY_DATE = ["newest", "oldest"];
+  const days = new Map();  // YYYY-MM-DD, or "" where the date is not known → { el, count, entries }
+  for (const entry of entries) {
+    if (!days.has(entry.added)) {
+      const title = Object.assign(document.createElement("h2"), {
+        className: "category-title",
+        textContent: entry.el.querySelector(".entry-added time")?.textContent ?? "Date not known",
+      });
+      const count = Object.assign(document.createElement("p"), { className: "count" });
+      const el = Object.assign(document.createElement("li"), { className: "category-heading day-heading" });
+      el.setAttribute("role", "presentation");
+      el.append(title, count);
+      days.set(entry.added, { el, count, entries: [] });
+    }
+    days.get(entry.added).entries.push(entry);
+  }
+
   const placeEntries = () => {
+    for (const day of days.values()) day.el.remove();
     if (state.sort in ORDERS) {
-      dom.flatList.append(...ORDERS[state.sort].map((entry) => entry.el));
+      const dated = BY_DATE.includes(state.sort);
+      let previous = null;
+      const items = [];
+      for (const entry of ORDERS[state.sort]) {
+        if (dated && entry.added !== previous) items.push(days.get(entry.added).el);
+        previous = entry.added;
+        items.push(entry.el);
+      }
+      dom.flatList.append(...items);
     } else {
       // Restore source order; appending in document order rebuilds each list.
       for (const entry of entries) entry.home.append(entry.el);
@@ -219,6 +246,12 @@
       section.hidden = flat || shown === 0;
       const count = section.querySelector(".category-heading .count");
       if (count) count.textContent = shown === all ? plural(all, "entry", "entries") : `${shown} of ${all} entries`;
+    }
+    for (const day of days.values()) {
+      const all = day.entries.length;
+      const shown = day.entries.filter((entry) => !entry.el.hidden).length;
+      day.el.hidden = shown === 0;
+      day.count.textContent = shown === all ? plural(all, "entry", "entries") : `${shown} of ${all} entries`;
     }
     dom.flat.hidden = !flat || visible === 0;
     dom.empty.hidden = visible > 0;

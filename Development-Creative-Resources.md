@@ -400,7 +400,7 @@ Produces illustrated narrative and explanatory videos with storyboard approval, 
 Requires: Demonstrated workflows depend on image-generation and voice tools.  
 Tags: Animation, Illustration, Explainers  
 Added: 2026-11-27  
-GitHub: <https://github.com/kaomei/stickman-video-director>
+GitHub: <https://github.com/doorlessai/stickman-video-director>
 
 **TiXL** · `Desktop application + realtime motion graphics toolkit`  
 Open-source node-based tool, formerly Tooll3, for realtime motion graphics and audio-reactive visuals, combining procedural operator graphs, keyframe timelines, HLSL fragment and compute shaders, physically based rendering, MIDI, OSC and video input, and C# operators, with export as standalone executables.  
@@ -650,7 +650,7 @@ Limits: Estimated depth is not reconstructed 3D geometry, and device performance
 Requires: Model downloads range from 5 to 67 MB; advanced browser capabilities require a secure context.  
 Tags: TypeScript, Web Components, WebGPU, Animation, Visual Effects  
 Added: 2026-12-02  
-GitHub: <https://github.com/antfu/img-auto-parallax>
+GitHub: <https://github.com/made-in-common/img-auto-parallax>
 
 **Isometric Game Agent Skills** · `Skill collection + Canvas2D toolkit`  
 Creates isometric interactive environments with procedural terrain, tilemaps, sprite atlases, depth sorting, occlusion, pathfinding, and camera controls; includes a dependency-free renderer and tested grid utilities.  
@@ -1901,7 +1901,7 @@ Requires: Runs in browsers and Node.js without runtime dependencies.
 Status: First released December 2026 (0.1.0); single maintainer.  
 Tags: JavaScript, TypeScript  
 Added: 2026-12-11  
-GitHub: <https://github.com/antfu/sketch-svg-match>
+GitHub: <https://github.com/made-in-common/sketch-svg-match>
 
 **Spotkit** · `Skill`  
 Produces editable SVG spot illustrations from 12 defined layouts, with a design specification, examples, and validation scripts for consistent illustration sets.  
@@ -2126,15 +2126,6 @@ Requires: Full multi-agent audits may be resource-intensive, and untrusted code 
 Tags: Security, Code Quality  
 Added: 2026-12-02  
 GitHub: <https://github.com/cloudflare/security-audit-skill>
-
-**code-graph** · `CLI + MCP server + skill + local dashboard`  
-Static code indexing and dependency analysis for PHP, JavaScript, and WordPress hooks, with call graphs, change-impact analysis, test selection, SQLite indexing, and offline HTML reports. Writes a local cache; use a working copy of protected archives.  
-Limits: Dynamic PHP resolution is limited.  
-Requires: Core analysis needs no LLM.  
-Status: FSL-1.1-MIT license.  
-Tags: JavaScript, PHP, WordPress, Testing, Code Quality  
-Added: 2026-11-29  
-GitHub: <https://github.com/dagoSte/code-graph>
 
 **CodeSight** · `CLI tool + MCP server`  
 Maps codebase architecture, dependencies, routes, and components into compact agent-readable context; offers a local HTML report and MCP tools. Writes generated documentation, so run on a working copy for read-only archives.  

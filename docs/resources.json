@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 388,
+    "resources": 387,
     "categories": 11,
     "discovery_sources": 14
   },
@@ -65,7 +65,7 @@
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 54
+      "count": 53
     },
     {
       "id": "wordpress-development",
@@ -1249,7 +1249,7 @@
     {
       "id": "stickman-video-director",
       "name": "Stickman Video Director",
-      "url": "https://github.com/kaomei/stickman-video-director",
+      "url": "https://github.com/doorlessai/stickman-video-director",
       "kind": "resource",
       "category": "Video & Motion Production",
       "category_id": "video--motion-production",
@@ -1268,7 +1268,7 @@
       "requires": "Demonstrated workflows depend on image-generation and voice tools.",
       "status": null,
       "added": "2026-11-27",
-      "listed": "2026-11-29",
+      "listed": "2026-12-17",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stickman-video-director"
     },
     {
@@ -2075,7 +2075,7 @@
     {
       "id": "img-auto-parallax",
       "name": "img-auto-parallax",
-      "url": "https://github.com/antfu/img-auto-parallax",
+      "url": "https://github.com/made-in-common/img-auto-parallax",
       "kind": "resource",
       "category": "Web Animation & Interactive Experiences",
       "category_id": "web-animation--interactive-experiences",
@@ -2095,7 +2095,7 @@
       "requires": "Model downloads range from 5 to 67 MB; advanced browser capabilities require a secure context.",
       "status": null,
       "added": "2026-12-02",
-      "listed": "2026-12-02",
+      "listed": "2026-12-17",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#img-auto-parallax"
     },
     {
@@ -6191,7 +6191,7 @@
     {
       "id": "sketch-svg-match",
       "name": "sketch-svg-match",
-      "url": "https://github.com/antfu/sketch-svg-match",
+      "url": "https://github.com/made-in-common/sketch-svg-match",
       "kind": "resource",
       "category": "Design & Visual Effects",
       "category_id": "design--visual-effects",
@@ -6208,7 +6208,7 @@
       "requires": "Runs in browsers and Node.js without runtime dependencies.",
       "status": "First released December 2026 (0.1.0); single maintainer.",
       "added": "2026-12-11",
-      "listed": "2026-12-11",
+      "listed": "2026-12-17",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sketch-svg-match"
     },
     {
@@ -6956,35 +6956,6 @@
       "added": "2026-12-02",
       "listed": "2026-12-02",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cloudflare-security-audit-skill"
-    },
-    {
-      "id": "code-graph",
-      "name": "code-graph",
-      "url": "https://github.com/dagoSte/code-graph",
-      "kind": "resource",
-      "category": "Software Development & Code Quality",
-      "category_id": "software-development--code-quality",
-      "type": "CLI + MCP server + skill + local dashboard",
-      "facets": [
-        "Skill",
-        "MCP server",
-        "CLI",
-        "Application"
-      ],
-      "tags": [
-        "JavaScript",
-        "PHP",
-        "WordPress",
-        "Testing",
-        "Code Quality"
-      ],
-      "description": "Static code indexing and dependency analysis for PHP, JavaScript, and WordPress hooks, with call graphs, change-impact analysis, test selection, SQLite indexing, and offline HTML reports. Writes a local cache; use a working copy of protected archives.",
-      "limits": "Dynamic PHP resolution is limited.",
-      "requires": "Core analysis needs no LLM.",
-      "status": "FSL-1.1-MIT license.",
-      "added": "2026-11-29",
-      "listed": "2026-11-29",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#code-graph"
     },
     {
       "id": "codesight",

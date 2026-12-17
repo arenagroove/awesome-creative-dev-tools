@@ -5,6 +5,9 @@ Research history of the archive. Dates are when changes were published to this r
 ## 17 December 2026
 
 - 4 new resources, now 388 in 11 categories: Blender Anything, EveryInfra SEO Skills, Research Toolkit and Yanshi. 369 resources carry tags (1,215 in all, from 48).
+- code-graph is removed (its repository no longer exists), now 387 resources. 368 resources carry tags (1,210 in all, from 48).
+- Moved repositories: Stickman Video Director, img-auto-parallax and sketch-svg-match link to their new addresses.
+- Website: Recently added and Oldest added show a heading for each day, with how many entries it holds.
 
 ## 16 December 2026
 

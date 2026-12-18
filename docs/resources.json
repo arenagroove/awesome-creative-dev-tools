@@ -5436,20 +5436,22 @@
       "kind": "resource",
       "category": "Design & Visual Effects",
       "category_id": "design--visual-effects",
-      "type": "CLI + MCP server",
+      "type": "CLI + MCP server + skill + Claude plugin",
       "facets": [
+        "Skill",
         "MCP server",
-        "CLI"
+        "CLI",
+        "Plugin"
       ],
       "tags": [
         "Typography",
         "Design Systems",
         "Accessibility"
       ],
-      "description": "Scans live websites to extract design tokens, typography, layouts, responsive behavior, and motion; exports DTCG tokens, Tailwind themes, and Figma variables, with accessibility and visual-diff checks via CLI or MCP.",
-      "limits": null,
-      "requires": null,
-      "status": null,
+      "description": "Reads a live website's design system in headless Chromium: the computed styles of up to 5,000 elements are grouped into colours, typography, spacing, radii, shadows, gradients, breakpoints, layout grids, motion and reusable components, with WCAG contrast for every text and background pair. Writes DTCG-style tokens, CSS variables, Tailwind and shadcn themes, Figma variables, a DESIGN.md-style Markdown file, typed React component stubs and an HTML preview. Options add dark mode, hover and focus states, four breakpoints and animations recorded while the page runs; a whole-site mode merges several pages into one system, ranking each token by the share of pages that use it. Other commands check local tokens for drift against a live site, compare two sites, score a clone against the original and generate a Next.js starter. An MCP server, an agent skill and a Claude Code plugin run the same extraction.",
+      "limits": "Reads rendered pages, not screenshots. Dimension and duration tokens are CSS strings, not the typed values DTCG 2025.10 uses, as the README notes.",
+      "requires": "Node.js 20+ and Playwright's Chromium (about 150 MB) or an installed Chrome. Extraction needs no account or key; the optional `--smart` classification uses your own model API key, and the README promotes sponsored model providers for it. Checking a page against a brand stored on designlang.app sends measurements to the maintainer's service, whose fix suggestions need a paid plan.",
+      "status": "Single main maintainer since April 2026, with very frequent releases (npm 13.4.1, November 2026). MIT.",
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#design-extract-designlang"

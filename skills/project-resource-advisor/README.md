@@ -20,7 +20,7 @@ The assessment is read-only. The skill does not install anything, run third-part
 
 ## What to expect
 
-- **Cost.** Every run reads the whole archive, about 140 KB (roughly 35,000–40,000 tokens), and then the original repositories of its shortlist. In an initial blind comparison on two of the curator's projects, runs with the skill used 31% and 62% more tokens than the same assessment without it.
+- **Cost.** Every run reads the whole archive, which grows with each update: about 270 KB (roughly 70,000 tokens) in December 2026. It then reads the original repositories of its shortlist. In an initial blind comparison on two of the curator's projects, runs with the skill used 31% and 62% more tokens than the same assessment without it; the archive was then about half its present size.
 - **Value.** On one project, a WordPress theme in development, the skill found specific, relevant techniques inside archived resources that ordinary research did not. On the other, a finished WebGL piece, it found nothing new. The two runs of each comparison had similar but not identical conditions, and two comparisons do not show that the skill consistently outperforms ordinary research.
 - **Evidence.** Archive descriptions summarise each project's documentation and are not test results. The skill's recommendations are not runtime-tested unless its report says so. Inclusion in the archive is not a security endorsement.
 

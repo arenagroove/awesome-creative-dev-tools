@@ -2731,9 +2731,9 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Design Extract (designlang)",
-     "description": "Scans live websites to extract design tokens, typography, layouts, responsive behavior, and motion; exports DTCG tokens, Tailwind themes, and Figma variables, with accessibility and visual-diff checks via CLI or MCP.",
+     "description": "Reads a live website's design system in headless Chromium: the computed styles of up to 5,000 elements are grouped into colours, typography, spacing, radii, shadows, gradients, breakpoints, layout grids, motion and reusable components, with WCAG contrast for every text and background pair. Writes DTCG-style tokens, CSS variables, Tailwind and shadcn themes, Figma variables, a DESIGN.md-style Markdown file, typed React component stubs and an HTML preview. Options add dark mode, hover and focus states, four breakpoints and animations recorded while the page runs; a whole-site mode merges several pages into one system, ranking each token by the share of pages that use it. Other commands check local tokens for drift against a live site, compare two sites, score a clone against the original and generate a Next.js starter. An MCP server, an agent skill and a Claude Code plugin run the same extraction. Limits: Reads rendered pages, not screenshots. Dimension and duration tokens are CSS strings, not the typed values DTCG 2025.10 uses, as the README notes. Requires: Node.js 20+ and Playwright's Chromium (about 150 MB) or an installed Chrome. Extraction needs no account or key; the optional `--smart` classification uses your own model API key, and the README promotes sponsored model providers for it. Checking a page against a brand stored on designlang.app sends measurements to the maintainer's service, whose fix suggestions need a paid plan. Status: Single main maintainer since April 2026, with very frequent releases (npm 13.4.1, November 2026). MIT.",
      "url": "https://github.com/Manavarya09/design-extract",
-     "keywords": "CLI + MCP server, Typography, Design Systems, Accessibility",
+     "keywords": "CLI + MCP server + skill + Claude plugin, Typography, Design Systems, Accessibility",
      "codeRepository": "https://github.com/Manavarya09/design-extract"
     }
    },
@@ -5453,11 +5453,11 @@
 <div class="filter-group" role="group" aria-labelledby="filter_type_label">
 <p class="label" id="filter_type_label">Type</p>
 <div class="chip-list">
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill">Skill <span class="chip-count">181</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill">Skill <span class="chip-count">182</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill collection">Skill collection <span class="chip-count">92</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="MCP server">MCP server <span class="chip-count">71</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="CLI">CLI <span class="chip-count">114</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Plugin">Plugin <span class="chip-count">43</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Plugin">Plugin <span class="chip-count">44</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Application">Application <span class="chip-count">59</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Library">Library <span class="chip-count">83</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Framework">Framework <span class="chip-count">16</span></label>
@@ -8423,14 +8423,17 @@
 <p class="entry-links"><a href="https://github.com/appautomaton/delineate"><span class="visually-hidden">GitHub: </span>github.com/appautomaton/delineate</a> <a class="entry-copy" href="#delineate"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Delineate</span></a></p>
 </div>
 </li>
-<li class="entry" id="design-extract-designlang" data-category="design--visual-effects" data-facets="MCP server|CLI" data-tags="Typography|Design Systems|Accessibility" data-added="2026-11-20" data-listed="2026-11-29">
+<li class="entry" id="design-extract-designlang" data-category="design--visual-effects" data-facets="Skill|MCP server|CLI|Plugin" data-tags="Typography|Design Systems|Accessibility" data-added="2026-11-20" data-listed="2026-11-29">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/Manavarya09/design-extract">Design Extract (designlang)</a></h3>
-<p class="entry-type"><span class="visually-hidden">Type: </span>CLI + MCP server</p>
+<p class="entry-type"><span class="visually-hidden">Type: </span>CLI + MCP server + skill + Claude plugin</p>
 <p class="entry-added">Added <time datetime="2026-11-20">20 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Scans live websites to extract design tokens, typography, layouts, responsive behavior, and motion; exports DTCG tokens, Tailwind themes, and Figma variables, with accessibility and visual-diff checks via CLI or MCP.</p>
+<p class="entry-description">Reads a live website&#x27;s design system in headless Chromium: the computed styles of up to 5,000 elements are grouped into colours, typography, spacing, radii, shadows, gradients, breakpoints, layout grids, motion and reusable components, with WCAG contrast for every text and background pair. Writes DTCG-style tokens, CSS variables, Tailwind and shadcn themes, Figma variables, a DESIGN.md-style Markdown file, typed React component stubs and an HTML preview. Options add dark mode, hover and focus states, four breakpoints and animations recorded while the page runs; a whole-site mode merges several pages into one system, ranking each token by the share of pages that use it. Other commands check local tokens for drift against a live site, compare two sites, score a clone against the original and generate a Next.js starter. An MCP server, an agent skill and a Claude Code plugin run the same extraction.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Reads rendered pages, not screenshots. Dimension and duration tokens are CSS strings, not the typed values DTCG 2025.10 uses, as the README notes.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Node.js 20+ and Playwright&#x27;s Chromium (about 150 MB) or an installed Chrome. Extraction needs no account or key; the optional `--smart` classification uses your own model API key, and the README promotes sponsored model providers for it. Checking a page against a brand stored on designlang.app sends measurements to the maintainer&#x27;s service, whose fix suggestions need a paid plan.</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Single main maintainer since April 2026, with very frequent releases (npm 13.4.1, November 2026). MIT.</p>
 <p class="entry-tags"><span class="visually-hidden">Tags: </span>Typography, Design Systems, Accessibility</p>
 <p class="entry-links"><a href="https://github.com/Manavarya09/design-extract"><span class="visually-hidden">GitHub: </span>github.com/Manavarya09/design-extract</a> <a class="entry-copy" href="#design-extract-designlang"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Design Extract (designlang)</span></a></p>
 </div>

@@ -6,6 +6,8 @@ Research history of the archive. Dates are when changes were published to this r
 
 - 8 new resources, now 395 in 11 categories: FFmate, HDRify, Nudeps, Paper Shaders, Pele, Phoria2, PureJsImage and x18n. 376 resources carry tags (1,243 in all, from 51).
 - 2 new resources, now 397 in 11 categories: app-design-md and WeedsJS. 378 resources carry tags (1,251 in all, from 51).
+- Design Extract (designlang) is checked against its current source and corrected: it now also ships an agent skill and a Claude Code plugin, and the entry describes its whole-site mode, its requirements, its optional paid services and its limits. Tags and Added date unchanged.
+- [Project Resource Advisor](skills/project-resource-advisor/): its README gives the archive's current size, about 270 KB (roughly 70,000 tokens).
 
 ## 17 December 2026
 

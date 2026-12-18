@@ -1670,8 +1670,11 @@ Tags: SVG, WebGL, Animation, Illustration, Procedural Generation, Generative Art
 Added: 2026-11-30  
 GitHub: <https://github.com/appautomaton/delineate>
 
-**Design Extract (designlang)** · `CLI + MCP server`  
-Scans live websites to extract design tokens, typography, layouts, responsive behavior, and motion; exports DTCG tokens, Tailwind themes, and Figma variables, with accessibility and visual-diff checks via CLI or MCP.  
+**Design Extract (designlang)** · `CLI + MCP server + skill + Claude plugin`  
+Reads a live website's design system in headless Chromium: the computed styles of up to 5,000 elements are grouped into colours, typography, spacing, radii, shadows, gradients, breakpoints, layout grids, motion and reusable components, with WCAG contrast for every text and background pair. Writes DTCG-style tokens, CSS variables, Tailwind and shadcn themes, Figma variables, a DESIGN.md-style Markdown file, typed React component stubs and an HTML preview. Options add dark mode, hover and focus states, four breakpoints and animations recorded while the page runs; a whole-site mode merges several pages into one system, ranking each token by the share of pages that use it. Other commands check local tokens for drift against a live site, compare two sites, score a clone against the original and generate a Next.js starter. An MCP server, an agent skill and a Claude Code plugin run the same extraction.  
+Limits: Reads rendered pages, not screenshots. Dimension and duration tokens are CSS strings, not the typed values DTCG 2025.10 uses, as the README notes.  
+Requires: Node.js 20+ and Playwright's Chromium (about 150 MB) or an installed Chrome. Extraction needs no account or key; the optional `--smart` classification uses your own model API key, and the README promotes sponsored model providers for it. Checking a page against a brand stored on designlang.app sends measurements to the maintainer's service, whose fix suggestions need a paid plan.  
+Status: Single main maintainer since April 2026, with very frequent releases (npm 13.4.1, November 2026). MIT.  
 Tags: Typography, Design Systems, Accessibility  
 Added: 2026-11-20  
 GitHub: <https://github.com/Manavarya09/design-extract>

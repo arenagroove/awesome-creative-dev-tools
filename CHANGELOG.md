@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 18 December 2026
+
+- 8 new resources, now 395 in 11 categories: FFmate, HDRify, Nudeps, Paper Shaders, Pele, Phoria2, PureJsImage and x18n. 376 resources carry tags (1,243 in all, from 51).
+
 ## 17 December 2026
 
 - 4 new resources, now 388 in 11 categories: Blender Anything, EveryInfra SEO Skills, Research Toolkit and Yanshi. 369 resources carry tags (1,215 in all, from 48).

@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 387,
+    "resources": 395,
     "categories": 11,
     "discovery_sources": 14
   },
@@ -35,7 +35,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 53
+      "count": 54
     },
     {
       "id": "audio--sound-design",
@@ -55,17 +55,17 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 80
+      "count": 81
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 62
+      "count": 65
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 53
+      "count": 55
     },
     {
       "id": "wordpress-development",
@@ -80,7 +80,7 @@
     {
       "id": "research-learning--communication",
       "name": "Research, Learning & Communication",
-      "count": 19
+      "count": 20
     },
     {
       "id": "skill-collections--creative-workspaces",
@@ -478,6 +478,29 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#effectcraft"
+    },
+    {
+      "id": "ffmate",
+      "name": "FFmate",
+      "url": "https://github.com/welovemedia/ffmate",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Media processing server + REST API + MCP server + web UI",
+      "facets": [
+        "MCP server",
+        "Library"
+      ],
+      "tags": [
+        "FFmpeg"
+      ],
+      "description": "Automation layer on FFmpeg. A REST API, web UI and MCP server queue transcoding tasks by priority with retries, presets, wildcards in paths and commands, watchfolders, webhooks and pre- and post-processing commands. Tasks persist in SQLite. Several instances can share PostgreSQL as a cluster, with labels deciding which machine takes which task.",
+      "limits": "The server listens on all interfaces without authentication unless basic auth or API keys are set up, and pre- and post-processing run arbitrary commands, so it should not be reachable from untrusted networks. Anonymous telemetry is on by default (`--send-telemetry=false` turns it off).",
+      "requires": "FFmpeg. Builds for Windows, macOS and Linux, plus Docker.",
+      "status": "AGPL-3.0.",
+      "added": "2026-12-18",
+      "listed": "2026-12-18",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ffmate"
     },
     {
       "id": "ffmpeg-cheatsheet-for-video-automation",
@@ -4194,6 +4217,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#papercraft"
     },
     {
+      "id": "phoria2",
+      "name": "Phoria2",
+      "url": "https://github.com/kevinroast/phoria2",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "WebGL 2 3D library + Web Component + skill",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Web Components",
+        "WebGL",
+        "Data Visualization"
+      ],
+      "description": "Small 3D library for business visuals such as charts, labelled scenes, diagrams, dashboards, floor plans and product viewers. Its own WebGL 2 renderer has PBR materials, shadows, instancing, labels, picking, particles, glTF, STL, OBJ and Gaussian-splat loading, and short GLSL hooks inside its shaders. Views redraw only when something changes, and many views can share one context. Option checks name the fix. A Claude plugin skill ships a check script and JSON schemas for scenes and charts.",
+      "limits": null,
+      "requires": null,
+      "status": "Started October 2026 as a successor to Phoria, with frequent releases. MIT.",
+      "added": "2026-12-18",
+      "listed": "2026-12-18",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#phoria2"
+    },
+    {
       "id": "polystrata",
       "name": "Polystrata",
       "url": "https://github.com/pboyer/polystrata",
@@ -5564,6 +5613,30 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hairline"
     },
     {
+      "id": "hdrify",
+      "name": "HDRify",
+      "url": "https://github.com/bhouston/hdrify",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "TypeScript library + CLI + VS Code extension",
+      "facets": [
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Image Processing"
+      ],
+      "description": "Reads and writes EXR, Radiance HDR and Ultra HDR / Adobe gain-map JPEG images in pure TypeScript for Node.js, browsers and web workers, with all major EXR compressions and four tone mappers. The CLI converts, inspects and tone-maps to PNG, WebP or JPEG. A React package and a VS Code viewer are included.",
+      "limits": null,
+      "requires": null,
+      "status": "MIT.",
+      "added": "2026-12-18",
+      "listed": "2026-12-18",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hdrify"
+    },
+    {
       "id": "ibelick-skills",
       "name": "ibelick Skills",
       "url": "https://github.com/ibelick/skills",
@@ -5789,6 +5862,32 @@
       "added": "2026-12-14",
       "listed": "2026-12-14",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#mesh-avatar-studio"
+    },
+    {
+      "id": "paper-shaders",
+      "name": "Paper Shaders",
+      "url": "https://github.com/paper-design/shaders",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "WebGL shader library + React components",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "WebGL",
+        "Shaders",
+        "React",
+        "Visual Effects"
+      ],
+      "description": "Thirty ready-made WebGL 2 shaders for backgrounds and image effects, including mesh gradients, grain, halftone, dithering, liquid metal, god rays, water, Voronoi and noise. They come as a zero-dependency vanilla package and as React components.",
+      "limits": "Breaking changes ship under 0.0.x versions, so versions should be pinned.",
+      "requires": null,
+      "status": "Apache-2.0; commercial use without attribution.",
+      "added": "2026-12-18",
+      "listed": "2026-12-18",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#paper-shaders"
     },
     {
       "id": "paper-unfold-mesh",
@@ -6076,6 +6175,29 @@
       "added": "2026-12-07",
       "listed": "2026-12-07",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#projection-mapper"
+    },
+    {
+      "id": "purejsimage",
+      "name": "PureJsImage",
+      "url": "https://github.com/PureJsImage/PureJsImage",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "TypeScript image library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Image Processing"
+      ],
+      "description": "Image processing for Node.js and browsers in TypeScript with no runtime dependencies. It opens, resizes, crops, converts and writes JPEG, PNG, WebP, AVIF, JPEG XL, GIF, TIFF and other formats, and reads over a hundred scientific and geographic raster formats. Some formats are processed by rows, strips or tiles to limit memory. Optional WebAssembly speeds up selected codecs and downscaling.",
+      "limits": "Per the project's own benchmark, Sharp is faster where native binaries work. Lossy JPEG XL animation writing is experimental. Low-memory processing applies only to some formats.",
+      "requires": "Node.js 22 or later, or a modern browser.",
+      "status": "Pre-1.0 (0.26), frequent releases. MIT.",
+      "added": "2026-12-18",
+      "listed": "2026-12-18",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#purejsimage"
     },
     {
       "id": "rekix",
@@ -7428,6 +7550,29 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#modern-web-guidance"
     },
     {
+      "id": "nudeps",
+      "name": "Nudeps",
+      "url": "https://github.com/nudeps/nudeps",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI + import map generator + skill",
+      "facets": [
+        "Skill",
+        "CLI"
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "description": "Bundler-free dependency management: copies the client-side part of npm dependencies to a local folder and generates an import map, so plain specifiers like `import x from \"x\"` work in the browser without a build step. Granular cache busting per module; handles dynamic `import()`, `import.meta.resolve()`, local and Git dependencies and npm aliases. Includes a SKILL.md for coding agents.",
+      "limits": "Setup adds `dependencies` and `prepare` scripts to package.json, so every npm install or uninstall regenerates the map. CommonJS support is experimental and needs a small client-side shim. On Windows, directory links are created as junctions; no Windows test run was found.",
+      "requires": null,
+      "status": "Pre-1.0 (0.4.4). MIT.",
+      "added": "2026-12-18",
+      "listed": "2026-12-18",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#nudeps"
+    },
+    {
       "id": "peter-fox-agent-skills",
       "name": "Peter Fox Agent Skills",
       "url": "https://github.com/peterfox/agent-skills",
@@ -7960,6 +8105,31 @@
       "added": "2026-12-01",
       "listed": "2026-12-01",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#workflow-verification-skills"
+    },
+    {
+      "id": "x18n",
+      "name": "x18n",
+      "url": "https://github.com/x18n-dev/x18n",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI + language server + editor extensions + skills",
+      "facets": [
+        "Skill collection",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "TypeScript",
+        "Code Quality"
+      ],
+      "description": "Framework-agnostic i18n toolkit and successor to i18n-ally. It detects over 45 frameworks and reads JSON, YAML, PO, Fluent, PHP and other locale formats. It lints missing, unused and invalid keys, placeholder mismatches and stale translations, extracts hard-coded strings, and searches by text. Its CLI gives JSON output for CI and agents, with a language server, VS Code and Zed extensions and three skills.",
+      "limits": "PHP support is a gettext preset that must be enabled by hand. WordPress functions such as `_e` and `esc_html__`, its language-file layout, and Polylang or ACF strings are not covered without custom configuration.",
+      "requires": "Optional AI translation needs a model provider or the Vercel AI Gateway.",
+      "status": "Pre-1.0 (0.2), started October 2026. Install `@x18n/cli`; the npm package `x18n` is unrelated. MIT.",
+      "added": "2026-12-18",
+      "listed": "2026-12-18",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#x18n"
     },
     {
       "id": "xdebug-mcp",
@@ -9444,6 +9614,30 @@
       "added": "2026-12-03",
       "listed": "2026-12-03",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#openhop"
+    },
+    {
+      "id": "pele",
+      "name": "Pele",
+      "url": "https://github.com/obsidianmd/pele",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "TypeScript library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "SVG",
+        "Diagrams"
+      ],
+      "description": "Renders Mermaid diagrams to SVG synchronously with no runtime dependencies and no browser needed, so diagrams can be rendered in a build step or on a server. Colours and fonts come from CSS variables, diagram types can be loaded one at a time, and in a browser `mount()` adapts the layout to its container.",
+      "limits": "Targets Mermaid 12.1.0 syntax with its own layout and visual style, so output differs from Mermaid's.",
+      "requires": null,
+      "status": "MIT.",
+      "added": "2026-12-18",
+      "listed": "2026-12-18",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pele"
     },
     {
       "id": "rederive",

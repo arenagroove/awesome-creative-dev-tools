@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-17"
+updated: "2026-12-18"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 17 December 2026
+**Last updated:** 18 December 2026
 
 ## Contents
 
@@ -171,6 +171,15 @@ Status: Experimental.
 Tags: Animation, Visual Effects  
 Added: 2026-11-26  
 GitHub: <https://github.com/storytold/effectcraft>
+
+**FFmate** · `Media processing server + REST API + MCP server + web UI`  
+Automation layer on FFmpeg. A REST API, web UI and MCP server queue transcoding tasks by priority with retries, presets, wildcards in paths and commands, watchfolders, webhooks and pre- and post-processing commands. Tasks persist in SQLite. Several instances can share PostgreSQL as a cluster, with labels deciding which machine takes which task.  
+Limits: The server listens on all interfaces without authentication unless basic auth or API keys are set up, and pre- and post-processing run arbitrary commands, so it should not be reachable from untrusted networks. Anonymous telemetry is on by default (`--send-telemetry=false` turns it off).  
+Requires: FFmpeg. Builds for Windows, macOS and Linux, plus Docker.  
+Status: AGPL-3.0.  
+Tags: FFmpeg  
+Added: 2026-12-18  
+GitHub: <https://github.com/welovemedia/ffmate>
 
 **FFmpeg Cheatsheet for Video Automation** · `Technical reference`  
 Categorized FFmpeg command examples and explanations for media processing and automated video workflows, with links to official documentation.  
@@ -1288,6 +1297,13 @@ Tags: Procedural Generation, Games
 Added: 2026-11-26  
 GitHub: <https://github.com/xikhar/papercraft>
 
+**Phoria2** · `WebGL 2 3D library + Web Component + skill`  
+Small 3D library for business visuals such as charts, labelled scenes, diagrams, dashboards, floor plans and product viewers. Its own WebGL 2 renderer has PBR materials, shadows, instancing, labels, picking, particles, glTF, STL, OBJ and Gaussian-splat loading, and short GLSL hooks inside its shaders. Views redraw only when something changes, and many views can share one context. Option checks name the fix. A Claude plugin skill ships a check script and JSON schemas for scenes and charts.  
+Status: Started October 2026 as a successor to Phoria, with frequent releases. MIT.  
+Tags: JavaScript, Web Components, WebGL, Data Visualization  
+Added: 2026-12-18  
+GitHub: <https://github.com/kevinroast/phoria2>
+
 **Polystrata** · `TypeScript library + Rust crate`  
 Robust 2D polygon Boolean operations (union, intersection, difference, XOR, multi-polygon and clipping), self-intersection repair, and polygon reconstruction from unordered line segments, with configurable snap tolerance and winding rules, and GeoJSON Polygon and MultiPolygon input and output. Tested against an independent exact-predicate oracle and fuzzing.  
 Limits: Straight-line polygons only, with no offsetting. Maintainer-reported Node.js benchmarks against Clipper2, polygon-clipping and manifold-3d remain independently unverified. Tolerance-based repair can change very small details.  
@@ -1702,6 +1718,13 @@ Tags: JavaScript, SVG, Animation, Illustration, Isometric
 Added: 2026-11-30  
 GitHub: <https://github.com/lucasmarkes/hairline>
 
+**HDRify** · `TypeScript library + CLI + VS Code extension`  
+Reads and writes EXR, Radiance HDR and Ultra HDR / Adobe gain-map JPEG images in pure TypeScript for Node.js, browsers and web workers, with all major EXR compressions and four tone mappers. The CLI converts, inspects and tone-maps to PNG, WebP or JPEG. A React package and a VS Code viewer are included.  
+Status: MIT.  
+Tags: TypeScript, Image Processing  
+Added: 2026-12-18  
+GitHub: <https://github.com/bhouston/hdrify>
+
 **ibelick Skills** · `Skill collection`  
 Interface and creative-production skills for software photography, demonstration films, dimensionally consistent device frames, component exploration, and visual reference analysis. Includes camera and composition guidance.  
 Limits: Primarily implementation instructions rather than a rendering engine, with photographic realism dependent on the agent’s implementation.  
@@ -1770,6 +1793,14 @@ Status: First commit October 2026; one main maintainer, with many commits co-aut
 Tags: JavaScript, Web Components, WebGL, Animation, Illustration  
 Added: 2026-12-14  
 GitHub: <https://github.com/shinshin86/mesh-avatar-studio>
+
+**Paper Shaders** · `WebGL shader library + React components`  
+Thirty ready-made WebGL 2 shaders for backgrounds and image effects, including mesh gradients, grain, halftone, dithering, liquid metal, god rays, water, Voronoi and noise. They come as a zero-dependency vanilla package and as React components.  
+Limits: Breaking changes ship under 0.0.x versions, so versions should be pinned.  
+Status: Apache-2.0; commercial use without attribution.  
+Tags: TypeScript, WebGL, Shaders, React, Visual Effects  
+Added: 2026-12-18  
+GitHub: <https://github.com/paper-design/shaders>
 
 **Paper Unfold Mesh** · `Skill + Canvas animation implementation`  
 Procedural paper that unfolds from crumpled balls, accordions, folded notes and scrolls, frame by frame, in Canvas 2D: triangulated sheets, crease fields, perspective projection, depth-sorted facets, affine per-triangle texture mapping, separate shading buffers, torn edges and seeded stop-motion jitter. The reference implementation is a nine-scene HyperFrames composition timed by a paused GSAP timeline; seven scenes are procedural, and two play frames from an image model. Production notes cover seams and shading.  
@@ -1859,6 +1890,15 @@ Status: Built for a single show in October 2026. Demo content is themed on Batma
 Tags: WebGL, Visual Effects  
 Added: 2026-12-07  
 GitHub: <https://github.com/AlixzanderDC/projection-mapper>
+
+**PureJsImage** · `TypeScript image library`  
+Image processing for Node.js and browsers in TypeScript with no runtime dependencies. It opens, resizes, crops, converts and writes JPEG, PNG, WebP, AVIF, JPEG XL, GIF, TIFF and other formats, and reads over a hundred scientific and geographic raster formats. Some formats are processed by rows, strips or tiles to limit memory. Optional WebAssembly speeds up selected codecs and downscaling.  
+Limits: Per the project's own benchmark, Sharp is faster where native binaries work. Lossy JPEG XL animation writing is experimental. Low-memory processing applies only to some formats.  
+Requires: Node.js 22 or later, or a modern browser.  
+Status: Pre-1.0 (0.26), frequent releases. MIT.  
+Tags: TypeScript, Image Processing  
+Added: 2026-12-18  
+GitHub: <https://github.com/PureJsImage/PureJsImage>
 
 **rekix** · `MCP server + SVG animation engine`  
 Local agent-operated 2D vector, animation, and procedural audio studio, formerly Pica, using standalone .rekix.svg files, CSS keyframes, the Web Animations API, animation presets, visual inspection with coordinate grids, live preview, and deterministic frame capture. Exports SVG, raster images, animated WebP, WAV, MP3, and MP4.  
@@ -2264,6 +2304,14 @@ Tags: CSS, Performance, Accessibility
 Added: 2026-11-26  
 GitHub: <https://github.com/GoogleChrome/modern-web-guidance>
 
+**Nudeps** · `CLI + import map generator + skill`  
+Bundler-free dependency management: copies the client-side part of npm dependencies to a local folder and generates an import map, so plain specifiers like `import x from "x"` work in the browser without a build step. Granular cache busting per module; handles dynamic `import()`, `import.meta.resolve()`, local and Git dependencies and npm aliases. Includes a SKILL.md for coding agents.  
+Limits: Setup adds `dependencies` and `prepare` scripts to package.json, so every npm install or uninstall regenerates the map. CommonJS support is experimental and needs a small client-side shim. On Windows, directory links are created as junctions; no Windows test run was found.  
+Status: Pre-1.0 (0.4.4). MIT.  
+Tags: JavaScript  
+Added: 2026-12-18  
+GitHub: <https://github.com/nudeps/nudeps>
+
 **Peter Fox Agent Skills** · `Skill collection`  
 Specialized PHP engineering skills for custom Rector rules, PHPStan extensions, Composer dependency upgrades, type safety, and GritQL structural transformations. Select individual skills.  
 Status: Adoption is relatively limited.  
@@ -2432,6 +2480,15 @@ Requires: Python 3.11+.
 Tags: Testing  
 Added: 2026-12-01  
 GitHub: <https://github.com/vxxqv/workflow-verification-skills>
+
+**x18n** · `CLI + language server + editor extensions + skills`  
+Framework-agnostic i18n toolkit and successor to i18n-ally. It detects over 45 frameworks and reads JSON, YAML, PO, Fluent, PHP and other locale formats. It lints missing, unused and invalid keys, placeholder mismatches and stale translations, extracts hard-coded strings, and searches by text. Its CLI gives JSON output for CI and agents, with a language server, VS Code and Zed extensions and three skills.  
+Limits: PHP support is a gettext preset that must be enabled by hand. WordPress functions such as `_e` and `esc_html__`, its language-file layout, and Polylang or ACF strings are not covered without custom configuration.  
+Requires: Optional AI translation needs a model provider or the Vercel AI Gateway.  
+Status: Pre-1.0 (0.2), started October 2026. Install `@x18n/cli`; the npm package `x18n` is unrelated. MIT.  
+Tags: TypeScript, Code Quality  
+Added: 2026-12-18  
+GitHub: <https://github.com/x18n-dev/x18n>
 
 **Xdebug MCP** · `CLI + MCP server + skill`  
 Runs a PHP command under Xdebug and returns what happened as schema-backed JSON for coding agents: the stack and variables at a breakpoint, execution traces, time and memory profiles, line coverage, how execution reached a line, and a variable diff between two runs with different inputs; an interactive mode steps through code. Each tool is a one-shot CLI command and an MCP tool, and the skill (also a Claude Code plugin) calls the CLI directly. It starts the PHP process itself, so it covers command-line scripts and test runs, including inside Docker, Podman or Kubernetes.  
@@ -2904,6 +2961,14 @@ Limits: Diagrams describe supplied data rather than verified execution traces; c
 Tags: Animation, Diagrams, Explainers  
 Added: 2026-12-03  
 GitHub: <https://github.com/naorsabag/openhop>
+
+**Pele** · `TypeScript library`  
+Renders Mermaid diagrams to SVG synchronously with no runtime dependencies and no browser needed, so diagrams can be rendered in a build step or on a server. Colours and fonts come from CSS variables, diagram types can be loaded one at a time, and in a browser `mount()` adapts the layout to its container.  
+Limits: Targets Mermaid 12.1.0 syntax with its own layout and visual style, so output differs from Mermaid's.  
+Status: MIT.  
+Tags: TypeScript, SVG, Diagrams  
+Added: 2026-12-18  
+GitHub: <https://github.com/obsidianmd/pele>
 
 **ReDerive** · `Skill`  
 Uses Socratic questioning to help developers reconstruct and understand design decisions in existing or AI-generated codebases, supporting technical understanding and ownership.  

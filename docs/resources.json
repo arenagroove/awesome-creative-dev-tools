@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 395,
+    "resources": 397,
     "categories": 11,
     "discovery_sources": 14
   },
@@ -55,12 +55,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 81
+      "count": 82
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 65
+      "count": 66
     },
     {
       "id": "software-development--code-quality",
@@ -5168,6 +5168,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-virtual-mesh"
     },
     {
+      "id": "weedsjs",
+      "name": "WeedsJS",
+      "url": "https://github.com/maxliebscher/WeedsJS",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Three.js procedural vegetation library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGPU",
+        "Procedural Generation"
+      ],
+      "description": "Procedural grass, crops, vines, gardens, woodland, moss and lichen for Three.js: 164 catalogue entries in 39 biomes, grown from a seed and functions that describe the terrain. Covers placement and contact on terrain, levels of detail, seasons, wind response from your scene, climbers that follow surfaces, and harvest and regrowth. Geometry and material maps are generated in JavaScript; the geometry API also runs in workers and Node.js.",
+      "limits": "Its materials are TSL for `WebGPURenderer`, whose WebGL 2 fallback runs them. With the classic `WebGLRenderer` only the geometry API is supported, with your own material.",
+      "requires": "Three.js r185.1 to r187. Not published on npm; install from GitHub.",
+      "status": "Published 14 December 2026 with near-daily releases; one author. MIT.",
+      "added": "2026-12-18",
+      "listed": "2026-12-18",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#weedsjs"
+    },
+    {
       "id": "32-ui-design-styles",
       "name": "32 UI Design Styles",
       "url": "https://github.com/Spikesix/32-ui-design-styles",
@@ -5219,6 +5244,33 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anidoodle"
+    },
+    {
+      "id": "app-design-md",
+      "name": "app-design-md",
+      "url": "https://github.com/peredchicago/app-design-md",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Python CLI + Claude plugin",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Plugin"
+      ],
+      "tags": [
+        "Python",
+        "CSS",
+        "Design Systems",
+        "Reference Reconstruction"
+      ],
+      "description": "Measures a design system from screenshots or screen recordings without AI or network access. It reads flat colours, font sizes from cap height, weights, line heights, margins, gutters, paddings, radii, shadows and simple components (buttons, chips, fields). It writes CSS custom properties, Tailwind, SwiftUI, Compose and React Native themes, a DESIGN.md and an offline preview that shows the box each value was read from. Values it cannot read are marked \"not measured\". In tests for this archive on screenshots of pages with known CSS, 2x and 3x PNGs gave exact colours and sizes within about 1 px.",
+      "limits": "Built for mobile screenshots. Desktop images need `--platform web --scale N`, or every value is wrong. In the same tests, 1 px borders were not detected. Display headings outside the iOS type ladder are left out of the CSS tokens. Compressed JPEGs, 1x screenshots and resized images gave wrong text colours and components. Font sizes assume one of five built-in fonts unless a cap-height ratio is given.",
+      "requires": "Python 3.10+, with OpenCV and RapidOCR (about 280 MB installed).",
+      "status": "First published 17 December 2026. MIT.",
+      "added": "2026-12-18",
+      "listed": "2026-12-18",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#app-design-md"
     },
     {
       "id": "asciify-engine",

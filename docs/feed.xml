@@ -12,7 +12,14 @@
 <title>Catalogue updated 18 December 2026</title>
 <updated>2026-12-18T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>395 resources in 11 categories, plus 14 discovery sources.</summary>
+<summary>397 resources in 11 categories, plus 14 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#app-design-md</id>
+<title>app-design-md — Design &amp; Visual Effects</title>
+<updated>2026-12-18T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#app-design-md"/>
+<summary>Skill + Python CLI + Claude plugin. Measures a design system from screenshots or screen recordings without AI or network access. It reads flat colours, font sizes from cap height, weights, line heights, margins, gutters, paddings, radii, shadows and simple components (buttons, chips, fields). It writes CSS custom properties, Tailwind, SwiftUI, Compose and React Native themes, a DESIGN.md and an offline preview that shows the box each value was read from. Values it cannot read are marked &quot;not measured&quot;. In tests for this archive on screenshots of pages with known CSS, 2x and 3x PNGs gave exact colours and sizes within about 1 px. Limits: Built for mobile screenshots. Desktop images need `--platform web --scale N`, or every value is wrong. In the same tests, 1 px borders were not detected. Display headings outside the iOS type ladder are left out of the CSS tokens. Compressed JPEGs, 1x screenshots and resized images gave wrong text colours and components. Font sizes assume one of five built-in fonts unless a cap-height ratio is given. Requires: Python 3.10+, with OpenCV and RapidOCR (about 280 MB installed). Status: First published 17 December 2026. MIT.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#ffmate</id>
@@ -62,6 +69,13 @@
 <updated>2026-12-18T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#purejsimage"/>
 <summary>TypeScript image library. Image processing for Node.js and browsers in TypeScript with no runtime dependencies. It opens, resizes, crops, converts and writes JPEG, PNG, WebP, AVIF, JPEG XL, GIF, TIFF and other formats, and reads over a hundred scientific and geographic raster formats. Some formats are processed by rows, strips or tiles to limit memory. Optional WebAssembly speeds up selected codecs and downscaling. Limits: Per the project&#x27;s own benchmark, Sharp is faster where native binaries work. Lossy JPEG XL animation writing is experimental. Low-memory processing applies only to some formats. Requires: Node.js 22 or later, or a modern browser. Status: Pre-1.0 (0.26), frequent releases. MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#weedsjs</id>
+<title>WeedsJS — 3D &amp; Technical Visualization</title>
+<updated>2026-12-18T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#weedsjs"/>
+<summary>Three.js procedural vegetation library. Procedural grass, crops, vines, gardens, woodland, moss and lichen for Three.js: 164 catalogue entries in 39 biomes, grown from a seed and functions that describe the terrain. Covers placement and contact on terrain, levels of detail, seasons, wind response from your scene, climbers that follow surfaces, and harvest and regrowth. Geometry and material maps are generated in JavaScript; the geometry API also runs in workers and Node.js. Limits: Its materials are TSL for `WebGPURenderer`, whose WebGL 2 fallback runs them. With the classic `WebGLRenderer` only the geometry API is supported, with your own material. Requires: Three.js r185.1 to r187. Not published on npm; install from GitHub. Status: Published 14 December 2026 with near-daily releases; one author. MIT.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#x18n</id>
@@ -349,19 +363,5 @@
 <updated>2026-12-13T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#liquidfun3-wasm"/>
 <summary>JavaScript library (WebAssembly). Box2D v3 compiled to WebAssembly for browsers and Node.js, with a particle system that re-implements Google&#x27;s LiquidFun for Box2D v3: water, viscous, elastic, powder, tensile and colour-mixing particles, rigid and solid particle groups, and two additions of its own, gum (bonds that stretch, snap and re-form) and adhesive mud. Particle positions, colours and contacts are zero-copy typed arrays for WebGL or Canvas drawing, and the particle step is deterministic across thread counts. Requires: The threaded SIMD build needs cross-origin isolation headers; a compatibility build does not. Status: Built on the maintainer&#x27;s established box2d3-wasm; the particle version was first published in December 2026 (0.1.x), developed largely with Claude, and its author does not vouch for production readiness. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#motion-sdk</id>
-<title>Motion SDK — 3D &amp; Technical Visualization</title>
-<updated>2026-12-13T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#motion-sdk"/>
-<summary>Rendering engine + TypeScript SDK + CLI + skill collection. Rust/wgpu 3D engine driven by typed TypeScript scene descriptions instead of renderer code: types generated from the engine&#x27;s spec, a validator whose errors carry JSON-Pointer paths and suggested fixes, and live edits as JSON Patch operations. Covers procedural geometry, PBR and toon materials, lights and shadows, keyframes and springs, particles, post effects, terrain, water, glTF rigs, rigid-body and cloth physics, Gaussian splats, interactive state machines and opt-in WebXR. The npm player ships WebGPU and WebGL2 WebAssembly builds. Includes 22 agent skills. Limits: Maintainer-run Three.js comparisons favour it on many separate objects but not on instancing, rigged characters or download size. Requires: Seeded MP4, GIF and PNG export needs the native CLI built from source (Rust, C++ compiler), with output identical on one machine but not across GPUs. The AI-texture skill needs a paid model provider. CI runs on Linux only. Status: One maintainer, first release December 2026, part of the history agent-authored. MIT or Apache-2.0; built-in MP4 encoding may need an H.264 patent licence, and one showcase model is CC BY 4.0.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#spx</id>
-<title>SPX — Software Development &amp; Code Quality</title>
-<updated>2026-12-13T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#spx"/>
-<summary>PHP profiling extension + web interface. PHP extension that profiles CLI scripts and web requests without code instrumentation: set an environment variable, or switch profiling on for the browser session from its built-in web interface. Keeps the full call stack, so reports show an interactive timeline that scales to millions of calls, a flat profile and a flame graph, across up to 22 metrics including wall and CPU time, memory, included files, objects and I/O. Requires: Data stays on the machine. Linux, macOS and FreeBSD on x86-64 or ARM64 only, so Windows needs WSL or a container; supports PHP 5.4–8.5. Status: Self-described as experimental and for non-production use; developed since 2017, latest release 0.4.22 in October 2025. GPL-3.0.</summary>
 </entry>
 </feed>

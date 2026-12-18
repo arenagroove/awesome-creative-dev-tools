@@ -1594,6 +1594,15 @@ Tags: TypeScript, WebGPU, Shaders, Performance
 Added: 2026-12-08  
 GitHub: <https://github.com/ericflo/webgpu-virtual-mesh>
 
+**WeedsJS** · `Three.js procedural vegetation library`  
+Procedural grass, crops, vines, gardens, woodland, moss and lichen for Three.js: 164 catalogue entries in 39 biomes, grown from a seed and functions that describe the terrain. Covers placement and contact on terrain, levels of detail, seasons, wind response from your scene, climbers that follow surfaces, and harvest and regrowth. Geometry and material maps are generated in JavaScript; the geometry API also runs in workers and Node.js.  
+Limits: Its materials are TSL for `WebGPURenderer`, whose WebGL 2 fallback runs them. With the classic `WebGLRenderer` only the geometry API is supported, with your own material.  
+Requires: Three.js r185.1 to r187. Not published on npm; install from GitHub.  
+Status: Published 14 December 2026 with near-daily releases; one author. MIT.  
+Tags: JavaScript, Three.js, WebGPU, Procedural Generation  
+Added: 2026-12-18  
+GitHub: <https://github.com/maxliebscher/WeedsJS>
+
 ## Design & Visual Effects
 
 **32 UI Design Styles** · `Skill + offline Python CLI`  
@@ -1608,6 +1617,15 @@ Generates code-driven illustrations, drawing timelapses, interactive artwork, an
 Tags: Animation, Illustration, Procedural Generation, Generative Art, Audio  
 Added: 2026-11-26  
 GitHub: <https://github.com/alexgreensh/anidoodle>
+
+**app-design-md** · `Skill + Python CLI + Claude plugin`  
+Measures a design system from screenshots or screen recordings without AI or network access. It reads flat colours, font sizes from cap height, weights, line heights, margins, gutters, paddings, radii, shadows and simple components (buttons, chips, fields). It writes CSS custom properties, Tailwind, SwiftUI, Compose and React Native themes, a DESIGN.md and an offline preview that shows the box each value was read from. Values it cannot read are marked "not measured". In tests for this archive on screenshots of pages with known CSS, 2x and 3x PNGs gave exact colours and sizes within about 1 px.  
+Limits: Built for mobile screenshots. Desktop images need `--platform web --scale N`, or every value is wrong. In the same tests, 1 px borders were not detected. Display headings outside the iOS type ladder are left out of the CSS tokens. Compressed JPEGs, 1x screenshots and resized images gave wrong text colours and components. Font sizes assume one of five built-in fonts unless a cap-height ratio is given.  
+Requires: Python 3.10+, with OpenCV and RapidOCR (about 280 MB installed).  
+Status: First published 17 December 2026. MIT.  
+Tags: Python, CSS, Design Systems, Reference Reconstruction  
+Added: 2026-12-18  
+GitHub: <https://github.com/peredchicago/app-design-md>
 
 **Asciify Engine** · `JavaScript engine + CLI + skill`  
 GPU-based ASCII rendering engine for images, video, interactive graphics, and interface elements, with configurable character sets, color modes, reduced-motion support, offscreen pausing, and screenshot regression tests. Core engine is framework-independent.  

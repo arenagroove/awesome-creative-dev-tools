@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-18"
+updated: "2026-12-19"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 18 December 2026
+**Last updated:** 19 December 2026
 
 ## Contents
 
@@ -121,6 +121,15 @@ Requires: External media generation requires provider access.
 Tags: TypeScript, Three.js, WebGL, WebGPU, Animation, Audio  
 Added: 2026-12-04  
 GitHub: <https://github.com/YASSERRMD/Cadra>
+
+**Cinetic** · `Two agent skills + Claude and Codex plugins + Python review tools`  
+Motion-design skills for launch films, product updates and explainers made in code. The Studio skill (v3) works with any renderer: it guides script, timing, type, compositing and sound, and ships local Python tools for timed script rehearsal, lettering shaped and measured with HarfBuzz and Skia, compositing effects with masks, motion study of a reference clip with optional OpenCV tracking, comparing music at equal EBU R128 loudness, and export review (frame cadence, decoded audio, Rec.709 colour tags, picture sheets, reading time per line). The plugins also include the earlier Remotion kit with a motion library and frame checks.  
+Limits: The tools point to frames and passages to inspect; they do not judge artistic quality. Music and sound-effect listings link to third-party sources whose terms must be checked before publishing. No minimum FFmpeg version is documented, and the export review failed with a 2022 FFmpeg build in the archive's test.  
+Requires: Python 3.10 or later and FFmpeg with libx264 and ffprobe; NumPy, SciPy, skia-python, uharfbuzz and OpenCV for the full tool set. The optional Remotion kit needs Node 22, and Remotion requires a paid company licence for for-profit organisations with more than three employees.  
+Status: Developed since September 2026 by one main maintainer; v3.0.0 released 16 December 2026. MIT.  
+Tags: Python, FFmpeg, Animation, Typography, Visual Effects, Audio  
+Added: 2026-12-19  
+GitHub: <https://github.com/Leonxlnx/cinetic>
 
 **CozyClay** · `Browser application + CLI + MCP server + skills`  
 Local browser studio for previsualizing shots before AI video generation: build a set from blocks, props and lights, add rigged cube-figure actors, describe an action, then place shots, camera rails and cuts on a timeline. Motion is compiled, not generated: a spec of skills, poses and goals becomes deterministic keyframes on the rig, and a QA pass measures foot sliding, feet passing into scene geometry, balance over the support, hands leaving held objects, finger and wrist limits and ballistic phases. Exports MP4, a depth video, keyframe packs with depth and normal stills, a storyboard sheet, an OTIO cut list and an AI-video reference (a masked reference video and a per-shot prompt). An agent drives the open studio through 27 MCP tools, a JSON CLI or the built-in agent panel. Other humanoid rigs (UE5, VRM, Rigify, CC4, Daz, Unity) can be mapped onto its Mixamo-style skeleton.  
@@ -1397,6 +1406,15 @@ Status: Single maintainer, started October 2026; 2.1.0 on PyPI and a 2.2.0 relea
 Tags: Python, CAD, Context Engineering  
 Added: 2026-12-14  
 GitHub: <https://github.com/idris-botics/stepscribe-cad>
+
+**Swash** · `WebGPU simulation application + lab benches`  
+Real-time beach in the browser, built on Three.js WebGPU with the simulation in WGSL compute shaders. A shallow-water solver on a staggered grid (Stelling and Duinmeijer, 2003) carries bores, run-up, backwash and drying over the sand. Swell comes from JONSWAP spectra and shorter wind waves from an inverse FFT of an Elfouhaily spectrum. Sand moves as Meyer-Peter–Müller bedload, slumps at its angle of repose and keeps its moisture; it can be dug, heaped and shaped. Stones are Rapier rigid bodies that interact with water and sand, and the surf sound is synthesised live from the simulation. Separate lab pages test each system with numeric checks, including a sea-field solver tested against an analytic solution around a conical island, and a GPU timing read-out drives adaptive render resolution.  
+Limits: In deep water, gravity is reduced where waves would exceed the solver's stability limit, so they run slower than they should; foam, spray and the breaking roller are rendering effects, not simulated. The sea-field solver is tested in the lab but not yet used by the app. Modules are written against the app's own interfaces, so reuse means extracting them. GPU-heavy: in one run in the archive's review, the app's timing read-out showed about 100 ms of GPU work per frame at 60 % resolution.  
+Requires: WebGPU (Chrome or Edge 113 or later), with no WebGL fallback. Building from source needs Node 22 and Git LFS.  
+Status: Published 18 December 2026 by a single maintainer. MIT; stones and plants come from CC0 Poly Haven scans and TreeGen Studio (MIT).  
+Tags: TypeScript, Three.js, WebGPU, Shaders, Physics, Audio  
+Added: 2026-12-19  
+GitHub: <https://github.com/Zicore/swash>
 
 **System Atlas** · `Skill`  
 Generates an interactive isometric architecture map and SYSTEM.md from shared structured data, with inspectable data flows and progressive disclosure. Exports self-contained HTML.  

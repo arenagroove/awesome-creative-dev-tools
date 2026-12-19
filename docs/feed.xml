@@ -3,16 +3,30 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-18T00:00:00Z</updated>
+<updated>2026-12-19T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-18</id>
-<title>Catalogue updated 18 December 2026</title>
-<updated>2026-12-18T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-19</id>
+<title>Catalogue updated 19 December 2026</title>
+<updated>2026-12-19T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>397 resources in 11 categories, plus 14 discovery sources.</summary>
+<summary>399 resources in 11 categories, plus 14 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cinetic</id>
+<title>Cinetic — Video &amp; Motion Production</title>
+<updated>2026-12-19T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cinetic"/>
+<summary>Two agent skills + Claude and Codex plugins + Python review tools. Motion-design skills for launch films, product updates and explainers made in code. The Studio skill (v3) works with any renderer: it guides script, timing, type, compositing and sound, and ships local Python tools for timed script rehearsal, lettering shaped and measured with HarfBuzz and Skia, compositing effects with masks, motion study of a reference clip with optional OpenCV tracking, comparing music at equal EBU R128 loudness, and export review (frame cadence, decoded audio, Rec.709 colour tags, picture sheets, reading time per line). The plugins also include the earlier Remotion kit with a motion library and frame checks. Limits: The tools point to frames and passages to inspect; they do not judge artistic quality. Music and sound-effect listings link to third-party sources whose terms must be checked before publishing. No minimum FFmpeg version is documented, and the export review failed with a 2022 FFmpeg build in the archive&#x27;s test. Requires: Python 3.10 or later and FFmpeg with libx264 and ffprobe; NumPy, SciPy, skia-python, uharfbuzz and OpenCV for the full tool set. The optional Remotion kit needs Node 22, and Remotion requires a paid company licence for for-profit organisations with more than three employees. Status: Developed since September 2026 by one main maintainer; v3.0.0 released 16 December 2026. MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#swash</id>
+<title>Swash — 3D &amp; Technical Visualization</title>
+<updated>2026-12-19T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#swash"/>
+<summary>WebGPU simulation application + lab benches. Real-time beach in the browser, built on Three.js WebGPU with the simulation in WGSL compute shaders. A shallow-water solver on a staggered grid (Stelling and Duinmeijer, 2003) carries bores, run-up, backwash and drying over the sand. Swell comes from JONSWAP spectra and shorter wind waves from an inverse FFT of an Elfouhaily spectrum. Sand moves as Meyer-Peter–Müller bedload, slumps at its angle of repose and keeps its moisture; it can be dug, heaped and shaped. Stones are Rapier rigid bodies that interact with water and sand, and the surf sound is synthesised live from the simulation. Separate lab pages test each system with numeric checks, including a sea-field solver tested against an analytic solution around a conical island, and a GPU timing read-out drives adaptive render resolution. Limits: In deep water, gravity is reduced where waves would exceed the solver&#x27;s stability limit, so they run slower than they should; foam, spray and the breaking roller are rendering effects, not simulated. The sea-field solver is tested in the lab but not yet used by the app. Modules are written against the app&#x27;s own interfaces, so reuse means extracting them. GPU-heavy: in one run in the archive&#x27;s review, the app&#x27;s timing read-out showed about 100 ms of GPU work per frame at 60 % resolution. Requires: WebGPU (Chrome or Edge 113 or later), with no WebGL fallback. Building from source needs Node 22 and Git LFS. Status: Published 18 December 2026 by a single maintainer. MIT; stones and plants come from CC0 Poly Haven scans and TreeGen Studio (MIT).</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#app-design-md</id>
@@ -349,19 +363,5 @@
 <updated>2026-12-13T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#gesture-lab"/>
 <summary>Browser application + technical implementation references. Seven webcam experiments that react to the hands and body in the browser: water, fireflies, a growing garden, ink, sand, shadow puppets and an orbiting particle field. MediaPipe hand landmarks and person segmentation run locally in Web Workers, smoothed with a One-Euro filter and short velocity extrapolation, and classified into a few gestures. Effects are Three.js WebGL passes with GLSL shaders and physically inspired approximations: a height-field wave equation refracting the video with stylised caustics, boids with Kuramoto flash synchronisation, spring-skeleton vines in a wind field, stable fluids with Beer–Lambert pigment mixing and a gravity step. Each effect is one TypeScript file written against the app&#x27;s own stage and hand interface, with a template for new ones. A no-camera mode uses the mouse or touch. Limits: Moving an effect to another project needs adaptation. Recorded clips carry a watermark link. Requires: The camera feed is not uploaded. Best in desktop Chrome or Edge. Status: The Apache-2.0 models are served with the app. Single maintainer since December 2026, no releases. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#human-review</id>
-<title>Human Review — Software Development &amp; Code Quality</title>
-<updated>2026-12-13T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#human-review"/>
-<summary>Skill + CLI + local review application. Local browser-based review of agent-written HTML and Markdown files and localhost pages: edit text, links and lists in place, move or delete blocks, resize or paste images, and comment on selected text or elements, then send everything to the coding agent as one JSON batch printed by a blocking poll command. Plain HTML files are saved directly (re-serialized from the browser DOM, with revert); Markdown files and localhost pages are never written, and their edits go to the agent to apply to the source. The localhost proxy drops cookies, and Markdown pages with Mermaid diagrams load it from a CDN. Requires: Node.js 20+; Windows covered by CI. Status: Single maintainer; no commits since September 2026. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#liquidfun3-wasm</id>
-<title>liquidfun3-wasm — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-13T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#liquidfun3-wasm"/>
-<summary>JavaScript library (WebAssembly). Box2D v3 compiled to WebAssembly for browsers and Node.js, with a particle system that re-implements Google&#x27;s LiquidFun for Box2D v3: water, viscous, elastic, powder, tensile and colour-mixing particles, rigid and solid particle groups, and two additions of its own, gum (bonds that stretch, snap and re-form) and adhesive mud. Particle positions, colours and contacts are zero-copy typed arrays for WebGL or Canvas drawing, and the particle step is deterministic across thread counts. Requires: The threaded SIMD build needs cross-origin isolation headers; a compatibility build does not. Status: Built on the maintainer&#x27;s established box2d3-wasm; the particle version was first published in December 2026 (0.1.x), developed largely with Claude, and its author does not vouch for production readiness. MIT.</summary>
 </entry>
 </feed>

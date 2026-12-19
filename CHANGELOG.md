@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 19 December 2026
+
+- 2 new resources, now 399 in 11 categories: Cinetic and Swash. 380 resources carry tags (1,263 in all, from 51).
+
 ## 18 December 2026
 
 - 8 new resources, now 395 in 11 categories: FFmate, HDRify, Nudeps, Paper Shaders, Pele, Phoria2, PureJsImage and x18n. 376 resources carry tags (1,243 in all, from 51).

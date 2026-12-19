@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 397,
+    "resources": 399,
     "categories": 11,
     "discovery_sources": 14
   },
@@ -35,7 +35,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 54
+      "count": 55
     },
     {
       "id": "audio--sound-design",
@@ -55,7 +55,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 82
+      "count": 83
     },
     {
       "id": "design--visual-effects",
@@ -313,6 +313,35 @@
       "added": "2026-12-04",
       "listed": "2026-12-04",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cadra"
+    },
+    {
+      "id": "cinetic",
+      "name": "Cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Two agent skills + Claude and Codex plugins + Python review tools",
+      "facets": [
+        "Skill collection",
+        "Plugin",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "FFmpeg",
+        "Animation",
+        "Typography",
+        "Visual Effects",
+        "Audio"
+      ],
+      "description": "Motion-design skills for launch films, product updates and explainers made in code. The Studio skill (v3) works with any renderer: it guides script, timing, type, compositing and sound, and ships local Python tools for timed script rehearsal, lettering shaped and measured with HarfBuzz and Skia, compositing effects with masks, motion study of a reference clip with optional OpenCV tracking, comparing music at equal EBU R128 loudness, and export review (frame cadence, decoded audio, Rec.709 colour tags, picture sheets, reading time per line). The plugins also include the earlier Remotion kit with a motion library and frame checks.",
+      "limits": "The tools point to frames and passages to inspect; they do not judge artistic quality. Music and sound-effect listings link to third-party sources whose terms must be checked before publishing. No minimum FFmpeg version is documented, and the export review failed with a 2022 FFmpeg build in the archive's test.",
+      "requires": "Python 3.10 or later and FFmpeg with libx264 and ffprobe; NumPy, SciPy, skia-python, uharfbuzz and OpenCV for the full tool set. The optional Remotion kit needs Node 22, and Remotion requires a paid company licence for for-profit organisations with more than three employees.",
+      "status": "Developed since September 2026 by one main maintainer; v3.0.0 released 16 December 2026. MIT.",
+      "added": "2026-12-19",
+      "listed": "2026-12-19",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cinetic"
     },
     {
       "id": "cozyclay",
@@ -4539,6 +4568,33 @@
       "added": "2026-12-14",
       "listed": "2026-12-14",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stepscribe-cad"
+    },
+    {
+      "id": "swash",
+      "name": "Swash",
+      "url": "https://github.com/Zicore/swash",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "WebGPU simulation application + lab benches",
+      "facets": [
+        "Application"
+      ],
+      "tags": [
+        "TypeScript",
+        "Three.js",
+        "WebGPU",
+        "Shaders",
+        "Physics",
+        "Audio"
+      ],
+      "description": "Real-time beach in the browser, built on Three.js WebGPU with the simulation in WGSL compute shaders. A shallow-water solver on a staggered grid (Stelling and Duinmeijer, 2003) carries bores, run-up, backwash and drying over the sand. Swell comes from JONSWAP spectra and shorter wind waves from an inverse FFT of an Elfouhaily spectrum. Sand moves as Meyer-Peter–Müller bedload, slumps at its angle of repose and keeps its moisture; it can be dug, heaped and shaped. Stones are Rapier rigid bodies that interact with water and sand, and the surf sound is synthesised live from the simulation. Separate lab pages test each system with numeric checks, including a sea-field solver tested against an analytic solution around a conical island, and a GPU timing read-out drives adaptive render resolution.",
+      "limits": "In deep water, gravity is reduced where waves would exceed the solver's stability limit, so they run slower than they should; foam, spray and the breaking roller are rendering effects, not simulated. The sea-field solver is tested in the lab but not yet used by the app. Modules are written against the app's own interfaces, so reuse means extracting them. GPU-heavy: in one run in the archive's review, the app's timing read-out showed about 100 ms of GPU work per frame at 60 % resolution.",
+      "requires": "WebGPU (Chrome or Edge 113 or later), with no WebGL fallback. Building from source needs Node 22 and Git LFS.",
+      "status": "Published 18 December 2026 by a single maintainer. MIT; stones and plants come from CC0 Poly Haven scans and TreeGen Studio (MIT).",
+      "added": "2026-12-19",
+      "listed": "2026-12-19",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#swash"
     },
     {
       "id": "system-atlas",

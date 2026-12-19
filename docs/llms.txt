@@ -2,7 +2,7 @@
 
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
-Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 397 resources in 11 categories and 14 discovery sources, updated 2026-12-18.
+Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 399 resources in 11 categories and 14 discovery sources, updated 2026-12-19.
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -16,11 +16,11 @@ Descriptions are based on each project's published documentation and source. The
 
 ## Categories
 
-- [Video & Motion Production](https://arenagroove.github.io/awesome-creative-dev-tools/#video--motion-production): 54 entries
+- [Video & Motion Production](https://arenagroove.github.io/awesome-creative-dev-tools/#video--motion-production): 55 entries
 - [Audio & Sound Design](https://arenagroove.github.io/awesome-creative-dev-tools/#audio--sound-design): 8 entries
 - [Web Animation & Interactive Experiences](https://arenagroove.github.io/awesome-creative-dev-tools/#web-animation--interactive-experiences): 37 entries
 - [Browser Inspection & Automation](https://arenagroove.github.io/awesome-creative-dev-tools/#browser-inspection--automation): 16 entries
-- [3D & Technical Visualization](https://arenagroove.github.io/awesome-creative-dev-tools/#3d--technical-visualization): 82 entries
+- [3D & Technical Visualization](https://arenagroove.github.io/awesome-creative-dev-tools/#3d--technical-visualization): 83 entries
 - [Design & Visual Effects](https://arenagroove.github.io/awesome-creative-dev-tools/#design--visual-effects): 66 entries
 - [Software Development & Code Quality](https://arenagroove.github.io/awesome-creative-dev-tools/#software-development--code-quality): 55 entries
 - [WordPress Development](https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-development): 29 entries

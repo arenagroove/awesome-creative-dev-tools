@@ -61,6 +61,15 @@ tags:
 
 ## Video & Motion Production
 
+**Anatomy Guard** · `Skill + Node.js checker`  
+Keeps animated human bodies within real joint limits. A JavaScript module gives ranges of motion with sources and arm and leg solvers that place the elbow and knee from where the hand or foot has to go. The checker opens the animation page in Chromium, samples the joints the page exposes 60 times a second, and reports wrists, elbows and knees bent past their limits or the wrong way, implausible speed, acceleration and jerk, sliding feet and frozen bodies, with times and values. It exits with an error on any fault, so a render script can refuse to export. Includes 2D and three.js examples.  
+Limits: Export blocking is a snippet the agent adds to the render script, not enforced by the tool. Judges joints and motion only, not cloth, hair, props or taste; in flat drawings, twists hidden by depth are not judged. The page must expose its joints through `window.bodyJoints(t)`. Only one of the cited range-of-motion sources was re-read by the maintainer.  
+Requires: Node.js with Playwright and Chromium.  
+Status: Published 18 December 2026 by a single maintainer. In the archive's test the examples and a separately written figure were checked: the valid pose passed, and an elbow and a knee bent the wrong way were each reported. MIT.  
+Tags: JavaScript, Animation  
+Added: 2026-12-19  
+GitHub: <https://github.com/abdouldotdev/anatomy-guard>
+
 **Animate** · `Skill + Canvas rendering toolkit`  
 Creates deterministic Canvas-based animated videos with visual style presets, storyboard approval, music synchronization, and local FFmpeg rendering without React or Remotion.  
 Tags: Canvas, FFmpeg, Animation, Audio  
@@ -198,7 +207,9 @@ Added: 2026-12-04
 GitHub: <https://github.com/rendi-api/ffmpeg-cheatsheet>
 
 **FFmpeg Skill** · `Skill + MCP server`  
-Local, agent-operated video processing toolkit with 42 FFmpeg tools for cutting, joining, reframing, captions, audio, platform exports, and output verification; also exposes an MCP server.  
+Local, agent-operated video processing toolkit with 41 FFmpeg tools written in standard-library Python for cutting, joining, silence removal, reframing, captions, audio clean-up and loudness, multicam sync, platform exports and delivery checks. Each tool has a machine-readable JSON contract and a dry run that prints the FFmpeg command; also exposes an MCP server.  
+Requires: FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message (seen in the archive's test with FFmpeg 5.0). Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately.  
+Status: Very active: about 490 commits between the 20 November 2026 listing and v4.40.40 on 19 December 2026. MIT.  
 Tags: FFmpeg  
 Added: 2026-11-20  
 GitHub: <https://github.com/kajisho5/ffmpeg-skill>
@@ -312,6 +323,15 @@ Requires: Node.js 24+, Chromium, and FFmpeg; some workflows require Python or Bl
 Tags: JavaScript, Canvas, FFmpeg, Animation, Visual Effects, Audio  
 Added: 2026-12-05  
 GitHub: <https://github.com/staryone/motlab>
+
+**NaturalGaze** · `Python library + Blender integration + JSON CLI + skill`  
+Animates the eyes and head of a 3D character from where it should look: gaze stabilisation with VOR-like counter-rotation during head turns and movement, coordinated gaze shifts with saccades and a variable head contribution, head-free smooth pursuit with catch-up saccades, vergence between near and far targets, and optional strabismus. Can apply only the eye directions to keep an existing head performance. Bakes onto Blender rigs; other hosts pipe a JSON scene through the command line. The agent skill covers binding a rig and directing attention across cuts, and the model notes cite the eye-movement research behind each choice.  
+Limits: Vertical misalignment, ocular torsion, accommodation, lid rigging and microsaccades are outside the model, and it does not choose what to look at.  
+Requires: Python 3.10+ with no other dependencies; Blender for rig baking.  
+Status: Published 18 December 2026 as a single commit by one maintainer (v0.3.0). In the archive's test the README example and the 56 unit tests ran on Windows; the Blender integration was not run. MIT.  
+Tags: Python, Blender, Animation, Procedural Generation  
+Added: 2026-12-19  
+GitHub: <https://github.com/AdamPallus/NaturalGaze>
 
 **OpenFilm** · `Desktop application + video rendering framework + agent skills`  
 Editable HTML-based film scenes with time-dependent frame rendering, native browser graphics, timeline editing, annotations, subtitles, colour grading, and manual adjustments stored separately from generated scene code.  
@@ -767,6 +787,14 @@ Requires: Existing examples do not require generation credentials; new asset gen
 Tags: Three.js, Games, Reference Reconstruction  
 Added: 2026-11-29  
 GitHub: <https://github.com/gokayfem/reference-to-game>
+
+**Rigby2D** · `Application + JavaScript runtime + CLI + MCP server`  
+Open-source 2D skeletal animation editor for games and film, in the browser or as a desktop app for Windows, macOS and Linux. AutoRig turns a layered PSD, SVG or set of PNG layers into an editable rig with bones, a weighted body mesh and IK on arms and legs; animation adds meshes, skins, clipping, IK, transform, path and physics constraints and a graph editor. A Film workspace adds a camera, audio tracks and lip-sync from your own recording, and renders PNG sequences, WebM with alpha and MP4. Exports skeleton JSON or binary with texture atlases for its own runtimes for Godot, Unity, Defold, Cocos Creator, Phaser, PixiJS, Ren'Py and Rust, and a dependency-free JavaScript core with a WebGL renderer. Python scripting, a `rigby` command line, and a separate optional MCP server with 70 tools that edits project files only inside the folders it is given.  
+Limits: AutoRig needs the body parts as separate layers. Lip-sync transcription downloads a Whisper model from Hugging Face on first use. The web editor on the project's site counts usage with GoatCounter; the desktop app and local builds do not.  
+Status: Developed since October 2026 by one main maintainer (v0.6.2, 30 November 2026). In the archive's test its own suite ran on Windows: 657 of 668 tests passed, and the rest needed packages that were not installed. MIT or Apache-2.0; the name, logos, interface icons and mascot are trademarks, and contributions need a contributor licence agreement.  
+Tags: JavaScript, Animation, Illustration, Games  
+Added: 2026-12-19  
+GitHub: <https://github.com/jaisurya-dev-art/rigby2d>
 
 **Samnang Aing Agent Skills** · `Skill collection + working demos`  
 26 skills for Claude Code and Codex, each extracted from one technique of the author's own landing pages and grouped by the part of the page it changes: kinetic headlines, 3D product scenes, scroll pacing, small interface details, a Web Audio scroll soundtrack and loaders. Examples include a luxury watch built entirely in Three.js code with no model file, a scroll-driven flight through an exploded view, a page-turning 3D book, held scroll rests between chapters and a loader that hands over to the 3D hero. Every skill has a single-file demo styled like its source page, minimal, recreate and remix prompts, and a check script that measures the mechanism in headless Chrome. Layout follows Meng To Skills.  
@@ -3190,6 +3218,12 @@ GitHub: <https://github.com/VisualxIntelligence/motion-tools-and-skills>
 Trending agent skills with time-range filters and rankings based on developer discussion; useful for discovering emerging repositories.  
 Added: 2026-11-26  
 Website: <https://skilld.dev/skills/trending>
+
+**SkillMD** · `Discovery index`  
+Searchable registry of agent skills and plugins collected from public repositories, sortable by newest, stars or installs and filtered by agent, publisher verification and its own review.  
+Limits: Very large and unfiltered, with many copies of the same skills. Its lint and security labels read only the SKILL.md text: in the archive's test, its scanner labelled a skill whose bundled script sends an API key over the network as documentation-only.  
+Added: 2026-12-19  
+Website: <https://skillmd.com/>
 
 **The Skill Leaderboard** · `Discovery index`  
 Tracks recently created agent-skill repositories and adoption signals; useful for discovering emerging resources.  

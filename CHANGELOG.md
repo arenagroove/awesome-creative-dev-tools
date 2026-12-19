@@ -5,6 +5,8 @@ Research history of the archive. Dates are when changes were published to this r
 ## 19 December 2026
 
 - 2 new resources, now 399 in 11 categories: Cinetic and Swash. 380 resources carry tags (1,263 in all, from 51).
+- 3 new resources, now 402 in 11 categories: Anatomy Guard, NaturalGaze and Rigby2D. 1 new discovery source, now 15: SkillMD. 383 resources carry tags (1,273 in all, from 51).
+- FFmpeg Skill is checked against its current source and corrected: 41 tools rather than 42, and the entry now gives its FFmpeg and Python requirements, its Windows support and its activity. Tags and Added date unchanged.
 
 ## 18 December 2026
 

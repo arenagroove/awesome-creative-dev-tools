@@ -17,9 +17,9 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 399,
+    "resources": 402,
     "categories": 11,
-    "discovery_sources": 14
+    "discovery_sources": 15
   },
   "fields": {
     "added": "Day the entry was added to the archive, from the curator's research history; null where it cannot be established.",
@@ -35,7 +35,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 55
+      "count": 57
     },
     {
       "id": "audio--sound-design",
@@ -45,7 +45,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 37
+      "count": 38
     },
     {
       "id": "browser-inspection--automation",
@@ -90,10 +90,33 @@
     {
       "id": "discovery-sources",
       "name": "Discovery Sources",
-      "count": 14
+      "count": 15
     }
   ],
   "entries": [
+    {
+      "id": "anatomy-guard",
+      "name": "Anatomy Guard",
+      "url": "https://github.com/abdouldotdev/anatomy-guard",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + Node.js checker",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "JavaScript",
+        "Animation"
+      ],
+      "description": "Keeps animated human bodies within real joint limits. A JavaScript module gives ranges of motion with sources and arm and leg solvers that place the elbow and knee from where the hand or foot has to go. The checker opens the animation page in Chromium, samples the joints the page exposes 60 times a second, and reports wrists, elbows and knees bent past their limits or the wrong way, implausible speed, acceleration and jerk, sliding feet and frozen bodies, with times and values. It exits with an error on any fault, so a render script can refuse to export. Includes 2D and three.js examples.",
+      "limits": "Export blocking is a snippet the agent adds to the render script, not enforced by the tool. Judges joints and motion only, not cloth, hair, props or taste; in flat drawings, twists hidden by depth are not judged. The page must expose its joints through `window.bodyJoints(t)`. Only one of the cited range-of-motion sources was re-read by the maintainer.",
+      "requires": "Node.js with Playwright and Chromium.",
+      "status": "Published 18 December 2026 by a single maintainer. In the archive's test the examples and a separately written figure were checked: the valid pose passed, and an elbow and a knee bent the wrong way were each reported. MIT.",
+      "added": "2026-12-19",
+      "listed": "2026-12-19",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#anatomy-guard"
+    },
     {
       "id": "animate",
       "name": "Animate",
@@ -568,10 +591,10 @@
       "tags": [
         "FFmpeg"
       ],
-      "description": "Local, agent-operated video processing toolkit with 42 FFmpeg tools for cutting, joining, reframing, captions, audio, platform exports, and output verification; also exposes an MCP server.",
+      "description": "Local, agent-operated video processing toolkit with 41 FFmpeg tools written in standard-library Python for cutting, joining, silence removal, reframing, captions, audio clean-up and loudness, multicam sync, platform exports and delivery checks. Each tool has a machine-readable JSON contract and a dry run that prints the FFmpeg command; also exposes an MCP server.",
       "limits": null,
-      "requires": null,
-      "status": null,
+      "requires": "FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message (seen in the archive's test with FFmpeg 5.0). Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately.",
+      "status": "Very active: about 490 commits between the 20 November 2026 listing and v4.40.40 on 19 December 2026. MIT.",
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ffmpeg-skill"
@@ -950,6 +973,33 @@
       "added": "2026-12-05",
       "listed": "2026-12-05",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motlab"
+    },
+    {
+      "id": "naturalgaze",
+      "name": "NaturalGaze",
+      "url": "https://github.com/AdamPallus/NaturalGaze",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Python library + Blender integration + JSON CLI + skill",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "Python",
+        "Blender",
+        "Animation",
+        "Procedural Generation"
+      ],
+      "description": "Animates the eyes and head of a 3D character from where it should look: gaze stabilisation with VOR-like counter-rotation during head turns and movement, coordinated gaze shifts with saccades and a variable head contribution, head-free smooth pursuit with catch-up saccades, vergence between near and far targets, and optional strabismus. Can apply only the eye directions to keep an existing head performance. Bakes onto Blender rigs; other hosts pipe a JSON scene through the command line. The agent skill covers binding a rig and directing attention across cuts, and the model notes cite the eye-movement research behind each choice.",
+      "limits": "Vertical misalignment, ocular torsion, accommodation, lid rigging and microsaccades are outside the model, and it does not choose what to look at.",
+      "requires": "Python 3.10+ with no other dependencies; Blender for rig baking.",
+      "status": "Published 18 December 2026 as a single commit by one maintainer (v0.3.0). In the archive's test the README example and the 56 unit tests ran on Windows; the Blender integration was not run. MIT.",
+      "added": "2026-12-19",
+      "listed": "2026-12-19",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#naturalgaze"
     },
     {
       "id": "openfilm",
@@ -2483,6 +2533,34 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#reference-to-game"
+    },
+    {
+      "id": "rigby2d",
+      "name": "Rigby2D",
+      "url": "https://github.com/jaisurya-dev-art/rigby2d",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Application + JavaScript runtime + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Animation",
+        "Illustration",
+        "Games"
+      ],
+      "description": "Open-source 2D skeletal animation editor for games and film, in the browser or as a desktop app for Windows, macOS and Linux. AutoRig turns a layered PSD, SVG or set of PNG layers into an editable rig with bones, a weighted body mesh and IK on arms and legs; animation adds meshes, skins, clipping, IK, transform, path and physics constraints and a graph editor. A Film workspace adds a camera, audio tracks and lip-sync from your own recording, and renders PNG sequences, WebM with alpha and MP4. Exports skeleton JSON or binary with texture atlases for its own runtimes for Godot, Unity, Defold, Cocos Creator, Phaser, PixiJS, Ren'Py and Rust, and a dependency-free JavaScript core with a WebGL renderer. Python scripting, a `rigby` command line, and a separate optional MCP server with 70 tools that edits project files only inside the folders it is given.",
+      "limits": "AutoRig needs the body parts as separate layers. Lip-sync transcription downloads a Whisper model from Hugging Face on first use. The web editor on the project's site counts usage with GoatCounter; the desktop app and local builds do not.",
+      "requires": null,
+      "status": "Developed since October 2026 by one main maintainer (v0.6.2, 30 November 2026). In the archive's test its own suite ran on Windows: 657 of 668 tests passed, and the rest needed packages that were not installed. MIT or Apache-2.0; the name, logos, interface icons and mascot are trademarks, and contributions need a contributor licence agreement.",
+      "added": "2026-12-19",
+      "listed": "2026-12-19",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#rigby2d"
     },
     {
       "id": "samnang-aing-agent-skills",
@@ -10349,6 +10427,26 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skilld-trending-skills"
+    },
+    {
+      "id": "skillmd",
+      "name": "SkillMD",
+      "url": "https://skillmd.com/",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Discovery index",
+      "facets": [
+        "Directory"
+      ],
+      "tags": [],
+      "description": "Searchable registry of agent skills and plugins collected from public repositories, sortable by newest, stars or installs and filtered by agent, publisher verification and its own review.",
+      "limits": "Very large and unfiltered, with many copies of the same skills. Its lint and security labels read only the SKILL.md text: in the archive's test, its scanner labelled a skill whose bundled script sends an API key over the network as documentation-only.",
+      "requires": null,
+      "status": null,
+      "added": "2026-12-19",
+      "listed": "2026-12-19",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skillmd"
     },
     {
       "id": "the-skill-leaderboard",

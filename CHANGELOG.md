@@ -7,6 +7,8 @@ Research history of the archive. Dates are when changes were published to this r
 - 1 new resource, now 403 in 11 categories: shrink-anything. 384 resources carry tags (1,274 in all, from 51).
 - fast-anything is checked against its current source and rewritten for version 3, which replaced the Rust-port design: it now tests same-language edits or ports in private copies and applies a reviewed patch. The entry gives its requirements, limits and status. Tag and Added date unchanged.
 - Blender Agent Skills is checked against its current source: the entry adds its 45 headless tools, Blender 5.3 support, its requirements and its status. Tags and Added date unchanged.
+- 2 new resources, now 405 in 11 categories: mote and ruido. 386 resources carry tags (1,282 in all, from 51).
+- Last30Days is checked against its current source and corrected for version 5: it now also looks up people, companies and products, and the entry names its paid data services, its requirements and its status. Added date unchanged; still untagged.
 
 ## 19 December 2026
 

@@ -551,6 +551,15 @@ Tags: JavaScript, Procedural Generation, Audio
 Added: 2026-11-27  
 GitHub: <https://github.com/maximilianfeix/plinkfx>
 
+**ruido** · `TypeScript library`  
+Interaction sounds for websites, synthesised live with Web Audio instead of audio files: eleven cues (tap, type, select, toggle, open, close, success, warning, error, notify, loading) in three themes (glass, wood and FM synth), each a stack of tones, FM voices, filtered noise and struck modal objects with its own envelope, filter and pan. Emphasis rearranges a cue rather than only changing its volume, a cue can be held while work runs, and elements can be bound through data attributes. Layers, effects and themes use the same open API as the built-ins, any cue renders offline to an AudioBuffer, and small adapters cover React, Vue and Svelte.  
+Limits: The maintainer says themes are matched by measured loudness; this was not measured in the archive's test.  
+Requires: A browser with Web Audio; no runtime dependencies.  
+Status: Published 18 December 2026 by one maintainer (0.2.0 on npm). In the archive's test the npm release rendered all 33 cue and theme combinations offline in Chromium without silence or clipping, and subtle, normal and strong emphasis came out progressively louder. MIT.  
+Tags: JavaScript, TypeScript, Procedural Generation, Audio  
+Added: 2026-12-20  
+GitHub: <https://github.com/AnaArsonist/ruido>
+
 **Undertone** · `TypeScript library`  
 Programmable sound and music for games and apps in TypeScript: patterns with exact rational timing, mini-notation and euclidean rhythms, scales, chords and seeded random signals drive polyphonic oscillator, noise and FM synthesis with envelopes, filters, effects and bring-your-own samples. Plays through Web Audio with stereo panning and up to 7.1 speaker placement, and renders offline to WAV (through an OfflineAudioContext, or a supplied context outside the browser).  
 Limits: Automated tests compare node graphs and renders, which the maintainer reports were not listened to.  
@@ -1254,6 +1263,15 @@ Requires: Blender 5.2, Python 3.10+, FFmpeg and a Cycles-capable GPU; Blender MC
 Tags: Python, FFmpeg, Blender, Animation, Physics, Explainers  
 Added: 2026-12-09  
 GitHub: <https://github.com/AmadeusBio-ai/Molecular_Animation>
+
+**mote** · `WebGPU rendering engine + live demo`  
+Research engine in TypeScript and hand-written WGSL that draws a whole planet as Gaussian splats generated on the GPU from a density field, with no capture or training: 29 levels of detail from orbit down to millimetre grit, splats that blend from parent to child without pops or cracks, brick creation, culling and drawing decided in compute shaders, a 64-bit atomic depth test instead of sorting, per-pixel sun shadows, sky light and bounce light, an atmosphere with a day cycle, temporal anti-aliasing and an upscaler derived from FSR 2. A check script compiles every shader in Chrome and compares frames pixel by pixel with ray-marched references, and a dated log records measurements and decisions.  
+Limits: Terrain only: buildings, trees, water and characters are not built yet. A demo engine rather than a packaged library. Frame times in the documentation are the maintainer's measurements.  
+Requires: Desktop Chrome or Edge 157+ and a GPU with WebGPU 64-bit atomics, subgroups and 25 KB of workgroup memory; Firefox, Safari and phones cannot run it.  
+Status: Published 19 December 2026 by one maintainer (0.1.0), with one outside contribution. MIT.  
+Tags: TypeScript, WebGPU, Shaders, Procedural Generation  
+Added: 2026-12-20  
+GitHub: <https://github.com/3merillon/mote>
 
 **Motion SDK** · `Rendering engine + TypeScript SDK + CLI + skill collection`  
 Rust/wgpu 3D engine driven by typed TypeScript scene descriptions instead of renderer code: types generated from the engine's spec, a validator whose errors carry JSON-Pointer paths and suggested fixes, and live edits as JSON Patch operations. Covers procedural geometry, PBR and toon materials, lights and shadows, keyframes and springs, particles, post effects, terrain, water, glTF rigs, rigid-body and cloth physics, Gaussian splats, interactive state machines and opt-in WebXR. The npm player ships WebGPU and WebGL2 WebAssembly builds. Includes 22 agent skills.  
@@ -3022,9 +3040,10 @@ Added: 2026-12-12
 GitHub: <https://github.com/NexusFox88/iso-topology>
 
 **Last30Days** · `Skill + multi-source research toolkit`  
-Researches recent developments across GitHub, Reddit, Hacker News, YouTube, X, and other sources using engagement signals and source material.  
-Limits: Popularity does not establish technical quality.  
-Requires: Some sources require API credentials or authenticated browser sessions.  
+Researches the last 30 days of a topic, person, company or product across Reddit, Hacker News, GitHub, YouTube transcripts and podcasts, X, TikTok, Instagram, Polymarket, arXiv, Techmeme and about 30 other sources, ranks what it finds by engagement and writes a cited brief. For companies it adds careers pages, patent filings and share prices; a local document folder can be searched too.  
+Limits: Popularity does not establish technical quality. Version 5 is built around looking up people and companies (LinkedIn posts, recent posts and transcripts), so research on named individuals calls for care.  
+Requires: Python 3.12+. Reddit, Hacker News, GitHub and Polymarket need no key; X, TikTok, Instagram and other social sources use ScrapeCreators (10,000 free calls, then paid), LinkedIn and Amazon a per-call treg balance or Bright Data credits, YouTube `yt-dlp`. First-run setup installs further command-line tools through npx. The Claude Desktop MCP bundle has no Windows build.  
+Status: Very active since January 2026 (v5.1.0, 19 December 2026). MIT.  
 Added: 2026-11-29  
 GitHub: <https://github.com/mvanhorn/last30days-skill>
 

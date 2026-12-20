@@ -1979,6 +1979,15 @@ Tags: WebGL, Visual Effects
 Added: 2026-12-07  
 GitHub: <https://github.com/AlixzanderDC/projection-mapper>
 
+**pscat** · `PostScript interpreter + CLI + MCP server + skills`  
+PostScript and EPS renderer in Rust for exact vector work and generative art: renders to PNG, SVG and PDF from the command line, a Rust library, WebAssembly in the browser, or an MCP server. Libraries cover page templates, charts, QR codes, handwriting, watercolour and oil painting, printmaking and a LaTeX chalkboard, all as seeded programs that re-render identically. Can show a program drawing stroke by stroke. Output is tested against Ghostscript. Ships agent skills and plugins for Claude Code and Codex, and has a browser playground.  
+Limits: Programs are written in PostScript. The optional hosted MCP server receives the programs and images it renders.  
+Requires: A release binary for macOS, Linux or Windows, or Rust via `cargo install pscat`; the WebAssembly renderer is on npm.  
+Status: Pre-1.0 (0.8.0, 4 December 2026). MIT or Apache-2.0; embedded fonts are OFL-1.1 and LPPL-1.3c, and colour emoji CC BY 4.0, which needs attribution.  
+Tags: Rust, SVG, Illustration, Typography, Generative Art  
+Added: 2026-12-20  
+GitHub: <https://github.com/PSCatLabs/pscat>
+
 **PureJsImage** · `TypeScript image library`  
 Image processing for Node.js and browsers in TypeScript with no runtime dependencies. It opens, resizes, crops, converts and writes JPEG, PNG, WebP, AVIF, JPEG XL, GIF, TIFF and other formats, and reads over a hundred scientific and geographic raster formats. Some formats are processed by rows, strips or tiles to limit memory. Optional WebAssembly speeds up selected codecs and downscaling.  
 Limits: Per the project's own benchmark, Sharp is faster where native binaries work. Lossy JPEG XL animation writing is experimental. Low-memory processing applies only to some formats.  
@@ -2402,6 +2411,15 @@ Tags: JavaScript
 Added: 2026-12-18  
 GitHub: <https://github.com/nudeps/nudeps>
 
+**PDD Kit** · `Skill collection + CLI + agent plugins`  
+Proof-driven development from Microsoft Research and GitHub Next. The agent asks plain-language questions to settle what a function should do, writes that as a formal spec next to the code, proves the code against it, and adds the proof check to CI. Backends: Lean, Verus for Rust, LemmaScript for TypeScript, and Pulse for C and C#; protocols and state machines get a TLA+ model tied to the code by tests. Mutation and differential checks test whether the spec itself is too strict or too loose. Reports mark each property as proven, tested or trusted.  
+Limits: A proof covers only what the spec states. Languages without a backend, such as Python, Go and PHP, stay trusted code checked by tests. A TLA+ model proof does not prove the implementation.  
+Requires: Node.js (current LTS) on macOS, Linux or Windows, x64 or arm64. Proof tools are downloaded on first use; TLA+ checks need Java, Verus on Linux needs glibc 2.38+, and the C# backend installs .NET and OCaml.  
+Status: Research prototype; can change significantly between releases (0.0.14, 20 December 2026). MIT; downloaded tools keep their own open-source licences.  
+Tags: TypeScript, Rust, Testing, Code Quality  
+Added: 2026-12-20  
+GitHub: <https://github.com/githubnext/pdd-kit>
+
 **Peter Fox Agent Skills** · `Skill collection`  
 Specialized PHP engineering skills for custom Rector rules, PHPStan extensions, Composer dependency upgrades, type safety, and GritQL structural transformations. Select individual skills.  
 Status: Adoption is relatively limited.  
@@ -2529,6 +2547,15 @@ Tags: TypeScript, Testing, Debugging
 Added: 2026-12-15  
 GitHub: <https://github.com/anomalyco/tear>
 
+**TLA-ts** · `CLI + TypeScript library + skill`  
+Model-checks TypeScript and JavaScript state: transpiles a file into TLA+ and explores every reachable sequence of its exported actions with a TypeScript reimplementation of the TLC model checker, so no Java is needed. Exported checks act as invariants; a violation comes back with the steps that cause it. Also checks hand-written TLA+ specs, temporal properties and TLAPM proofs. Includes an agent skill.  
+Limits: Checks bounded values only: by default a `number` ranges over −3 to 3 and arrays hold up to 3 items, so a bug outside the bounds can go unnoticed. Speed comparisons with TLC are maintainer-reported.  
+Requires: Node.js; run with `npx tla`.  
+Status: Pre-1.0 (0.0.22 on npm as `tla`, 18 December 2026). MIT with added conditions: using the code as AI training or evaluation data, or selling it as a hosted or paid service built mainly on TLA-ts, needs the author's written permission. The npm metadata says plain MIT.  
+Tags: TypeScript, Testing, Code Quality  
+Added: 2026-12-20  
+GitHub: <https://github.com/aidenybai/tla-ts>
+
 **Tray UI** · `Design system + CLI + skill`  
 Framework-independent design system with reusable HTML/CSS components, page blocks, themes, a small JavaScript runtime, agent-readable documentation, and CLI markup validation. React integration is optional.  
 Status: Early-stage adoption.  
@@ -2544,6 +2571,15 @@ Status: Early (0.1.3, 4 December 2026), from ShipMonk since November 2026. MIT.
 Tags: PHP, Testing  
 Added: 2026-12-14  
 GitHub: <https://github.com/shipmonk-rnd/turbocov>
+
+**Unslop Godot** · `Skill + CLI + MCP server`  
+Finds the mistakes coding agents make in Godot 4 projects: scans GDScript, scenes, signal connections, resources, shaders and project settings offline against class names, signatures and Godot 3 to 4 renames generated from the engine's own source for each version from 4.0 to 4.8. Fixes come in three tiers: automatic, shown as a diff for review, or described for the user to make. A runtime probe plays a scene at 30 and 144 FPS and at different physics rates to catch frame-rate-dependent movement. Fixes can be tested on a copy of the game. Installs a skill and hooks for Codex, Claude Code and Cursor.  
+Limits: Godot 4 only; Godot 3 code is reported as such, not checked in depth. Some findings are marked as leads rather than verdicts.  
+Requires: Node.js 20+ and Git; the Godot version the game uses for runtime tests.  
+Status: Early (0.3.0, 16 December 2026). MIT.  
+Tags: Games, Testing, Debugging, Code Quality  
+Added: 2026-12-20  
+GitHub: <https://github.com/DeadInternetStudios/unslop-godot>
 
 **UXUI Studio** · `Skill collection + browser auditing CLI`  
 Design and interface auditing toolkit combining static analysis with live Chromium inspection of computed contrast, overflow, alignment, keyboard focus, and desktop/mobile and light/dark states, with annotated screenshots.  

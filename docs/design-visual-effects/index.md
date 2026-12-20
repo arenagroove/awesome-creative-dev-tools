@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 66 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 67 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 405 resources, updated 2026-12-20. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 409 resources, updated 2026-12-20. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -501,6 +501,21 @@ Browser-based projection mapping in plain HTML and JavaScript with WebGL2: persp
 **Requires:** Python 3 for the local server.
 
 **Status:** Built for a single show in October 2026. Demo content is themed on Batman's Arkham Asylum; third-party trademarks apply.
+
+## pscat
+
+- Type: PostScript interpreter + CLI + MCP server + skills
+- GitHub: https://github.com/PSCatLabs/pscat
+- Tags: Rust, SVG, Illustration, Typography, Generative Art
+- Added: 2026-12-20
+
+PostScript and EPS renderer in Rust for exact vector work and generative art: renders to PNG, SVG and PDF from the command line, a Rust library, WebAssembly in the browser, or an MCP server. Libraries cover page templates, charts, QR codes, handwriting, watercolour and oil painting, printmaking and a LaTeX chalkboard, all as seeded programs that re-render identically. Can show a program drawing stroke by stroke. Output is tested against Ghostscript. Ships agent skills and plugins for Claude Code and Codex, and has a browser playground.
+
+**Limits:** Programs are written in PostScript. The optional hosted MCP server receives the programs and images it renders.
+
+**Requires:** A release binary for macOS, Linux or Windows, or Rust via `cargo install pscat`; the WebAssembly renderer is on npm.
+
+**Status:** Pre-1.0 (0.8.0, 4 December 2026). MIT or Apache-2.0; embedded fonts are OFL-1.1 and LPPL-1.3c, and colour emoji CC BY 4.0, which needs attribution.
 
 ## PureJsImage
 

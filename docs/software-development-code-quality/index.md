@@ -1,8 +1,8 @@
 # Software Development & Code Quality
 
-> 56 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
+> 59 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 405 resources, updated 2026-12-20. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 409 resources, updated 2026-12-20. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -363,6 +363,21 @@ Bundler-free dependency management: copies the client-side part of npm dependenc
 
 **Status:** Pre-1.0 (0.4.4). MIT.
 
+## PDD Kit
+
+- Type: Skill collection + CLI + agent plugins
+- GitHub: https://github.com/githubnext/pdd-kit
+- Tags: TypeScript, Rust, Testing, Code Quality
+- Added: 2026-12-20
+
+Proof-driven development from Microsoft Research and GitHub Next. The agent asks plain-language questions to settle what a function should do, writes that as a formal spec next to the code, proves the code against it, and adds the proof check to CI. Backends: Lean, Verus for Rust, LemmaScript for TypeScript, and Pulse for C and C#; protocols and state machines get a TLA+ model tied to the code by tests. Mutation and differential checks test whether the spec itself is too strict or too loose. Reports mark each property as proven, tested or trusted.
+
+**Limits:** A proof covers only what the spec states. Languages without a backend, such as Python, Go and PHP, stay trusted code checked by tests. A TLA+ model proof does not prove the implementation.
+
+**Requires:** Node.js (current LTS) on macOS, Linux or Windows, x64 or arm64. Proof tools are downloaded on first use; TLA+ checks need Java, Verus on Linux needs glibc 2.38+, and the C# backend installs .NET and OCaml.
+
+**Status:** Research prototype; can change significantly between releases (0.0.14, 20 December 2026). MIT; downloaded tools keep their own open-source licences.
+
 ## Peter Fox Agent Skills
 
 - Type: Skill collection
@@ -569,6 +584,21 @@ Property-based and model-based testing toolkit from Anomaly. Property tests run 
 
 **Status:** Pre-1.0 (0.3.1, 10 December 2026); on npm since 1 December. MIT.
 
+## TLA-ts
+
+- Type: CLI + TypeScript library + skill
+- GitHub: https://github.com/aidenybai/tla-ts
+- Tags: TypeScript, Testing, Code Quality
+- Added: 2026-12-20
+
+Model-checks TypeScript and JavaScript state: transpiles a file into TLA+ and explores every reachable sequence of its exported actions with a TypeScript reimplementation of the TLC model checker, so no Java is needed. Exported checks act as invariants; a violation comes back with the steps that cause it. Also checks hand-written TLA+ specs, temporal properties and TLAPM proofs. Includes an agent skill.
+
+**Limits:** Checks bounded values only: by default a `number` ranges over −3 to 3 and arrays hold up to 3 items, so a bug outside the bounds can go unnoticed. Speed comparisons with TLC are maintainer-reported.
+
+**Requires:** Node.js; run with `npx tla`.
+
+**Status:** Pre-1.0 (0.0.22 on npm as `tla`, 18 December 2026). MIT with added conditions: using the code as AI training or evaluation data, or selling it as a hosted or paid service built mainly on TLA-ts, needs the author's written permission. The npm metadata says plain MIT.
+
 ## Tray UI
 
 - Type: Design system + CLI + skill
@@ -594,6 +624,21 @@ Collects line and branch code coverage for PHPUnit at a small fraction of the us
 **Requires:** PHP 8.4 to 8.6 on the command line; no Windows, PHP-FPM or web servers. PHPUnit 13.3+ for the native driver. Installed with PIE.
 
 **Status:** Early (0.1.3, 4 December 2026), from ShipMonk since November 2026. MIT.
+
+## Unslop Godot
+
+- Type: Skill + CLI + MCP server
+- GitHub: https://github.com/DeadInternetStudios/unslop-godot
+- Tags: Games, Testing, Debugging, Code Quality
+- Added: 2026-12-20
+
+Finds the mistakes coding agents make in Godot 4 projects: scans GDScript, scenes, signal connections, resources, shaders and project settings offline against class names, signatures and Godot 3 to 4 renames generated from the engine's own source for each version from 4.0 to 4.8. Fixes come in three tiers: automatic, shown as a diff for review, or described for the user to make. A runtime probe plays a scene at 30 and 144 FPS and at different physics rates to catch frame-rate-dependent movement. Fixes can be tested on a copy of the game. Installs a skill and hooks for Codex, Claude Code and Cursor.
+
+**Limits:** Godot 4 only; Godot 3 code is reported as such, not checked in depth. Some findings are marked as leads rather than verdicts.
+
+**Requires:** Node.js 20+ and Git; the Godot version the game uses for runtime tests.
+
+**Status:** Early (0.3.0, 16 December 2026). MIT.
 
 ## UXUI Studio
 

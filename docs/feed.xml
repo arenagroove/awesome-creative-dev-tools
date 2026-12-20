@@ -12,7 +12,7 @@
 <title>Catalogue updated 20 December 2026</title>
 <updated>2026-12-20T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>405 resources in 11 categories, plus 15 discovery sources.</summary>
+<summary>409 resources in 11 categories, plus 15 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#mote</id>
@@ -20,6 +20,20 @@
 <updated>2026-12-20T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#mote"/>
 <summary>WebGPU rendering engine + live demo. Research engine in TypeScript and hand-written WGSL that draws a whole planet as Gaussian splats generated on the GPU from a density field, with no capture or training: 29 levels of detail from orbit down to millimetre grit, splats that blend from parent to child without pops or cracks, brick creation, culling and drawing decided in compute shaders, a 64-bit atomic depth test instead of sorting, per-pixel sun shadows, sky light and bounce light, an atmosphere with a day cycle, temporal anti-aliasing and an upscaler derived from FSR 2. A check script compiles every shader in Chrome and compares frames pixel by pixel with ray-marched references, and a dated log records measurements and decisions. Limits: Terrain only: buildings, trees, water and characters are not built yet. A demo engine rather than a packaged library. Frame times in the documentation are the maintainer&#x27;s measurements. Requires: Desktop Chrome or Edge 157+ and a GPU with WebGPU 64-bit atomics, subgroups and 25 KB of workgroup memory; Firefox, Safari and phones cannot run it. Status: Published 19 December 2026 by one maintainer (0.1.0), with one outside contribution. MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pdd-kit</id>
+<title>PDD Kit — Software Development &amp; Code Quality</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pdd-kit"/>
+<summary>Skill collection + CLI + agent plugins. Proof-driven development from Microsoft Research and GitHub Next. The agent asks plain-language questions to settle what a function should do, writes that as a formal spec next to the code, proves the code against it, and adds the proof check to CI. Backends: Lean, Verus for Rust, LemmaScript for TypeScript, and Pulse for C and C#; protocols and state machines get a TLA+ model tied to the code by tests. Mutation and differential checks test whether the spec itself is too strict or too loose. Reports mark each property as proven, tested or trusted. Limits: A proof covers only what the spec states. Languages without a backend, such as Python, Go and PHP, stay trusted code checked by tests. A TLA+ model proof does not prove the implementation. Requires: Node.js (current LTS) on macOS, Linux or Windows, x64 or arm64. Proof tools are downloaded on first use; TLA+ checks need Java, Verus on Linux needs glibc 2.38+, and the C# backend installs .NET and OCaml. Status: Research prototype; can change significantly between releases (0.0.14, 20 December 2026). MIT; downloaded tools keep their own open-source licences.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pscat</id>
+<title>pscat — Design &amp; Visual Effects</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pscat"/>
+<summary>PostScript interpreter + CLI + MCP server + skills. PostScript and EPS renderer in Rust for exact vector work and generative art: renders to PNG, SVG and PDF from the command line, a Rust library, WebAssembly in the browser, or an MCP server. Libraries cover page templates, charts, QR codes, handwriting, watercolour and oil painting, printmaking and a LaTeX chalkboard, all as seeded programs that re-render identically. Can show a program drawing stroke by stroke. Output is tested against Ghostscript. Ships agent skills and plugins for Claude Code and Codex, and has a browser playground. Limits: Programs are written in PostScript. The optional hosted MCP server receives the programs and images it renders. Requires: A release binary for macOS, Linux or Windows, or Rust via `cargo install pscat`; the WebAssembly renderer is on npm. Status: Pre-1.0 (0.8.0, 4 December 2026). MIT or Apache-2.0; embedded fonts are OFL-1.1 and LPPL-1.3c, and colour emoji CC BY 4.0, which needs attribution.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#ruido</id>
@@ -34,6 +48,20 @@
 <updated>2026-12-20T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#shrink-anything"/>
 <summary>CLI + MCP server + skill + Claude and Codex plugins. Removes dead code, unused files, unused dependencies and unreferenced images, fonts and sounds, then runs the project&#x27;s own check after every cut: a cut stays only if the check passes with at least as many tests as before, failing batches are split until the breaking cut is found and put back, and `undo` restores files byte for byte. Finds unused definitions by counting name mentions in 18 languages, unused files in Python, JavaScript and TypeScript, PHP, Ruby, Dart and Lua, and unused dependencies for npm, pnpm, yarn, bun, Cargo, pip and Go modules. Duplicate code, public APIs and anything it cannot prove unused go to an agent instead. Also weighs a build folder by file type. Limits: Without tests it can only scan. Counting names can miss dead code; names that a string could build are spared, and code reached in ways the scanner cannot see is caught only if a test fails. Assets in folders served as-is need `--aggressive`. Requires: Prebuilt binaries for Windows, macOS and Linux through npm, or Cargo with Rust 1.89+. Status: One main maintainer since November 2026 (v0.5.5, 8 December 2026). In the archive&#x27;s test on copies of its Python and web examples on Windows, it found the planted dead code and three unused assets, put back a function that a test reached through a name the scanner could not see, and `undo` restored the project exactly. MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tla-ts</id>
+<title>TLA-ts — Software Development &amp; Code Quality</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tla-ts"/>
+<summary>CLI + TypeScript library + skill. Model-checks TypeScript and JavaScript state: transpiles a file into TLA+ and explores every reachable sequence of its exported actions with a TypeScript reimplementation of the TLC model checker, so no Java is needed. Exported checks act as invariants; a violation comes back with the steps that cause it. Also checks hand-written TLA+ specs, temporal properties and TLAPM proofs. Includes an agent skill. Limits: Checks bounded values only: by default a `number` ranges over −3 to 3 and arrays hold up to 3 items, so a bug outside the bounds can go unnoticed. Speed comparisons with TLC are maintainer-reported. Requires: Node.js; run with `npx tla`. Status: Pre-1.0 (0.0.22 on npm as `tla`, 18 December 2026). MIT with added conditions: using the code as AI training or evaluation data, or selling it as a hosted or paid service built mainly on TLA-ts, needs the author&#x27;s written permission. The npm metadata says plain MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#unslop-godot</id>
+<title>Unslop Godot — Software Development &amp; Code Quality</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#unslop-godot"/>
+<summary>Skill + CLI + MCP server. Finds the mistakes coding agents make in Godot 4 projects: scans GDScript, scenes, signal connections, resources, shaders and project settings offline against class names, signatures and Godot 3 to 4 renames generated from the engine&#x27;s own source for each version from 4.0 to 4.8. Fixes come in three tiers: automatic, shown as a diff for review, or described for the user to make. A runtime probe plays a scene at 30 and 144 FPS and at different physics rates to catch frame-rate-dependent movement. Fixes can be tested on a copy of the game. Installs a skill and hooks for Codex, Claude Code and Cursor. Limits: Godot 4 only; Godot 3 code is reported as such, not checked in depth. Some findings are marked as leads rather than verdicts. Requires: Node.js 20+ and Git; the Godot version the game uses for runtime tests. Status: Early (0.3.0, 16 December 2026). MIT.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#anatomy-guard</id>
@@ -335,33 +363,5 @@
 <updated>2026-12-14T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixijs-skills"/>
 <summary>Skill collection. Official agent skills for PixiJS v8, its 3D extension PixiJS 3D and PixiJS Sound, synced from each library&#x27;s repository at release. The main skill routes the agent to topic files on application setup, the scene graph, sprites, graphics, text, assets, events, filters, custom rendering, performance and migration from v7, and lists mistakes that run without errors but draw the wrong thing. The 3D skill maps Three.js names to their PixiJS 3D equivalents. Limits: Reference guidance only, without scripts or checks; for options it does not cover, the agent fetches the online API pages. PixiJS 3D is at 0.1.0 (November 2026). Status: Maintained by the PixiJS team since April 2026; the sound skill was added in December 2026. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#stepscribe-cad</id>
-<title>StepScribe CAD — 3D &amp; Technical Visualization</title>
-<updated>2026-12-14T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#stepscribe-cad"/>
-<summary>CLI + MCP server + skills + local web app. Reads STEP files locally with OpenCASCADE and writes a context pack for language models: Markdown at three token budgets, a JSON report with a schema, and labelled VTK renders. Measured facts cover each part&#x27;s volume, inertia and bounding boxes, holes with counterbores, countersinks and edge distances, cutouts and patterns, part positions from the assembly tree, contacts, interferences, minimum distances and planar sections. Fixed rules then add statements marked &quot;Likely&quot;, each with a confidence and evidence IDs: standard screws, fastener joints, revolute and prismatic joints, mechanisms, manufacturing process, weak spots and part roles. For jointed models it also drafts URDF with per-link STL meshes. A 16-tool MCP server and a Claude Code plugin expose the same analysis. Limits: The confidence values are hand-set per rule or derived from the deviation from a standard size, not calibrated probabilities. Holes are recognised from cylindrical and conical faces. Version comparison matches parts by name and reports changes in volume, size, holes and counts, not in position. Mass, inertia and holding torque are estimates from volume and an assumed density. The maintainer states the measurements have not yet been checked against a CAD system. Requires: Python 3.11+ with OpenCASCADE (cadquery-ocp) and VTK; CI covers Windows, Linux and macOS. Runs offline; an optional command sends the pack to an OpenAI-compatible endpoint the user configures. Status: Single maintainer, started October 2026; 2.1.0 on PyPI and a 2.2.0 release candidate; more than half the commits AI co-authored. AGPL-3.0, with a paid commercial licence for closed-source products or hosted services; the name is a trademark.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tally</id>
-<title>Tally — Software Development &amp; Code Quality</title>
-<updated>2026-12-14T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tally"/>
-<summary>PHP benchmarking framework + agent skill. Benchmarks PHP by counting executed instructions, estimated CPU cycles and memory instead of measuring time, so results are stable enough to check in CI. Each benchmark runs once under CodSpeed&#x27;s CPU simulation, built on Valgrind, which Tally starts itself without a CodSpeed account or upload. Expected numbers live in attributes that tally accept rewrites. Complexity attributes (constant, logarithmic, linear, quadratic and others, or a custom formula) check how the instruction count grows with the size of the data instead of fixed numbers. The tally-rewind skill turns a project&#x27;s past performance fixes into benchmarks, replays them across releases and looks for improvements that also hold in wall time. Limits: Counts depend on the PHP build and system libraries, so expected numbers should come from the CI machine. The simulation runs PHP 50 to 200 times slower than native, according to the maintainer. Requires: Linux on x86_64 or aarch64 and PHP 8.2+ with the POSIX extension; other systems need a Linux container. Releases include prebuilt Valgrind and a PHP extension for PHP 8.2 to 8.6. Status: From PHPStan s.r.o., first released in November 2026 (1.0.2, 19 November 2026). MIT; the bundled Valgrind build is GPL-3.0-or-later.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#text-character-animations</id>
-<title>Text Character Animations — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-14T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#text-character-animations"/>
-<summary>Interactive reference collection + reusable source code. Codrops demo of nineteen character-by-character text reveals, most modelled on writing and reading interfaces (typing with corrections, autocomplete, swipe and T9 keyboards, multiple cursors, live captions, voice-note transcription, speed reading, a screen-reader focus box), and four drawn by WebGL2 shaders (filament glow, photocopy, sensor noise, caustics) that hand back to the real page text when they end. Each effect is one JavaScript class and one scoped CSS file with play, reset, show and refresh methods and commented timings, and an AGENTS.md explains how to take one out. Limits: Effects leave the text split into spans and have no destroy method. Reduced motion and the screen-reader copy of the text are handled by the demo page, so extracted effects need the same handling added. The WebGL effects show plain text without WebGL2. Browser support is not documented. Requires: GSAP 3.15 with SplitText, plus Flip for one effect, loaded as globals. Status: Published in November 2026 as two commits, with no releases. MIT; the bundled GSAP files are under GSAP&#x27;s no-charge Standard License, which allows commercial use but not in no-code visual animation builders that compete with Webflow; bundled fonts under SIL OFL 1.1.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-cad</id>
-<title>text-to-cad — 3D &amp; Technical Visualization</title>
-<updated>2026-12-14T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-cad"/>
-<summary>Skill collection + CLI + MCP server + agent plugin. Nine agent skills around a local cad command and live browser viewer: parametric parts and assemblies written as build123d Python on OpenCASCADE and exported as STEP, STL, 3MF, GLB or DXF flat patterns; manufacturability checks; dimensioned PDF drawings; stress checks with CalculiX; Blender renders and turntables; KiCad circuit boards with ERC and DRC; slicing with OrcaSlicer; a preflight against SendCutSend&#x27;s ordering guide; and robot descriptions for ROS, MoveIt and MuJoCo. Implicit (signed-distance) models are drawn live with a slider per parameter. Limits: Implicit models have no Windows build. Printing and ordering hand off to the user&#x27;s own slicer, printer app or fabrication service. Requires: uv and Python 3.11+. The installer adds cad to the PATH and turns on automatic updates; the mesher, solver and Blender&#x27;s Python module download on first use. Usage statistics and crash reports are sent by default, without files, paths or prompts according to the maintainer; cad telemetry off or DO_NOT_TRACK=1 turns them off. Status: Developed since April 2026 by Thompson Labs, mostly co-authored with Claude; cad 0.11.25 on PyPI (December 2026); its terms of service govern use. MIT; fetched tools such as KiCad and CalculiX keep their own licences.</summary>
 </entry>
 </feed>

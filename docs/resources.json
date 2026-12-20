@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 402,
+    "resources": 403,
     "categories": 11,
     "discovery_sources": 15
   },
@@ -65,7 +65,7 @@
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 55
+      "count": 56
     },
     {
       "id": "wordpress-development",
@@ -3397,10 +3397,10 @@
         "Blender",
         "Animation"
       ],
-      "description": "28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships scripts the maintainer reports as tested in Blender and can complement Blender MCP.",
-      "limits": null,
-      "requires": null,
-      "status": null,
+      "description": "28 agent skills and 45 headless tools for Blender 5.2 LTS and 5.3: modelling, sculpting, retopology and UVs, materials and baking, Geometry Nodes, rigging and shape keys, animation, simulation, lighting, rendering, compositing, video editing, Gaussian splats and asset QA. Tools run in background Blender on saved files; checks such as export verification compare the evaluated meshes of a GLB with the source across animation frames. Live scenes go through a separate Blender bridge such as an MCP server. Installs as a Claude Code or Codex plugin, or through npm for other agents.",
+      "limits": "The maintainer's with-and-without comparison (six tasks, one run each) is reported, not independently run.",
+      "requires": "Blender 5.2+ (native Gaussian splats need 5.3) and Python 3.9+ for the runner.",
+      "status": "Developed since October 2026 (v2.1.1). In the archive's test, skill validation, unit tests and installer tests passed on Windows; no tool was run inside Blender. MIT.",
       "added": "2026-11-21",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills"
@@ -7382,19 +7382,19 @@
       "kind": "resource",
       "category": "Software Development & Code Quality",
       "category_id": "software-development--code-quality",
-      "type": "Skill + CLI + MCP server",
+      "type": "CLI + MCP server + skills",
       "facets": [
-        "Skill",
+        "Skill collection",
         "MCP server",
         "CLI"
       ],
       "tags": [
         "Performance"
       ],
-      "description": "Profiles computational bottlenecks, captures function inputs and outputs, selectively ports hot functions to Rust, and verifies equivalence and performance with replay benchmarks and fallback.",
-      "limits": null,
-      "requires": "JavaScript support targets server-side runtimes rather than browsers; PHP integration requires FFI.",
-      "status": null,
+      "description": "Makes a slow command faster and proves the change before it lands. It profiles the run (function-level replay for Python and Node.js JavaScript and TypeScript, profilers for about a dozen more languages, whole-program timing for anything else), tries changes in private copies of the project, either same-language edits or ports of hot functions to Rust, C++, Zig or Go, and accepts one only if the project's checks pass, the output stays identical and the timing gain clears the noise. You review the diff, then apply or undo it. An MCP server with 15 tools and four agent skills let a coding agent drive the same sessions.",
+      "limits": "Workloads and checks run with your own permissions, so use trusted projects and disposable data. Without an agent it tries only its built-in edits. Speedups in the documentation are the maintainer's benchmarks. Version 3 replaced the earlier Rust-port design and does not manage ports made by version 1.",
+      "requires": "Node.js 24.14+ and Git; prebuilt for Windows x64, Linux and macOS. Port targets need their compilers installed.",
+      "status": "Very active (v3.1.1, 19 December 2026); a paid version 4 is announced. MIT or Apache-2.0.",
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#fast-anything"
@@ -8049,6 +8049,31 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sandbagging-audit-skill"
+    },
+    {
+      "id": "shrink-anything",
+      "name": "shrink-anything",
+      "url": "https://github.com/EL4CTEO/shrink-anything",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI + MCP server + skill + Claude and Codex plugins",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Plugin"
+      ],
+      "tags": [
+        "Code Quality"
+      ],
+      "description": "Removes dead code, unused files, unused dependencies and unreferenced images, fonts and sounds, then runs the project's own check after every cut: a cut stays only if the check passes with at least as many tests as before, failing batches are split until the breaking cut is found and put back, and `undo` restores files byte for byte. Finds unused definitions by counting name mentions in 18 languages, unused files in Python, JavaScript and TypeScript, PHP, Ruby, Dart and Lua, and unused dependencies for npm, pnpm, yarn, bun, Cargo, pip and Go modules. Duplicate code, public APIs and anything it cannot prove unused go to an agent instead. Also weighs a build folder by file type.",
+      "limits": "Without tests it can only scan. Counting names can miss dead code; names that a string could build are spared, and code reached in ways the scanner cannot see is caught only if a test fails. Assets in folders served as-is need `--aggressive`.",
+      "requires": "Prebuilt binaries for Windows, macOS and Linux through npm, or Cargo with Rust 1.89+.",
+      "status": "One main maintainer since November 2026 (v0.5.5, 8 December 2026). In the archive's test on copies of its Python and web examples on Windows, it found the planted dead code and three unused assets, put back a function that a test reached through a name the scanner could not see, and `undo` restored the project exactly. MIT.",
+      "added": "2026-12-20",
+      "listed": "2026-12-20",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#shrink-anything"
     },
     {
       "id": "spx",

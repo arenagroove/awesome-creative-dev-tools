@@ -2,6 +2,12 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 20 December 2026
+
+- 1 new resource, now 403 in 11 categories: shrink-anything. 384 resources carry tags (1,274 in all, from 51).
+- fast-anything is checked against its current source and rewritten for version 3, which replaced the Rust-port design: it now tests same-language edits or ports in private copies and applies a reviewed patch. The entry gives its requirements, limits and status. Tag and Added date unchanged.
+- Blender Agent Skills is checked against its current source: the entry adds its 45 headless tools, Blender 5.3 support, its requirements and its status. Tags and Added date unchanged.
+
 ## 19 December 2026
 
 - 2 new resources, now 399 in 11 categories: Cinetic and Swash. 380 resources carry tags (1,263 in all, from 51).

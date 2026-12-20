@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-19"
+updated: "2026-12-20"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 19 December 2026
+**Last updated:** 20 December 2026
 
 ## Contents
 
@@ -1050,7 +1050,10 @@ Added: 2026-12-13
 GitHub: <https://github.com/BabylonJS/Babylon.js/tree/master/packages/tools>
 
 **Blender Agent Skills** · `Skill collection`  
-28 agent skills for Blender 5.2+ workflows, including modeling, rigging, materials, animation, rendering, optimization, and asset QA; ships scripts the maintainer reports as tested in Blender and can complement Blender MCP.  
+28 agent skills and 45 headless tools for Blender 5.2 LTS and 5.3: modelling, sculpting, retopology and UVs, materials and baking, Geometry Nodes, rigging and shape keys, animation, simulation, lighting, rendering, compositing, video editing, Gaussian splats and asset QA. Tools run in background Blender on saved files; checks such as export verification compare the evaluated meshes of a GLB with the source across animation frames. Live scenes go through a separate Blender bridge such as an MCP server. Installs as a Claude Code or Codex plugin, or through npm for other agents.  
+Limits: The maintainer's with-and-without comparison (six tasks, one run each) is reported, not independently run.  
+Requires: Blender 5.2+ (native Gaussian splats need 5.3) and Python 3.9+ for the runner.  
+Status: Developed since October 2026 (v2.1.1). In the archive's test, skill validation, unit tests and installer tests passed on Windows; no tool was run inside Blender. MIT.  
 Tags: Blender, Animation  
 Added: 2026-11-21  
 GitHub: <https://github.com/EL4CTEO/blender-skills>
@@ -2263,9 +2266,11 @@ Tags: Python
 Added: 2026-12-17  
 GitHub: <https://github.com/everyinfra/seo-skills>
 
-**fast-anything** · `Skill + CLI + MCP server`  
-Profiles computational bottlenecks, captures function inputs and outputs, selectively ports hot functions to Rust, and verifies equivalence and performance with replay benchmarks and fallback.  
-Requires: JavaScript support targets server-side runtimes rather than browsers; PHP integration requires FFI.  
+**fast-anything** · `CLI + MCP server + skills`  
+Makes a slow command faster and proves the change before it lands. It profiles the run (function-level replay for Python and Node.js JavaScript and TypeScript, profilers for about a dozen more languages, whole-program timing for anything else), tries changes in private copies of the project, either same-language edits or ports of hot functions to Rust, C++, Zig or Go, and accepts one only if the project's checks pass, the output stays identical and the timing gain clears the noise. You review the diff, then apply or undo it. An MCP server with 15 tools and four agent skills let a coding agent drive the same sessions.  
+Limits: Workloads and checks run with your own permissions, so use trusted projects and disposable data. Without an agent it tries only its built-in edits. Speedups in the documentation are the maintainer's benchmarks. Version 3 replaced the earlier Rust-port design and does not manage ports made by version 1.  
+Requires: Node.js 24.14+ and Git; prebuilt for Windows x64, Linux and macOS. Port targets need their compilers installed.  
+Status: Very active (v3.1.1, 19 December 2026); a paid version 4 is announced. MIT or Apache-2.0.  
 Tags: Performance  
 Added: 2026-11-29  
 GitHub: <https://github.com/EL4CTEO/fast-anything>
@@ -2470,6 +2475,15 @@ Requires: Python 3.8+ without third-party dependencies.
 Tags: Testing, Code Quality  
 Added: 2026-11-29  
 GitHub: <https://github.com/edsmashd/sandbagging-audit-skill>
+
+**shrink-anything** · `CLI + MCP server + skill + Claude and Codex plugins`  
+Removes dead code, unused files, unused dependencies and unreferenced images, fonts and sounds, then runs the project's own check after every cut: a cut stays only if the check passes with at least as many tests as before, failing batches are split until the breaking cut is found and put back, and `undo` restores files byte for byte. Finds unused definitions by counting name mentions in 18 languages, unused files in Python, JavaScript and TypeScript, PHP, Ruby, Dart and Lua, and unused dependencies for npm, pnpm, yarn, bun, Cargo, pip and Go modules. Duplicate code, public APIs and anything it cannot prove unused go to an agent instead. Also weighs a build folder by file type.  
+Limits: Without tests it can only scan. Counting names can miss dead code; names that a string could build are spared, and code reached in ways the scanner cannot see is caught only if a test fails. Assets in folders served as-is need `--aggressive`.  
+Requires: Prebuilt binaries for Windows, macOS and Linux through npm, or Cargo with Rust 1.89+.  
+Status: One main maintainer since November 2026 (v0.5.5, 8 December 2026). In the archive's test on copies of its Python and web examples on Windows, it found the planted dead code and three unused assets, put back a function that a test reached through a name the scanner could not see, and `undo` restored the project exactly. MIT.  
+Tags: Code Quality  
+Added: 2026-12-20  
+GitHub: <https://github.com/EL4CTEO/shrink-anything>
 
 **SPX** · `PHP profiling extension + web interface`  
 PHP extension that profiles CLI scripts and web requests without code instrumentation: set an environment variable, or switch profiling on for the browser session from its built-in web interface. Keeps the full call stack, so reports show an interactive timeline that scales to millions of calls, a flat profile and a flame graph, across up to 22 metrics including wall and CPU time, memory, included files, objects and I/O.  

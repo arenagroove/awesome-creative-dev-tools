@@ -1,0 +1,236 @@
+# Research, Learning & Communication
+
+> 20 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Diagram Design, Diagramsmith, drawio-design, Explain This, Find Before Build and more.
+
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 405 resources, updated 2026-12-20. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
+
+Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
+
+## Answer Me With HTML
+
+- Type: Skill
+- GitHub: https://github.com/QingYunA/answer-me-with-html
+- Tags: HTML, Explainers
+- Added: 2026-11-20
+
+Turns a complex answer into one HTML page. Useful for technical reviews with screenshots and before-and-after comparisons.
+
+## Diagram Design
+
+- Type: Skill
+- GitHub: https://github.com/cathrynlavery/diagram-design
+- Tags: HTML, SVG, Diagrams
+- Added: 2026-11-27
+
+Creates editorial and technical diagrams using 52 diagram types, including architecture, decision trees, timelines, and service blueprints. Produces standalone HTML with inline SVG and brand-specific typography and colors, without a JavaScript runtime or build step.
+
+## Diagramsmith
+
+- Type: Skill + CLI + MCP server + Claude plugin
+- GitHub: https://github.com/Zune2004/diagramsmith
+- Tags: HTML, SVG, Diagrams
+- Added: 2026-12-02
+
+Local technical diagram rendering and standalone interactive HTML exploration with Mermaid and Excalidraw-style graphics, inspectable nodes, nested diagrams, search, guided presentations, and SVG, PNG, and editable Excalidraw exports.
+
+**Limits:** MCP host compatibility and export fidelity are not independently verified.
+
+**Status:** Early-stage.
+
+## drawio-design
+
+- Type: Skill + Python toolkit + Claude plugin
+- GitHub: https://github.com/MitchStares/drawio-design
+- Tags: Diagrams
+- Added: 2026-12-03
+
+Port of Diagram Design for native editable draw.io documents, with reusable brand profiles, diagram examples, connector routing, structural validation, and preview rendering.
+
+**Requires:** Python 3.10+; PNG, SVG, and PDF exports additionally require draw.io Desktop and relevant fonts.
+
+## Explain This
+
+- Type: Claude plugin + skill collection
+- GitHub: https://github.com/analyticalmonk/explain-this
+- Tags: HTML, Explainers
+- Added: 2026-11-21
+
+Three skills for generating standalone interactive HTML explainers from topics, documents, or codebases, including source checking and fact-verification workflows.
+
+## Find Before Build
+
+- Type: Skill + Python research toolkit
+- GitHub: https://github.com/panbergco/find-before-build
+- Added: 2026-12-02
+
+Researches existing implementations before development through GitHub search, README indexing, alternative search terminology, and repository inspection. Includes standard-library Python scripts without mandatory API credentials.
+
+**Limits:** Published evaluations are small and maintainer-conducted, and thorough searches can take considerable time.
+
+**Status:** Early-stage.
+
+## Founder
+
+- Type: Skill collection + Claude plugin
+- GitHub: https://github.com/Jakeschincariol/founder-skill
+- Added: 2026-11-20
+
+Eleven skills that pressure-test a business idea before launch with a simulated board and buyer panel, competitor research, pricing, unit economics, marketing, and launch planning, compiled into a business plan.
+
+**Limits:** The buyers are model-simulated, not customer evidence; not financial, legal, or tax advice.
+
+## iso-topology
+
+- Type: Skill + CLI + MCP server + local diagram editor
+- GitHub: https://github.com/NexusFox88/iso-topology
+- Tags: SVG, Isometric, Diagrams
+- Added: 2026-12-12
+
+Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions keep existing nodes and locked positions in place.
+
+**Limits:** Crowded insertions and connector routes can still need review.
+
+**Requires:** Native builds for Windows, macOS and Linux; PNG export needs an external rasterizer. The optional node-appearance generator downloads the GPL-3.0 Sculta (formerly Forma) WebAssembly program.
+
+**Status:** Most commits are co-authored by Claude. Apache-2.0.
+
+## Last30Days
+
+- Type: Skill + multi-source research toolkit
+- GitHub: https://github.com/mvanhorn/last30days-skill
+- Added: 2026-11-29
+
+Researches the last 30 days of a topic, person, company or product across Reddit, Hacker News, GitHub, YouTube transcripts and podcasts, X, TikTok, Instagram, Polymarket, arXiv, Techmeme and about 30 other sources, ranks what it finds by engagement and writes a cited brief. For companies it adds careers pages, patent filings and share prices; a local document folder can be searched too.
+
+**Limits:** Popularity does not establish technical quality. Version 5 is built around looking up people and companies (LinkedIn posts, recent posts and transcripts), so research on named individuals calls for care.
+
+**Requires:** Python 3.12+. Reddit, Hacker News, GitHub and Polymarket need no key; X, TikTok, Instagram and other social sources use ScrapeCreators (10,000 free calls, then paid), LinkedIn and Amazon a per-call treg balance or Bright Data credits, YouTube `yt-dlp`. First-run setup installs further command-line tools through npx. The Claude Desktop MCP bundle has no Windows build.
+
+**Status:** Very active since January 2026 (v5.1.0, 19 December 2026). MIT.
+
+## Lekhan
+
+- Type: Skill + local Python PDF rendering toolkit
+- GitHub: https://github.com/nayan-kunwar/lekhan-pdf-skill
+- Tags: CSS, HTML
+- Added: 2026-12-06
+
+Creates designed PDF documents from HTML/CSS or Markdown with Chromium print rendering, reusable examples, repeated table headers, running page numbers, and page-by-page visual verification.
+
+**Limits:** Professional prepress features remain unverified.
+
+**Requires:** Python 3.10+, Playwright Chromium, and PDF-processing dependencies. Windows setup is documented.
+
+## OpenHop
+
+- Type: Skill + CLI + interactive diagram renderer
+- GitHub: https://github.com/naorsabag/openhop
+- Tags: Animation, Diagrams, Explainers
+- Added: 2026-12-03
+
+Creates interactive sequential data-flow diagrams from YAML, with step-by-step playback, nested flows, schema validation, a local rendering server, and a browser playground.
+
+**Limits:** Diagrams describe supplied data rather than verified execution traces; check generated flows against the source code.
+
+## Pele
+
+- Type: TypeScript library
+- GitHub: https://github.com/obsidianmd/pele
+- Tags: TypeScript, SVG, Diagrams
+- Added: 2026-12-18
+
+Renders Mermaid diagrams to SVG synchronously with no runtime dependencies and no browser needed, so diagrams can be rendered in a build step or on a server. Colours and fonts come from CSS variables, diagram types can be loaded one at a time, and in a browser `mount()` adapts the layout to its container.
+
+**Limits:** Targets Mermaid 12.1.0 syntax with its own layout and visual style, so output differs from Mermaid's.
+
+**Status:** MIT.
+
+## ReDerive
+
+- Type: Skill
+- GitHub: https://github.com/EricJujianZou/rederive
+- Added: 2026-11-26
+
+Uses Socratic questioning to help developers reconstruct and understand design decisions in existing or AI-generated codebases, supporting technical understanding and ownership.
+
+## Ref-to-PPTX
+
+- Type: Skill + HTML rendering and PowerPoint export toolkit
+- GitHub: https://github.com/forguse/ref-to-pptx-skill
+- Tags: HTML, Reference Reconstruction
+- Added: 2026-11-29
+
+Reconstructs presentation visual styles from reference slides, PDFs, or screenshots using HTML previews, visual review, editable PPTX export via PPT Master, and final comparison.
+
+**Limits:** Complex slide fidelity and editability remain unverified.
+
+**Requires:** Python 3.12+, Node.js, and Playwright.
+
+## Research Toolkit
+
+- Type: Skill + Python toolkit + CLI + plugins
+- GitHub: https://github.com/rrrrrredy/research-toolkit
+- Tags: Python
+- Added: 2026-12-17
+
+Research and writing workflow in which an agent gathers primary sources and counterevidence and then has independent, non-author reviewers check the result. Local standard-library tools lock reviewed versions by fingerprint, keep a ledger of calculations and flag conflicting figures, units and directions, reuse reviews of unchanged sections, and validate a whole delivery before marking it complete. Routes for deep research, writing from fixed materials and review only.
+
+**Limits:** The default deep route uses three reviewer groups across seven perspectives, which is costly for small tasks. Reviewer contexts come from the host agent or model backends you configure.
+
+**Requires:** Python 3.10+ and a host agent with web search.
+
+**Status:** Developed since June 2026 (4.4.0, 17 December 2026). MIT.
+
+## Service Blueprint Brainstorm
+
+- Type: Skill + standalone HTML template
+- GitHub: https://github.com/QuangHo0911/service-blueprint-brainstorm
+- Tags: HTML, Diagrams
+- Added: 2026-11-30
+
+Creates interactive service blueprints with service layers, actor filtering, stage inspection, alternative process branches, bottleneck analysis, and inventory mapping. Includes a standalone HTML implementation without CDN dependencies.
+
+**Limits:** Operational timings and bottlenecks require supporting project data.
+
+## Socratic Tutor
+
+- Type: Skill
+- GitHub: https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md
+- Added: 2026-11-20
+
+Teaches one question at a time, with diagnostic placement, levels 0–5, spaced review, and a final assessment.
+
+## Standalone Document Skill
+
+- Type: Skill
+- GitHub: https://github.com/Tao-of-Sailing/standalone-doc-skill
+- Tags: Documentation, Context Engineering
+- Added: 2026-11-30
+
+Reviews technical documents for missing definitions, unexplained decisions, unavailable file references, and incomplete instructions, then reconstructs context from supplied sources. Markdown-only workflow with optional context-isolated review.
+
+**Limits:** Without an isolated agent, reports only a self-check.
+
+## Visual Explainer
+
+- Type: Skill + local MCP server
+- GitHub: https://github.com/nicobailon/visual-explainer
+- Tags: HTML, Diagrams, Explainers
+- Added: 2026-11-27
+
+Creates structured HTML technical reports and presentations with responsive navigation, automatic diagram layouts, numbered figures, cross-references, and visual validation. Local MCP server supports a restricted output directory and does not itself require an LLM API.
+
+## VRD (Visual Requirements Doc)
+
+- Type: Skill + HTML template + JavaScript CLI + Claude plugin
+- GitHub: https://github.com/getdiby/agent-skills
+- Tags: HTML, Interface Design, Documentation
+- Added: 2026-12-14
+
+Has a coding agent draw a proposed feature as one self-contained HTML page: web, iOS and Android screen mockups in story order, a player that steps through each role's journey, per-screen change lists, decisions, open questions, and the existing features the new one overlaps with. The project's design tokens and component shapes are copied once into a shared theme.js; a Node script creates pages from the template, moves them to newer templates while keeping each page's feature data, and checks that the data is consistent and every mock runs.
+
+**Limits:** Screens are drawn with the kit's generic components in the app's colours, fonts and corner radii, with emoji in place of images, so they approximate the app rather than reuse its components. Reading the code and finding overlaps are instructions to the agent; the check validates structure, not that screens or overlaps match the code.
+
+**Requires:** Node.js 18+ for the script; pages need Chrome 123, Safari 17.5 or Firefox 126 or newer, and load a web font from the internet only when the theme names one.
+
+**Status:** Early-stage: first commit 10 December 2026, version 0.8.0 the next day, one maintainer, commits co-authored by Claude. MIT.

@@ -9,6 +9,7 @@ Research history of the archive. Dates are when changes were published to this r
 - Blender Agent Skills is checked against its current source: the entry adds its 45 headless tools, Blender 5.3 support, its requirements and its status. Tags and Added date unchanged.
 - 2 new resources, now 405 in 11 categories: mote and ruido. 386 resources carry tags (1,282 in all, from 51).
 - Last30Days is checked against its current source and corrected for version 5: it now also looks up people, companies and products, and the entry names its paid data services, its requirements and its status. Added date unchanged; still untagged.
+- Maintenance: each of the 11 categories now has its own page on the website, with its entries, search, filters and links to the other categories, and a Markdown version beside it. The sitemap lists them, and `llms.txt` links each category to its Markdown version. On the home page, each category's entry count is followed by a link to its page. The website is verified in Google Search Console and Bing Webmaster Tools.
 
 ## 19 December 2026
 

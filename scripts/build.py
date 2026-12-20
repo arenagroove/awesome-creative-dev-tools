@@ -79,6 +79,25 @@ def counts(archive: Archive) -> dict:
     }
 
 
+def has_page(s) -> bool:
+    """Every category has a page of its own; Discovery Sources stays on the home page."""
+    return s.name != catalogue.DISCOVERY_SECTION
+
+
+def page_slug(section_id: str) -> str:
+    """A category page's folder: the category's anchor with single hyphens."""
+    return re.sub(r"-{2,}", "-", section_id)
+
+
+def page_description(s) -> str:
+    """One sentence for a category page's lead and meta description, from its entries."""
+    words = " ".join(w.lower() if w[:1].isupper() and w[1:].islower() else w for w in s.name.split())
+    names = [e.name for e in s.entries]
+    listed = ", ".join(names[:6]) + (" and more" if len(names) > 6 else "")
+    return (f"{len(names)} {words} resources for creative developers, each checked against its source: "
+            f"{listed}.")
+
+
 def curator_line(meta: dict) -> str:
     parts = [meta.get("curator_role"), meta.get("organization")]
     return " · ".join(p for p in parts if p)
@@ -170,16 +189,26 @@ def filter_chips(name: str, options: list, checked: str | None = None) -> str:
 REF_MIN_LENGTH = 5
 
 
-def reference_linker(entries: list[Entry]):
-    """A function that escapes text and links the names of other entries in it."""
-    by_name = {h(e.name): e.id for e in entries if len(e.name) >= REF_MIN_LENGTH}
+def reference_linker(entries: list[Entry], page=None):
+    """A function that escapes text and links the names of other entries in it. On a category
+    page, names of entries elsewhere link to their own category page, or to the home page."""
+    by_name = {h(e.name): e for e in entries if len(e.name) >= REF_MIN_LENGTH}
     names = sorted(by_name, key=len, reverse=True)
     pattern = re.compile(r"(?<![\w-])(" + "|".join(re.escape(n) for n in names) + r")(?![\w-])")
+
+    def href(target: Entry) -> str:
+        if page is None or target.section == page.name:
+            return f"#{target.id}"
+        if target.is_discovery:
+            return f"../#{target.id}"
+        return f"../{page_slug(target.section_id)}/#{target.id}"
 
     def link(text: str, own_id: str) -> str:
         def repl(m: re.Match) -> str:
             target = by_name[m.group(1)]
-            return m.group(1) if target == own_id else f'<a class="entry-ref" href="#{h(target)}">{m.group(1)}</a>'
+            if target.id == own_id:
+                return m.group(1)
+            return f'<a class="entry-ref" href="{h(href(target))}">{m.group(1)}</a>'
         return pattern.sub(repl, h(text))
     return link
 
@@ -207,19 +236,21 @@ def render_entry(e: Entry, link=lambda text, own_id: h(text)) -> str:
 </li>"""
 
 
-def render_json_ld(archive: Archive) -> str:
+def render_json_ld(archive: Archive, page=None) -> str:
     m = archive.meta
     person = {"@type": "Person", "name": m["curator"]}
     if m.get("curator_role"):
         person["jobTitle"] = m["curator_role"]
     if m.get("organization"):
         person["worksFor"] = {"@type": "Organization", "name": m["organization"]}
+    url = site(m, f"{page_slug(page.id)}/") if page else site(m)
+    entries = page.entries if page else archive.entries
     data = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
-        "name": archive.title,
-        "description": m["description"],
-        "url": site(m),
+        "name": f"{page.name}: {archive.title}" if page else archive.title,
+        "description": page_description(page) if page else m["description"],
+        "url": url,
         "inLanguage": m.get("language", "en"),
         "dateModified": m["updated"],
         "keywords": ", ".join(m.get("tags", [])),
@@ -227,13 +258,15 @@ def render_json_ld(archive: Archive) -> str:
         "isBasedOn": raw_source_url(m),
         "mainEntity": {
             "@type": "ItemList",
-            "numberOfItems": len(archive.entries),
+            "numberOfItems": len(entries),
             "itemListElement": [
-                {"@type": "ListItem", "position": i, "url": f"{site(m)}#{e.id}", "item": json_ld_item(e)}
-                for i, e in enumerate(archive.entries, start=1)
+                {"@type": "ListItem", "position": i, "url": f"{url}#{e.id}", "item": json_ld_item(e)}
+                for i, e in enumerate(entries, start=1)
             ],
         },
     }
+    if page:
+        data["isPartOf"] = {"@type": "CollectionPage", "name": archive.title, "url": site(m)}
     if m.get("license_url"):
         data["license"] = m["license_url"]
     return json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/")
@@ -330,7 +363,7 @@ TOPIC_COUNT = 6
 TOPIC_MAX_SHARE = 0.75
 
 
-def render_topics(s) -> str:
+def render_topics(s, on_page: bool = False) -> str:
     if len(s.entries) < TOPIC_MIN_ENTRIES:
         return ""
     counts: dict[str, int] = {}
@@ -342,8 +375,10 @@ def render_topics(s) -> str:
     useful.sort(key=lambda t: (-counts[t], t.lower()))
     if not useful:
         return ""
+    # On the category's own page there is no category to choose, only the tag.
+    query = "" if on_page else f"category={quote(s.id)}&amp;"
     items = "".join(
-        f'<li><a class="state-link" href="?category={quote(s.id)}&amp;tag={quote(t)}#{h(s.id)}">{h(t)}</a>'
+        f'<li><a class="state-link" href="?{query}tag={quote(t)}#{h(s.id)}">{h(t)}</a>'
         f'<span class="count">{counts[t]}</span></li>'
         for t in useful[:TOPIC_COUNT]
     )
@@ -351,44 +386,85 @@ def render_topics(s) -> str:
             f'<ul class="topics" aria-labelledby="{h(s.id)}-topics">{items}</ul>\n')
 
 
-def render_html(archive: Archive) -> str:
+def render_html(archive: Archive, page=None) -> str:
+    """The home page, or with page (a category Section) that category's own page in
+    docs/<slug>/: the same template with one category, read top to bottom as its heading,
+    its entries, then the other categories."""
     m, c = archive.meta, counts(archive)
-    title = "Agent Skills, MCP Servers & Creative Coding Tools"  # under the ~60 characters results show
-    canonical = site(m)
+    up = "../" if page else ""  # from a category page's folder back to the site root
+    if page:
+        title = f"{page.name} · Creative Coding Tools"
+        description = page_description(page)
+        canonical = site(m, f"{page_slug(page.id)}/")
+    else:
+        title = "Agent Skills, MCP Servers & Creative Coding Tools"  # under the ~60 characters results show
+        description = m["description"]
+        canonical = site(m)
+    shown_sections = [page] if page else archive.sections
+
+    def toc_href(s) -> str:
+        if not page:
+            return f"#{s.id}"
+        return f"../{page_slug(s.id)}/" if has_page(s) else f"../#{s.id}"
 
     toc = "\n".join(
         # No space before the count, so it never wraps onto a line of its own (styles.css spaces it).
-        f'<li><a href="#{h(s.id)}">{h(s.name)}</a><span class="count">{len(s.entries)}</span></li>'
-        for s in archive.sections
+        f'<li><a href="{h(toc_href(s))}">{h(s.name)}</a><span class="count">{len(s.entries)}</span></li>'
+        for s in archive.sections if s is not page
     )
+    toc_nav = f"""<nav class="toc" aria-labelledby="toc_title">
+<h2 class="label" id="toc_title">{"Other categories" if page else "Contents"}</h2>
+<ol class="toc-list">
+{toc}
+</ol>
+</nav>
+"""
 
     sections = []
-    link = reference_linker(archive.entries)
-    for s in archive.sections:
+    link = reference_linker(archive.entries, page)
+    for s in shown_sections:
         note = f'<p class="category-note">{h(s.note)}</p>\n' if s.note else ""
         entries = "\n".join(render_entry(e, link) for e in s.entries)
-        topics = render_topics(s)
+        topics = render_topics(s, on_page=bool(page))
+        # A category page's own heading is the page's h1; this one stays for screen readers.
+        title_class = "category-title visually-hidden" if page else "category-title"
+        count_text = f'{len(s.entries)} {"entry" if len(s.entries) == 1 else "entries"}'
+        # On the home page, beside the count: the category's own page. app.js rewrites the
+        # count as filters change, so the count sits in a span of its own.
+        if not page and has_page(s):
+            count_text = f'<span class="count-text">{count_text}</span>'
+        open_page = (f' · <a href="{h(page_slug(s.id))}/" aria-label="Open the {h(s.name)} page">Open page</a>'
+                     if not page and has_page(s) else "")
         sections.append(f"""\
 <section class="category" id="{h(s.id)}" aria-labelledby="{h(s.id)}-title">
 <div class="category-heading">
-<h2 class="category-title" id="{h(s.id)}-title">{h(s.name)}</h2>
-<p class="count">{len(s.entries)} {"entry" if len(s.entries) == 1 else "entries"}</p>
+<h2 class="{title_class}" id="{h(s.id)}-title">{h(s.name)}</h2>
+<p class="count">{count_text}{open_page}</p>
 {note}{topics}</div>
 <ol class="entries">
 {entries}
 </ol>
 </section>""")
 
-    entries = archive.entries
+    entries = page.entries if page else archive.entries
     category_chips = filter_chips("category", [
         (sec.id, sec.name, len(sec.entries)) for sec in archive.sections])
+    # A category page has no Category filter: there is only one.
+    category_group = "" if page else f"""<div class="filter-group" role="group" aria-labelledby="filter_category_label">
+<p class="label" id="filter_category_label">Category</p>
+<div class="chip-list">
+{category_chips}
+</div>
+</div>
+"""
     type_filter_chips = filter_chips("type", [
         (f, f, sum(f in e.facets for e in entries))
         for f in catalogue.FACET_ORDER if any(f in e.facets for e in entries)])
     tag_filter_chips = filter_chips("tag", [
         (t, t, sum(t in e.tags for e in entries))
         for t in sorted(catalogue.TAG_ORDER, key=str.casefold) if any(t in e.tags for e in entries)])
-    sort_chips = filter_chips("sort", [("category", "By category", None),
+    # The default order is the archive's own; with one category, "By category" would mean nothing.
+    sort_chips = filter_chips("sort", [("category", "Archive order" if page else "By category", None),
                                        ("newest", "Recently added", None),
                                        ("oldest", "Oldest added", None),
                                        ("name", "A–Z", None), ("name-desc", "Z–A", None)],
@@ -402,23 +478,23 @@ def render_html(archive: Archive) -> str:
     contact = (f'<li><a href="mailto:{h(m["contact"])}">{h(m["contact"])}</a></li>\n'
                if m.get("contact") else "")
     # Beside the Updated date: how many entries the latest day added, linking to Recently added.
-    latest_day = max((day_added(e) for e in archive.entries if day_added(e)), default=None)
+    latest_day = max((day_added(e) for e in entries if day_added(e)), default=None)
     latest = ""
     if latest_day:
-        n = sum(1 for e in archive.entries if day_added(e) == latest_day)
+        n = sum(1 for e in entries if day_added(e) == latest_day)
         words = f'{n} new {"entry" if n == 1 else "entries"}'
         if latest_day != m["updated"]:
             words += f' on {long_date(latest_day)}'
         latest = f' · <a class="state-link" href="?sort=newest#catalogue">{h(words)}</a>'
-    about_link_line = ('<p><a href="#about">How resources are chosen</a></p>\n'
+    about_link_line = (f'<p><a href="{up}#about">How resources are chosen</a></p>\n'
                        if ABOUT.exists() else "")
-    about_footer = '<li><a href="#about">About this archive</a></li>\n' if ABOUT.exists() else ""
+    about_footer = f'<li><a href="{up}#about">About this archive</a></li>\n' if ABOUT.exists() else ""
     advisor_url = m["repository"].rstrip("/") + "/tree/main/skills/project-resource-advisor"
     advisor_footer = (f'<li><a href="{h(advisor_url)}">Agent skill (experimental)</a></li>\n'
                       if ADVISOR.exists() else "")
     og_image = ""
     if (SITE_ASSETS / OG_IMAGE).exists():
-        og_image = (f'<meta property="og:image" content="{h(canonical + asset_url(OG_IMAGE))}">\n'
+        og_image = (f'<meta property="og:image" content="{h(site(m) + asset_url(OG_IMAGE))}">\n'
                     '<meta property="og:image:type" content="image/png">\n'
                     '<meta property="og:image:width" content="1200">\n'
                     '<meta property="og:image:height" content="630">\n'
@@ -427,6 +503,32 @@ def render_html(archive: Archive) -> str:
                     if m.get("license_url") else h(m.get("license", "")))
     license_line = (f"<p>Original editorial content: {licence_name}. "
                     "Linked projects keep their own licences.</p>\n" if m.get("license") else "")
+
+    if page:
+        head_links = (f'<link rel="alternate" type="text/markdown" title="{h(page.name)} as Markdown" '
+                      'href="index.md">\n')
+        og_title = f"{page.name}: {archive.title}"
+        masthead_top = (f'<p class="masthead-back"><a href="../">{h(archive.title)}</a> · '
+                        f'{c["resources"]} resources in {c["categories"]} categories</p>\n'
+                        f'<h1 class="page-title">{h(page.name)}</h1>\n'
+                        f'<p class="lead">{h(description)}</p>\n')
+        search_label = f"Search {page.name}"
+        empty_text = (f'<p>No entries match in {h(page.name)}.</p>\n'
+                      f'<p><a class="search-all" href="../#catalogue">Search all {c["resources"]} resources</a></p>')
+    else:
+        # Search Console checks this tag on the home page only.
+        head_links = f'<meta name="google-site-verification" content="{h(GOOGLE_SITE_VERIFICATION)}">\n'
+        og_title = archive.title
+        masthead_top = f"""<h1 class="page-title">{h(archive.title)}</h1>
+<p class="lead">{h(m['description'])}</p>
+<dl class="stats">
+<div><dt>Resources</dt><dd>{c['resources']}</dd></div>
+<div><dt>Categories</dt><dd>{c['categories']}</dd></div>
+<div><dt>Discovery sources</dt><dd>{c['discovery_sources']}</dd></div>
+</dl>
+"""
+        search_label = "Search the catalogue"
+        empty_text = "<p>No entries match.</p>"
 
     return f"""\
 <!doctype html>
@@ -437,64 +539,44 @@ def render_html(archive: Archive) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>{h(title)}</title>
-<meta name="description" content="{h(m['description'])}">
+<meta name="description" content="{h(description)}">
 <meta name="author" content="{h(m['curator'])}">
 <link rel="canonical" href="{h(canonical)}">
-<meta name="google-site-verification" content="{h(GOOGLE_SITE_VERIFICATION)}">
-<link rel="alternate" type="application/atom+xml" title="{h(archive.title)}" href="feed.xml">
-<link rel="alternate" type="application/json" title="Resource dataset" href="resources.json">
+{head_links}<link rel="alternate" type="application/atom+xml" title="{h(archive.title)}" href="{up}feed.xml">
+<link rel="alternate" type="application/json" title="Resource dataset" href="{up}resources.json">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{h(archive.title)}">
-<meta property="og:title" content="{h(archive.title)}">
-<meta property="og:description" content="{h(m['description'])}">
+<meta property="og:title" content="{h(og_title)}">
+<meta property="og:description" content="{h(description)}">
 <meta property="og:url" content="{h(canonical)}">
 {og_image}<meta name="twitter:card" content="{'summary_large_image' if og_image else 'summary'}">
-<link rel="stylesheet" href="{asset_url('styles.css')}">
-<script src="{asset_url('app.js')}" defer></script>
+<link rel="stylesheet" href="{up}{asset_url('styles.css')}">
+<script src="{up}{asset_url('app.js')}" defer></script>
 <script type="application/ld+json">
-{render_json_ld(archive)}
+{render_json_ld(archive, page)}
 </script>
 </head>
 <body>
 <a class="skip-link" href="#catalogue">Skip to the catalogue</a>
 <div class="page">
 <header class="masthead">
-<h1 class="page-title">{h(archive.title)}</h1>
-<p class="lead">{h(m['description'])}</p>
-<dl class="stats">
-<div><dt>Resources</dt><dd>{c['resources']}</dd></div>
-<div><dt>Categories</dt><dd>{c['categories']}</dd></div>
-<div><dt>Discovery sources</dt><dd>{c['discovery_sources']}</dd></div>
-</dl>
-<div class="masthead-meta">
+{masthead_top}<div class="masthead-meta">
 <p>{byline}</p>
 <p>Updated <time datetime="{h(m['updated'])}">{h(long_date(m['updated']))}</time>{latest}</p>
 {about_link_line}</div>
 {review}</header>
-<nav class="toc" aria-labelledby="toc_title">
-<h2 class="label" id="toc_title">Contents</h2>
-<ol class="toc-list">
-{toc}
-</ol>
-</nav>
-<form class="search-bar" id="search_bar" role="search" hidden>
-<label class="visually-hidden" for="filter_query">Search the catalogue</label>
+{"" if page else toc_nav}<form class="search-bar" id="search_bar" role="search" hidden>
+<label class="visually-hidden" for="filter_query">{h(search_label)}</label>
 <div class="search-field">
 <svg class="icon search-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="6"/><path d="M12.75 12.75 18.5 18.5"/></svg>
-<input class="search-input" id="filter_query" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="Search the catalogue">
+<input class="search-input" id="filter_query" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="{"Search this category" if page else h(search_label)}">
 <p class="filter-status" id="filter_status" role="status"></p>
 </div>
 </form>
 <form class="filters" id="filters" aria-label="Filter the catalogue" hidden>
 <button class="button filters-toggle" id="filters_toggle" type="button" aria-expanded="false" aria-controls="filter_groups">Filters<span class="chip-count" id="filters_active"></span><svg class="icon filters-toggle-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3.5 7 10 13.5 16.5 7"/></svg></button>
 <div class="filter-groups" id="filter_groups">
-<div class="filter-group" role="group" aria-labelledby="filter_category_label">
-<p class="label" id="filter_category_label">Category</p>
-<div class="chip-list">
-{category_chips}
-</div>
-</div>
-<div class="filter-group" role="group" aria-labelledby="filter_type_label">
+{category_group}<div class="filter-group" role="group" aria-labelledby="filter_type_label">
 <p class="label" id="filter_type_label">Type</p>
 <div class="chip-list">
 {type_filter_chips}
@@ -524,11 +606,11 @@ def render_html(archive: Archive) -> str:
 <ol class="entries" id="flat_list"></ol>
 </section>
 <div class="empty-state" id="empty_state" hidden>
-<p>No entries match.</p>
+{empty_text}
 <button class="button" type="button" id="filter_reset">Clear search and filters</button>
 </div>
 </main>
-{render_about(archive)}</div>
+{toc_nav if page else render_about(archive)}</div>
 <footer class="site-footer">
 <div class="site-footer-inner">
 <div class="site-footer-about">
@@ -538,10 +620,10 @@ def render_html(archive: Archive) -> str:
 <ul class="footer-links">
 {about_footer}<li><a href="{h(m['repository'])}">Repository</a></li>
 <li><a href="{h(raw_source_url(m))}">Canonical Markdown</a></li>
-<li><a href="resources.json">resources.json</a></li>
-<li><a href="feed.xml">Atom feed</a></li>
-<li><a href="llms.txt">llms.txt</a></li>
-<li><a href="llms-full.txt">llms-full.txt</a></li>
+<li><a href="{up}resources.json">resources.json</a></li>
+<li><a href="{up}feed.xml">Atom feed</a></li>
+<li><a href="{up}llms.txt">llms.txt</a></li>
+<li><a href="{up}llms-full.txt">llms-full.txt</a></li>
 {advisor_footer}{contact}</ul>
 </div>
 </footer>
@@ -652,12 +734,36 @@ def render_feed(archive: Archive) -> str:
 """
 
 
+def render_category_md(archive: Archive, s) -> str:
+    """A category page's Markdown twin (docs/<slug>/index.md), for agents that read Markdown:
+    every entry in full, as the page shows it."""
+    m = archive.meta
+    out = [f"# {s.name}", "", f"> {page_description(s)}", "",
+           f"Part of [{archive.title}]({site(m)}), curated by {m['curator']}: "
+           f"{len(archive.resources)} resources, updated {m['updated']}. "
+           f"Web page: {site(m, page_slug(s.id) + '/')}", ""]
+    if m.get("review_note"):
+        out += [m["review_note"], ""]
+    for e in s.entries:
+        out += [f"## {e.name}", "", f"- Type: {e.type}", f"- {e.link_label}: {e.url}"]
+        if e.tags:
+            out.append(f"- Tags: {', '.join(e.tags)}")
+        if e.added:
+            out.append(f"- Added: {e.added}")
+        out += ["", e.description, ""]
+        for label, text in e.notes.items():
+            out += [f"**{label}:** {text}", ""]
+    return "\n".join(out).rstrip() + "\n"
+
+
 def render_sitemap(archive: Archive) -> str:
     m = archive.meta
+    pages = [site(m)] + [site(m, page_slug(s.id) + "/") for s in archive.sections if has_page(s)]
+    urls = "\n".join(f"<url><loc>{h(u)}</loc><lastmod>{m['updated']}</lastmod></url>" for u in pages)
     return f"""\
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>{h(site(m))}</loc><lastmod>{m['updated']}</lastmod></url>
+{urls}
 </urlset>
 """
 
@@ -694,7 +800,10 @@ def render_llms(archive: Archive) -> str:
         "## Categories",
         "",
     ]
-    out += [f"- [{s.name}]({site(m, '#' + s.id)}): {len(s.entries)} entries" for s in archive.sections]
+    # Each category's own page in Markdown, small enough for an agent to read whole.
+    out += [f"- [{s.name}]({site(m, page_slug(s.id) + '/index.md')}): {len(s.entries)} entries"
+            if has_page(s) else f"- [{s.name}]({site(m, '#' + s.id)}): {len(s.entries)} entries"
+            for s in archive.sections]
     return "\n".join(out) + "\n"
 
 
@@ -772,6 +881,10 @@ def outputs(archive: Archive) -> dict[Path, str | bytes]:
         DOCS / "llms-full.txt": render_llms_full(archive),
         DOCS / ".nojekyll": "",
     }
+    for s in archive.sections:
+        if has_page(s):
+            files[DOCS / page_slug(s.id) / "index.html"] = render_html(archive, s)
+            files[DOCS / page_slug(s.id) / "index.md"] = render_category_md(archive, s)
     for asset in sorted(SITE_ASSETS.glob("*")):
         files[DOCS / "assets" / asset.name] = (asset.read_text(encoding="utf-8")
                                                if asset.suffix in TEXT_ASSETS else asset.read_bytes())
@@ -808,6 +921,18 @@ def main() -> int:
             if orphan not in expected:
                 orphan.unlink()
                 print(f"removed {orphan.relative_to(ROOT).as_posix()}")
+        # A renamed or removed category leaves its old page folder: remove it, but only a folder
+        # holding nothing except the two files this script writes there.
+        pages = {page_slug(s.id) for s in archive.sections if has_page(s)}
+        for folder in DOCS.iterdir():
+            if (folder.is_dir() and folder.name != "assets" and folder.name not in pages
+                    and {p.name for p in folder.iterdir()} <= {"index.html", "index.md"}
+                    and (folder / "index.html").exists()
+                    and GENERATED_NOTE in (folder / "index.html").read_text(encoding="utf-8")):
+                for p in folder.iterdir():
+                    p.unlink()
+                folder.rmdir()
+                print(f"removed {folder.relative_to(ROOT).as_posix()}/")
     print(f"{len(archive.resources)} resources, {len(archive.discovery)} discovery sources")
     return 0
 

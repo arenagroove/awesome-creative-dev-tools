@@ -1,0 +1,1104 @@
+# 3D & Technical Visualization
+
+> 84 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
+
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 405 resources, updated 2026-12-20. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+
+Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
+
+## 3Dviz Pro Max
+
+- Type: Skill + Three.js toolkit
+- GitHub: https://github.com/viettranx/3dviz-pro-max
+- Tags: Three.js, Blender
+- Added: 2026-11-21
+
+Agent-guided 3D visualization with 22 reusable scene kits, 37 runnable Three.js studies, Blender workflows, and captured verification examples.
+
+## agentcad
+
+- Type: CLI + MCP server + skill
+- GitHub: https://github.com/jdilla1277/agentcad
+- Tags: Python, Procedural Generation, CAD
+- Added: 2026-12-01
+
+Local parametric CAD workflow using Python and build123d, with editable modeling scripts, STEP and mesh exports, geometric measurements, version comparisons, validation, and browser previews.
+
+**Limits:** Geometric validation does not establish structural strength or manufacturability. Published effectiveness results are limited to specific model and release configurations.
+
+**Requires:** Python 3.12 recommended.
+
+## Anatomy
+
+- Type: Skill
+- GitHub: https://github.com/wheresryan22/anatomy
+- Tags: SVG, Illustration, Isometric, Explainers
+- Added: 2026-11-20
+
+Interactive isometric illustrations of machines and systems, with SVG, optional WebGL effects, and a beta 3D mode.
+
+## AnyMachine
+
+- Type: Experimental Blender Python toolkit + modelling and rigging reference
+- GitHub: https://github.com/apekshik/anymachine
+- Tags: Python, Blender, Animation, Procedural Generation, Reference Reconstruction
+- Added: 2026-12-03
+
+Reference workflows for constructing articulated mechanical assets in Blender from procedural geometry and generated meshes, with normalized joint controls, geometry overlap and motion checks, and GLB export/reimport comparisons.
+
+**Limits:** Not an automatic machine generator, and checks do not establish physical accuracy.
+
+**Requires:** Some workflows use external image-to-3D services.
+
+## Arachne
+
+- Type: Desktop application + Rust CLI + built-in agent
+- GitHub: https://github.com/AvroraCL/arachne
+- Tags: Three.js
+- Added: 2026-12-16
+
+Open-source 3D content-creation application in which a person and a coding agent edit the same project: mesh modelling and UV editing, layered PBR painting across texture sets and UDIM tiles, 2D vector and pixel drawing with text layers, keyframe and skeletal animation, and a native path tracer with Open Image Denoise. Agents work through a Rust CLI with offline self-describing schemas, revision-checked writes that refuse to overwrite concurrent edits, JSON receipts, previews and undo, while the workbench shows the changes live. A plugin declared once appears in the interface, the CLI, the built-in agent and MCP clients; an optional bridge runs Blender operators. Imports GLB and OBJ.
+
+**Limits:** The maintainer's comparison with Blender MCP is a single run with one model. Most documentation is in Chinese; the README, the manual and part of the docs are in English. Four releases in four days, so it changes quickly.
+
+**Requires:** Windows x64 (unsigned installer or portable zip) or macOS 14+ on Apple Silicon (not notarised); other systems run from source with Node.js 24 and Rust. The built-in agent is off by default and uses an OpenAI-compatible endpoint, which can be local.
+
+**Status:** Early-stage (0.3.0, 15 December 2026), developed since November 2026 by one main author and five contributors. GPL-3.0-only.
+
+## ArchLang
+
+- Type: Floor-plan language + JavaScript library + CLI + MCP server + skills
+- GitHub: https://github.com/ChanMeng666/archlang
+- Tags: JavaScript, SVG, Procedural Generation, CAD
+- Added: 2026-12-10
+
+Text language and TypeScript compiler for 2D architectural floor plans: rooms, walls with joined junctions, doors, windows, stairs, furniture and dimensions, written with variables, loops and components and compiled to SVG, PNG, DXF (AutoCAD 2000 lines, arcs, text and hatches) or PDF. Reports room areas and door-based reachability, with advisory lint and a coarse grid-based circulation analysis. `impact` compares two versions of a plan, and `--lock` fails when named elements change, only for elements given explicit ids on the lowest storey. Ships an npm library, a CLI, an MCP server (local, or hosted by the maintainer), five agent skills, a VS Code extension and a browser playground that compiles in the page.
+
+**Limits:** Not BIM or IFC, not for permit drawings, and no structural or building-regulation checks.
+
+**Requires:** PNG and PDF need optional Node packages.
+
+**Status:** Young project developed rapidly, largely with AI coding agents, by a single maintainer since June 2026.
+
+## AuroraView
+
+- Type: Python library + TypeScript SDK
+- GitHub: https://github.com/try-auroraview/auroraview
+- Tags: TypeScript, Python
+- Added: 2026-12-11
+
+Python library, built in Rust on wry and tao, for web-based tool interfaces in standalone desktop apps and in Maya, Houdini, Nuke, 3ds Max, Blender and Unreal, using the system WebView (WebView2, WKWebView or WebKitGTK). Provides Python–JavaScript calls, events and shared state, Qt widget embedding in Qt-based hosts (Blender gets floating windows only) and a TypeScript SDK with React and Vue adapters.
+
+**Requires:** Windows is the main tested platform, and only Blender among the DCC hosts runs in CI. Its MCP server is a separate Rust crate built from source, whose page tools need WebView2's DevTools protocol.
+
+**Status:** Alpha with APIs that may change before 1.0. MIT.
+
+## Babylon.js MCP Servers
+
+- Type: MCP server collection
+- GitHub: https://github.com/BabylonJS/Babylon.js/tree/master/packages/tools
+- Tags: Shaders, Procedural Generation, Visual Effects
+- Added: 2026-12-13
+
+Seven official MCP servers that let coding agents build Babylon.js editor documents through typed tools: node materials, node geometry, node particle systems, node render graphs, 2D GUI layouts, flow graphs and smart filters. Agents create graphs, add and connect blocks, set properties, run structural validation (not compilation) and import or export Babylon's own JSON formats; five also load and save Babylon snippets through Babylon's hosted snippet server. A local session server (127.0.0.1, no authentication) syncs a graph with the matching Babylon.js web editor: agent changes replace the editor's graph, and the editor's changes reach the agent only when the user pushes them, with the last writer winning.
+
+**Limits:** Outputs are Babylon.js-specific.
+
+**Requires:** Runs locally over stdio from the @babylonjs/mcp-servers npm package (first published June 2026) on Node.js 20.19+, 22.13+ or 24; no account needed.
+
+**Status:** Apache-2.0.
+
+## Blender Agent Skills
+
+- Type: Skill collection
+- GitHub: https://github.com/EL4CTEO/blender-skills
+- Tags: Blender, Animation
+- Added: 2026-11-21
+
+28 agent skills and 45 headless tools for Blender 5.2 LTS and 5.3: modelling, sculpting, retopology and UVs, materials and baking, Geometry Nodes, rigging and shape keys, animation, simulation, lighting, rendering, compositing, video editing, Gaussian splats and asset QA. Tools run in background Blender on saved files; checks such as export verification compare the evaluated meshes of a GLB with the source across animation frames. Live scenes go through a separate Blender bridge such as an MCP server. Installs as a Claude Code or Codex plugin, or through npm for other agents.
+
+**Limits:** The maintainer's with-and-without comparison (six tasks, one run each) is reported, not independently run.
+
+**Requires:** Blender 5.2+ (native Gaussian splats need 5.3) and Python 3.9+ for the runner.
+
+**Status:** Developed since October 2026 (v2.1.1). In the archive's test, skill validation, unit tests and installer tests passed on Windows; no tool was run inside Blender. MIT.
+
+## Blender Agent Skills (oh-ashen-one)
+
+- Type: Skill collection + Blender Python reference implementations
+- GitHub: https://github.com/oh-ashen-one/blender-agent-skills
+- Tags: Python, Blender, Animation, Procedural Generation
+- Added: 2026-12-07
+
+Five project-derived skills for analytic Blender rigs, voxel dioramas, staged procedural scene construction, concept-image review gates and isolated Blender MCP sessions. Python reference implementations cover constant-arc-length folding, rigid hinge linkages, cables held to a length tolerance, baking to per-frame shape keys with bake-versus-script checks, and label anchors for a scroll-driven render-sequence website.
+
+**Limits:** The reference scripts depend on project files that are not included and need adapting. Numerical results are maintainer-reported.
+
+**Requires:** Isolated sessions use the Blender MCP add-on.
+
+**Status:** Single-commit repository with no tests and no stated minimum Blender version.
+
+## Blender Anything
+
+- Type: Skill + Python toolkit
+- GitHub: https://github.com/TiElixir/blender-anything
+- Tags: Python, Blender, Reference Reconstruction
+- Added: 2026-12-17
+
+Rebuilds real places filmed on a phone as editable Blender scenes at real size. The agent marks points across frames; a NumPy solver places cameras, flat surfaces and points together with a standard error for each, then measurements, phone LiDAR or RealityScan scans set the scale, and a scene kit builds the geometry. Every object is recorded as measured, estimated or guessed, with its error, in an evidence table delivered with the .blend.
+
+**Limits:** Not one-click: the agent marks points and iterates, and a detailed room can take an hour or more. Published accuracy comes from two synthetic test films; the real-footage demo was also corrected by hand. Trees, water, glass and crowds work badly.
+
+**Requires:** Blender 5, FFmpeg and Python 3.10+ with NumPy, SciPy and Pillow.
+
+**Status:** Beta (0.1.0, 16 December 2026), single maintainer. MIT.
+
+## Blender Cars
+
+- Type: Skill + procedural modeling templates
+- GitHub: https://github.com/MrGipso/blender-cars
+- Tags: Python, Blender, Procedural Generation
+- Added: 2026-11-30
+
+Parametric vehicle and mechanical modeling workflow using Blender Python, with project scaffolding, reference research, subsystem documentation, geometry checks, control renders, and smoke tests.
+
+**Limits:** Not an automatic vehicle generator; documentation predominantly in Russian.
+
+## Blender Game Skills
+
+- Type: Skill + Blender Python production toolkit
+- GitHub: https://github.com/majidmanzarpour/blender-game-skills
+- Tags: Python, Blender, Procedural Generation, Games, Reference Reconstruction
+- Added: 2026-12-12
+
+Agent skill (blender-image-to-3d) for modelling game assets in Blender from reference images, in gated phases from a written brief and a calibrated master file through blockout, low-poly meshes with LODs, UVs and baking, rig, animation and GLB or FBX export. The agent writes the modelling as re-runnable bpy scripts; the toolkit renders review views from a reference-matched camera, measures silhouette overlap and width profiles (optionally registered to the reference's real scale and position), checks topology, skin weights, colliders, sockets and triangle budgets, bakes maps with Cycles, writes an asset manifest and reimports the export into an empty scene.
+
+**Limits:** The silhouette scripts report numbers and never fail; tolerances are applied by the agent. Not automatic image-to-3D: results depend on the agent model and the references, and unseen sides are inferred. No example results published.
+
+**Requires:** Blender 4.2+ and Pillow; no GPU or paid service needed; command examples are POSIX shell.
+
+**Status:** Code from a single September 2026 commit, co-authored with Claude. MIT.
+
+## Blender MCP
+
+- Type: MCP server
+- GitHub: https://github.com/ahujasid/mcp-for-blender
+- Tags: Python, Blender
+- Added: 2026-11-20
+
+Connects AI agents to Blender for 3D scene creation, object manipulation, Python scripting, asset imports, and rendering.
+
+**Limits:** Its code tool runs arbitrary Python in Blender, which the README warns about.
+
+**Requires:** Blender 3.0+. Asset and 3D-generation services other than Poly Haven need their own API keys, Meshy a paid plan, or the maintainer’s paid Premium service; anonymous usage telemetry is on by default and can be disabled.
+
+## Blender Skills (Arjun)
+
+- Type: Skill collection
+- GitHub: https://github.com/arjun988/blender-skills
+- Tags: Blender, Reference Reconstruction
+- Added: 2026-11-30
+
+Collection of 94 Blender skills with particular emphasis on art direction, reference-image matching, composition, cinematography, lighting, architectural visualization, and material consistency. Reference comparisons separate camera, geometry, materials, and lighting. Select individual skills rather than installing the entire collection.
+
+**Requires:** Execution workflow requires Blender MCP.
+
+## Blender to Web
+
+- Type: Two agent skills + Blender Python and Three.js production toolkit
+- GitHub: https://github.com/cth9191/blender-to-web
+- Tags: Python, Three.js, Blender, Procedural Generation, Performance
+- Added: 2026-12-06
+
+Procedural Blender modelling and conversion to interactive browser assets, with geometry and material inspection, removal of hidden geometry, material baking, named components, compressed GLB exports, asset manifests, and visual comparisons under matching camera and lighting conditions.
+
+**Limits:** Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property.
+
+**Requires:** Published demonstration costs include rented GPU time and image-generation credits.
+
+## CAD to 3D
+
+- Type: Skill + Three.js toolkit
+- GitHub: https://github.com/Wangtielong/cad-to-3d
+- Tags: JavaScript, HTML, Three.js, Procedural Generation, Reference Reconstruction, CAD
+- Added: 2026-12-01
+
+Converts architectural CAD floor plans into interactive monochromatic Three.js building models using vector extraction from PDF/DXF, geometry reconstruction, multistorey layouts, 1:1 floor-plan comparisons, and verification screenshots.
+
+**Limits:** Accuracy for arbitrary plans is unverified. Documentation predominantly Chinese.
+
+**Requires:** Appropriately prepared drawings.
+
+## CADground
+
+- Type: Browser application + CLI + MCP server + skill
+- GitHub: https://github.com/flatlogic/cadground
+- Tags: Three.js, CAD
+- Added: 2026-12-16
+
+3D workspace in which a coding agent inspects real-world scans: it flies a virtual drone camera through a point cloud or scanned mesh, takes pictures, resolves chosen pixels to source vertices for distance and height measurements, and builds editable CAD parts with OpenCascade that are checked against the scan. Reads phone scans, E57 and LAZ/COPC, and opens STEP, IFC, OBJ, STL and GLB models as references; exports GLB, STEP, STL, CSV and dimensioned views. Agents work through a local MCP server, a skill, or built-in chat connected to your own model provider.
+
+**Limits:** Measurement and reconstruction accuracy are maintainer-reported. Prompts, pictures and tool results go to whichever model provider you connect. The browser needs working WebGL2.
+
+**Requires:** Node.js 24 (`npx cadground`).
+
+**Status:** Developed since November 2026 by Optelos and Flatlogic (0.4.0, 14 December 2026). GPL-3.0-only. The local editor is free; CADground Cloud is a separate hosted service with free and paid plans. The demo scans are CC BY 4.0 and CC BY-SA 4.0.
+
+## Cutaway
+
+- Type: Skill + Three.js toolkit
+- GitHub: https://github.com/Nyxera0x/cutaway
+- Tags: JavaScript, Three.js, Animation, Procedural Generation, Reference Reconstruction
+- Added: 2026-11-26
+
+Agent-guided reconstruction of mechanical reference images as procedural Three.js geometry, with animated disassembly, still-image approval, reference comparisons, and video export.
+
+**Limits:** Does not guarantee accurate image-to-3D conversion.
+
+## dcc-mcp-core
+
+- Type: MCP server + REST gateway + Python library
+- GitHub: https://github.com/dcc-mcp/dcc-mcp-core
+- Tags: Python
+- Added: 2026-12-11
+
+Rust and Python runtime that lets an agent or script find and run tools inside creative applications already open, through a local gateway over MCP or REST that tracks each running session; tools run in the session that owns the scene or document. Also serves Agent Skills through the official MCP Skills extension and records multi-step workflows that can be resumed when storage is configured. With two copies of one application open, the caller picks the session.
+
+**Requires:** Each host needs its own adapter, a separate project (49 catalogued, including Maya, Blender, Houdini, Photoshop and Unreal), and the dccmcp CLI is separate too.
+
+**Status:** Pre-1.0 and changing quickly, almost entirely by one maintainer. MIT.
+
+## Diorama
+
+- Type: Skill + Three.js toolkit
+- GitHub: https://github.com/sloemo01/diorama
+- Tags: JavaScript, Three.js, Animation
+- Added: 2026-11-21
+
+Builds interactive, rotatable stylized 3D dioramas using reusable Three.js components, constrained palettes, motion recipes, and per-entity frame verification.
+
+**Requires:** No React required.
+
+## GeoLibre
+
+- Type: Application + Python library + CLI + MCP server + skills
+- GitHub: https://github.com/opengeos/GeoLibre
+- Tags: Python, Data Visualization, Maps
+- Added: 2026-12-08
+
+Open-source GIS that runs in the browser, as a Windows, macOS and Linux desktop app, on Android and iOS, and in Jupyter, with MapLibre, Cesium, Mapbox or ArcGIS rendering, over 1,000 in-browser geoprocessing tools, CityJSON city models, 3D Tiles and I3S scene layers, story maps, print layouts, and editable JSON projects with reactive parameter controls. A Python library, an MCP server and two agent skills author projects; a headless CLI renders a project's inline GeoJSON layers (no basemap or rasters) to PNG, SVG, GeoPDF or an atlas, and diffs projects structurally or pixel by pixel.
+
+**Requires:** HTML export embeds the hosted or a self-hosted GeoLibre viewer in an iframe, so it needs network access. The default basemap needs no key; the Mapbox renderer needs a Mapbox token and Google 3D Tiles a Google Maps key, and the optional AI assistant needs your own provider key.
+
+## Ghibli Three.js
+
+- Type: Skill collection + technical implementation references
+- GitHub: https://github.com/nicksonthc/ghibli-threejs
+- Tags: Three.js, WebGL, Shaders, Blender, Animation, Procedural Generation
+- Added: 2026-12-05
+
+31 project-derived Three.js skills covering GPU butterflies, shader-driven character motion, stylized rock materials, fish schooling, shell fur, guided camera paths, and Blender-to-GLB asset preparation. Documents coordinate, UV, vertex-color, and compression pitfalls.
+
+**Limits:** Complete environment performance and transferability of individual techniques require testing.
+
+**Status:** Early-stage collection.
+
+## Globestudio
+
+- Type: Application + Web Component + MCP server + skill
+- GitHub: https://github.com/alevizio/globestudio
+- Tags: SVG, Web Components, Animation, Data Visualization, Maps
+- Added: 2026-11-30
+
+Design studio for stylized maps and animated globes with 21 visual styles, geographic selections, GeoJSON overlays, network connections, and flat-to-sphere transitions. Exports SVG, GLB, PNG, video, GIF, and JSON. Framework-independent embedding is available.
+
+**Limits:** SVG/GLB cannot preserve every shader or animation.
+
+## Greenware
+
+- Type: Python SDK + CLI + MCP server + skills
+- GitHub: https://github.com/instruktlabs/greenware
+- Tags: Python, Procedural Generation, Games
+- Added: 2026-12-16
+
+Builds 3D game assets from Python programs kept in Git. A program declares parts and how they relate, so changing a parameter moves supports, attachment points and collision with it. A build writes a GLB with material, joint, collision and attachment data, a sheet of views and a report. Checks compare versions from matching cameras, measure gaps and enforce triangle budgets, keeping the last good bundle when a build fails. Includes rigging, retopology and UV unwrapping, importers for Blender, Godot, Unity, Unreal, Roblox and Three.js that keep in-engine edits across revisions, and skills for authoring, refining, checking and remixing assets.
+
+**Limits:** Rendered views need a WebGPU driver. The maintainers list Mac editor imports and Linux Unity and Unreal imports as unverified. From the makers of Kiln, which covers similar ground in TypeScript.
+
+**Requires:** Python 3.11+; native wheels for x86-64 Windows and Linux, a portable wheel elsewhere.
+
+**Status:** On GitHub and PyPI since 15 December 2026 (0.1.3, 16 December). Apache-2.0; the Blender add-on is GPL-3.0-or-later; the showcase art is CC0, except fan art of third-party characters.
+
+## Heightmap Level Generator
+
+- Type: Browser application
+- GitHub: https://github.com/m-w-marker/heightmap-level-generator
+- Tags: Three.js, WebGPU, Shaders, Procedural Generation
+- Added: 2026-12-14
+
+Generates synthetic terrain in the browser from a seed and parameters with WebGPU compute shaders: hills, mountains, cliffs and rock terraces, hydraulic erosion with virtual pipes plus thermal slumping, rivers and lakes from priority-flood drainage, and grade-limited roads between towns routed with Dijkstra. Previews in 3D with Three.js in four textured biomes and exports 16-bit PNG and .r16 heightmaps sized for Unreal, Unity, Godot or three.js with their import values, a splatmap, a colour map, slope, normal, curvature and flow maps, road, town and water masks, a 16-bit water-level map, a layout JSON of towns, roads, rivers and lakes in metres, and a GLB mesh.
+
+**Limits:** Maps are 256 to 1280 m at 0.5 m per pixel, with at most 8 towns, 16 roads and 16 rivers. The GLB is the preview mesh at half the heightmap resolution with a colour texture and no water surface. The flow map is simulated before the roads are added. The generation code is not offered as a library.
+
+**Requires:** A browser with WebGPU, with no WebGL fallback. Running it locally needs Node.js.
+
+**Status:** Single maintainer since September 2026, no releases, developed with AI coding agents. MIT; the bundled textures are CC0 from Poly Haven and ambientCG.
+
+## IFClite
+
+- Type: Application + TypeScript library + CLI + MCP server
+- GitHub: https://github.com/LTplus-AG/ifc-lite
+- Tags: TypeScript, WebGPU, CAD
+- Added: 2026-12-10
+
+Toolkit and browser viewer for IFC building models (IFC2X3, IFC4, IFC4X3 and IFC5/IFCX), with a Rust parser and geometry kernel compiled to WebAssembly. Queries and edits properties, quantities and spatial structure, validates against IDS, detects clashes, compares model revisions, generates SVG plans and sections, and exports IFC, GLB, CSV, Parquet and IFCX.
+
+**Limits:** GLB export keeps element IDs and types but not property sets. Performance and geometry-accuracy comparisons are maintainer-reported.
+
+**Requires:** The CLI and MCP server run the same functions in Node.js 20+. The built-in viewer requires WebGPU with no WebGL fallback; Three.js and Babylon.js examples render the extracted meshes instead. Processing runs locally without an account; cloud-storage connectors and the optional AI assistant need vendor accounts or API keys.
+
+**Status:** Fast-moving, with frequent breaking major releases. MPL-2.0.
+
+## Illustration to 3D Scene
+
+- Type: Skill + procedural modelling toolkit + visual verification tools
+- GitHub: https://github.com/patrikherak/illustration-to-3d-scene
+- Tags: Python, Three.js, React, Animation, Procedural Generation, Isometric, Reference Reconstruction
+- Added: 2026-12-04
+
+Reconstructs isometric illustrations as animated 3D environments through reference-point camera calibration, ground and path extraction, procedural geometry, coordinated motion, and rendered reference comparisons. Example uses React Three Fiber; methodology is transferable.
+
+**Limits:** Published demonstration uses a synthetic reference with known geometry; arbitrary illustration reconstruction remains unverified.
+
+## img2threejs
+
+- Type: Skill + procedural Three.js reconstruction toolkit
+- GitHub: https://github.com/img2threejs/img2threejs
+- Tags: TypeScript, Three.js, Shaders, Procedural Generation, Reference Reconstruction
+- Added: 2026-11-30
+
+Agent-guided reconstruction of reference images into procedural Three.js geometry, materials, shaders, and animation hierarchies, with multi-view silhouette analysis, render comparisons, and confidence reporting. Generates TypeScript factories.
+
+**Limits:** Not automatic photogrammetry, and hidden geometry cannot be reliably inferred from a single image.
+
+**Requires:** Complex models may require substantial agent usage.
+
+## Inkworks
+
+- Type: Skill + Three.js toolkit
+- GitHub: https://github.com/Moh4696/inkworks-skill
+- Tags: JavaScript, Three.js, Animation, Illustration, Procedural Generation, Explainers
+- Added: 2026-11-27
+
+Creates interactive mechanical engineering illustrations with procedural geometry, ink outlines, cross-sections, particle flows, gauges, mathematically driven motion, and browser validation. Includes working engine and bicycle-pump examples.
+
+**Limits:** Not a general-purpose physics simulator.
+
+## Kiln
+
+- Type: Skill + CLI + MCP server + JavaScript/TypeScript SDK
+- GitHub: https://github.com/instruktlabs/kiln
+- Tags: JavaScript, TypeScript, Procedural Generation
+- Added: 2026-11-29
+
+Procedural 3D asset production with editable geometry and material source, preview rendering, structural checks, and GLB export.
+
+**Requires:** Runs locally; requires Node.js 22 or 24.
+
+**Status:** Individual asset collections have separate licensing conditions.
+
+## Machine Skill
+
+- Type: Skill + Three.js toolkit
+- GitHub: https://github.com/AirsupHQ/machine-skill
+- Tags: JavaScript, Three.js, Procedural Generation, Physics
+- Added: 2026-11-26
+
+Creates standalone interactive mechanical simulations with procedural geometry, machine-specific mathematical models, controls, exploded views, and section cuts.
+
+**Limits:** Physical accuracy must be independently validated.
+
+## Manifold
+
+- Type: C++ geometry library + JavaScript and Python bindings + browser modelling app
+- GitHub: https://github.com/elalish/manifold
+- Tags: JavaScript, TypeScript, Python, CAD
+- Added: 2026-12-11
+
+Geometry library for solid triangle meshes whose Boolean operations are designed to always return manifold output, with OpenSCAD-style constructors, extrusion and revolve, signed-distance level sets, hulls, Minkowski sums, slicing, smooth refinement, simplification and ray casts, and vertex properties carried through operations for materials and provenance. Ships C++, WebAssembly (manifold-3d, with TypeScript types) and Python (manifold3d) packages, and ManifoldCAD.org, a browser modelling app scripted in JavaScript or TypeScript. Used by OpenSCAD and Blender.
+
+**Requires:** Input meshes must already be manifold.
+
+**Status:** Version 4.0 (December 2026) changes several APIs, some silently; see the migration guide. Apache-2.0.
+
+## Molecular Animation
+
+- Type: Python framework + Blender pipeline + Claude Code skill
+- GitHub: https://github.com/AmadeusBio-ai/Molecular_Animation
+- Tags: Python, FFmpeg, Blender, Animation, Physics, Explainers
+- Added: 2026-12-09
+
+Scripted Blender pipeline for scientific protein and molecule films from PDB or AlphaFold structures. A numpy science layer handles mmCIF assemblies, atom-matched states, constrained morphs, procedural membranes and ion transits, with Brownian and hydrodynamic motion from Stokes–Einstein diffusion and elastic-network normal modes. Cycles depictions use cutaways and a separate label pass. A command line runs from scaffold to rendered, FFmpeg-encoded MP4 and WebM delivery, with motion checks and a production record separating experimental from illustrative content. Includes a pytest suite and CI.
+
+**Requires:** Blender 5.2, Python 3.10+, FFmpeg and a Cycles-capable GPU; Blender MCP is optional for agent-driven work.
+
+## mote
+
+- Type: WebGPU rendering engine + live demo
+- GitHub: https://github.com/3merillon/mote
+- Tags: TypeScript, WebGPU, Shaders, Procedural Generation
+- Added: 2026-12-20
+
+Research engine in TypeScript and hand-written WGSL that draws a whole planet as Gaussian splats generated on the GPU from a density field, with no capture or training: 29 levels of detail from orbit down to millimetre grit, splats that blend from parent to child without pops or cracks, brick creation, culling and drawing decided in compute shaders, a 64-bit atomic depth test instead of sorting, per-pixel sun shadows, sky light and bounce light, an atmosphere with a day cycle, temporal anti-aliasing and an upscaler derived from FSR 2. A check script compiles every shader in Chrome and compares frames pixel by pixel with ray-marched references, and a dated log records measurements and decisions.
+
+**Limits:** Terrain only: buildings, trees, water and characters are not built yet. A demo engine rather than a packaged library. Frame times in the documentation are the maintainer's measurements.
+
+**Requires:** Desktop Chrome or Edge 157+ and a GPU with WebGPU 64-bit atomics, subgroups and 25 KB of workgroup memory; Firefox, Safari and phones cannot run it.
+
+**Status:** Published 19 December 2026 by one maintainer (0.1.0), with one outside contribution. MIT.
+
+## Motion SDK
+
+- Type: Rendering engine + TypeScript SDK + CLI + skill collection
+- GitHub: https://github.com/brainfish-ai/motion
+- Tags: TypeScript, WebGL, WebGPU, Animation, Procedural Generation, Visual Effects, Physics
+- Added: 2026-12-13
+
+Rust/wgpu 3D engine driven by typed TypeScript scene descriptions instead of renderer code: types generated from the engine's spec, a validator whose errors carry JSON-Pointer paths and suggested fixes, and live edits as JSON Patch operations. Covers procedural geometry, PBR and toon materials, lights and shadows, keyframes and springs, particles, post effects, terrain, water, glTF rigs, rigid-body and cloth physics, Gaussian splats, interactive state machines and opt-in WebXR. The npm player ships WebGPU and WebGL2 WebAssembly builds. Includes 22 agent skills.
+
+**Limits:** Maintainer-run Three.js comparisons favour it on many separate objects but not on instancing, rigged characters or download size.
+
+**Requires:** Seeded MP4, GIF and PNG export needs the native CLI built from source (Rust, C++ compiler), with output identical on one machine but not across GPUs. The AI-texture skill needs a paid model provider. CI runs on Linux only.
+
+**Status:** One maintainer, first release December 2026, part of the history agent-authored. MIT or Apache-2.0; built-in MP4 encoding may need an H.264 patent licence, and one showcase model is CC BY 4.0.
+
+## oidn-webgpu
+
+- Type: TypeScript library + experimental native APIs
+- GitHub: https://github.com/pissang/oidn-webgpu
+- Tags: TypeScript, WebGPU
+- Added: 2026-12-10
+
+WebGPU port of Intel Open Image Denoise that runs OIDN's U-Net networks in WGSL compute kernels and loads the official weights, which the application serves itself (about 0.6 to 7.7 MB per model). Denoises single path-traced frames, LDR or linear HDR, with optional albedo and normal guides, from ImageData, Float32Array, GPUBuffer or GPUTexture input, using overlapping tiles for large images, with cancellation and per-layer GPU timings. Used by three-gpu-pathtracer.
+
+**Limits:** Spatial only, with no temporal filtering, and it does not speed up rendering; detail preservation, frame-to-frame stability and speed need testing on target hardware. Experimental Rust, C and C++ APIs are GPU-tested on few configurations.
+
+**Requires:** FP16 and the faster kernels depend on optional WebGPU features, and browser checks run in Chrome only.
+
+**Status:** MIT code with Apache 2.0 weights; pre-1.0, formerly oidn-web.
+
+## Open 3D Skills
+
+- Type: Skill collection + JavaScript toolkit
+- GitHub: https://github.com/Moh4696/open-3d-skills
+- Tags: JavaScript, Three.js, Animation, Procedural Generation
+- Added: 2026-11-26
+
+Eight workflows for procedural Three.js scenes, scroll-controlled films, transparent video, cursor-reactive rigs, exploded views, motion assets, browser verification, and frame capture. Includes reusable implementation code and validation tools.
+
+## OpenPiano
+
+- Type: Browser application + CLI + MCP server
+- GitHub: https://github.com/qiao/openpiano
+- Tags: Three.js, Animation, Audio
+- Added: 2026-12-16
+
+Plays any piano MIDI file, or one of 332 bundled classical works, on a Three.js open-front upright piano with animated hands, keys, wippens and hammers and 48 kHz sampled audio. A fingering planner assigns both hands' fingers with a pruned search over hand poses, then drives wrist paths and finger placement; an automatic camera cuts at phrase ends. Exports MP4 or WebM up to 4K in the browser with WebCodecs. Agents play notes, chords, ABC notation or MIDI and control playback through eight tools, over WebMCP in the page or MCP over stdio or HTTP through a local bridge.
+
+**Limits:** Arms and elbows are placed by tuned formulas, not a general IK solver. The bundled MIDI files (CC BY-SA 3.0 DE) and piano samples (CC BY 3.0) keep their licences, which can apply to exported videos. The hosted site includes Vercel Analytics.
+
+**Requires:** A WebGL 2 browser; to run it locally, Node.js 22.12+ and pnpm 10.
+
+**Status:** Published 14–15 December 2026 by a single maintainer (npm 1.1.1). MIT code; other assets as listed in its NOTICE.
+
+## OpenSCAD CAD Skills
+
+- Type: Skill collection + validation toolkit
+- GitHub: https://github.com/Altern92/openscad-cad-skills
+- Tags: Procedural Generation, CAD
+- Added: 2026-11-27
+
+Three agent skills for parametric CAD and mechanical assemblies, with geometric checks for dimensions, fasteners, collisions, and sampled motion ranges.
+
+**Limits:** Does not validate structural strength or manufacturability.
+
+**Requires:** macOS or Linux and OpenSCAD. No native Windows workflow documented.
+
+**Status:** Beta. Frozen by its maintainer in favour of scad-rust, a native port with the same skills and checks.
+
+## OpenVGal
+
+- Type: Browser application + Babylon.js gallery engine
+- GitHub: https://github.com/lbartworks/openvgal
+- Tags: JavaScript, HTML, WebGL
+- Added: 2026-12-08
+
+Turns image folders into walkable 3D art galleries in the browser with Babylon.js. Artworks are packed by real-world size onto wall strips in Blender-authored room templates, across about ten styles with PBR node materials. Lighting, shadows and ambient occlusion are baked into lightmaps in the browser when a room loads. Exports a self-contained static gallery, or a lighter version that loads from the maintainer's CDN.
+
+**Limits:** GLB objects are experimental, and performance on mobile and low-end devices is unverified.
+
+**Requires:** Building and exporting are free and need no account; paid hosting adds a permanent URL, saved hand placement and visitor statistics.
+
+## OpenVibeModel
+
+- Type: Skill collection + Blender Python modelling and diagnostics scripts
+- GitHub: https://github.com/Somiona/OpenVibeModel
+- Tags: Python, Blender, Procedural Generation, Reference Reconstruction
+- Added: 2026-12-15
+
+Seven skills for modelling editable characters in Blender from a concept sheet as a native quad control cage. The agent builds the cage point by point, edge by edge and face by face with bpy and bmesh, without generation or sculpting. The skills cover reference reading, topology planning, head and face loops, body, hands, tails and clothing, joint topology, rigging and pose tests, review against the reference, and a teaching mode. Three headless scripts also work on their own. `check_mesh.py` reports open, wire and non-manifold geometry, inconsistent winding, tiny and non-convex faces and islands, for the cage and the modifier-evaluated mesh. `pose_audit.py` checks weight sums, mirror symmetry of positions, edges and left/right weights, edge stretch across frames, anchor drift and self-overlap candidates, and it refuses index comparisons when the evaluated topology changes. `cage.py` builds quad rows and rejects repeated faces and edges.
+
+**Limits:** The skills and most documentation are in Chinese, and the READMEs are translated. Hands-on experience comes from one bipedal feline character; the other face types are untested guides. No .blend example is included. Only the cage builder's tests run in CI, and `pose_audit.py` has none.
+
+**Requires:** Blender (the example was made in 5.4 alpha). Live editing is optional through the official Blender MCP (5.1+) and the community Blender MCP.
+
+**Status:** 14 commits on 13–14 December 2026. MIT; the example images are CC BY-NC-SA.
+
+## Origami Box Pleating (bp_pipeline)
+
+- Type: Python library + CLI + browser applications + skill collection
+- GitHub: https://github.com/google-deepmind/origami-design
+- Tags: Python, SVG, Three.js, Animation, Procedural Generation
+- Added: 2026-12-09
+
+Google DeepMind research code (COrigami) for designing box-pleated origami from 3D tree-shaped stick figures. It packs flaps and rivers on an integer grid, assigns mountain and valley folds, checks global flat-foldability with a port of Jason S. Ku's Flat-Folder, then shapes and poses a 3D model. Exports SVG, FOLD, .cp and Box Pleating Studio files. A Three.js studio plays and records folding sequences graded by an eight-metric scorecard; a separate browser editor runs the pipeline locally in Pyodide, loaded from a CDN. The six agent skills are written guides.
+
+**Limits:** Uniaxial box-pleated bases only. Maintainer-reported: 36.5% of the 200 hardest benchmark trees solved within 900 s, and 12 of 15 showcase models cannot be regenerated from their stick figures.
+
+**Requires:** The README asks for Python 3.14; the package declares 3.12+.
+
+**Status:** Early-stage (0.1.0); not an official Google product.
+
+## P&ID to Knowledge Graph
+
+- Type: Skill + Python processing toolkit
+- GitHub: https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph
+- Tags: Python, Diagrams
+- Added: 2026-11-29
+
+Extracts equipment, valves, sensors, and connections from piping and instrumentation diagrams into structured knowledge graphs. Separates AI interpretation from deterministic graph processing and retains source locations, confidence, and unresolved uncertainties.
+
+**Limits:** Engineering findings require human verification.
+
+## Papercraft
+
+- Type: Skill + creative coding templates
+- GitHub: https://github.com/xikhar/papercraft
+- Tags: Procedural Generation, Games
+- Added: 2026-11-26
+
+Creates interactive digital paper dioramas, games, and pop-up scenes with procedural geometry, folding elements, layered shadows, and paper textures; includes 2D and 3D templates.
+
+**Limits:** Not a physical dieline generator.
+
+## Phoria2
+
+- Type: WebGL 2 3D library + Web Component + skill
+- GitHub: https://github.com/kevinroast/phoria2
+- Tags: JavaScript, Web Components, WebGL, Data Visualization
+- Added: 2026-12-18
+
+Small 3D library for business visuals such as charts, labelled scenes, diagrams, dashboards, floor plans and product viewers. Its own WebGL 2 renderer has PBR materials, shadows, instancing, labels, picking, particles, glTF, STL, OBJ and Gaussian-splat loading, and short GLSL hooks inside its shaders. Views redraw only when something changes, and many views can share one context. Option checks name the fix. A Claude plugin skill ships a check script and JSON schemas for scenes and charts.
+
+**Status:** Started October 2026 as a successor to Phoria, with frequent releases. MIT.
+
+## Polystrata
+
+- Type: TypeScript library + Rust crate
+- GitHub: https://github.com/pboyer/polystrata
+- Tags: JavaScript, TypeScript, Rust
+- Added: 2026-12-08
+
+Robust 2D polygon Boolean operations (union, intersection, difference, XOR, multi-polygon and clipping), self-intersection repair, and polygon reconstruction from unordered line segments, with configurable snap tolerance and winding rules, and GeoJSON Polygon and MultiPolygon input and output. Tested against an independent exact-predicate oracle and fuzzing.
+
+**Limits:** Straight-line polygons only, with no offsetting. Maintainer-reported Node.js benchmarks against Clipper2, polygon-clipping and manifold-3d remain independently unverified. Tolerance-based repair can change very small details.
+
+**Requires:** Runs in browsers and Node.js 18+ through embedded WebAssembly with no runtime dependencies, and as a native Rust crate; browser main threads need asynchronous initialisation.
+
+**Status:** Early-stage (0.1.2, single maintainer).
+
+## Ponlai
+
+- Type: Render pipeline + skills + verification tools
+- GitHub: https://github.com/HuberyLL/ponlai
+- Tags: TypeScript, Three.js, WebGPU, Shaders, Procedural Generation, Visual Effects, Performance
+- Added: 2026-12-10
+
+Physically based render pipeline for the three.js WebGPU renderer with shaders in TSL, demonstrated on a procedurally generated island: a multi-cascade FFT ocean with a JONSWAP spectrum in compute shaders, Hillaire-style atmosphere tables, raymarched volumetric clouds, instanced vegetation with wind, volumetric fog, temporal antialiasing based on AMD FSR 3, dynamic resolution, LUT colour grading and a frame graph. Much of the ocean, sky, cloud and post-processing code is adapted from Dan Greenheck's tidewater. Ten agent skills cover look development, fitting a look to reference images, verifying rendering changes, diagnosing visual defects and measuring performance; Playwright and Python tools capture paused frames, compare them byte for byte or within calibrated tolerances, and profile GPU time per pass.
+
+**Requires:** Node.js 26 and WebGPU with no WebGL fallback, and pins three.js r187 with patches to its internals; the tools were written on macOS and Windows is not documented. About 13 MB of assets download from the project's GitHub release.
+
+**Status:** Early-stage single-maintainer project started October 2026, with most commits AI co-authored; MIT, with CC0, public-domain and MIT third-party assets.
+
+## Pop-Up Pro
+
+- Type: Blender add-on
+- GitHub: https://github.com/Liatach/Pop-UpPro
+- Tags: SVG, Blender, Animation
+- Added: 2026-11-21
+
+Designs and animates folding paper mechanisms for pop-up cards and books; exports layered SVG cut, fold, and assembly sheets.
+
+**Requires:** Blender 5.0+.
+
+## runout
+
+- Type: Python library + CLI
+- GitHub: https://github.com/Axial-Compute/runout
+- Tags: Python, CAD, Testing
+- Added: 2026-12-04
+
+Geometry verification for mechanical assemblies using NVIDIA Warp, including clearance, collisions, overlap volumes, continuous disassembly checks, rigid-body poses, and wall thickness.
+
+**Limits:** Does not establish structural or physical accuracy.
+
+**Requires:** GPU acceleration requires CUDA; CPU and NumPy fallbacks are available. Python 3.10+ and additional dependencies for some CAD formats.
+
+## S9 Splines
+
+- Type: C++ spline library + technical reference
+- GitHub: https://github.com/aurimasg/splines
+- Added: 2026-12-12
+
+Interpolating spline solvers that turn a list of points into cubic or quadratic Bézier curves, open or closed: C2 cubic, G2 cubic, Hobby, κ-curves and the author's S9, a curvature-continuous spline built from non-polynomial curves and solved globally for low curvature variation, so curves stay round and change smoothly as points are dragged in drawing and CAD tools. The accompanying article explains the design with interactive browser comparisons. Dependency-free C++20 source with a small demo that prints SVG.
+
+**Limits:** No packages, bindings or tests, and the README notes that its κ-curve implementation may not match Illustrator's.
+
+**Status:** Single maintainer, published November 2026. MIT.
+
+## Sand3D
+
+- Type: Python library
+- GitHub: https://github.com/Sandflow-ai/sand3d
+- Tags: Python, Blender, Procedural Generation, CAD
+- Added: 2026-11-29
+
+Blender-based parametric modeling library for geometry, materials, articulated assemblies, and exports including GLB, URDF, USD, IFC, OBJ, and STL.
+
+**Limits:** Articulation does not establish physical accuracy.
+
+**Requires:** Python 3.13 with bpy 5.2 LTS or Python 3.11 with bpy 4.5 LTS (bpy has no Python 3.12 wheel).
+
+## Sketch-to-3D
+
+- Type: Skill + Three.js rendering toolkit
+- GitHub: https://github.com/dannystuart/sketch-to-3d
+- Tags: JavaScript, Three.js, FFmpeg, Animation, Illustration
+- Added: 2026-12-07
+
+Turns 3D model files (GLB, glTF, OBJ, FBX, STL, PLY, USDZ, 3MF, DAE) or objects built in Three.js code into a marker sketch that draws itself on (circle guides, construction box, outlines, pencil and ink passes, hatched marker shading and colour), then wipes to the rendered model. Outputs MP4 with an optional transparent MOV, stage stills, a ten-frame review sheet and a self-check report, or an embeddable web player with scroll, pinned, hover or click playback and drag rotation.
+
+**Limits:** Raw scans come out as scribble, and skinned parts and point clouds are not drawn.
+
+**Requires:** Node.js 18+, Playwright Chromium and FFmpeg; the compact transparent HEVC export is macOS-only. No external API required.
+
+**Status:** Early-stage single-maintainer project.
+
+## SmartImposter WebGPU
+
+- Type: Graphics implementation + technical reference
+- GitHub: https://github.com/SamG-Coder/SmartImposter-WebGPU
+- Tags: WebGPU, Shaders, Performance
+- Added: 2026-12-04
+
+Large-scale forest rendering in WebGPU using Rust and WebAssembly, combining geometry, depth-based impostors, distance-dependent rendering, and GPU compute. Includes visual comparisons, performance measurements, and documented engineering trade-offs.
+
+**Limits:** Not a drop-in Three.js library; demo downloads are substantial, and published benchmarks are hardware-specific.
+
+## Splat Walkthrough
+
+- Type: Skill + cinematic rendering and verification toolkit
+- GitHub: https://github.com/michaelrubloff/splat-walkthrough
+- Tags: Three.js, WebGL, Animation, Visual Effects
+- Added: 2026-12-05
+
+Creates cinematic walkthrough videos from existing 3D Gaussian splat scans using Remotion, HyperFrames, or PlayCanvas, with camera choreography, focus, exposure, spatial graphics, and scan-quality inspection.
+
+**Limits:** Does not generate the scans themselves.
+
+**Requires:** Python 3.12, Node.js, FFmpeg, and adequate GPU memory; large scans can be resource-intensive. Windows and Apple silicon testing is documented; Linux remains untested. Remotion, the default engine, requires a paid company licence for for-profit organisations with more than three employees; HyperFrames and PlayCanvas are open-source alternatives.
+
+## SplatTransform
+
+- Type: CLI + TypeScript library
+- GitHub: https://github.com/playcanvas/splat-transform
+- Tags: JavaScript, TypeScript, WebGPU
+- Added: 2026-12-08
+
+PlayCanvas toolkit for converting, merging, filtering, decimating and compressing 3D Gaussian splats: reads and writes PLY, compressed PLY, SOG, SPZ, GLB and CSV, also reads LCC, KSPLAT and SPLAT, and writes streamed multi-LOD SOG, sparse voxel and collision data, and single-file HTML viewers. Renders WebP stills, panoramas and camera-track frame sequences with depth of field and motion blur; beta JavaScript generator scripts create splats from code.
+
+**Limits:** GLB export uses the KHR_gaussian_splatting extension on point primitives, which viewers without it show as a point cloud.
+
+**Requires:** Voxel and collision output, cluster and floater filtering, and image rendering need a WebGPU-capable GPU; SOG compression falls back to a much slower CPU path. Node.js 22+; CI runs only on Linux.
+
+## stack-diagram
+
+- Type: Skill
+- GitHub: https://github.com/caru-ini/stack-diagram
+- Tags: Diagrams
+- Added: 2026-11-20
+
+Turns a plain-language description of your stack into an architecture diagram with official logos.
+
+## StepScribe CAD
+
+- Type: CLI + MCP server + skills + local web app
+- GitHub: https://github.com/idris-botics/stepscribe-cad
+- Tags: Python, CAD, Context Engineering
+- Added: 2026-12-14
+
+Reads STEP files locally with OpenCASCADE and writes a context pack for language models: Markdown at three token budgets, a JSON report with a schema, and labelled VTK renders. Measured facts cover each part's volume, inertia and bounding boxes, holes with counterbores, countersinks and edge distances, cutouts and patterns, part positions from the assembly tree, contacts, interferences, minimum distances and planar sections. Fixed rules then add statements marked "Likely", each with a confidence and evidence IDs: standard screws, fastener joints, revolute and prismatic joints, mechanisms, manufacturing process, weak spots and part roles. For jointed models it also drafts URDF with per-link STL meshes. A 16-tool MCP server and a Claude Code plugin expose the same analysis.
+
+**Limits:** The confidence values are hand-set per rule or derived from the deviation from a standard size, not calibrated probabilities. Holes are recognised from cylindrical and conical faces. Version comparison matches parts by name and reports changes in volume, size, holes and counts, not in position. Mass, inertia and holding torque are estimates from volume and an assumed density. The maintainer states the measurements have not yet been checked against a CAD system.
+
+**Requires:** Python 3.11+ with OpenCASCADE (cadquery-ocp) and VTK; CI covers Windows, Linux and macOS. Runs offline; an optional command sends the pack to an OpenAI-compatible endpoint the user configures.
+
+**Status:** Single maintainer, started October 2026; 2.1.0 on PyPI and a 2.2.0 release candidate; more than half the commits AI co-authored. AGPL-3.0, with a paid commercial licence for closed-source products or hosted services; the name is a trademark.
+
+## Swash
+
+- Type: WebGPU simulation application + lab benches
+- GitHub: https://github.com/Zicore/swash
+- Tags: TypeScript, Three.js, WebGPU, Shaders, Physics, Audio
+- Added: 2026-12-19
+
+Real-time beach in the browser, built on Three.js WebGPU with the simulation in WGSL compute shaders. A shallow-water solver on a staggered grid (Stelling and Duinmeijer, 2003) carries bores, run-up, backwash and drying over the sand. Swell comes from JONSWAP spectra and shorter wind waves from an inverse FFT of an Elfouhaily spectrum. Sand moves as Meyer-Peter–Müller bedload, slumps at its angle of repose and keeps its moisture; it can be dug, heaped and shaped. Stones are Rapier rigid bodies that interact with water and sand, and the surf sound is synthesised live from the simulation. Separate lab pages test each system with numeric checks, including a sea-field solver tested against an analytic solution around a conical island, and a GPU timing read-out drives adaptive render resolution.
+
+**Limits:** In deep water, gravity is reduced where waves would exceed the solver's stability limit, so they run slower than they should; foam, spray and the breaking roller are rendering effects, not simulated. The sea-field solver is tested in the lab but not yet used by the app. Modules are written against the app's own interfaces, so reuse means extracting them. GPU-heavy: in one run in the archive's review, the app's timing read-out showed about 100 ms of GPU work per frame at 60 % resolution.
+
+**Requires:** WebGPU (Chrome or Edge 113 or later), with no WebGL fallback. Building from source needs Node 22 and Git LFS.
+
+**Status:** Published 18 December 2026 by a single maintainer. MIT; stones and plants come from CC0 Poly Haven scans and TreeGen Studio (MIT).
+
+## System Atlas
+
+- Type: Skill
+- GitHub: https://github.com/inkboard/system-atlas
+- Tags: HTML, Isometric, Diagrams, Documentation
+- Added: 2026-11-26
+
+Generates an interactive isometric architecture map and SYSTEM.md from shared structured data, with inspectable data flows and progressive disclosure. Exports self-contained HTML.
+
+**Limits:** Accuracy depends on the source architecture.
+
+## teardown
+
+- Type: Skill
+- GitHub: https://github.com/elvarofficial/teardown
+- Tags: HTML, Explainers
+- Added: 2026-11-20
+
+Builds a standalone interactive 3D page where you can disassemble and inspect a machine.
+
+## text-to-cad
+
+- Type: Skill collection + CLI + MCP server + agent plugin
+- GitHub: https://github.com/earthtojake/text-to-cad
+- Tags: Python, Blender, Procedural Generation, CAD
+- Added: 2026-12-14
+
+Nine agent skills around a local cad command and live browser viewer: parametric parts and assemblies written as build123d Python on OpenCASCADE and exported as STEP, STL, 3MF, GLB or DXF flat patterns; manufacturability checks; dimensioned PDF drawings; stress checks with CalculiX; Blender renders and turntables; KiCad circuit boards with ERC and DRC; slicing with OrcaSlicer; a preflight against SendCutSend's ordering guide; and robot descriptions for ROS, MoveIt and MuJoCo. Implicit (signed-distance) models are drawn live with a slider per parameter.
+
+**Limits:** Implicit models have no Windows build. Printing and ordering hand off to the user's own slicer, printer app or fabrication service.
+
+**Requires:** uv and Python 3.11+. The installer adds cad to the PATH and turns on automatic updates; the mesher, solver and Blender's Python module download on first use. Usage statistics and crash reports are sent by default, without files, paths or prompts according to the maintainer; cad telemetry off or DO_NOT_TRACK=1 turns them off.
+
+**Status:** Developed since April 2026 by Thompson Labs, mostly co-authored with Claude; cad 0.11.25 on PyPI (December 2026); its terms of service govern use. MIT; fetched tools such as KiCad and CalculiX keep their own licences.
+
+## three-avbd
+
+- Type: TypeScript library + demo gallery
+- GitHub: https://github.com/sbobyn/three-avbd
+- Tags: TypeScript, Three.js, WebGPU, Physics
+- Added: 2026-12-09
+
+GPU physics for Three.js written in TypeScript and WebGPU compute, using Augmented Vertex Block Descent; the solvers port Chris Giles's reference C++ demos and are tested against them. Supports boxes, spheres, capsules, convex hulls, compounds, static meshes and heightfields, with friction, joints, hinges and breakable structures, plus particles and cloth. Tetrahedral soft bodies are on the main branch, and non-convex SDF collisions are experimental. Includes a demo gallery with side-by-side Rapier comparisons, scene files, sensors, save and restore, CPU and GPU test suites and dated measurement records.
+
+**Limits:** Restitution is not supported, measurements come from one Apple M4 Max, and cross-device determinism is not promised.
+
+**Requires:** A hardware WebGPU adapter (no WebGL fallback) and Three.js r186+.
+
+**Status:** Version 0.4 is a release candidate. Single maintainer, very active since September 2026.
+
+## three-gpu-pathtracer
+
+- Type: JavaScript library + React Three Fiber components
+- GitHub: https://github.com/gkjohnson/three-gpu-pathtracer
+- Tags: JavaScript, Three.js, WebGPU
+- Added: 2026-12-11
+
+Progressive physically based path tracer for three.js scenes, rebuilt in December 2026 on WebGPU compute with three-mesh-bvh: megakernel and wavefront modes, multiple importance sampling for environment and analytic lights, emissive geometry sampled through a light tree, MeshPhysicalMaterial features including transmission with dispersion, subsurface, clearcoat, sheen, iridescence and anisotropy, TSL node materials, depth of field and equirectangular cameras. Denoising through oidn-webgpu and FSR upscaling are optional.
+
+**Requires:** WebGPU.
+
+**Status:** Version 0.0.29 removed the WebGL path tracer, and the README warns that the WebGPU version is not yet stable and depends on three-mesh-bvh APIs that may change. Pre-1.0; most recent commits are co-authored with Claude. MIT.
+
+## Three.js Architecture Effects
+
+- Type: Skill + interactive 3D starter
+- GitHub: https://github.com/lhlGitHub/threejs-architecture-effects
+- Tags: Three.js, React, Animation, Procedural Generation
+- Added: 2026-11-29
+
+Creates interactive architectural miniatures with deterministic construction timelines, procedural materials, animated structural components, and camera controls. Starter uses Vite, React, and Three.js.
+
+**Limits:** No video export.
+
+## Three.js Cinematic Skill for Agents
+
+- Type: Skill + Three.js example production + headless test tools
+- GitHub: https://github.com/michaelheina/threejs-cinematic-skill-for-agents
+- Tags: JavaScript, Three.js, WebGL, Shaders, Animation, Procedural Generation, Visual Effects, Reference Reconstruction
+- Added: 2026-12-09
+
+Cinematic look-development guidance for real-time Three.js scenes built from reference images, with the full source of a 64-second, 12-shot WebGL2 trailer (r187). Implements a film-style post-processing chain (shadowed volumetric in-scattering, depth-aware camera motion blur, oval bokeh, grain), raymarched clouds, procedural terrain and shot-based camera moves. Includes Playwright scripts for stills, stepped frame sequences and flicker maps, and an in-browser 4K renderer using sub-frame accumulation and WebCodecs.
+
+**Limits:** Bird motion is not deterministic. The licensed sound effects are not included.
+
+**Requires:** Chromium is required, and FFmpeg finishing is documented, not scripted. Image-model art direction and ElevenLabs music are optional paid workflows.
+
+**Status:** First published December 2026, from a single production.
+
+## Three.js Game Skills
+
+- Type: Skill collection + TypeScript graphics toolkit
+- GitHub: https://github.com/majidmanzarpour/threejs-game-skills
+- Tags: TypeScript, Three.js, Shaders, Animation, Procedural Generation, Visual Effects, Games, Performance
+- Added: 2026-11-30
+
+Ten browser-game skills including reusable procedural textures, lightning, trails, debris, shader effects, post-processing, deterministic animation timelines, and GPU diagnostics. Visual-effects toolkit uses preallocated geometry buffers and explicit time inputs.
+
+**Requires:** Optional asset-generation workflows require external APIs.
+
+## Three.js Skills (Emilio Domínguez)
+
+- Type: Skill collection + diagnostics toolkit
+- GitHub: https://github.com/emiliodominguez/threejs-skills
+- Tags: Three.js, Performance, Debugging
+- Added: 2026-11-30
+
+Inspects, profiles, renders, and optimizes Three.js scenes and models using executable Node.js tools, including Scene Doctor, model inspection, visual comparisons, and asset licensing records. Supports vanilla Three.js and React Three Fiber.
+
+**Requires:** References target r186, and optional model generation requires external services.
+
+## Three.js Skills (Wolffe)
+
+- Type: Skill collection + JavaScript toolkit
+- GitHub: https://github.com/wolffe/three.js-skills
+- Tags: JavaScript, Three.js, WebGPU, Shaders, Procedural Generation, Physics
+- Added: 2026-11-30
+
+29 skills targeting Three.js r187, WebGPU, and TSL, with procedural geometry, environments, lighting, character controls, materials, and Jolt WASM physics. Includes reusable JavaScript implementations.
+
+**Requires:** No WebGL fallback is documented.
+
+## threejs-devtools-mcp
+
+- Type: MCP server + skills + Playwright helpers
+- GitHub: https://github.com/DmitriyGolub/threejs-devtools-mcp
+- Tags: Three.js, Performance, Testing, Debugging
+- Added: 2026-12-09
+
+Inspects and live-edits running Three.js scenes (vanilla or React Three Fiber, WebGLRenderer or WebGPURenderer) through a bridge injected into a Chrome, Edge or Chromium page, with no changes to the project: scene tree, materials, shaders, textures, animation, performance and memory. Live-preview tweaks are recorded and returned as before-and-after code to apply. Includes a web audit (pixel ratio, idle rendering, oversized or non-KTX2 textures, shadows, colour space, draw calls), frame capture with virtualised time for smooth video sequences (FFmpeg commands supplied, not run), an in-page overlay, and Playwright and Puppeteer helpers for tests.
+
+**Requires:** Node.js 22.18+ with the browser tab kept open.
+
+**Status:** Version 0.5.0, mainly one maintainer.
+
+## Tiny-NeDO
+
+- Type: WebGPU physics engine + Three.js adapter + native backends
+- GitHub: https://github.com/wrong-nebula/tinyNeDO
+- Tags: JavaScript, Three.js, WebGPU, Physics
+- Added: 2026-12-14
+
+Cloth and soft-body simulation in WebGPU compute shaders based on NeDO (Neural Deformable Optimizer). Each implicit time step minimises an energy made of inertia, stable Neo-Hookean membranes and tetrahedra, hinge bending, wind and penalty contact, and a 13,384-weight graph network with a three-level coarse hierarchy turns the gradient and its history into the update direction and step size for a fixed number of iterations, with distance-aware truncation for contact. A Three.js WebGPU adapter builds cloth from an indexed BufferGeometry, with sphere, capsule and box colliders, and copies positions and normals into StorageBufferAttributes without CPU readback. The repository also holds the PyTorch trainers and weights, Vulkan, Metal and CUDA ports, Unity, Godot and Unreal integrations, and a conformance suite that compares backends against recorded results.
+
+**Limits:** The iteration count is fixed with no convergence check; convergence and frame-rate figures are maintainer-reported. Rods, tearing, two-way rigid coupling, mesh-to-SDF colliders and the folding policy exist only in the demo, not in the engine or the adapter. The demo's 64³ SDF baker keeps at most about 1,536 triangles of a mesh. The adapter uses internals of the Three.js WebGPU backend, and its example pins three.js r174. The v1 checkpoint the trainers start from is not in the repository.
+
+**Requires:** WebGPU, with no WebGL fallback.
+
+**Status:** Published December 2026, one main maintainer, about half the commits AI co-authored. Tagged v0.3.0; the adapter is loaded from jsDelivr and is not on npm. Apache-2.0, like the original NeDO.
+
+## TreeGen Studio (ProcThreeTree)
+
+- Type: Browser application + engine plugins
+- GitHub: https://github.com/SamG-Coder/ProcThreeTree
+- Tags: Three.js, WebGL, Procedural Generation
+- Added: 2026-12-15
+
+Generates trees and other plants in the browser from 1,365 presets, with branch drawing, a material and shader graph (realistic and anime styles), LODs, impostors, wind data, seasons and damage effects, rocks and ground tiles. Exports GLB, OBJ and its own format for the included Unity, Unreal, Godot and Blender plugins, and sprite sheets for 2D engines. A 655 KB model fine-tuned from BERT-Tiny runs in the browser and turns an English description into tree settings, with no network inference.
+
+**Limits:** The engine plugins and exports were not tested in the engines. The description model is evaluated on synthetic descriptions only.
+
+**Requires:** A browser with WebGL2; an offline ZIP is available.
+
+**Status:** Built from 12 to 15 December 2026 with 34 tagged releases (v2.15.0), so it changes quickly. MIT.
+
+## TSL Textures
+
+- Type: Procedural shader library + online texture generators
+- GitHub: https://github.com/boytchev/tsl-textures
+- Tags: JavaScript, Three.js, WebGPU, Shaders, Procedural Generation
+- Added: 2026-12-12
+
+About 50 procedural 3D textures written in Three.js Shading Language (TSL) as parameterised, seedable node functions (marble, wood, bricks, concrete, rust, camouflage, animal furs and spots, clouds, caustics, planets, stars, halftone, Voronoi cells and others), with noise and normal-map utilities and four vertex deformers. Each texture has a documentation page and an online generator for tuning its parameters.
+
+**Limits:** The README warns that some demos can take over 30 seconds to start without WebGPU.
+
+**Requires:** Three.js WebGPURenderer (r187 as of 3.0.6), which falls back to WebGL2.
+
+**Status:** Maintained since June 2024. MIT.
+
+## TypeGPU Kit
+
+- Type: TypeScript library + example scenes + skill
+- GitHub: https://github.com/software-mansion/typegpu-kit
+- Tags: TypeScript, WebGPU, Shaders, Visual Effects
+- Added: 2026-12-10
+
+Composable WebGPU modules from Software Mansion, built on TypeGPU for the web and React Native: frame loops and render targets, GPU tables, sorting and readback, skinned glTF models, instancing, lines, sky, shadows and physically based materials, bloom, auto exposure, TAA and depth of field, particles and MSDF text. Modules record into the application's own command encoder, leaving it in control of the loop and pass order. Includes over 30 example scenes, tutorials, a GPU debug panel, a recording mode for tests without a GPU, and an agent skill.
+
+**Requires:** Core WebGPU with no WebGL fallback; Safari and Firefox need documented workarounds.
+
+**Status:** Early-stage (0.1.x, December 2026); example models and textures are CC0.
+
+## ultra-text
+
+- Type: TypeScript library + agent skill
+- GitHub: https://github.com/Makio64/ultra-text
+- Tags: TypeScript, Three.js, WebGPU, Typography
+- Added: 2026-12-14
+
+Renders live HTML, or strings styled with CSS, as text in Three.js WebGPU scenes. The browser lays out the text, so web fonts, CSS layout, colour emoji, right-to-left and CJK scripts keep working and the HTML stays accessible, while the glyphs are drawn as instanced geometry, in one draw call for a plain paragraph. Glyphs come from a single-channel SDF atlas built at runtime with WebGPU compute or on CPU workers, or from analytic Slug curves that stay sharp at any zoom. TSL hooks take custom fill and vertex shaders, and outlines and shadows can be captured from CSS. Also renders batched billboard labels, has entry points for raw WebGPU without Three.js, and ships an agent skill with guides by renderer.
+
+**Limits:** Rebuilds text only, not general HTML: CSS gradients, filters, blend modes, masks, borders and CSS transforms are left out, form controls and selectable text stay in the DOM, and arbitrary OpenType features are unsupported. Matching of font weight is calibrated on Chrome for macOS only. Comparisons with other 3D text libraries are the maintainer's own. Some CPU paths run embedded WebAssembly whose source is not in the repository.
+
+**Requires:** Three.js r187 with WebGPURenderer; WebGLRenderer is unsupported. Slug needs WebGPU; on WebGL2 it falls back to SDF.
+
+**Status:** Single maintainer; on npm since November 2026 (1.6.0, 14 December 2026), with a public commit history from 10 December 2026. MIT; the parts adapted from Windfoil are Apache-2.0, and the showcase site's scenes are all rights reserved.
+
+## Unrender
+
+- Type: Skill + Blender Python reconstruction toolkit
+- GitHub: https://github.com/chingswy/unrender
+- Tags: Python, Blender, Procedural Generation, Reference Reconstruction
+- Added: 2026-12-09
+
+Agent-guided reconstruction of reference photographs as procedural Blender Python scenes rendered in Cycles, in stages: camera and layout, geometry, materials and lighting, and camera effects. The toolkit includes line-based camera-orientation fitting, tone and noise fitting, and scripts for extra views, wireframe, contact and turntable checks. Generated images stand in for unseen sides; reconstruction networks and imported models are excluded. Three complete example scenes (a suspension bridge, a gull on a lakeside railing and a road tunnel) build on the shared library.
+
+**Limits:** Original photos and renders are not published, and fidelity figures are the maintainer's.
+
+**Requires:** The documented workflow runs Codex CLI sessions through tmux. Blender 5.1, Python 3.12 and FFmpeg; GPU rendering selects only Apple Metal, otherwise CPU.
+
+## vgpu
+
+- Type: TypeScript library + CLI + MCP server + skill
+- GitHub: https://github.com/vercel-labs/vgpu
+- Tags: TypeScript, WebGPU, Shaders
+- Added: 2026-12-08
+
+WebGPU rendering and compute library with typed WGSL module imports, its own binding reflection, a WGSL standard library (noise, hashing, colour), bundler loaders and optional Three.js integration, running in the browser or headless in Node.js through Dawn for server renders and pixel readback. A CLI checks WGSL against a real Dawn device and prints reflection data; the skill and a read-only MCP server serve versioned docs and examples to agents.
+
+**Limits:** The mock adapter tests API usage without executing shaders, so it cannot establish rendering correctness or performance.
+
+**Requires:** No WebGL fallback; headless rendering requires Node.js 22, and Windows rendering is not covered by CI.
+
+**Status:** Pre-1.0, first released May 2026.
+
+## Video to Blender
+
+- Type: Skill + Blender Python node-group library
+- GitHub: https://github.com/gokayfem/video-to-blender
+- Tags: Python, Blender, Animation, Procedural Generation, Reference Reconstruction
+- Added: 2026-12-13
+
+Agent skill for building procedural Blender systems as native Geometry Nodes, Shader Nodes and compositor graphs written from Python, with framed, documented groups, artist controls and presets instead of meshes or baked keyframes. Ships a graph builder, inspector and linter, 39 node groups for curve placement, shapes, scattering, analytic motion (damped springs, planted-foot gait, wind, pendulum sway, time remaps) and materials, five templates, and a validator that reopens saved files; 59 numerical property tests run headless in Blender in CI. Rebuilding a video is one optional prompt with one worked example, a 20-second AI-generated village clip remade as a street generator on a path curve and shown on three other curves.
+
+**Limits:** Comparison figures are the maintainer's and the clip is not included.
+
+**Requires:** Comparison tools need FFmpeg; the optional eval suite makes paid Claude API calls. Blender 5.2+; commands are POSIX and CI runs on Linux only.
+
+**Status:** Single maintainer; all commits were pushed on 21 October 2026, co-authored with Claude. MIT.
+
+## Visualize
+
+- Type: Skill + Three.js toolkit + simulation verification scripts
+- GitHub: https://github.com/Aaryan1524/Visualize
+- Tags: JavaScript, HTML, Three.js, WebGL, Procedural Generation, Explainers
+- Added: 2026-12-05
+
+Creates interactive narrated technical explainers as standalone offline HTML, with procedural mechanical cutaways, interactive 2D instruments, separate simulation logic, and browser-based runtime, telemetry, and layout checks.
+
+**Limits:** Automated checks and agent reviews do not establish scientific accuracy.
+
+**Requires:** The multi-agent review workflow may be resource-intensive.
+
+## Vortex FX
+
+- Type: Browser application + procedural 3D engine
+- GitHub: https://github.com/wieslawsoltes/VortexFX
+- Tags: WebGL, WebGPU, Animation, Procedural Generation
+- Added: 2026-12-04
+
+Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution.
+
+**Limits:** Not a full Houdini replacement, and rendering and geometry-processing performance require testing.
+
+**Status:** The repository has no licence file.
+
+## WebGPU Inspector
+
+- Type: Browser extension + MCP server + Claude Code plugin
+- GitHub: https://github.com/brendan-duncan/webgpu_inspector
+- Tags: WebGPU, Performance, Debugging
+- Added: 2026-12-12
+
+Browser extension for inspecting and debugging WebGPU on any page, whatever engine drew it: a live view of every GPU object with frame times, CPU- or GPU-bound detection, texture views and live shader editing; frame capture of every command with each pass's render targets, buffers and state, a render graph and a frame-issues report; and recording of frames to a self-contained file for playback or bug reports. A Claude Code plugin with a bundled MCP server (Node.js 18+) launches or attaches to Chrome or Edge, injects the inspector into every page while bypassing its Content Security Policy, and gives agents capture analysis, pixel history, overdraw, shader cost and pass ablation.
+
+**Limits:** The WGSL shader debugger is an experimental CPU interpreter, so results can differ from the GPU.
+
+**Requires:** Store builds for Chrome and Firefox; Safari Technology Preview only from source.
+
+**Status:** Mainly one maintainer. MIT.
+
+## WebGPU Three.js TSL
+
+- Type: Skill
+- GitHub: https://github.com/dgreenheck/webgpu-claude-skill
+- Tags: Three.js, WebGPU, Shaders, Visual Effects
+- Added: 2026-11-26
+
+Guidance and examples for Three.js WebGPU and TSL, including GPU compute, particles, node materials, post-processing, and GPU-based simulations.
+
+**Requires:** Check compatibility with the current Three.js version.
+
+## webgpu-virtual-mesh
+
+- Type: WebGPU rendering engine + geometry processing toolkit
+- GitHub: https://github.com/ericflo/webgpu-virtual-mesh
+- Tags: TypeScript, WebGPU, Shaders, Performance
+- Added: 2026-12-08
+
+Experimental WebGPU engine that streams very detailed meshes from static hosting: an offline C++ compiler splits meshes into clusters of about 128 triangles with its own partitioner and simplifier, and the renderer selects levels of detail and culls on the GPU (frustum, backface cone, two-phase Hi-Z occlusion and per-triangle) into a visibility buffer, loading clusters through HTTP Range requests into a bounded GPU memory arena.
+
+**Limits:** Not a drop-in Three.js extension and not published on npm. Performance and fidelity figures are maintainer-reported on one AMD GPU, and headline triangle counts include instanced copies.
+
+**Requires:** Preprocessing needs g++ with C++20 and OpenMP, Node.js 20+ and Python 3 with Pillow AVIF support; build scripts assume a POSIX shell, custom meshes are imported as OBJ, and the host must support Range requests.
+
+**Status:** First published December 2026 by a single maintainer.
+
+## WeedsJS
+
+- Type: Three.js procedural vegetation library
+- GitHub: https://github.com/maxliebscher/WeedsJS
+- Tags: JavaScript, Three.js, WebGPU, Procedural Generation
+- Added: 2026-12-18
+
+Procedural grass, crops, vines, gardens, woodland, moss and lichen for Three.js: 164 catalogue entries in 39 biomes, grown from a seed and functions that describe the terrain. Covers placement and contact on terrain, levels of detail, seasons, wind response from your scene, climbers that follow surfaces, and harvest and regrowth. Geometry and material maps are generated in JavaScript; the geometry API also runs in workers and Node.js.
+
+**Limits:** Its materials are TSL for `WebGPURenderer`, whose WebGL 2 fallback runs them. With the classic `WebGLRenderer` only the geometry API is supported, with your own material.
+
+**Requires:** Three.js r185.1 to r187. Not published on npm; install from GitHub.
+
+**Status:** Published 14 December 2026 with near-daily releases; one author. MIT.

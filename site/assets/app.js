@@ -228,9 +228,15 @@
     }
   };
 
+  // Category pages: the link to search the whole archive carries the current search.
+  const searchAllLinks = [...document.querySelectorAll(".search-all")];
+
   const render = () => {
     const terms = searchTerms();
     let visible = 0;
+    for (const link of searchAllLinks) {
+      link.href = `../${state.query ? `?q=${encodeURIComponent(state.query)}` : ""}#catalogue`;
+    }
 
     for (const entry of entries) {
       const show = matches(entry, terms);
@@ -245,7 +251,7 @@
       const all = section.querySelectorAll(".entry").length;
       const shown = section.querySelectorAll(".entry:not([hidden])").length;
       section.hidden = flat || shown === 0;
-      const count = section.querySelector(".category-heading .count");
+      const count = section.querySelector(".category-heading .count-text") ?? section.querySelector(".category-heading .count");
       if (count) count.textContent = shown === all ? plural(all, "entry", "entries") : `${shown} of ${all} entries`;
     }
     for (const day of days.values()) {
@@ -294,7 +300,7 @@
     for (const link of topicLinks) {
       const params = new URL(link.href).searchParams;
       const current = !state.query && !state.type.length &&
-        state.category.join() === params.get("category") && state.tag.join() === params.get("tag");
+        state.category.join() === (params.get("category") ?? "") && state.tag.join() === params.get("tag");
       if (current) link.setAttribute("aria-current", "true");
       else link.removeAttribute("aria-current");
     }

@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-20"
+updated: "2026-12-21"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 20 December 2026
+**Last updated:** 21 December 2026
 
 ## Contents
 
@@ -1670,6 +1670,15 @@ Tags: JavaScript, Three.js, WebGPU, Procedural Generation
 Added: 2026-12-18  
 GitHub: <https://github.com/maxliebscher/WeedsJS>
 
+**world-taste** · `Skill + Three.js kit`  
+Art direction for browser 3D worlds in Three.js, react-three-fiber or WebGPU: the agent picks one of twenty art directions with set values for sun angle and colour, fog, exposure and palette, collects free-licence reference photos from Wikimedia Commons for every planned camera, then builds one system at a time. After each one it screenshots the world from fixed cameras in a real browser, measures the frames, and compares them with the references. Includes a WebGPU kit (sky and time of day, terrain, grass, trees, water, camera director) and a valley template.  
+Limits: Quality depends on the agent's judgement of the screenshots; the "twenty-plus shipped worlds" behind its rules are the author's own.  
+Requires: Node.js; Playwright or an installed Chrome for the browser check.  
+Status: Developed since November 2026. MIT.  
+Tags: JavaScript, Three.js, WebGPU, Procedural Generation  
+Added: 2026-12-21  
+GitHub: <https://github.com/StarKnightt/world-taste>
+
 ## Design & Visual Effects
 
 **32 UI Design Styles** · `Skill + offline Python CLI`  
@@ -2366,6 +2375,24 @@ Tags: PHP, Testing
 Added: 2026-12-12  
 GitHub: <https://github.com/infection/infection>
 
+**inspector-php** · `PHP extension + profiler + web interface`  
+Low-overhead PHP runtime profiler meant to stay on during local development: a Zend Observer extension records call trees and PDO queries, a C++ collector stores them in SQLite, and a browser UI shows a timeline, flame graphs and before/after comparisons of a request. Normalises SQL to flag duplicate and N+1 queries and points to the application line that ran them. Handles PHP-FPM workers, Fibers and generators, and fails open if the collector stops.  
+Limits: Linux only (x86-64 and arm64); PHP 8.4 NTS only.  
+Requires: PHP 8.4 with development headers, a C++20 compiler, CMake and SQLite, to build from source.  
+Status: New (created 19 December 2026). MIT.  
+Tags: PHP, Performance, Debugging  
+Added: 2026-12-21  
+GitHub: <https://github.com/hohphu8/inspector-php>
+
+**Is Agent Ready** · `Skill + Rust CLI`  
+Shows what an AI agent finds on a website: checks robots rules, sitemap, `llms.txt`, Markdown versions of pages, AI crawler rules, MCP and A2A discovery and auth metadata, and reports observations without a score, since a missing feature can be intentional. A task runner has a model navigate the site from the home page to answer a set question, to show whether information is actually reachable. Also compares audits before and after a change, and can track AI search citations of the site. The skill helps an agent fix gaps and re-check after publishing.  
+Limits: Task runs need a model (local Ollama or an interactive agent). Citation tracking calls OpenAI and Perplexity APIs, which are paid. SEO, AEO and GEO checks, task runs and citations need the Rust source build; the npm package has the audit.  
+Requires: Node.js 18+ for the npm package (binaries for macOS, Linux and Windows x64), or Rust.  
+Status: New (1.0.0 on npm, 20 December 2026). MIT.  
+Tags: Rust, Testing  
+Added: 2026-12-21  
+GitHub: <https://github.com/erkamyaman/is-agent-ready>
+
 **leanrea** · `Skill + comparative benchmarks`  
 Evidence-based reverse-engineering workflow using existing command-line tools for minified JavaScript, source maps, Electron applications, WebAssembly, native binaries, SQLite, and browser runtime inspection. Distinguishes observed evidence from inference and recommends working on copies.  
 Limits: Maintainer-reported benchmarks cover four tasks on one model and macOS machine; broader efficiency gains remain unverified.  
@@ -2480,6 +2507,15 @@ Status: MIT; maintained since 2008.
 Tags: Performance, Debugging  
 Added: 2026-12-11  
 GitHub: <https://github.com/mnot/redbot>
+
+**Redhand** · `Skill + CLI + MCP server + agent hooks`  
+Catches coding agents weakening tests before they report success. Compares the agent's changes with a baseline and blocks removed, skipped or loosened assertions, tests dropped from runner or CI configuration, `@ts-ignore` and `as any`, emptied `catch` blocks, unimplemented stubs, broken imports and callers left on an old API. Equivalent rewrites of an assertion pass. Runs as a Stop hook in Claude Code and Codex, a follow-up in Cursor and Antigravity, or a Git pre-commit hook; reads source text only and calls no model.  
+Limits: Static heuristics: dynamic imports, custom matchers and complex rewrites can evade it, and intentional test changes can trigger findings. Covers JavaScript, TypeScript, Python, Go and Rust; no PHP. Its benchmark (21 shortcuts caught, 21 controls clean) is maintainer-reported.  
+Requires: Node.js 20+ for checks and hooks; the review skill alone needs no Node.js.  
+Status: New (1.4.1, 20 December 2026; seven releases in two days). MIT.  
+Tags: TypeScript, Python, Testing, Code Quality  
+Added: 2026-12-21  
+GitHub: <https://github.com/crocs/redhand>
 
 **Replica** · `Skill collection + Claude plugin + Python utilities`  
 Eleven skills that study an existing app from public pages, screenshots, store listings, and your own account, then plan, rebuild, test, score parity against the original, rebrand, and prepare the launch of a clean-room version. Includes standard-library Python 3.8+ tools for layout diffs, parity scores, and leftover-branding sweeps.  
@@ -3026,6 +3062,15 @@ Tags: HTML, Explainers
 Added: 2026-11-20  
 GitHub: <https://github.com/QingYunA/answer-me-with-html>
 
+**Chalk it up** · `Skill + Claude Code plugin + local whiteboard`  
+Lets a coding agent explain a technical idea or the user's own code as a spoken lesson drawn live on a whiteboard in the browser. Handwriting and diagrams are paced to the narration using word timings from a local Kokoro voice. Clicking part of the drawing sends a question back to the agent, and the answer is drawn below. Lessons can be replayed and exported as PDF. The agent writes the lesson, so there is no API key.  
+Limits: Run by its author only with Claude Code on Linux under WSL; other agents and native Windows and macOS are untested.  
+Requires: uv with Python 3.12; the first run downloads the program and a voice of about 140 MB. Node.js only for the `npx skills` installer.  
+Status: New (0.1.3, 19 December 2026). GPL-3.0-or-later; handwriting font under the SIL Open Font License.  
+Tags: Audio, Diagrams, Explainers  
+Added: 2026-12-21  
+GitHub: <https://github.com/baala3/chalk-it-up>
+
 **Diagram Design** · `Skill`  
 Creates editorial and technical diagrams using 52 diagram types, including architecture, decision trees, timelines, and service blueprints. Produces standalone HTML with inline SVG and brand-specific typography and colors, without a JavaScript runtime or build step.  
 Tags: HTML, SVG, Diagrams  
@@ -3293,6 +3338,12 @@ Searchable registry of agent skills and plugins collected from public repositori
 Limits: Very large and unfiltered, with many copies of the same skills. Its lint and security labels read only the SKILL.md text: in the archive's test, its scanner labelled a skill whose bundled script sends an API key over the network as documentation-only.  
 Added: 2026-12-19  
 Website: <https://skillmd.com/>
+
+**skills.sh** · `Discovery index`  
+Vercel's directory of agent skills installed with `npx skills add`, ranked by anonymous install counts over all time, the last 24 hours and a "hot" view, with security audit results from Gen Agent Trust Hub, Socket and Snyk on each skill page.  
+Limits: Install counts can be inflated: on 21 December 2026 the 24-hour list was led by look-alike skill packs with near-identical counts. The three audits often disagree on the same skill.  
+Added: 2026-12-21  
+Website: <https://www.skills.sh/>
 
 **The Skill Leaderboard** · `Discovery index`  
 Tracks recently created agent-skill repositories and adoption signals; useful for discovering emerging resources.  

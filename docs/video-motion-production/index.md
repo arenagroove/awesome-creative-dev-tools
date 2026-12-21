@@ -2,7 +2,7 @@
 
 > 57 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 409 resources, updated 2026-12-20. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 414 resources, updated 2026-12-21. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 

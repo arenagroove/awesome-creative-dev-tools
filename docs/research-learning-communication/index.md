@@ -1,8 +1,8 @@
 # Research, Learning & Communication
 
-> 20 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Diagram Design, Diagramsmith, drawio-design, Explain This, Find Before Build and more.
+> 21 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Chalk it up, Diagram Design, Diagramsmith, drawio-design, Explain This and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 409 resources, updated 2026-12-20. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 414 resources, updated 2026-12-21. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -14,6 +14,21 @@ Descriptions are based on each project's published documentation and source. The
 - Added: 2026-11-20
 
 Turns a complex answer into one HTML page. Useful for technical reviews with screenshots and before-and-after comparisons.
+
+## Chalk it up
+
+- Type: Skill + Claude Code plugin + local whiteboard
+- GitHub: https://github.com/baala3/chalk-it-up
+- Tags: Audio, Diagrams, Explainers
+- Added: 2026-12-21
+
+Lets a coding agent explain a technical idea or the user's own code as a spoken lesson drawn live on a whiteboard in the browser. Handwriting and diagrams are paced to the narration using word timings from a local Kokoro voice. Clicking part of the drawing sends a question back to the agent, and the answer is drawn below. Lessons can be replayed and exported as PDF. The agent writes the lesson, so there is no API key.
+
+**Limits:** Run by its author only with Claude Code on Linux under WSL; other agents and native Windows and macOS are untested.
+
+**Requires:** uv with Python 3.12; the first run downloads the program and a voice of about 140 MB. Node.js only for the `npx skills` installer.
+
+**Status:** New (0.1.3, 19 December 2026). GPL-3.0-or-later; handwriting font under the SIL Open Font License.
 
 ## Diagram Design
 

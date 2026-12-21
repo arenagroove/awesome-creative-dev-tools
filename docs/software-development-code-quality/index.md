@@ -1,8 +1,8 @@
 # Software Development & Code Quality
 
-> 59 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
+> 62 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 409 resources, updated 2026-12-20. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 414 resources, updated 2026-12-21. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -291,6 +291,36 @@ Mutation testing for PHP: makes small changes (mutants) to code the tests cover 
 
 **Status:** Maintained since 2017, with frequent 0.x releases that occasionally break compatibility. BSD-3-Clause.
 
+## inspector-php
+
+- Type: PHP extension + profiler + web interface
+- GitHub: https://github.com/hohphu8/inspector-php
+- Tags: PHP, Performance, Debugging
+- Added: 2026-12-21
+
+Low-overhead PHP runtime profiler meant to stay on during local development: a Zend Observer extension records call trees and PDO queries, a C++ collector stores them in SQLite, and a browser UI shows a timeline, flame graphs and before/after comparisons of a request. Normalises SQL to flag duplicate and N+1 queries and points to the application line that ran them. Handles PHP-FPM workers, Fibers and generators, and fails open if the collector stops.
+
+**Limits:** Linux only (x86-64 and arm64); PHP 8.4 NTS only.
+
+**Requires:** PHP 8.4 with development headers, a C++20 compiler, CMake and SQLite, to build from source.
+
+**Status:** New (created 19 December 2026). MIT.
+
+## Is Agent Ready
+
+- Type: Skill + Rust CLI
+- GitHub: https://github.com/erkamyaman/is-agent-ready
+- Tags: Rust, Testing
+- Added: 2026-12-21
+
+Shows what an AI agent finds on a website: checks robots rules, sitemap, `llms.txt`, Markdown versions of pages, AI crawler rules, MCP and A2A discovery and auth metadata, and reports observations without a score, since a missing feature can be intentional. A task runner has a model navigate the site from the home page to answer a set question, to show whether information is actually reachable. Also compares audits before and after a change, and can track AI search citations of the site. The skill helps an agent fix gaps and re-check after publishing.
+
+**Limits:** Task runs need a model (local Ollama or an interactive agent). Citation tracking calls OpenAI and Perplexity APIs, which are paid. SEO, AEO and GEO checks, task runs and citations need the Rust source build; the npm package has the audit.
+
+**Requires:** Node.js 18+ for the npm package (binaries for macOS, Linux and Windows x64), or Rust.
+
+**Status:** New (1.0.0 on npm, 20 December 2026). MIT.
+
 ## leanrea
 
 - Type: Skill + comparative benchmarks
@@ -475,6 +505,21 @@ Lint for HTTP resources: fetches a URL and reports protocol and caching problems
 **Requires:** A local install (pipx or container) is needed to check localhost or staging servers, and results reflect only the responses REDbot itself receives. Native Windows use is not documented.
 
 **Status:** MIT; maintained since 2008.
+
+## Redhand
+
+- Type: Skill + CLI + MCP server + agent hooks
+- GitHub: https://github.com/crocs/redhand
+- Tags: TypeScript, Python, Testing, Code Quality
+- Added: 2026-12-21
+
+Catches coding agents weakening tests before they report success. Compares the agent's changes with a baseline and blocks removed, skipped or loosened assertions, tests dropped from runner or CI configuration, `@ts-ignore` and `as any`, emptied `catch` blocks, unimplemented stubs, broken imports and callers left on an old API. Equivalent rewrites of an assertion pass. Runs as a Stop hook in Claude Code and Codex, a follow-up in Cursor and Antigravity, or a Git pre-commit hook; reads source text only and calls no model.
+
+**Limits:** Static heuristics: dynamic imports, custom matchers and complex rewrites can evade it, and intentional test changes can trigger findings. Covers JavaScript, TypeScript, Python, Go and Rust; no PHP. Its benchmark (21 shortcuts caught, 21 controls clean) is maintainer-reported.
+
+**Requires:** Node.js 20+ for checks and hooks; the review skill alone needs no Node.js.
+
+**Status:** New (1.4.1, 20 December 2026; seven releases in two days). MIT.
 
 ## Replica
 

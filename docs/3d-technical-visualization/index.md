@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 84 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
+> 85 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 409 resources, updated 2026-12-20. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 414 resources, updated 2026-12-21. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -1102,3 +1102,18 @@ Procedural grass, crops, vines, gardens, woodland, moss and lichen for Three.js:
 **Requires:** Three.js r185.1 to r187. Not published on npm; install from GitHub.
 
 **Status:** Published 14 December 2026 with near-daily releases; one author. MIT.
+
+## world-taste
+
+- Type: Skill + Three.js kit
+- GitHub: https://github.com/StarKnightt/world-taste
+- Tags: JavaScript, Three.js, WebGPU, Procedural Generation
+- Added: 2026-12-21
+
+Art direction for browser 3D worlds in Three.js, react-three-fiber or WebGPU: the agent picks one of twenty art directions with set values for sun angle and colour, fog, exposure and palette, collects free-licence reference photos from Wikimedia Commons for every planned camera, then builds one system at a time. After each one it screenshots the world from fixed cameras in a real browser, measures the frames, and compares them with the references. Includes a WebGPU kit (sky and time of day, terrain, grass, trees, water, camera director) and a valley template.
+
+**Limits:** Quality depends on the agent's judgement of the screenshots; the "twenty-plus shipped worlds" behind its rules are the author's own.
+
+**Requires:** Node.js; Playwright or an installed Chrome for the browser check.
+
+**Status:** Developed since November 2026. MIT.

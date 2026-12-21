@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,9 +17,9 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 409,
+    "resources": 414,
     "categories": 11,
-    "discovery_sources": 15
+    "discovery_sources": 16
   },
   "fields": {
     "added": "Day the entry was added to the archive, from the curator's research history; null where it cannot be established.",
@@ -55,7 +55,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 84
+      "count": 85
     },
     {
       "id": "design--visual-effects",
@@ -65,7 +65,7 @@
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 59
+      "count": 62
     },
     {
       "id": "wordpress-development",
@@ -80,7 +80,7 @@
     {
       "id": "research-learning--communication",
       "name": "Research, Learning & Communication",
-      "count": 20
+      "count": 21
     },
     {
       "id": "skill-collections--creative-workspaces",
@@ -90,7 +90,7 @@
     {
       "id": "discovery-sources",
       "name": "Discovery Sources",
-      "count": 15
+      "count": 16
     }
   ],
   "entries": [
@@ -5377,6 +5377,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#weedsjs"
     },
     {
+      "id": "world-taste",
+      "name": "world-taste",
+      "url": "https://github.com/StarKnightt/world-taste",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js kit",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGPU",
+        "Procedural Generation"
+      ],
+      "description": "Art direction for browser 3D worlds in Three.js, react-three-fiber or WebGPU: the agent picks one of twenty art directions with set values for sun angle and colour, fog, exposure and palette, collects free-licence reference photos from Wikimedia Commons for every planned camera, then builds one system at a time. After each one it screenshots the world from fixed cameras in a real browser, measures the frames, and compares them with the references. Includes a WebGPU kit (sky and time of day, terrain, grass, trees, water, camera director) and a valley template.",
+      "limits": "Quality depends on the agent's judgement of the screenshots; the \"twenty-plus shipped worlds\" behind its rules are the author's own.",
+      "requires": "Node.js; Playwright or an installed Chrome for the browser check.",
+      "status": "Developed since November 2026. MIT.",
+      "added": "2026-12-21",
+      "listed": "2026-12-21",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#world-taste"
+    },
+    {
       "id": "32-ui-design-styles",
       "name": "32 UI Design Styles",
       "url": "https://github.com/Spikesix/32-ui-design-styles",
@@ -7696,6 +7721,54 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#infection"
     },
     {
+      "id": "inspector-php",
+      "name": "inspector-php",
+      "url": "https://github.com/hohphu8/inspector-php",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "PHP extension + profiler + web interface",
+      "facets": [
+        "Application"
+      ],
+      "tags": [
+        "PHP",
+        "Performance",
+        "Debugging"
+      ],
+      "description": "Low-overhead PHP runtime profiler meant to stay on during local development: a Zend Observer extension records call trees and PDO queries, a C++ collector stores them in SQLite, and a browser UI shows a timeline, flame graphs and before/after comparisons of a request. Normalises SQL to flag duplicate and N+1 queries and points to the application line that ran them. Handles PHP-FPM workers, Fibers and generators, and fails open if the collector stops.",
+      "limits": "Linux only (x86-64 and arm64); PHP 8.4 NTS only.",
+      "requires": "PHP 8.4 with development headers, a C++20 compiler, CMake and SQLite, to build from source.",
+      "status": "New (created 19 December 2026). MIT.",
+      "added": "2026-12-21",
+      "listed": "2026-12-21",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#inspector-php"
+    },
+    {
+      "id": "is-agent-ready",
+      "name": "Is Agent Ready",
+      "url": "https://github.com/erkamyaman/is-agent-ready",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + Rust CLI",
+      "facets": [
+        "Skill",
+        "CLI"
+      ],
+      "tags": [
+        "Rust",
+        "Testing"
+      ],
+      "description": "Shows what an AI agent finds on a website: checks robots rules, sitemap, `llms.txt`, Markdown versions of pages, AI crawler rules, MCP and A2A discovery and auth metadata, and reports observations without a score, since a missing feature can be intentional. A task runner has a model navigate the site from the home page to answer a set question, to show whether information is actually reachable. Also compares audits before and after a change, and can track AI search citations of the site. The skill helps an agent fix gaps and re-check after publishing.",
+      "limits": "Task runs need a model (local Ollama or an interactive agent). Citation tracking calls OpenAI and Perplexity APIs, which are paid. SEO, AEO and GEO checks, task runs and citations need the Rust source build; the npm package has the audit.",
+      "requires": "Node.js 18+ for the npm package (binaries for macOS, Linux and Windows x64), or Rust.",
+      "status": "New (1.0.0 on npm, 20 December 2026). MIT.",
+      "added": "2026-12-21",
+      "listed": "2026-12-21",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#is-agent-ready"
+    },
+    {
       "id": "leanrea",
       "name": "leanrea",
       "url": "https://github.com/aicodeking/leanrea",
@@ -8054,6 +8127,34 @@
       "added": "2026-12-11",
       "listed": "2026-12-11",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#redbot"
+    },
+    {
+      "id": "redhand",
+      "name": "Redhand",
+      "url": "https://github.com/crocs/redhand",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + CLI + MCP server + agent hooks",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Toolkit"
+      ],
+      "tags": [
+        "TypeScript",
+        "Python",
+        "Testing",
+        "Code Quality"
+      ],
+      "description": "Catches coding agents weakening tests before they report success. Compares the agent's changes with a baseline and blocks removed, skipped or loosened assertions, tests dropped from runner or CI configuration, `@ts-ignore` and `as any`, emptied `catch` blocks, unimplemented stubs, broken imports and callers left on an old API. Equivalent rewrites of an assertion pass. Runs as a Stop hook in Claude Code and Codex, a follow-up in Cursor and Antigravity, or a Git pre-commit hook; reads source text only and calls no model.",
+      "limits": "Static heuristics: dynamic imports, custom matchers and complex rewrites can evade it, and intentional test changes can trigger findings. Covers JavaScript, TypeScript, Python, Go and Rust; no PHP. Its benchmark (21 shortcuts caught, 21 controls clean) is maintainer-reported.",
+      "requires": "Node.js 20+ for checks and hooks; the review skill alone needs no Node.js.",
+      "status": "New (1.4.1, 20 December 2026; seven releases in two days). MIT.",
+      "added": "2026-12-21",
+      "listed": "2026-12-21",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#redhand"
     },
     {
       "id": "replica",
@@ -9748,6 +9849,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#answer-me-with-html"
     },
     {
+      "id": "chalk-it-up",
+      "name": "Chalk it up",
+      "url": "https://github.com/baala3/chalk-it-up",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + Claude Code plugin + local whiteboard",
+      "facets": [
+        "Skill",
+        "Plugin"
+      ],
+      "tags": [
+        "Audio",
+        "Diagrams",
+        "Explainers"
+      ],
+      "description": "Lets a coding agent explain a technical idea or the user's own code as a spoken lesson drawn live on a whiteboard in the browser. Handwriting and diagrams are paced to the narration using word timings from a local Kokoro voice. Clicking part of the drawing sends a question back to the agent, and the answer is drawn below. Lessons can be replayed and exported as PDF. The agent writes the lesson, so there is no API key.",
+      "limits": "Run by its author only with Claude Code on Linux under WSL; other agents and native Windows and macOS are untested.",
+      "requires": "uv with Python 3.12; the first run downloads the program and a voice of about 140 MB. Node.js only for the `npx skills` installer.",
+      "status": "New (0.1.3, 19 December 2026). GPL-3.0-or-later; handwriting font under the SIL Open Font License.",
+      "added": "2026-12-21",
+      "listed": "2026-12-21",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#chalk-it-up"
+    },
+    {
       "id": "diagram-design",
       "name": "Diagram Design",
       "url": "https://github.com/cathrynlavery/diagram-design",
@@ -10630,6 +10756,26 @@
       "added": "2026-12-19",
       "listed": "2026-12-19",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skillmd"
+    },
+    {
+      "id": "skillssh",
+      "name": "skills.sh",
+      "url": "https://www.skills.sh/",
+      "kind": "discovery_source",
+      "category": "Discovery Sources",
+      "category_id": "discovery-sources",
+      "type": "Discovery index",
+      "facets": [
+        "Directory"
+      ],
+      "tags": [],
+      "description": "Vercel's directory of agent skills installed with `npx skills add`, ranked by anonymous install counts over all time, the last 24 hours and a \"hot\" view, with security audit results from Gen Agent Trust Hub, Socket and Snyk on each skill page.",
+      "limits": "Install counts can be inflated: on 21 December 2026 the 24-hour list was led by look-alike skill packs with near-identical counts. The three audits often disagree on the same skill.",
+      "requires": null,
+      "status": null,
+      "added": "2026-12-21",
+      "listed": "2026-12-21",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#skillssh"
     },
     {
       "id": "the-skill-leaderboard",

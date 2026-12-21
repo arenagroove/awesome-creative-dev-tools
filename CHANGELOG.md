@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 21 December 2026
+
+- 5 new resources, now 414 in 11 categories: Chalk it up, inspector-php, Is Agent Ready, Redhand and world-taste. 1 new discovery source, now 16: skills.sh. 395 resources carry tags (1,314 in all, from 51).
+
 ## 20 December 2026
 
 - 1 new resource, now 403 in 11 categories: shrink-anything. 384 resources carry tags (1,274 in all, from 51).

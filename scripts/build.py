@@ -221,7 +221,7 @@ def render_entry(e: Entry, link=lambda text, own_id: h(text), show_category=True
     added_text = (f'<p class="entry-added">Added <time datetime="{h(e.added)}">{long_date(e.added)}</time></p>\n'
                   if e.added else "")
     # Category and tags are labelled on the card so a tag such as Audio is not read as a category.
-    # The category line shows only in date and name orders (styles.css); a category page omits it.
+    # A category page omits the category line: the page's title names it.
     category = (f'<p class="entry-category">Category: {h(e.section)}</p>\n' if show_category else "")
     tags = (f'<p class="entry-tags">Tags: {h(", ".join(e.tags))}</p>\n' if e.tags else "")
     notes = "".join(f'<p class="entry-note"><span class="entry-note-label">{h(label)}:</span> {link(text, e.id)}</p>\n'

@@ -668,23 +668,8 @@ button:focus-visible {
 }
 
 .entry-note + .entry-tags,
-.entry-note + .entry-category,
-.entry-note + .entry-category + .entry-tags {
+.entry-note + .entry-category {
   margin-block-start: var(--gap-unit);
-}
-
-/* An entry's category shows only where entries are not grouped under category headings:
-   the date and name orders (app.js moves entries into #flat_list). */
-.entry-category {
-  display: none;
-}
-
-#flat_list .entry-category {
-  display: block;
-}
-
-#flat_list .entry-category + .entry-tags {
-  margin-block-start: 0;
 }
 
 /* The search words where an entry shows them (app.js, CSS Custom Highlight API): the grey of the

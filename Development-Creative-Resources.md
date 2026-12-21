@@ -2389,7 +2389,7 @@ Shows what an AI agent finds on a website: checks robots rules, sitemap, `llms.t
 Limits: Task runs need a model (local Ollama or an interactive agent). Citation tracking calls OpenAI and Perplexity APIs, which are paid. SEO, AEO and GEO checks, task runs and citations need the Rust source build; the npm package has the audit.  
 Requires: Node.js 18+ for the npm package (binaries for macOS, Linux and Windows x64), or Rust.  
 Status: New (1.0.0 on npm, 20 December 2026). MIT.  
-Tags: Rust, Testing  
+Tags: Testing  
 Added: 2026-12-21  
 GitHub: <https://github.com/erkamyaman/is-agent-ready>
 

@@ -310,7 +310,7 @@ Low-overhead PHP runtime profiler meant to stay on during local development: a Z
 
 - Type: Skill + Rust CLI
 - GitHub: https://github.com/erkamyaman/is-agent-ready
-- Tags: Rust, Testing
+- Tags: Testing
 - Added: 2026-12-21
 
 Shows what an AI agent finds on a website: checks robots rules, sitemap, `llms.txt`, Markdown versions of pages, AI crawler rules, MCP and A2A discovery and auth metadata, and reports observations without a score, since a missing feature can be intentional. A task runner has a model navigate the site from the home page to answer a set question, to show whether information is actually reachable. Also compares audits before and after a change, and can track AI search citations of the site. The skill helps an agent fix gaps and re-check after publishing.

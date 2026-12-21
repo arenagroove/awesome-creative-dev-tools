@@ -5,6 +5,8 @@ Research history of the archive. Dates are when changes were published to this r
 ## 21 December 2026
 
 - 5 new resources, now 414 in 11 categories: Chalk it up, inspector-php, Is Agent Ready, Redhand and world-taste. 1 new discovery source, now 16: skills.sh. 395 resources carry tags (1,314 in all, from 51).
+- Is Agent Ready loses its Rust tag: it is a command-line tool written in Rust, not a Rust library, which the tag requires. 395 resources carry tags (1,313 in all, from 51).
+- Maintenance: entries on the website show their tags after a "Tags:" label, so a tag such as Audio is not mistaken for a category. In the date and A–Z orders, where entries are not grouped under category headings, each entry also names its category.
 
 ## 20 December 2026
 

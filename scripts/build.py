@@ -213,15 +213,17 @@ def reference_linker(entries: list[Entry], page=None):
     return link
 
 
-def render_entry(e: Entry, link=lambda text, own_id: h(text)) -> str:
+def render_entry(e: Entry, link=lambda text, own_id: h(text), show_category=True) -> str:
     parts = urlsplit(e.url)
     shown = parts.netloc.removeprefix("www.") + parts.path.rstrip("/")
     listed = f' data-listed="{h(e.listed)}"' if e.listed else ""
     added = f' data-added="{h(e.added)}"' if e.added else ""
     added_text = (f'<p class="entry-added">Added <time datetime="{h(e.added)}">{long_date(e.added)}</time></p>\n'
                   if e.added else "")
-    tags = (f'<p class="entry-tags"><span class="visually-hidden">Tags: </span>'
-            f'{h(", ".join(e.tags))}</p>\n' if e.tags else "")
+    # Category and tags are labelled on the card so a tag such as Audio is not read as a category.
+    # The category line shows only in date and name orders (styles.css); a category page omits it.
+    category = (f'<p class="entry-category">Category: {h(e.section)}</p>\n' if show_category else "")
+    tags = (f'<p class="entry-tags">Tags: {h(", ".join(e.tags))}</p>\n' if e.tags else "")
     notes = "".join(f'<p class="entry-note"><span class="entry-note-label">{h(label)}:</span> {link(text, e.id)}</p>\n'
                     for label, text in e.notes.items())
     return f"""<li class="entry" id="{h(e.id)}" data-category="{h(e.section_id)}" data-facets="{h('|'.join(e.facets))}" data-tags="{h('|'.join(e.tags))}"{added}{listed}>
@@ -231,7 +233,7 @@ def render_entry(e: Entry, link=lambda text, own_id: h(text)) -> str:
 {added_text}</div>
 <div class="entry-body">
 <p class="entry-description">{link(e.description, e.id)}</p>
-{notes}{tags}<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
+{notes}{category}{tags}<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
 </div>
 </li>"""
 
@@ -424,7 +426,7 @@ def render_html(archive: Archive, page=None) -> str:
     link = reference_linker(archive.entries, page)
     for s in shown_sections:
         note = f'<p class="category-note">{h(s.note)}</p>\n' if s.note else ""
-        entries = "\n".join(render_entry(e, link) for e in s.entries)
+        entries = "\n".join(render_entry(e, link, show_category=not page) for e in s.entries)
         topics = render_topics(s, on_page=bool(page))
         # A category page's own heading is the page's h1; this one stays for screen readers.
         title_class = "category-title visually-hidden" if page else "category-title"

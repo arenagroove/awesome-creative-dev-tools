@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 424,
+    "resources": 425,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -56,7 +56,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 88
+      "count": 89
     },
     {
       "id": "design--visual-effects",
@@ -5065,6 +5065,33 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#system-atlas"
+    },
+    {
+      "id": "taper",
+      "name": "taper",
+      "url": "https://github.com/kaitoi-labs/taper",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Rust CLI + WebAssembly library + agent skill",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "Rust",
+        "Procedural Generation",
+        "CAD"
+      ],
+      "description": "Parametric solid modelling engine for coding agents, with its own Rust kernel and plain-text modelling language: named parameters and features, so one edited value resizes every part that depends on it. Exports STEP with analytic and spline surfaces and per-solid colour, GLB and STL from one script, and OBJ from the native CLI, without Open CASCADE. The same evaluator runs as a CLI, in WebAssembly and through a JavaScript binding. Its skill guides agents through reconstructing objects from photos by comparing each export with the reference, and it can make build-replay videos.",
+      "limits": "General Boolean operations between arbitrary solids are not supported; cuts and tools work in specific combinations. The language and APIs are still changing. Photo reconstruction is documented with a specific OpenAI model, which wrote the gallery scripts.",
+      "requires": "Node.js 20.11+ for the npm CLI, or Rust to build from source. Optional photo and CAD checks download a separate Python environment with OpenCV and Open CASCADE; replays need Python 3.11+ with Pillow and FFmpeg with libx264.",
+      "status": "Published 20 December 2026 by Kaitoi Labs (0.4.0 on npm). GPL-3.0-or-later.",
+      "tested": null,
+      "added": "2026-12-22",
+      "listed": "2026-12-22",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#taper"
     },
     {
       "id": "teardown",

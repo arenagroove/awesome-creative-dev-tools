@@ -1528,6 +1528,15 @@ Tags: HTML, Isometric, Diagrams, Documentation
 Added: 2026-11-26  
 GitHub: <https://github.com/inkboard/system-atlas>
 
+**taper** · `Rust CLI + WebAssembly library + agent skill`  
+Parametric solid modelling engine for coding agents, with its own Rust kernel and plain-text modelling language: named parameters and features, so one edited value resizes every part that depends on it. Exports STEP with analytic and spline surfaces and per-solid colour, GLB and STL from one script, and OBJ from the native CLI, without Open CASCADE. The same evaluator runs as a CLI, in WebAssembly and through a JavaScript binding. Its skill guides agents through reconstructing objects from photos by comparing each export with the reference, and it can make build-replay videos.  
+Limits: General Boolean operations between arbitrary solids are not supported; cuts and tools work in specific combinations. The language and APIs are still changing. Photo reconstruction is documented with a specific OpenAI model, which wrote the gallery scripts.  
+Requires: Node.js 20.11+ for the npm CLI, or Rust to build from source. Optional photo and CAD checks download a separate Python environment with OpenCV and Open CASCADE; replays need Python 3.11+ with Pillow and FFmpeg with libx264.  
+Status: Published 20 December 2026 by Kaitoi Labs (0.4.0 on npm). GPL-3.0-or-later.  
+Tags: Rust, Procedural Generation, CAD  
+Added: 2026-12-22  
+GitHub: <https://github.com/kaitoi-labs/taper>
+
 **teardown** · `Skill`  
 Builds a standalone interactive 3D page where you can disassemble and inspect a machine.  
 Tags: HTML, Explainers  

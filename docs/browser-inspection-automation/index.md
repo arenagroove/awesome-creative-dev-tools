@@ -1,8 +1,8 @@
 # Browser Inspection & Automation
 
-> 16 browser inspection & automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Design Mode and more.
+> 18 browser inspection & automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Design Mode and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 418 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -98,6 +98,21 @@ Browser accessibility testing with axe-core, keyboard interaction scenarios, foc
 
 **Limits:** Automated checks and accessibility-tree inspection do not replace screen-reader testing or establish WCAG conformance.
 
+## Playwright CLI
+
+- Type: CLI + skill
+- GitHub: https://github.com/microsoft/playwright-cli
+- Tags: Testing, Debugging
+- Added: 2026-12-22
+
+Microsoft's command-line interface to Playwright for coding agents. It opens a browser, saves the page as an accessibility snapshot with element references, clicks, types and fills by reference, evaluates JavaScript, resizes the viewport, takes screenshots, and records Playwright code. Snapshots, screenshots and console logs are written to files rather than returned into the agent's context, and the CLI installs its own skill for Claude Code and other agents.
+
+**Limits:** Version 0.1, built on alpha Playwright releases. Local files are blocked by default and need to be served over HTTP. Tested here on Windows with the installed Edge: open, snapshot, evaluate, resize and screenshot.
+
+**Requires:** Node.js 20+ and a Playwright browser or an installed Chrome or Edge.
+
+**Status:** Maintained by Microsoft; version 0.1.27 (December 2026). Apache-2.0.
+
 ## Playwright MCP
 
 - Type: MCP server
@@ -170,6 +185,21 @@ Analyses saved Chromium performance traces with Chrome DevTools' own trace engin
 Profiles Web Component lifecycle events, custom-element registration, update causes, and execution durations in Chrome Performance tracks, with explicit instrumentation for arbitrary JavaScript operations.
 
 **Limits:** Automatic rendering instrumentation is richer for Lit and Stencil; plain JavaScript rendering requires explicit instrumentation.
+
+## Visual Fidelity
+
+- Type: Skill + Node.js verification toolkit
+- GitHub: https://github.com/AverageSeaTurtle/Visual-Fidelity
+- Tags: JavaScript, Reference Reconstruction, Testing
+- Added: 2026-12-22
+
+Compares a frontend build with a reference page or screenshot in the system Edge or Chrome and gives a verdict on pixel difference and element geometry: boxes are paired by role and any shift over 1 px fails. It also runs required page checks, writes a heatmap and per-element attribution, and refuses a verdict when two renders of the build differ. With a screenshot reference the verdict is capped below "ready".
+
+**Limits:** Tested here on 39 controlled variants of one page. With a page reference it failed every layout change but passed a recoloured paragraph, a 1 px smaller font, a removed border, changed radii and a missing card, because pixel thresholds apply to the whole screenshot and computed styles are recorded but not compared. With a screenshot reference there is no geometry, and only changes over 2% of the image failed. Required checks fail any emoji or purple gradient, and a JPEG reference of an unchanged page failed.
+
+**Requires:** Node.js 20+ and Edge or Chrome. SKILL.md and the protocol are in Chinese.
+
+**Status:** Single maintainer; one code release, v0.2.0 (November 2026). MIT.
 
 ## WebdriverIO Browser Agent Benchmark
 

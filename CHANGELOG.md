@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 22 December 2026
 
 - 4 new resources, now 418 in 11 categories: Bob, Iris, Navara and svg2lottie. 399 resources carry tags (1,327 in all, from 51).
+- 5 new resources, now 423 in 11 categories: Playwright CLI, Plotter, Rewrite it in Rust, UXE Skills and Visual Fidelity. 404 resources carry tags (1,347 in all, from 51).
 
 ## 21 December 2026
 

@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 68 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 69 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 418 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -460,6 +460,21 @@ Procedural pixel-art production from editable JSON recipes, with material simula
 - Added: 2026-11-20
 
 244 code-driven pixel-art effects and a skill for creating custom effects and exporting sprite sheets.
+
+## Plotter
+
+- Type: Skill + SVG illustration catalogue + Python tools
+- GitHub: https://github.com/pasqualevitiello/plotter
+- Tags: Python, SVG, Animation, Illustration, Diagrams
+- Added: 2026-12-22
+
+Draws flat monochrome blueprint illustrations as editable SVG for interfaces, agent systems, empty states and feature concepts. Each drawing explains one construction relationship on a fixed canvas, with one stroke weight in currentColor and opacity and dash patterns with set meanings. Includes 110 reference drawings, a visual grammar, an animation workflow, a standard-library checker for the drafting rules (stroke width, label size, weight and ink, gradients, skew, canvas size) and a browser renderer for visual review.
+
+**Limits:** The checker tests the drafting rules, not whether a drawing explains its idea. Not run for this archive.
+
+**Requires:** Python 3; Chrome or Edge for rendering.
+
+**Status:** Single maintainer; extracted from the coss repository in autumn 2026. MIT; the bundled Cal Sans font is under the SIL Open Font License.
 
 ## powershot-threejs
 

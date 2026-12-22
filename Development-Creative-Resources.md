@@ -854,6 +854,15 @@ Tags: JavaScript, CSS, WebGL, GSAP, Animation, Typography
 Added: 2026-12-14  
 GitHub: <https://github.com/codrops/TextCharacterAnimations>
 
+**UXE Skills** · `Claude plugins + skill collection + snippet library + Node.js checkers`  
+Eight plugins for how an interface feels: motion, loading and empty states, forms, interaction accessibility, optimistic UI, microcopy, haptics and sound, and an audit across them. The motion plugin has 113 framework-free CSS and HTML snippets, 48 with JavaScript. It adds a dependency-free linter, run as an edit hook, that flags layout-triggering animation, `transition: all`, long transitions and missing reduced-motion handling. A measurement script loads a page in headless Chrome with and without motion and reports the difference in layout shift, hidden content, paint timing, dropped frames and layout work.  
+Limits: Tested here. The linter reads CSS and `element.animate()` only, and missed layout animated with requestAnimationFrame or a GSAP call. The measurement disables only CSS and Web Animations, so script-driven motion runs in both passes and is not reported. A single run measures the first load cold and failed a transform-only animation on paint timing; it passed with three runs. The README says every snippet shipped in a real product; 84 of 113 credit this repository and the rest name other projects without links.  
+Requires: Node.js 22+ and Chrome for measurement.  
+Status: Single maintainer; first release December 2026. MIT.  
+Tags: JavaScript, CSS, HTML, Animation, Interface Design, Performance, Accessibility  
+Added: 2026-12-22  
+GitHub: <https://github.com/sidhanshumonga/uxe-skills>
+
 **VFX-JS** · `JavaScript library + framework bindings + skill`  
 Applies WebGL shader effects to images, videos, text and other page elements, with 38 ready-made effects (glitch, bloom, halftone, dither, datamosh, fluid, particles and others), custom GLSL and multipass shaders, and page transitions that run the live page through a shader, including an adapter for GL Transitions shaders. Provides React, Vue, Svelte and Astro bindings, leaves plain HTML without WebGL, and renders nothing when reduced motion is requested.  
 Limits: Exact capture of text and arbitrary HTML needs the experimental HTML-in-Canvas API (Chrome behind a flag). Elsewhere a cloned SVG image omits web fonts, pseudo-elements and canvas content.  
@@ -931,6 +940,15 @@ Tags: Accessibility, Testing
 Added: 2026-12-02  
 GitHub: <https://github.com/JustasMonkev/mcp-accessibility-scanner>
 
+**Playwright CLI** · `CLI + skill`  
+Microsoft's command-line interface to Playwright for coding agents. It opens a browser, saves the page as an accessibility snapshot with element references, clicks, types and fills by reference, evaluates JavaScript, resizes the viewport, takes screenshots, and records Playwright code. Snapshots, screenshots and console logs are written to files rather than returned into the agent's context, and the CLI installs its own skill for Claude Code and other agents.  
+Limits: Version 0.1, built on alpha Playwright releases. Local files are blocked by default and need to be served over HTTP. Tested here on Windows with the installed Edge: open, snapshot, evaluate, resize and screenshot.  
+Requires: Node.js 20+ and a Playwright browser or an installed Chrome or Edge.  
+Status: Maintained by Microsoft; version 0.1.27 (December 2026). Apache-2.0.  
+Tags: Testing, Debugging  
+Added: 2026-12-22  
+GitHub: <https://github.com/microsoft/playwright-cli>
+
 **Playwright MCP** · `MCP server`  
 Browser automation MCP server using Playwright; lets AI agents navigate, interact with, and inspect web pages through structured accessibility snapshots and screenshots.  
 Added: 2026-11-20  
@@ -976,6 +994,15 @@ Limits: Automatic rendering instrumentation is richer for Lit and Stencil; plain
 Tags: JavaScript, Web Components, Performance, Debugging  
 Added: 2026-12-03  
 GitHub: <https://github.com/denodell/tuppence>
+
+**Visual Fidelity** · `Skill + Node.js verification toolkit`  
+Compares a frontend build with a reference page or screenshot in the system Edge or Chrome and gives a verdict on pixel difference and element geometry: boxes are paired by role and any shift over 1 px fails. It also runs required page checks, writes a heatmap and per-element attribution, and refuses a verdict when two renders of the build differ. With a screenshot reference the verdict is capped below "ready".  
+Limits: Tested here on 39 controlled variants of one page. With a page reference it failed every layout change but passed a recoloured paragraph, a 1 px smaller font, a removed border, changed radii and a missing card, because pixel thresholds apply to the whole screenshot and computed styles are recorded but not compared. With a screenshot reference there is no geometry, and only changes over 2% of the image failed. Required checks fail any emoji or purple gradient, and a JPEG reference of an unchanged page failed.  
+Requires: Node.js 20+ and Edge or Chrome. SKILL.md and the protocol are in Chinese.  
+Status: Single maintainer; one code release, v0.2.0 (November 2026). MIT.  
+Tags: JavaScript, Reference Reconstruction, Testing  
+Added: 2026-12-22  
+GitHub: <https://github.com/AverageSeaTurtle/Visual-Fidelity>
 
 **WebdriverIO Browser Agent Benchmark** · `Benchmark framework + technical reference`  
 Reproducible browser-agent comparisons measuring task completion, token consumption, execution time, tool calls, and estimated API costs across browser automation configurations.  
@@ -1981,6 +2008,15 @@ Tags: JavaScript, Pixel Art, Visual Effects, Games
 Added: 2026-11-20  
 GitHub: <https://github.com/patch-gg/pixelfx>
 
+**Plotter** · `Skill + SVG illustration catalogue + Python tools`  
+Draws flat monochrome blueprint illustrations as editable SVG for interfaces, agent systems, empty states and feature concepts. Each drawing explains one construction relationship on a fixed canvas, with one stroke weight in currentColor and opacity and dash patterns with set meanings. Includes 110 reference drawings, a visual grammar, an animation workflow, a standard-library checker for the drafting rules (stroke width, label size, weight and ink, gradients, skew, canvas size) and a browser renderer for visual review.  
+Limits: The checker tests the drafting rules, not whether a drawing explains its idea. Not run for this archive.  
+Requires: Python 3; Chrome or Edge for rendering.  
+Status: Single maintainer; extracted from the coss repository in autumn 2026. MIT; the bundled Cal Sans font is under the SIL Open Font License.  
+Tags: Python, SVG, Animation, Illustration, Diagrams  
+Added: 2026-12-22  
+GitHub: <https://github.com/pasqualevitiello/plotter>
+
 **powershot-threejs** · `JavaScript library + Three.js post-processing`  
 Camera and film emulation passes for the Three.js WebGPU renderer, written in TSL: mid-2000s digicam noise, sharpening and JPEG blocking; VHS and camcorder tape artefacts; a motion-picture negative-to-print chain with per-layer density curves, grain, halation, gate weave and four Kodak stock presets; night-vision, NightShot and near-infrared looks; and a sunlight lens-flare model traced from a lens prescription. Works on rendered scenes or on images and video used as textures.  
 Limits: Stock responses are the maintainer's models, not verified against film.  
@@ -2558,6 +2594,15 @@ Requires: Deep browser inspection requires a development SDK. Some desktop diagn
 Tags: Testing, Debugging  
 Added: 2026-12-03  
 GitHub: <https://github.com/reticlehq/reticle>
+
+**Rewrite it in Rust** · `Skill collection + Claude plugin + Rust CLI + MCP server`  
+Helps decide whether to move part of a codebase to Rust and how, one module at a time behind its existing interface. Thirteen skills cover migration from C, C++, Python, JavaScript and TypeScript (native addon or WebAssembly), Go, Java and other languages, and when not to migrate. The `cargo riir` CLI scans 35 languages, maps library names to crates, plans migration waves and grades `unsafe`. Its diff command runs the old and new programs on the same inputs, compares exit codes and output, alternates which runs first, and reports a speed change only when every round agrees.  
+Limits: Files written, network calls and database writes are not compared unless the program prints them. Timings include process start-up. The example contracts use POSIX commands. Not built or run for this archive.  
+Requires: The CLI installs from npm or cargo, with prebuilt binaries for Linux, macOS and Windows.  
+Status: Single maintainer; first release December 2026. MIT.  
+Tags: Rust, Testing, Code Quality  
+Added: 2026-12-22  
+GitHub: <https://github.com/luckberonne/rewrite-it-in-rust>
 
 **safe-anything** · `CLI + MCP server + skill`  
 Rust-based source and configuration security scanner covering PHP, JavaScript, agent settings, exposed credentials, and dependency vulnerabilities, with baseline comparisons and JSON/SARIF reports.  

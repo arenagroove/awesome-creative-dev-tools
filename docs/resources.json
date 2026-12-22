@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 418,
+    "resources": 423,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -45,12 +45,12 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 38
+      "count": 39
     },
     {
       "id": "browser-inspection--automation",
       "name": "Browser Inspection & Automation",
-      "count": 16
+      "count": 18
     },
     {
       "id": "3d--technical-visualization",
@@ -60,12 +60,12 @@
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 68
+      "count": 69
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 62
+      "count": 63
     },
     {
       "id": "wordpress-development",
@@ -2768,6 +2768,36 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#text-character-animations"
     },
     {
+      "id": "uxe-skills",
+      "name": "UXE Skills",
+      "url": "https://github.com/sidhanshumonga/uxe-skills",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Claude plugins + skill collection + snippet library + Node.js checkers",
+      "facets": [
+        "Skill collection",
+        "Plugin",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Animation",
+        "Interface Design",
+        "Performance",
+        "Accessibility"
+      ],
+      "description": "Eight plugins for how an interface feels: motion, loading and empty states, forms, interaction accessibility, optimistic UI, microcopy, haptics and sound, and an audit across them. The motion plugin has 113 framework-free CSS and HTML snippets, 48 with JavaScript. It adds a dependency-free linter, run as an edit hook, that flags layout-triggering animation, `transition: all`, long transitions and missing reduced-motion handling. A measurement script loads a page in headless Chrome with and without motion and reports the difference in layout shift, hidden content, paint timing, dropped frames and layout work.",
+      "limits": "Tested here. The linter reads CSS and `element.animate()` only, and missed layout animated with requestAnimationFrame or a GSAP call. The measurement disables only CSS and Web Animations, so script-driven motion runs in both passes and is not reported. A single run measures the first load cold and failed a transform-only animation on paint timing; it passed with three runs. The README says every snippet shipped in a real product; 84 of 113 credit this repository and the rest name other projects without links.",
+      "requires": "Node.js 22+ and Chrome for measurement.",
+      "status": "Single maintainer; first release December 2026. MIT.",
+      "added": "2026-12-22",
+      "listed": "2026-12-22",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#uxe-skills"
+    },
+    {
       "id": "vfx-js",
       "name": "VFX-JS",
       "url": "https://github.com/fand/vfx-js",
@@ -3018,6 +3048,30 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#mcp-accessibility-scanner"
     },
     {
+      "id": "playwright-cli",
+      "name": "Playwright CLI",
+      "url": "https://github.com/microsoft/playwright-cli",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "CLI + skill",
+      "facets": [
+        "Skill",
+        "CLI"
+      ],
+      "tags": [
+        "Testing",
+        "Debugging"
+      ],
+      "description": "Microsoft's command-line interface to Playwright for coding agents. It opens a browser, saves the page as an accessibility snapshot with element references, clicks, types and fills by reference, evaluates JavaScript, resizes the viewport, takes screenshots, and records Playwright code. Snapshots, screenshots and console logs are written to files rather than returned into the agent's context, and the CLI installs its own skill for Claude Code and other agents.",
+      "limits": "Version 0.1, built on alpha Playwright releases. Local files are blocked by default and need to be served over HTTP. Tested here on Windows with the installed Edge: open, snapshot, evaluate, resize and screenshot.",
+      "requires": "Node.js 20+ and a Playwright browser or an installed Chrome or Edge.",
+      "status": "Maintained by Microsoft; version 0.1.27 (December 2026). Apache-2.0.",
+      "added": "2026-12-22",
+      "listed": "2026-12-22",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#playwright-cli"
+    },
+    {
       "id": "playwright-mcp",
       "name": "Playwright MCP",
       "url": "https://github.com/microsoft/playwright-mcp",
@@ -3155,6 +3209,31 @@
       "added": "2026-12-03",
       "listed": "2026-12-03",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tuppence"
+    },
+    {
+      "id": "visual-fidelity",
+      "name": "Visual Fidelity",
+      "url": "https://github.com/AverageSeaTurtle/Visual-Fidelity",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "Skill + Node.js verification toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Reference Reconstruction",
+        "Testing"
+      ],
+      "description": "Compares a frontend build with a reference page or screenshot in the system Edge or Chrome and gives a verdict on pixel difference and element geometry: boxes are paired by role and any shift over 1 px fails. It also runs required page checks, writes a heatmap and per-element attribution, and refuses a verdict when two renders of the build differ. With a screenshot reference the verdict is capped below \"ready\".",
+      "limits": "Tested here on 39 controlled variants of one page. With a page reference it failed every layout change but passed a recoloured paragraph, a 1 px smaller font, a removed border, changed radii and a missing card, because pixel thresholds apply to the whole screenshot and computed styles are recorded but not compared. With a screenshot reference there is no geometry, and only changes over 2% of the image failed. Required checks fail any emoji or purple gradient, and a JPEG reference of an unchanged page failed.",
+      "requires": "Node.js 20+ and Edge or Chrome. SKILL.md and the protocol are in Chinese.",
+      "status": "Single maintainer; one code release, v0.2.0 (November 2026). MIT.",
+      "added": "2026-12-22",
+      "listed": "2026-12-22",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#visual-fidelity"
     },
     {
       "id": "webdriverio-browser-agent-benchmark",
@@ -6415,6 +6494,33 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelfx"
     },
     {
+      "id": "plotter",
+      "name": "Plotter",
+      "url": "https://github.com/pasqualevitiello/plotter",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + SVG illustration catalogue + Python tools",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "SVG",
+        "Animation",
+        "Illustration",
+        "Diagrams"
+      ],
+      "description": "Draws flat monochrome blueprint illustrations as editable SVG for interfaces, agent systems, empty states and feature concepts. Each drawing explains one construction relationship on a fixed canvas, with one stroke weight in currentColor and opacity and dash patterns with set meanings. Includes 110 reference drawings, a visual grammar, an animation workflow, a standard-library checker for the drafting rules (stroke width, label size, weight and ink, gradients, skew, canvas size) and a browser renderer for visual review.",
+      "limits": "The checker tests the drafting rules, not whether a drawing explains its idea. Not run for this archive.",
+      "requires": "Python 3; Chrome or Edge for rendering.",
+      "status": "Single maintainer; extracted from the coss repository in autumn 2026. MIT; the bundled Cal Sans font is under the SIL Open Font License.",
+      "added": "2026-12-22",
+      "listed": "2026-12-22",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#plotter"
+    },
+    {
       "id": "powershot-threejs",
       "name": "powershot-threejs",
       "url": "https://github.com/cl0nazepamm/powershot-threejs",
@@ -8281,6 +8387,33 @@
       "added": "2026-12-03",
       "listed": "2026-12-03",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#reticle"
+    },
+    {
+      "id": "rewrite-it-in-rust",
+      "name": "Rewrite it in Rust",
+      "url": "https://github.com/luckberonne/rewrite-it-in-rust",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill collection + Claude plugin + Rust CLI + MCP server",
+      "facets": [
+        "Skill collection",
+        "MCP server",
+        "CLI",
+        "Plugin"
+      ],
+      "tags": [
+        "Rust",
+        "Testing",
+        "Code Quality"
+      ],
+      "description": "Helps decide whether to move part of a codebase to Rust and how, one module at a time behind its existing interface. Thirteen skills cover migration from C, C++, Python, JavaScript and TypeScript (native addon or WebAssembly), Go, Java and other languages, and when not to migrate. The `cargo riir` CLI scans 35 languages, maps library names to crates, plans migration waves and grades `unsafe`. Its diff command runs the old and new programs on the same inputs, compares exit codes and output, alternates which runs first, and reports a speed change only when every round agrees.",
+      "limits": "Files written, network calls and database writes are not compared unless the program prints them. Timings include process start-up. The example contracts use POSIX commands. Not built or run for this archive.",
+      "requires": "The CLI installs from npm or cargo, with prebuilt binaries for Linux, macOS and Windows.",
+      "status": "Single maintainer; first release December 2026. MIT.",
+      "added": "2026-12-22",
+      "listed": "2026-12-22",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#rewrite-it-in-rust"
     },
     {
       "id": "safe-anything",

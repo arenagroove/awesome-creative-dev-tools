@@ -1,8 +1,8 @@
 # Web Animation & Interactive Experiences
 
-> 38 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Aura Clash UI, Awesome Gamedev Agent Skills, CharAI and more.
+> 39 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Aura Clash UI, Awesome Gamedev Agent Skills, CharAI and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 418 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -433,6 +433,21 @@ Codrops demo of nineteen character-by-character text reveals, most modelled on w
 **Requires:** GSAP 3.15 with SplitText, plus Flip for one effect, loaded as globals.
 
 **Status:** Published in November 2026 as two commits, with no releases. MIT; the bundled GSAP files are under GSAP's no-charge Standard License, which allows commercial use but not in no-code visual animation builders that compete with Webflow; bundled fonts under SIL OFL 1.1.
+
+## UXE Skills
+
+- Type: Claude plugins + skill collection + snippet library + Node.js checkers
+- GitHub: https://github.com/sidhanshumonga/uxe-skills
+- Tags: JavaScript, CSS, HTML, Animation, Interface Design, Performance, Accessibility
+- Added: 2026-12-22
+
+Eight plugins for how an interface feels: motion, loading and empty states, forms, interaction accessibility, optimistic UI, microcopy, haptics and sound, and an audit across them. The motion plugin has 113 framework-free CSS and HTML snippets, 48 with JavaScript. It adds a dependency-free linter, run as an edit hook, that flags layout-triggering animation, `transition: all`, long transitions and missing reduced-motion handling. A measurement script loads a page in headless Chrome with and without motion and reports the difference in layout shift, hidden content, paint timing, dropped frames and layout work.
+
+**Limits:** Tested here. The linter reads CSS and `element.animate()` only, and missed layout animated with requestAnimationFrame or a GSAP call. The measurement disables only CSS and Web Animations, so script-driven motion runs in both passes and is not reported. A single run measures the first load cold and failed a transform-only animation on paint timing; it passed with three runs. The README says every snippet shipped in a real product; 84 of 113 credit this repository and the rest name other projects without links.
+
+**Requires:** Node.js 22+ and Chrome for measurement.
+
+**Status:** Single maintainer; first release December 2026. MIT.
 
 ## VFX-JS
 

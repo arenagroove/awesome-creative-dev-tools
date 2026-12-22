@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Browser Inspection &amp; Automation · Creative Coding Tools</title>
-<meta name="description" content="16 browser inspection &amp; automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Design Mode and more.">
+<meta name="description" content="18 browser inspection &amp; automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Design Mode and more.">
 <meta name="author" content="Luis Alberto Martinez Riancho">
 <link rel="canonical" href="https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/">
 <link rel="alternate" type="text/markdown" title="Browser Inspection &amp; Automation as Markdown" href="index.md">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Development &amp; Creative Resources">
 <meta property="og:title" content="Browser Inspection &amp; Automation: Development &amp; Creative Resources">
-<meta property="og:description" content="16 browser inspection &amp; automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Design Mode and more.">
+<meta property="og:description" content="18 browser inspection &amp; automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Design Mode and more.">
 <meta property="og:url" content="https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/">
 <meta property="og:image" content="https://arenagroove.github.io/awesome-creative-dev-tools/assets/og-image.png?v=b914c806d6">
 <meta property="og:image:type" content="image/png">
@@ -30,7 +30,7 @@
  "@context": "https://schema.org",
  "@type": "CollectionPage",
  "name": "Browser Inspection & Automation: Development & Creative Resources",
- "description": "16 browser inspection & automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Design Mode and more.",
+ "description": "18 browser inspection & automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Design Mode and more.",
  "url": "https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/",
  "inLanguage": "en",
  "dateModified": "2026-12-22",
@@ -47,7 +47,7 @@
  "isBasedOn": "https://github.com/arenagroove/awesome-creative-dev-tools/blob/main/Development-Creative-Resources.md",
  "mainEntity": {
   "@type": "ItemList",
-  "numberOfItems": 16,
+  "numberOfItems": 18,
   "itemListElement": [
    {
     "@type": "ListItem",
@@ -156,6 +156,19 @@
    {
     "@type": "ListItem",
     "position": 9,
+    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/#playwright-cli",
+    "item": {
+     "@type": "SoftwareSourceCode",
+     "name": "Playwright CLI",
+     "description": "Microsoft's command-line interface to Playwright for coding agents. It opens a browser, saves the page as an accessibility snapshot with element references, clicks, types and fills by reference, evaluates JavaScript, resizes the viewport, takes screenshots, and records Playwright code. Snapshots, screenshots and console logs are written to files rather than returned into the agent's context, and the CLI installs its own skill for Claude Code and other agents. Limits: Version 0.1, built on alpha Playwright releases. Local files are blocked by default and need to be served over HTTP. Tested here on Windows with the installed Edge: open, snapshot, evaluate, resize and screenshot. Requires: Node.js 20+ and a Playwright browser or an installed Chrome or Edge. Status: Maintained by Microsoft; version 0.1.27 (December 2026). Apache-2.0.",
+     "url": "https://github.com/microsoft/playwright-cli",
+     "keywords": "CLI + skill, Testing, Debugging",
+     "codeRepository": "https://github.com/microsoft/playwright-cli"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 10,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/#playwright-mcp",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -168,7 +181,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 10,
+    "position": 11,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/#pr-preview",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -181,7 +194,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 11,
+    "position": 12,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/#public-browser",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -194,7 +207,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 12,
+    "position": 13,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/#tabretake",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -207,7 +220,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 13,
+    "position": 14,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/#trace-engine-cli",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -220,7 +233,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 14,
+    "position": 15,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/#tuppence",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -233,7 +246,20 @@
    },
    {
     "@type": "ListItem",
-    "position": 15,
+    "position": 16,
+    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/#visual-fidelity",
+    "item": {
+     "@type": "SoftwareSourceCode",
+     "name": "Visual Fidelity",
+     "description": "Compares a frontend build with a reference page or screenshot in the system Edge or Chrome and gives a verdict on pixel difference and element geometry: boxes are paired by role and any shift over 1 px fails. It also runs required page checks, writes a heatmap and per-element attribution, and refuses a verdict when two renders of the build differ. With a screenshot reference the verdict is capped below \"ready\". Limits: Tested here on 39 controlled variants of one page. With a page reference it failed every layout change but passed a recoloured paragraph, a 1 px smaller font, a removed border, changed radii and a missing card, because pixel thresholds apply to the whole screenshot and computed styles are recorded but not compared. With a screenshot reference there is no geometry, and only changes over 2% of the image failed. Required checks fail any emoji or purple gradient, and a JPEG reference of an unchanged page failed. Requires: Node.js 20+ and Edge or Chrome. SKILL.md and the protocol are in Chinese. Status: Single maintainer; one code release, v0.2.0 (November 2026). MIT.",
+     "url": "https://github.com/AverageSeaTurtle/Visual-Fidelity",
+     "keywords": "Skill + Node.js verification toolkit, JavaScript, Reference Reconstruction, Testing",
+     "codeRepository": "https://github.com/AverageSeaTurtle/Visual-Fidelity"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 17,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/#webdriverio-browser-agent-benchmark",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -246,7 +272,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 16,
+    "position": 18,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/#webperf-snippets",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -272,12 +298,12 @@
 <a class="skip-link" href="#catalogue">Skip to the catalogue</a>
 <div class="page">
 <header class="masthead">
-<p class="masthead-back"><a href="../">Development &amp; Creative Resources</a> · 418 resources in 11 categories</p>
+<p class="masthead-back"><a href="../">Development &amp; Creative Resources</a> · 423 resources in 11 categories</p>
 <h1 class="page-title">Browser Inspection &amp; Automation</h1>
-<p class="lead">16 browser inspection &amp; automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Design Mode and more.</p>
+<p class="lead">18 browser inspection &amp; automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Design Mode and more.</p>
 <div class="masthead-meta">
 <p>Curated by Luis Alberto Martinez Riancho · Technical Director &amp; Creative Coder · Less Rain GmbH</p>
-<p>Updated <time datetime="2026-12-22">22 December 2026</time> · <a class="state-link" href="?sort=newest#catalogue">1 new entry on 16 December 2026</a></p>
+<p>Updated <time datetime="2026-12-22">22 December 2026</time> · <a class="state-link" href="?sort=newest#catalogue">2 new entries</a></p>
 <p><a href="../#about">How resources are chosen</a></p>
 </div>
 <p class="masthead-note">Descriptions are based on each project&#x27;s published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.</p>
@@ -296,13 +322,13 @@
 <div class="filter-group" role="group" aria-labelledby="filter_type_label">
 <p class="label" id="filter_type_label">Type</p>
 <div class="chip-list">
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill">Skill <span class="chip-count">3</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill">Skill <span class="chip-count">5</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill collection">Skill collection <span class="chip-count">4</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="MCP server">MCP server <span class="chip-count">10</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="CLI">CLI <span class="chip-count">11</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="CLI">CLI <span class="chip-count">12</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Library">Library <span class="chip-count">4</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Framework">Framework <span class="chip-count">1</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Toolkit">Toolkit <span class="chip-count">2</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Toolkit">Toolkit <span class="chip-count">3</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Reference">Reference <span class="chip-count">2</span></label>
 </div>
 </div>
@@ -312,15 +338,16 @@
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Accessibility">Accessibility <span class="chip-count">3</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Agent Efficiency">Agent Efficiency <span class="chip-count">3</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="CSS">CSS <span class="chip-count">1</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Debugging">Debugging <span class="chip-count">6</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Debugging">Debugging <span class="chip-count">7</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Design Systems">Design Systems <span class="chip-count">1</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Documentation">Documentation <span class="chip-count">1</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="FFmpeg">FFmpeg <span class="chip-count">1</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Interface Design">Interface Design <span class="chip-count">1</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="JavaScript">JavaScript <span class="chip-count">2</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="JavaScript">JavaScript <span class="chip-count">3</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Performance">Performance <span class="chip-count">5</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Python">Python <span class="chip-count">1</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Testing">Testing <span class="chip-count">4</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Reference Reconstruction">Reference Reconstruction <span class="chip-count">1</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Testing">Testing <span class="chip-count">6</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="TypeScript">TypeScript <span class="chip-count">1</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Web Components">Web Components <span class="chip-count">1</span></label>
 </div>
@@ -345,7 +372,7 @@
 <section class="category" id="browser-inspection--automation" aria-labelledby="browser-inspection--automation-title">
 <div class="category-heading">
 <h2 class="category-title visually-hidden" id="browser-inspection--automation-title">Browser Inspection &amp; Automation</h2>
-<p class="count">16 entries</p>
+<p class="count">18 entries</p>
 </div>
 <ol class="entries">
 <li class="entry" id="a11ied" data-category="browser-inspection--automation" data-facets="Skill collection|MCP server|CLI|Library" data-tags="Accessibility|Testing" data-added="2026-12-10" data-listed="2026-12-10">
@@ -454,6 +481,21 @@
 <p class="entry-links"><a href="https://github.com/JustasMonkev/mcp-accessibility-scanner"><span class="visually-hidden">GitHub: </span>github.com/JustasMonkev/mcp-accessibility-scanner</a> <a class="entry-copy" href="#mcp-accessibility-scanner"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to MCP Accessibility Scanner</span></a></p>
 </div>
 </li>
+<li class="entry" id="playwright-cli" data-category="browser-inspection--automation" data-facets="Skill|CLI" data-tags="Testing|Debugging" data-added="2026-12-22" data-listed="2026-12-22">
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/microsoft/playwright-cli">Playwright CLI</a></h3>
+<p class="entry-type"><span class="visually-hidden">Type: </span>CLI + skill</p>
+<p class="entry-added">Added <time datetime="2026-12-22">22 December 2026</time></p>
+</div>
+<div class="entry-body">
+<p class="entry-description">Microsoft&#x27;s command-line interface to Playwright for coding agents. It opens a browser, saves the page as an accessibility snapshot with element references, clicks, types and fills by reference, evaluates JavaScript, resizes the viewport, takes screenshots, and records Playwright code. Snapshots, screenshots and console logs are written to files rather than returned into the agent&#x27;s context, and the CLI installs its own skill for Claude Code and other agents.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Version 0.1, built on alpha Playwright releases. Local files are blocked by default and need to be served over HTTP. Tested here on Windows with the installed Edge: open, snapshot, evaluate, resize and screenshot.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Node.js 20+ and a Playwright browser or an installed Chrome or Edge.</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Maintained by Microsoft; version 0.1.27 (December 2026). Apache-2.0.</p>
+<p class="entry-tags">Tags: Testing, Debugging</p>
+<p class="entry-links"><a href="https://github.com/microsoft/playwright-cli"><span class="visually-hidden">GitHub: </span>github.com/microsoft/playwright-cli</a> <a class="entry-copy" href="#playwright-cli"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Playwright CLI</span></a></p>
+</div>
+</li>
 <li class="entry" id="playwright-mcp" data-category="browser-inspection--automation" data-facets="MCP server" data-tags="" data-added="2026-11-20" data-listed="2026-11-29">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/microsoft/playwright-mcp">Playwright MCP</a></h3>
@@ -535,6 +577,21 @@
 <p class="entry-links"><a href="https://github.com/denodell/tuppence"><span class="visually-hidden">GitHub: </span>github.com/denodell/tuppence</a> <a class="entry-copy" href="#tuppence"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Tuppence</span></a></p>
 </div>
 </li>
+<li class="entry" id="visual-fidelity" data-category="browser-inspection--automation" data-facets="Skill|Toolkit" data-tags="JavaScript|Reference Reconstruction|Testing" data-added="2026-12-22" data-listed="2026-12-22">
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/AverageSeaTurtle/Visual-Fidelity">Visual Fidelity</a></h3>
+<p class="entry-type"><span class="visually-hidden">Type: </span>Skill + Node.js verification toolkit</p>
+<p class="entry-added">Added <time datetime="2026-12-22">22 December 2026</time></p>
+</div>
+<div class="entry-body">
+<p class="entry-description">Compares a frontend build with a reference page or screenshot in the system Edge or Chrome and gives a verdict on pixel difference and element geometry: boxes are paired by role and any shift over 1 px fails. It also runs required page checks, writes a heatmap and per-element attribution, and refuses a verdict when two renders of the build differ. With a screenshot reference the verdict is capped below &quot;ready&quot;.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Tested here on 39 controlled variants of one page. With a page reference it failed every layout change but passed a recoloured paragraph, a 1 px smaller font, a removed border, changed radii and a missing card, because pixel thresholds apply to the whole screenshot and computed styles are recorded but not compared. With a screenshot reference there is no geometry, and only changes over 2% of the image failed. Required checks fail any emoji or purple gradient, and a JPEG reference of an unchanged page failed.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Node.js 20+ and Edge or Chrome. SKILL.md and the protocol are in Chinese.</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Single maintainer; one code release, v0.2.0 (November 2026). MIT.</p>
+<p class="entry-tags">Tags: JavaScript, Reference Reconstruction, Testing</p>
+<p class="entry-links"><a href="https://github.com/AverageSeaTurtle/Visual-Fidelity"><span class="visually-hidden">GitHub: </span>github.com/AverageSeaTurtle/Visual-Fidelity</a> <a class="entry-copy" href="#visual-fidelity"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Visual Fidelity</span></a></p>
+</div>
+</li>
 <li class="entry" id="webdriverio-browser-agent-benchmark" data-category="browser-inspection--automation" data-facets="Framework|Reference" data-tags="Testing|Agent Efficiency" data-added="2026-12-02" data-listed="2026-12-02">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/webdriverio/benchmark">WebdriverIO Browser Agent Benchmark</a></h3>
@@ -570,7 +627,7 @@
 </section>
 <div class="empty-state" id="empty_state" hidden>
 <p>No entries match in Browser Inspection &amp; Automation.</p>
-<p><a class="search-all" href="../#catalogue">Search all 418 resources</a></p>
+<p><a class="search-all" href="../#catalogue">Search all 423 resources</a></p>
 <button class="button" type="button" id="filter_reset">Clear search and filters</button>
 </div>
 </main>
@@ -579,10 +636,10 @@
 <ol class="toc-list">
 <li><a href="../video-motion-production/">Video &amp; Motion Production</a><span class="count">57</span></li>
 <li><a href="../audio-sound-design/">Audio &amp; Sound Design</a><span class="count">9</span></li>
-<li><a href="../web-animation-interactive-experiences/">Web Animation &amp; Interactive Experiences</a><span class="count">38</span></li>
+<li><a href="../web-animation-interactive-experiences/">Web Animation &amp; Interactive Experiences</a><span class="count">39</span></li>
 <li><a href="../3d-technical-visualization/">3D &amp; Technical Visualization</a><span class="count">87</span></li>
-<li><a href="../design-visual-effects/">Design &amp; Visual Effects</a><span class="count">68</span></li>
-<li><a href="../software-development-code-quality/">Software Development &amp; Code Quality</a><span class="count">62</span></li>
+<li><a href="../design-visual-effects/">Design &amp; Visual Effects</a><span class="count">69</span></li>
+<li><a href="../software-development-code-quality/">Software Development &amp; Code Quality</a><span class="count">63</span></li>
 <li><a href="../wordpress-development/">WordPress Development</a><span class="count">29</span></li>
 <li><a href="../agent-systems-skill-management/">Agent Systems &amp; Skill Management</a><span class="count">22</span></li>
 <li><a href="../research-learning-communication/">Research, Learning &amp; Communication</a><span class="count">22</span></li>

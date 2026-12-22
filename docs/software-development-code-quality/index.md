@@ -1,8 +1,8 @@
 # Software Development & Code Quality
 
-> 62 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
+> 63 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 418 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -544,6 +544,21 @@ Verifies application behavior using network responses, application state, consol
 **Limits:** Equivalent vanilla JavaScript and WordPress coverage is unverified. Worker, IndexedDB, closed shadow-root, and cross-origin iframe inspection are not supported in the reviewed documentation.
 
 **Requires:** Deep browser inspection requires a development SDK. Some desktop diagnostics are macOS-only.
+
+## Rewrite it in Rust
+
+- Type: Skill collection + Claude plugin + Rust CLI + MCP server
+- GitHub: https://github.com/luckberonne/rewrite-it-in-rust
+- Tags: Rust, Testing, Code Quality
+- Added: 2026-12-22
+
+Helps decide whether to move part of a codebase to Rust and how, one module at a time behind its existing interface. Thirteen skills cover migration from C, C++, Python, JavaScript and TypeScript (native addon or WebAssembly), Go, Java and other languages, and when not to migrate. The `cargo riir` CLI scans 35 languages, maps library names to crates, plans migration waves and grades `unsafe`. Its diff command runs the old and new programs on the same inputs, compares exit codes and output, alternates which runs first, and reports a speed change only when every round agrees.
+
+**Limits:** Files written, network calls and database writes are not compared unless the program prints them. Timings include process start-up. The example contracts use POSIX commands. Not built or run for this archive.
+
+**Requires:** The CLI installs from npm or cargo, with prebuilt binaries for Linux, macOS and Windows.
+
+**Status:** Single maintainer; first release December 2026. MIT.
 
 ## safe-anything
 

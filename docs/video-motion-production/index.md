@@ -4,7 +4,7 @@
 
 Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
 
-Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
+Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
 ## Anatomy Guard
 
@@ -19,7 +19,9 @@ Keeps animated human bodies within real joint limits. A JavaScript module gives 
 
 **Requires:** Node.js with Playwright and Chromium.
 
-**Status:** Published 18 December 2026 by a single maintainer. In the archive's test the examples and a separately written figure were checked: the valid pose passed, and an elbow and a knee bent the wrong way were each reported. MIT.
+**Status:** Published 18 December 2026 by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10 with Node.js 24: the shipped examples and a separately written figure. The valid pose passed, and an elbow and a knee bent the wrong way were each reported.
 
 ## Animate
 
@@ -128,11 +130,13 @@ Three.js and WebGPU animation framework with shared editable scene descriptions 
 
 Motion-design skills for launch films, product updates and explainers made in code. The Studio skill (v3) works with any renderer: it guides script, timing, type, compositing and sound, and ships local Python tools for timed script rehearsal, lettering shaped and measured with HarfBuzz and Skia, compositing effects with masks, motion study of a reference clip with optional OpenCV tracking, comparing music at equal EBU R128 loudness, and export review (frame cadence, decoded audio, Rec.709 colour tags, picture sheets, reading time per line). The plugins also include the earlier Remotion kit with a motion library and frame checks.
 
-**Limits:** The tools point to frames and passages to inspect; they do not judge artistic quality. Music and sound-effect listings link to third-party sources whose terms must be checked before publishing. No minimum FFmpeg version is documented, and the export review failed with a 2022 FFmpeg build in the archive's test.
+**Limits:** The tools point to frames and passages to inspect; they do not judge artistic quality. Music and sound-effect listings link to third-party sources whose terms must be checked before publishing. No minimum FFmpeg version is documented, and the export review uses an option that FFmpeg 5.0 lacks.
 
 **Requires:** Python 3.10 or later and FFmpeg with libx264 and ffprobe; NumPy, SciPy, skia-python, uharfbuzz and OpenCV for the full tool set. The optional Remotion kit needs Node 22, and Remotion requires a paid company licence for for-profit organisations with more than three employees.
 
 **Status:** Developed since September 2026 by one main maintainer; v3.0.0 released 16 December 2026. MIT.
+
+**Tested:** December 2026 on Windows 10 with FFmpeg 5.0 (March 2022 build): the export review of a three-second clip stopped with "Unrecognized option 'fps_mode'".
 
 ## CozyClay
 
@@ -251,9 +255,11 @@ Categorized FFmpeg command examples and explanations for media processing and au
 
 Local, agent-operated video processing toolkit with 41 FFmpeg tools written in standard-library Python for cutting, joining, silence removal, reframing, captions, audio clean-up and loudness, multicam sync, platform exports and delivery checks. Each tool has a machine-readable JSON contract and a dry run that prints the FFmpeg command; also exposes an MCP server.
 
-**Requires:** FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message (seen in the archive's test with FFmpeg 5.0). Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately.
+**Requires:** FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message. Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately.
 
 **Status:** Very active: about 490 commits between the 20 November 2026 listing and v4.40.40 on 19 December 2026. MIT.
+
+**Tested:** December 2026 on Windows 10 with FFmpeg 5.0: `doctor` warned that the build is outside the tested range, and the probe refused it with upgrade commands for Windows.
 
 ## Film Director
 
@@ -446,7 +452,9 @@ Animates the eyes and head of a 3D character from where it should look: gaze sta
 
 **Requires:** Python 3.10+ with no other dependencies; Blender for rig baking.
 
-**Status:** Published 18 December 2026 as a single commit by one maintainer (v0.3.0). In the archive's test the README example and the 56 unit tests ran on Windows; the Blender integration was not run. MIT.
+**Status:** Published 18 December 2026 as a single commit by one maintainer (v0.3.0). MIT.
+
+**Tested:** December 2026 on Windows 10 with Python 3.13: the README example (481 poses, no problems reported) and all 56 unit tests passed. The Blender integration was not run.
 
 ## OpenFilm
 

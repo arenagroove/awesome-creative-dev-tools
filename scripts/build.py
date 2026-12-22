@@ -666,6 +666,9 @@ def render_json(archive: Archive) -> str:
             "requires": "What the project needs to run (platforms, dependencies, accounts, "
                         "network access), from the optional Requires line; null where none.",
             "status": "Maturity and licence, from the optional Status line; null where none.",
+            "tested": "How the project was run for the archive (date, platform, what was run "
+                      "and what it showed), from the optional Tested line; null where it was "
+                      "not run.",
         },
         "categories": [{"id": s.id, "name": s.name, "count": len(s.entries)}
                        for s in archive.sections],
@@ -684,6 +687,7 @@ def render_json(archive: Archive) -> str:
                 "limits": e.notes.get("Limits"),
                 "requires": e.notes.get("Requires"),
                 "status": e.notes.get("Status"),
+                "tested": e.notes.get("Tested"),
                 "added": e.added,
                 "listed": e.listed,
                 "permalink": site(m, f"#{e.id}"),

@@ -4,7 +4,7 @@
 
 Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
-Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
+Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
 ## 3Dviz Pro Max
 
@@ -121,7 +121,9 @@ Seven official MCP servers that let coding agents build Babylon.js editor docume
 
 **Requires:** Blender 5.2+ (native Gaussian splats need 5.3) and Python 3.9+ for the runner.
 
-**Status:** Developed since October 2026 (v2.1.1). In the archive's test, skill validation, unit tests and installer tests passed on Windows; no tool was run inside Blender. MIT.
+**Status:** Developed since October 2026 (v2.1.1). MIT.
+
+**Tested:** December 2026 on Windows 10 without Blender: skill validation, unit tests and installer tests passed. No tool was run inside Blender.
 
 ## Blender Agent Skills (oh-ashen-one)
 
@@ -794,11 +796,13 @@ Reads STEP files locally with OpenCASCADE and writes a context pack for language
 
 Real-time beach in the browser, built on Three.js WebGPU with the simulation in WGSL compute shaders. A shallow-water solver on a staggered grid (Stelling and Duinmeijer, 2003) carries bores, run-up, backwash and drying over the sand. Swell comes from JONSWAP spectra and shorter wind waves from an inverse FFT of an Elfouhaily spectrum. Sand moves as Meyer-Peter–Müller bedload, slumps at its angle of repose and keeps its moisture; it can be dug, heaped and shaped. Stones are Rapier rigid bodies that interact with water and sand, and the surf sound is synthesised live from the simulation. Separate lab pages test each system with numeric checks, including a sea-field solver tested against an analytic solution around a conical island, and a GPU timing read-out drives adaptive render resolution.
 
-**Limits:** In deep water, gravity is reduced where waves would exceed the solver's stability limit, so they run slower than they should; foam, spray and the breaking roller are rendering effects, not simulated. The sea-field solver is tested in the lab but not yet used by the app. Modules are written against the app's own interfaces, so reuse means extracting them. GPU-heavy: in one run in the archive's review, the app's timing read-out showed about 100 ms of GPU work per frame at 60 % resolution.
+**Limits:** In deep water, gravity is reduced where waves would exceed the solver's stability limit, so they run slower than they should; foam, spray and the breaking roller are rendering effects, not simulated. The sea-field solver is tested in the lab but not yet used by the app. Modules are written against the app's own interfaces, so reuse means extracting them. It is GPU-heavy.
 
 **Requires:** WebGPU (Chrome or Edge 113 or later), with no WebGL fallback. Building from source needs Node 22 and Git LFS.
 
 **Status:** Published 18 December 2026 by a single maintainer. MIT; stones and plants come from CC0 Poly Haven scans and TreeGen Studio (MIT).
+
+**Tested:** December 2026 on Windows 10 in a Chromium-based browser: the beach, waves, run-up and wet sand rendered, and the app's timing read-out showed about 100 ms of GPU work per frame at 60 % resolution. Interaction was not tried.
 
 ## System Atlas
 

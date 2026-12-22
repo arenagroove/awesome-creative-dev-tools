@@ -4,7 +4,7 @@
 
 Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/agent-systems-skill-management/
 
-Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
+Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
 ## Agent Skills for Context Engineering
 

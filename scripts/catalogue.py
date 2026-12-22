@@ -75,9 +75,10 @@ TAGS_RE = re.compile(r"^Tags:\s*(?P<tags>.*?)\s*$")
 ADDED_RE = re.compile(r"^Added:\s*(?P<date>.*?)\s*$")
 
 # Optional labelled lines after the description, each at most once and in this order: what
-# limits the project, what it needs to run, and its maturity and licence.
-NOTE_LABELS = ["Limits", "Requires", "Status"]
-NOTE_RE = re.compile(r"^(?P<label>Limits|Requires|Status):\s*(?P<text>.*?)\s*$")
+# limits the project, what it needs to run, its maturity and licence, and how it was tested
+# for the archive (when, where, what was run and what it showed).
+NOTE_LABELS = ["Limits", "Requires", "Status", "Tested"]
+NOTE_RE = re.compile(r"^(?P<label>Limits|Requires|Status|Tested):\s*(?P<text>.*?)\s*$")
 
 
 @dataclass
@@ -266,7 +267,7 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
     added = None
     notes: dict[str, str] = {}
     meta_seen = False  # a Tags, Added or link line has been read
-    # Line order: description, Limits, Requires and Status (optional), Tags (optional),
+    # Line order: description, Limits, Requires, Status and Tested (optional), Tags (optional),
     # Added (optional), link.
     has_added = any(ADDED_RE.match(text.strip()) for text in block[1:])
     for offset, text in enumerate(block[1:], start=1):
@@ -306,14 +307,14 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
                 problems.append((line + offset, f"more than one {label} line"))
             elif any(NOTE_LABELS.index(label) < NOTE_LABELS.index(seen) for seen in notes):
                 problems.append((line + offset, f"{label} line is out of order "
-                                 "(Limits, Requires, Status)"))
+                                 "(Limits, Requires, Status, Tested)"))
             if meta_seen:
                 problems.append((line + offset, f"{label} line is after the Tags, Added or link line"))
             notes[label] = note.group("text")
         else:
             if notes:
-                problems.append((line + offset, "description continues after a Limits, Requires "
-                                 "or Status line"))
+                problems.append((line + offset, "description continues after a Limits, Requires, "
+                                 "Status or Tested line"))
             description_lines.append(text.strip())
     return Entry(
         name=match.group("name").strip(),

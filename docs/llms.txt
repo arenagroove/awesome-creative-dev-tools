@@ -4,7 +4,7 @@
 
 Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 423 resources in 11 categories and 16 discovery sources, updated 2026-12-22.
 
-Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
+Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
 ## Data
 

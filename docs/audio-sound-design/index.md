@@ -4,7 +4,7 @@
 
 Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/
 
-Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
+Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
 ## Audio as Code
 
@@ -78,11 +78,13 @@ Procedural sound-effects engine with 180 CC0 sound recipes, a lightweight Web Au
 
 Interaction sounds for websites, synthesised live with Web Audio instead of audio files: eleven cues (tap, type, select, toggle, open, close, success, warning, error, notify, loading) in three themes (glass, wood and FM synth), each a stack of tones, FM voices, filtered noise and struck modal objects with its own envelope, filter and pan. Emphasis rearranges a cue rather than only changing its volume, a cue can be held while work runs, and elements can be bound through data attributes. Layers, effects and themes use the same open API as the built-ins, any cue renders offline to an AudioBuffer, and small adapters cover React, Vue and Svelte.
 
-**Limits:** The maintainer says themes are matched by measured loudness; this was not measured in the archive's test.
+**Limits:** Matching themes by measured loudness is the maintainer's claim.
 
 **Requires:** A browser with Web Audio; no runtime dependencies.
 
-**Status:** Published 18 December 2026 by one maintainer (0.2.0 on npm). In the archive's test the npm release rendered all 33 cue and theme combinations offline in Chromium without silence or clipping, and subtle, normal and strong emphasis came out progressively louder. MIT.
+**Status:** Published 18 December 2026 by one maintainer (0.2.0 on npm). MIT.
+
+**Tested:** December 2026 on Windows 10 in Chromium: the npm release rendered all 33 cue and theme combinations offline without silence or clipping, and subtle, normal and strong emphasis came out progressively louder.
 
 ## Undertone
 

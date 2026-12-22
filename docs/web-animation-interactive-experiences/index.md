@@ -4,7 +4,7 @@
 
 Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
-Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
+Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
 ## Agentic Gamedev Skills
 
@@ -355,7 +355,9 @@ Open-source 2D skeletal animation editor for games and film, in the browser or a
 
 **Limits:** AutoRig needs the body parts as separate layers. Lip-sync transcription downloads a Whisper model from Hugging Face on first use. The web editor on the project's site counts usage with GoatCounter; the desktop app and local builds do not.
 
-**Status:** Developed since October 2026 by one main maintainer (v0.6.2, 30 November 2026). In the archive's test its own suite ran on Windows: 657 of 668 tests passed, and the rest needed packages that were not installed. MIT or Apache-2.0; the name, logos, interface icons and mascot are trademarks, and contributions need a contributor licence agreement.
+**Status:** Developed since October 2026 by one main maintainer (v0.6.2, 30 November 2026). MIT or Apache-2.0; the name, logos, interface icons and mascot are trademarks, and contributions need a contributor licence agreement.
+
+**Tested:** December 2026 on Windows 10 with Node.js 24: 657 of 668 tests in its own suite passed; the other 11 needed npm packages that were not installed.
 
 ## Samnang Aing Agent Skills
 
@@ -443,11 +445,13 @@ Codrops demo of nineteen character-by-character text reveals, most modelled on w
 
 Eight plugins for how an interface feels: motion, loading and empty states, forms, interaction accessibility, optimistic UI, microcopy, haptics and sound, and an audit across them. The motion plugin has 113 framework-free CSS and HTML snippets, 48 with JavaScript. It adds a dependency-free linter, run as an edit hook, that flags layout-triggering animation, `transition: all`, long transitions and missing reduced-motion handling. A measurement script loads a page in headless Chrome with and without motion and reports the difference in layout shift, hidden content, paint timing, dropped frames and layout work.
 
-**Limits:** Tested here. The linter reads CSS and `element.animate()` only, and missed layout animated with requestAnimationFrame or a GSAP call. The measurement disables only CSS and Web Animations, so script-driven motion runs in both passes and is not reported. A single run measures the first load cold and failed a transform-only animation on paint timing; it passed with three runs. The README says every snippet shipped in a real product; 84 of 113 credit this repository and the rest name other projects without links.
+**Limits:** The linter reads CSS and `element.animate()` only, so layout animated with requestAnimationFrame or GSAP is not flagged. The measurement disables only CSS and Web Animations, so script-driven motion runs in both passes and is not reported. A single run measures the first page load cold and can misreport paint timing; several runs give a median. The README says every snippet shipped in a real product; 84 of 113 credit this repository and the rest name other projects without links.
 
 **Requires:** Node.js 22+ and Chrome for measurement.
 
 **Status:** Single maintainer; first release December 2026. MIT.
+
+**Tested:** December 2026 on Windows 10 with Node.js 24 and Google Chrome: the linter on six files and the measurement on four pages. Layout animated with requestAnimationFrame or a GSAP call went unreported, and a transform-only animation failed on paint timing in single runs and passed with three.
 
 ## VFX-JS
 

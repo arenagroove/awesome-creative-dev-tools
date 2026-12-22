@@ -4,7 +4,7 @@
 
 Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
-Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
+Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
 ## 32 UI Design Styles
 
@@ -33,13 +33,15 @@ Generates code-driven illustrations, drawing timelapses, interactive artwork, an
 - Tags: Python, CSS, Design Systems, Reference Reconstruction
 - Added: 2026-12-18
 
-Measures a design system from screenshots or screen recordings without AI or network access. It reads flat colours, font sizes from cap height, weights, line heights, margins, gutters, paddings, radii, shadows and simple components (buttons, chips, fields). It writes CSS custom properties, Tailwind, SwiftUI, Compose and React Native themes, a DESIGN.md and an offline preview that shows the box each value was read from. Values it cannot read are marked "not measured". In tests for this archive on screenshots of pages with known CSS, 2x and 3x PNGs gave exact colours and sizes within about 1 px.
+Measures a design system from screenshots or screen recordings without AI or network access. It reads flat colours, font sizes from cap height, weights, line heights, margins, gutters, paddings, radii, shadows and simple components (buttons, chips, fields). It writes CSS custom properties, Tailwind, SwiftUI, Compose and React Native themes, a DESIGN.md and an offline preview that shows the box each value was read from. Values it cannot read are marked "not measured".
 
-**Limits:** Built for mobile screenshots. Desktop images need `--platform web --scale N`, or every value is wrong. In the same tests, 1 px borders were not detected. Display headings outside the iOS type ladder are left out of the CSS tokens. Compressed JPEGs, 1x screenshots and resized images gave wrong text colours and components. Font sizes assume one of five built-in fonts unless a cap-height ratio is given.
+**Limits:** Built for mobile screenshots. Desktop images need `--platform web --scale N`, or every value is wrong. It misses 1 px borders. Display headings outside the iOS type ladder are left out of the CSS tokens. Compressed JPEGs, 1x screenshots and resized images give wrong text colours and components. Font sizes assume one of five built-in fonts unless a cap-height ratio is given.
 
 **Requires:** Python 3.10+, with OpenCV and RapidOCR (about 280 MB installed).
 
 **Status:** First published 17 December 2026. MIT.
+
+**Tested:** December 2026 on Windows 10 with Python 3.13, on screenshots of test pages with known CSS: 2x and 3x PNGs gave exact colours and sizes within about 1 px. The limits above were found in the same tests.
 
 ## Asciify Engine
 
@@ -470,7 +472,7 @@ Procedural pixel-art production from editable JSON recipes, with material simula
 
 Draws flat monochrome blueprint illustrations as editable SVG for interfaces, agent systems, empty states and feature concepts. Each drawing explains one construction relationship on a fixed canvas, with one stroke weight in currentColor and opacity and dash patterns with set meanings. Includes 110 reference drawings, a visual grammar, an animation workflow, a standard-library checker for the drafting rules (stroke width, label size, weight and ink, gradients, skew, canvas size) and a browser renderer for visual review.
 
-**Limits:** The checker tests the drafting rules, not whether a drawing explains its idea. Not run for this archive.
+**Limits:** The checker tests the drafting rules, not whether a drawing explains its idea.
 
 **Requires:** Python 3; Chrome or Edge for rendering.
 

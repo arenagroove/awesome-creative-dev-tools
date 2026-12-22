@@ -16,7 +16,7 @@ Each description says what the project does, then its limits. Longer entries put
 - licensing conditions that differ from the project's main licence,
 - claims that remain unverified.
 
-Descriptions are based on each project's published documentation and source. Unless an entry says otherwise, a project has not been installed or run for this archive, and inclusion is not a security review.
+Descriptions are based on each project's published documentation and source. A project has not been installed or run for this archive unless its entry has a Tested line, which says when and on what platform it was run, what was run and what it showed. A test covers that setup only, and inclusion is not a security review.
 
 ## Types, categories and tags
 

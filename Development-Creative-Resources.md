@@ -10,7 +10,7 @@ site_url: "https://arenagroove.github.io/awesome-creative-dev-tools/"
 license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
-review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
+review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement."
 updated: "2026-12-22"
 language: "en"
 tags:
@@ -65,7 +65,8 @@ tags:
 Keeps animated human bodies within real joint limits. A JavaScript module gives ranges of motion with sources and arm and leg solvers that place the elbow and knee from where the hand or foot has to go. The checker opens the animation page in Chromium, samples the joints the page exposes 60 times a second, and reports wrists, elbows and knees bent past their limits or the wrong way, implausible speed, acceleration and jerk, sliding feet and frozen bodies, with times and values. It exits with an error on any fault, so a render script can refuse to export. Includes 2D and three.js examples.  
 Limits: Export blocking is a snippet the agent adds to the render script, not enforced by the tool. Judges joints and motion only, not cloth, hair, props or taste; in flat drawings, twists hidden by depth are not judged. The page must expose its joints through `window.bodyJoints(t)`. Only one of the cited range-of-motion sources was re-read by the maintainer.  
 Requires: Node.js with Playwright and Chromium.  
-Status: Published 18 December 2026 by a single maintainer. In the archive's test the examples and a separately written figure were checked: the valid pose passed, and an elbow and a knee bent the wrong way were each reported. MIT.  
+Status: Published 18 December 2026 by a single maintainer. MIT.  
+Tested: December 2026 on Windows 10 with Node.js 24: the shipped examples and a separately written figure. The valid pose passed, and an elbow and a knee bent the wrong way were each reported.  
 Tags: JavaScript, Animation  
 Added: 2026-12-19  
 GitHub: <https://github.com/abdouldotdev/anatomy-guard>
@@ -133,9 +134,10 @@ GitHub: <https://github.com/YASSERRMD/Cadra>
 
 **Cinetic** · `Two agent skills + Claude and Codex plugins + Python review tools`  
 Motion-design skills for launch films, product updates and explainers made in code. The Studio skill (v3) works with any renderer: it guides script, timing, type, compositing and sound, and ships local Python tools for timed script rehearsal, lettering shaped and measured with HarfBuzz and Skia, compositing effects with masks, motion study of a reference clip with optional OpenCV tracking, comparing music at equal EBU R128 loudness, and export review (frame cadence, decoded audio, Rec.709 colour tags, picture sheets, reading time per line). The plugins also include the earlier Remotion kit with a motion library and frame checks.  
-Limits: The tools point to frames and passages to inspect; they do not judge artistic quality. Music and sound-effect listings link to third-party sources whose terms must be checked before publishing. No minimum FFmpeg version is documented, and the export review failed with a 2022 FFmpeg build in the archive's test.  
+Limits: The tools point to frames and passages to inspect; they do not judge artistic quality. Music and sound-effect listings link to third-party sources whose terms must be checked before publishing. No minimum FFmpeg version is documented, and the export review uses an option that FFmpeg 5.0 lacks.  
 Requires: Python 3.10 or later and FFmpeg with libx264 and ffprobe; NumPy, SciPy, skia-python, uharfbuzz and OpenCV for the full tool set. The optional Remotion kit needs Node 22, and Remotion requires a paid company licence for for-profit organisations with more than three employees.  
 Status: Developed since September 2026 by one main maintainer; v3.0.0 released 16 December 2026. MIT.  
+Tested: December 2026 on Windows 10 with FFmpeg 5.0 (March 2022 build): the export review of a three-second clip stopped with "Unrecognized option 'fps_mode'".  
 Tags: Python, FFmpeg, Animation, Typography, Visual Effects, Audio  
 Added: 2026-12-19  
 GitHub: <https://github.com/Leonxlnx/cinetic>
@@ -208,8 +210,9 @@ GitHub: <https://github.com/rendi-api/ffmpeg-cheatsheet>
 
 **FFmpeg Skill** · `Skill + MCP server`  
 Local, agent-operated video processing toolkit with 41 FFmpeg tools written in standard-library Python for cutting, joining, silence removal, reframing, captions, audio clean-up and loudness, multicam sync, platform exports and delivery checks. Each tool has a machine-readable JSON contract and a dry run that prints the FFmpeg command; also exposes an MCP server.  
-Requires: FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message (seen in the archive's test with FFmpeg 5.0). Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately.  
+Requires: FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message. Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately.  
 Status: Very active: about 490 commits between the 20 November 2026 listing and v4.40.40 on 19 December 2026. MIT.  
+Tested: December 2026 on Windows 10 with FFmpeg 5.0: `doctor` warned that the build is outside the tested range, and the probe refused it with upgrade commands for Windows.  
 Tags: FFmpeg  
 Added: 2026-11-20  
 GitHub: <https://github.com/kajisho5/ffmpeg-skill>
@@ -328,7 +331,8 @@ GitHub: <https://github.com/staryone/motlab>
 Animates the eyes and head of a 3D character from where it should look: gaze stabilisation with VOR-like counter-rotation during head turns and movement, coordinated gaze shifts with saccades and a variable head contribution, head-free smooth pursuit with catch-up saccades, vergence between near and far targets, and optional strabismus. Can apply only the eye directions to keep an existing head performance. Bakes onto Blender rigs; other hosts pipe a JSON scene through the command line. The agent skill covers binding a rig and directing attention across cuts, and the model notes cite the eye-movement research behind each choice.  
 Limits: Vertical misalignment, ocular torsion, accommodation, lid rigging and microsaccades are outside the model, and it does not choose what to look at.  
 Requires: Python 3.10+ with no other dependencies; Blender for rig baking.  
-Status: Published 18 December 2026 as a single commit by one maintainer (v0.3.0). In the archive's test the README example and the 56 unit tests ran on Windows; the Blender integration was not run. MIT.  
+Status: Published 18 December 2026 as a single commit by one maintainer (v0.3.0). MIT.  
+Tested: December 2026 on Windows 10 with Python 3.13: the README example (481 poses, no problems reported) and all 56 unit tests passed. The Blender integration was not run.  
 Tags: Python, Blender, Animation, Procedural Generation  
 Added: 2026-12-19  
 GitHub: <https://github.com/AdamPallus/NaturalGaze>
@@ -553,9 +557,10 @@ GitHub: <https://github.com/maximilianfeix/plinkfx>
 
 **ruido** · `TypeScript library`  
 Interaction sounds for websites, synthesised live with Web Audio instead of audio files: eleven cues (tap, type, select, toggle, open, close, success, warning, error, notify, loading) in three themes (glass, wood and FM synth), each a stack of tones, FM voices, filtered noise and struck modal objects with its own envelope, filter and pan. Emphasis rearranges a cue rather than only changing its volume, a cue can be held while work runs, and elements can be bound through data attributes. Layers, effects and themes use the same open API as the built-ins, any cue renders offline to an AudioBuffer, and small adapters cover React, Vue and Svelte.  
-Limits: The maintainer says themes are matched by measured loudness; this was not measured in the archive's test.  
+Limits: Matching themes by measured loudness is the maintainer's claim.  
 Requires: A browser with Web Audio; no runtime dependencies.  
-Status: Published 18 December 2026 by one maintainer (0.2.0 on npm). In the archive's test the npm release rendered all 33 cue and theme combinations offline in Chromium without silence or clipping, and subtle, normal and strong emphasis came out progressively louder. MIT.  
+Status: Published 18 December 2026 by one maintainer (0.2.0 on npm). MIT.  
+Tested: December 2026 on Windows 10 in Chromium: the npm release rendered all 33 cue and theme combinations offline without silence or clipping, and subtle, normal and strong emphasis came out progressively louder.  
 Tags: JavaScript, TypeScript, Procedural Generation, Audio  
 Added: 2026-12-20  
 GitHub: <https://github.com/AnaArsonist/ruido>
@@ -800,7 +805,8 @@ GitHub: <https://github.com/gokayfem/reference-to-game>
 **Rigby2D** · `Application + JavaScript runtime + CLI + MCP server`  
 Open-source 2D skeletal animation editor for games and film, in the browser or as a desktop app for Windows, macOS and Linux. AutoRig turns a layered PSD, SVG or set of PNG layers into an editable rig with bones, a weighted body mesh and IK on arms and legs; animation adds meshes, skins, clipping, IK, transform, path and physics constraints and a graph editor. A Film workspace adds a camera, audio tracks and lip-sync from your own recording, and renders PNG sequences, WebM with alpha and MP4. Exports skeleton JSON or binary with texture atlases for its own runtimes for Godot, Unity, Defold, Cocos Creator, Phaser, PixiJS, Ren'Py and Rust, and a dependency-free JavaScript core with a WebGL renderer. Python scripting, a `rigby` command line, and a separate optional MCP server with 70 tools that edits project files only inside the folders it is given.  
 Limits: AutoRig needs the body parts as separate layers. Lip-sync transcription downloads a Whisper model from Hugging Face on first use. The web editor on the project's site counts usage with GoatCounter; the desktop app and local builds do not.  
-Status: Developed since October 2026 by one main maintainer (v0.6.2, 30 November 2026). In the archive's test its own suite ran on Windows: 657 of 668 tests passed, and the rest needed packages that were not installed. MIT or Apache-2.0; the name, logos, interface icons and mascot are trademarks, and contributions need a contributor licence agreement.  
+Status: Developed since October 2026 by one main maintainer (v0.6.2, 30 November 2026). MIT or Apache-2.0; the name, logos, interface icons and mascot are trademarks, and contributions need a contributor licence agreement.  
+Tested: December 2026 on Windows 10 with Node.js 24: 657 of 668 tests in its own suite passed; the other 11 needed npm packages that were not installed.  
 Tags: JavaScript, Animation, Illustration, Games  
 Added: 2026-12-19  
 GitHub: <https://github.com/jaisurya-dev-art/rigby2d>
@@ -856,9 +862,10 @@ GitHub: <https://github.com/codrops/TextCharacterAnimations>
 
 **UXE Skills** · `Claude plugins + skill collection + snippet library + Node.js checkers`  
 Eight plugins for how an interface feels: motion, loading and empty states, forms, interaction accessibility, optimistic UI, microcopy, haptics and sound, and an audit across them. The motion plugin has 113 framework-free CSS and HTML snippets, 48 with JavaScript. It adds a dependency-free linter, run as an edit hook, that flags layout-triggering animation, `transition: all`, long transitions and missing reduced-motion handling. A measurement script loads a page in headless Chrome with and without motion and reports the difference in layout shift, hidden content, paint timing, dropped frames and layout work.  
-Limits: Tested here. The linter reads CSS and `element.animate()` only, and missed layout animated with requestAnimationFrame or a GSAP call. The measurement disables only CSS and Web Animations, so script-driven motion runs in both passes and is not reported. A single run measures the first load cold and failed a transform-only animation on paint timing; it passed with three runs. The README says every snippet shipped in a real product; 84 of 113 credit this repository and the rest name other projects without links.  
+Limits: The linter reads CSS and `element.animate()` only, so layout animated with requestAnimationFrame or GSAP is not flagged. The measurement disables only CSS and Web Animations, so script-driven motion runs in both passes and is not reported. A single run measures the first page load cold and can misreport paint timing; several runs give a median. The README says every snippet shipped in a real product; 84 of 113 credit this repository and the rest name other projects without links.  
 Requires: Node.js 22+ and Chrome for measurement.  
 Status: Single maintainer; first release December 2026. MIT.  
+Tested: December 2026 on Windows 10 with Node.js 24 and Google Chrome: the linter on six files and the measurement on four pages. Layout animated with requestAnimationFrame or a GSAP call went unreported, and a transform-only animation failed on paint timing in single runs and passed with three.  
 Tags: JavaScript, CSS, HTML, Animation, Interface Design, Performance, Accessibility  
 Added: 2026-12-22  
 GitHub: <https://github.com/sidhanshumonga/uxe-skills>
@@ -942,9 +949,10 @@ GitHub: <https://github.com/JustasMonkev/mcp-accessibility-scanner>
 
 **Playwright CLI** · `CLI + skill`  
 Microsoft's command-line interface to Playwright for coding agents. It opens a browser, saves the page as an accessibility snapshot with element references, clicks, types and fills by reference, evaluates JavaScript, resizes the viewport, takes screenshots, and records Playwright code. Snapshots, screenshots and console logs are written to files rather than returned into the agent's context, and the CLI installs its own skill for Claude Code and other agents.  
-Limits: Version 0.1, built on alpha Playwright releases. Local files are blocked by default and need to be served over HTTP. Tested here on Windows with the installed Edge: open, snapshot, evaluate, resize and screenshot.  
+Limits: Version 0.1, built on alpha Playwright releases. Local files are blocked by default and need to be served over HTTP.  
 Requires: Node.js 20+ and a Playwright browser or an installed Chrome or Edge.  
 Status: Maintained by Microsoft; version 0.1.27 (December 2026). Apache-2.0.  
+Tested: December 2026 on Windows 10 with Node.js 24 and Microsoft Edge: open, snapshot, evaluate, resize and screenshot on a locally served page.  
 Tags: Testing, Debugging  
 Added: 2026-12-22  
 GitHub: <https://github.com/microsoft/playwright-cli>
@@ -997,9 +1005,10 @@ GitHub: <https://github.com/denodell/tuppence>
 
 **Visual Fidelity** · `Skill + Node.js verification toolkit`  
 Compares a frontend build with a reference page or screenshot in the system Edge or Chrome and gives a verdict on pixel difference and element geometry: boxes are paired by role and any shift over 1 px fails. It also runs required page checks, writes a heatmap and per-element attribution, and refuses a verdict when two renders of the build differ. With a screenshot reference the verdict is capped below "ready".  
-Limits: Tested here on 39 controlled variants of one page. With a page reference it failed every layout change but passed a recoloured paragraph, a 1 px smaller font, a removed border, changed radii and a missing card, because pixel thresholds apply to the whole screenshot and computed styles are recorded but not compared. With a screenshot reference there is no geometry, and only changes over 2% of the image failed. Required checks fail any emoji or purple gradient, and a JPEG reference of an unchanged page failed.  
+Limits: Pixel thresholds apply to the whole screenshot, so a defect confined to one element, such as a text colour, a 1 px smaller font, a border, a radius or a missing element, can pass; computed styles are recorded but not compared. A screenshot reference gets no geometry check and fails only changes over 2% of the image, and a JPEG reference can fail an unchanged page. Required checks fail any emoji or purple gradient. On Windows each run leaves a browser profile folder in the temporary directory.  
 Requires: Node.js 20+ and Edge or Chrome. SKILL.md and the protocol are in Chinese.  
 Status: Single maintainer; one code release, v0.2.0 (November 2026). MIT.  
+Tested: December 2026 on Windows 10 with Node.js 24 and Microsoft Edge: 39 controlled variants of one test page against a page reference and a screenshot reference, run twice with identical results. With a page reference every layout change failed.  
 Tags: JavaScript, Reference Reconstruction, Testing  
 Added: 2026-12-22  
 GitHub: <https://github.com/AverageSeaTurtle/Visual-Fidelity>
@@ -1089,7 +1098,8 @@ GitHub: <https://github.com/BabylonJS/Babylon.js/tree/master/packages/tools>
 28 agent skills and 45 headless tools for Blender 5.2 LTS and 5.3: modelling, sculpting, retopology and UVs, materials and baking, Geometry Nodes, rigging and shape keys, animation, simulation, lighting, rendering, compositing, video editing, Gaussian splats and asset QA. Tools run in background Blender on saved files; checks such as export verification compare the evaluated meshes of a GLB with the source across animation frames. Live scenes go through a separate Blender bridge such as an MCP server. Installs as a Claude Code or Codex plugin, or through npm for other agents.  
 Limits: The maintainer's with-and-without comparison (six tasks, one run each) is reported, not independently run.  
 Requires: Blender 5.2+ (native Gaussian splats need 5.3) and Python 3.9+ for the runner.  
-Status: Developed since October 2026 (v2.1.1). In the archive's test, skill validation, unit tests and installer tests passed on Windows; no tool was run inside Blender. MIT.  
+Status: Developed since October 2026 (v2.1.1). MIT.  
+Tested: December 2026 on Windows 10 without Blender: skill validation, unit tests and installer tests passed. No tool was run inside Blender.  
 Tags: Blender, Animation  
 Added: 2026-11-21  
 GitHub: <https://github.com/EL4CTEO/blender-skills>
@@ -1503,9 +1513,10 @@ GitHub: <https://github.com/idris-botics/stepscribe-cad>
 
 **Swash** · `WebGPU simulation application + lab benches`  
 Real-time beach in the browser, built on Three.js WebGPU with the simulation in WGSL compute shaders. A shallow-water solver on a staggered grid (Stelling and Duinmeijer, 2003) carries bores, run-up, backwash and drying over the sand. Swell comes from JONSWAP spectra and shorter wind waves from an inverse FFT of an Elfouhaily spectrum. Sand moves as Meyer-Peter–Müller bedload, slumps at its angle of repose and keeps its moisture; it can be dug, heaped and shaped. Stones are Rapier rigid bodies that interact with water and sand, and the surf sound is synthesised live from the simulation. Separate lab pages test each system with numeric checks, including a sea-field solver tested against an analytic solution around a conical island, and a GPU timing read-out drives adaptive render resolution.  
-Limits: In deep water, gravity is reduced where waves would exceed the solver's stability limit, so they run slower than they should; foam, spray and the breaking roller are rendering effects, not simulated. The sea-field solver is tested in the lab but not yet used by the app. Modules are written against the app's own interfaces, so reuse means extracting them. GPU-heavy: in one run in the archive's review, the app's timing read-out showed about 100 ms of GPU work per frame at 60 % resolution.  
+Limits: In deep water, gravity is reduced where waves would exceed the solver's stability limit, so they run slower than they should; foam, spray and the breaking roller are rendering effects, not simulated. The sea-field solver is tested in the lab but not yet used by the app. Modules are written against the app's own interfaces, so reuse means extracting them. It is GPU-heavy.  
 Requires: WebGPU (Chrome or Edge 113 or later), with no WebGL fallback. Building from source needs Node 22 and Git LFS.  
 Status: Published 18 December 2026 by a single maintainer. MIT; stones and plants come from CC0 Poly Haven scans and TreeGen Studio (MIT).  
+Tested: December 2026 on Windows 10 in a Chromium-based browser: the beach, waves, run-up and wet sand rendered, and the app's timing read-out showed about 100 ms of GPU work per frame at 60 % resolution. Interaction was not tried.  
 Tags: TypeScript, Three.js, WebGPU, Shaders, Physics, Audio  
 Added: 2026-12-19  
 GitHub: <https://github.com/Zicore/swash>
@@ -1740,10 +1751,11 @@ Added: 2026-11-26
 GitHub: <https://github.com/alexgreensh/anidoodle>
 
 **app-design-md** · `Skill + Python CLI + Claude plugin`  
-Measures a design system from screenshots or screen recordings without AI or network access. It reads flat colours, font sizes from cap height, weights, line heights, margins, gutters, paddings, radii, shadows and simple components (buttons, chips, fields). It writes CSS custom properties, Tailwind, SwiftUI, Compose and React Native themes, a DESIGN.md and an offline preview that shows the box each value was read from. Values it cannot read are marked "not measured". In tests for this archive on screenshots of pages with known CSS, 2x and 3x PNGs gave exact colours and sizes within about 1 px.  
-Limits: Built for mobile screenshots. Desktop images need `--platform web --scale N`, or every value is wrong. In the same tests, 1 px borders were not detected. Display headings outside the iOS type ladder are left out of the CSS tokens. Compressed JPEGs, 1x screenshots and resized images gave wrong text colours and components. Font sizes assume one of five built-in fonts unless a cap-height ratio is given.  
+Measures a design system from screenshots or screen recordings without AI or network access. It reads flat colours, font sizes from cap height, weights, line heights, margins, gutters, paddings, radii, shadows and simple components (buttons, chips, fields). It writes CSS custom properties, Tailwind, SwiftUI, Compose and React Native themes, a DESIGN.md and an offline preview that shows the box each value was read from. Values it cannot read are marked "not measured".  
+Limits: Built for mobile screenshots. Desktop images need `--platform web --scale N`, or every value is wrong. It misses 1 px borders. Display headings outside the iOS type ladder are left out of the CSS tokens. Compressed JPEGs, 1x screenshots and resized images give wrong text colours and components. Font sizes assume one of five built-in fonts unless a cap-height ratio is given.  
 Requires: Python 3.10+, with OpenCV and RapidOCR (about 280 MB installed).  
 Status: First published 17 December 2026. MIT.  
+Tested: December 2026 on Windows 10 with Python 3.13, on screenshots of test pages with known CSS: 2x and 3x PNGs gave exact colours and sizes within about 1 px. The limits above were found in the same tests.  
 Tags: Python, CSS, Design Systems, Reference Reconstruction  
 Added: 2026-12-18  
 GitHub: <https://github.com/peredchicago/app-design-md>
@@ -2010,7 +2022,7 @@ GitHub: <https://github.com/patch-gg/pixelfx>
 
 **Plotter** · `Skill + SVG illustration catalogue + Python tools`  
 Draws flat monochrome blueprint illustrations as editable SVG for interfaces, agent systems, empty states and feature concepts. Each drawing explains one construction relationship on a fixed canvas, with one stroke weight in currentColor and opacity and dash patterns with set meanings. Includes 110 reference drawings, a visual grammar, an animation workflow, a standard-library checker for the drafting rules (stroke width, label size, weight and ink, gradients, skew, canvas size) and a browser renderer for visual review.  
-Limits: The checker tests the drafting rules, not whether a drawing explains its idea. Not run for this archive.  
+Limits: The checker tests the drafting rules, not whether a drawing explains its idea.  
 Requires: Python 3; Chrome or Edge for rendering.  
 Status: Single maintainer; extracted from the coss repository in autumn 2026. MIT; the bundled Cal Sans font is under the SIL Open Font License.  
 Tags: Python, SVG, Animation, Illustration, Diagrams  
@@ -2597,7 +2609,7 @@ GitHub: <https://github.com/reticlehq/reticle>
 
 **Rewrite it in Rust** · `Skill collection + Claude plugin + Rust CLI + MCP server`  
 Helps decide whether to move part of a codebase to Rust and how, one module at a time behind its existing interface. Thirteen skills cover migration from C, C++, Python, JavaScript and TypeScript (native addon or WebAssembly), Go, Java and other languages, and when not to migrate. The `cargo riir` CLI scans 35 languages, maps library names to crates, plans migration waves and grades `unsafe`. Its diff command runs the old and new programs on the same inputs, compares exit codes and output, alternates which runs first, and reports a speed change only when every round agrees.  
-Limits: Files written, network calls and database writes are not compared unless the program prints them. Timings include process start-up. The example contracts use POSIX commands. Not built or run for this archive.  
+Limits: Files written, network calls and database writes are not compared unless the program prints them. Timings include process start-up. The example contracts use POSIX commands.  
 Requires: The CLI installs from npm or cargo, with prebuilt binaries for Linux, macOS and Windows.  
 Status: Single maintainer; first release December 2026. MIT.  
 Tags: Rust, Testing, Code Quality  
@@ -2624,7 +2636,8 @@ GitHub: <https://github.com/edsmashd/sandbagging-audit-skill>
 Removes dead code, unused files, unused dependencies and unreferenced images, fonts and sounds, then runs the project's own check after every cut: a cut stays only if the check passes with at least as many tests as before, failing batches are split until the breaking cut is found and put back, and `undo` restores files byte for byte. Finds unused definitions by counting name mentions in 18 languages, unused files in Python, JavaScript and TypeScript, PHP, Ruby, Dart and Lua, and unused dependencies for npm, pnpm, yarn, bun, Cargo, pip and Go modules. Duplicate code, public APIs and anything it cannot prove unused go to an agent instead. Also weighs a build folder by file type.  
 Limits: Without tests it can only scan. Counting names can miss dead code; names that a string could build are spared, and code reached in ways the scanner cannot see is caught only if a test fails. Assets in folders served as-is need `--aggressive`.  
 Requires: Prebuilt binaries for Windows, macOS and Linux through npm, or Cargo with Rust 1.89+.  
-Status: One main maintainer since November 2026 (v0.5.5, 8 December 2026). In the archive's test on copies of its Python and web examples on Windows, it found the planted dead code and three unused assets, put back a function that a test reached through a name the scanner could not see, and `undo` restored the project exactly. MIT.  
+Status: One main maintainer since November 2026 (v0.5.5, 8 December 2026). MIT.  
+Tested: December 2026 on Windows 10 with the npm release 0.5.5, on copies of its Python and web examples: it found the planted dead code and three unused assets, put back a function that a test reached through a name the scanner could not see, and `undo` restored the project exactly.  
 Tags: Code Quality  
 Added: 2026-12-20  
 GitHub: <https://github.com/EL4CTEO/shrink-anything>
@@ -3185,9 +3198,10 @@ GitHub: <https://github.com/Jakeschincariol/founder-skill>
 
 **Iris** · `Skill collection + Python and R figure toolkit`  
 Seventeen skills for scientific figures in Claude Code, Codex and OpenCode: a main plotting skill and specialists for reviewing, stress-testing and verifying figures, composing panels and series, journal preparation, colour-blind-safe palettes, scientific illustration, infographics and graphical abstracts. The main skill includes Python and R renderers, templates and 22 editable example projects, among them three redrawn published studies. For its templates, verifiers read the exported SVG or PDF back (tick positions, point and bar positions, record IDs and counts) and compare them with the source table without using the drawing code.  
-Limits: Verifiers exist only for the bundled templates; for other figures the verification skill is instructions and the agent writes the check. In the archive's test the joint-plot verifier caught a moved point, a taller bar and a changed tick label, but not a wrong record count in the caption and alt text. On Windows, Git's line-ending conversion makes the included exports fail their checksum check.  
+Limits: Verifiers exist only for the bundled templates; for other figures the verification skill is instructions and the agent writes the check. The joint-plot verifier does not check counts stated in the caption and alt text. On Windows, Git's line-ending conversion makes the included exports fail their checksum check.  
 Requires: Python 3.12+ with matplotlib, pandas, seaborn and PyMuPDF (AGPL-3.0 or commercial); R for the R renderer.  
 Status: New (v2.1.0, 19 December 2026), one maintainer. MIT; the datasets keep their own CC0 and CC BY 4.0 terms.  
+Tested: December 2026 on Windows 10 with Python 3.13: the joint-plot template and its verifier with four tampered exports. It caught a moved point, a taller bar and a changed tick label, but not a wrong record count in the caption and alt text.  
 Tags: Python, Illustration, Data Visualization, Accessibility  
 Added: 2026-12-22  
 GitHub: <https://github.com/JLSteenwyk/iris>
@@ -3416,7 +3430,8 @@ Website: <https://skilld.dev/skills/trending>
 
 **SkillMD** · `Discovery index`  
 Searchable registry of agent skills and plugins collected from public repositories, sortable by newest, stars or installs and filtered by agent, publisher verification and its own review.  
-Limits: Very large and unfiltered, with many copies of the same skills. Its lint and security labels read only the SKILL.md text: in the archive's test, its scanner labelled a skill whose bundled script sends an API key over the network as documentation-only.  
+Limits: Very large and unfiltered, with many copies of the same skills. Its lint and security labels read only the SKILL.md text, so bundled scripts are not checked.  
+Tested: December 2026 on Windows 10 with Node.js 24 and get-skill 1.5.2: its scanner labelled a skill whose bundled script sends an API key over the network as documentation-only.  
 Added: 2026-12-19  
 Website: <https://skillmd.com/>
 

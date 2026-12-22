@@ -4,7 +4,7 @@
 
 Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
-Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
+Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
 ## Accessibility Audit Skill
 
@@ -554,7 +554,7 @@ Verifies application behavior using network responses, application state, consol
 
 Helps decide whether to move part of a codebase to Rust and how, one module at a time behind its existing interface. Thirteen skills cover migration from C, C++, Python, JavaScript and TypeScript (native addon or WebAssembly), Go, Java and other languages, and when not to migrate. The `cargo riir` CLI scans 35 languages, maps library names to crates, plans migration waves and grades `unsafe`. Its diff command runs the old and new programs on the same inputs, compares exit codes and output, alternates which runs first, and reports a speed change only when every round agrees.
 
-**Limits:** Files written, network calls and database writes are not compared unless the program prints them. Timings include process start-up. The example contracts use POSIX commands. Not built or run for this archive.
+**Limits:** Files written, network calls and database writes are not compared unless the program prints them. Timings include process start-up. The example contracts use POSIX commands.
 
 **Requires:** The CLI installs from npm or cargo, with prebuilt binaries for Linux, macOS and Windows.
 
@@ -599,7 +599,9 @@ Removes dead code, unused files, unused dependencies and unreferenced images, fo
 
 **Requires:** Prebuilt binaries for Windows, macOS and Linux through npm, or Cargo with Rust 1.89+.
 
-**Status:** One main maintainer since November 2026 (v0.5.5, 8 December 2026). In the archive's test on copies of its Python and web examples on Windows, it found the planted dead code and three unused assets, put back a function that a test reached through a name the scanner could not see, and `undo` restored the project exactly. MIT.
+**Status:** One main maintainer since November 2026 (v0.5.5, 8 December 2026). MIT.
+
+**Tested:** December 2026 on Windows 10 with the npm release 0.5.5, on copies of its Python and web examples: it found the planted dead code and three unused assets, put back a function that a test reached through a name the scanner could not see, and `undo` restored the project exactly.
 
 ## SPX
 

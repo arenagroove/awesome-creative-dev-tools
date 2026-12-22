@@ -4,7 +4,7 @@
 
 Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
 
-Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
+Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
 ## Answer Me With HTML
 
@@ -103,11 +103,13 @@ Eleven skills that pressure-test a business idea before launch with a simulated 
 
 Seventeen skills for scientific figures in Claude Code, Codex and OpenCode: a main plotting skill and specialists for reviewing, stress-testing and verifying figures, composing panels and series, journal preparation, colour-blind-safe palettes, scientific illustration, infographics and graphical abstracts. The main skill includes Python and R renderers, templates and 22 editable example projects, among them three redrawn published studies. For its templates, verifiers read the exported SVG or PDF back (tick positions, point and bar positions, record IDs and counts) and compare them with the source table without using the drawing code.
 
-**Limits:** Verifiers exist only for the bundled templates; for other figures the verification skill is instructions and the agent writes the check. In the archive's test the joint-plot verifier caught a moved point, a taller bar and a changed tick label, but not a wrong record count in the caption and alt text. On Windows, Git's line-ending conversion makes the included exports fail their checksum check.
+**Limits:** Verifiers exist only for the bundled templates; for other figures the verification skill is instructions and the agent writes the check. The joint-plot verifier does not check counts stated in the caption and alt text. On Windows, Git's line-ending conversion makes the included exports fail their checksum check.
 
 **Requires:** Python 3.12+ with matplotlib, pandas, seaborn and PyMuPDF (AGPL-3.0 or commercial); R for the R renderer.
 
 **Status:** New (v2.1.0, 19 December 2026), one maintainer. MIT; the datasets keep their own CC0 and CC BY 4.0 terms.
+
+**Tested:** December 2026 on Windows 10 with Python 3.13: the joint-plot template and its verifier with four tampered exports. It caught a moved point, a taller bar and a changed tick label, but not a wrong record count in the caption and alt text.
 
 ## iso-topology
 

@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 67 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 68 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 414 resources, updated 2026-12-21. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 418 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -691,6 +691,21 @@ Three skills for illustration planning, editable vector illustration, and image-
 Deterministic procedural graphics library with 19 SVG generators and additional WebGL effects for graphic textures, animated backgrounds, technical overlays, and decorative materials. Includes seeded randomness, time and parameter controls, reusable JavaScript, TypeScript declarations, and examples without runtime npm dependencies.
 
 **Status:** Very early-stage; production readiness remains unverified.
+
+## svg2lottie
+
+- Type: Rust/WebAssembly compiler + npm package + CLI + skill
+- GitHub: https://github.com/XueHua-s/svg2lottie
+- Tags: CSS, SVG, Animation
+- Added: 2026-12-22
+
+Compiles SVG shapes animated with CSS @keyframes into Lottie v5 JSON for lottie-web, lottie-react-native and Expo. Motion stays in readable SVG and CSS that a developer or coding agent edits and reviews in Git, and a timing change recompiles exactly instead of hand-editing keyframe arrays. Handles paths and basic shapes, solid fills and strokes, transforms and transform origins, opacity, line drawing with stroke-dashoffset, standard and cubic-bezier easing and alternating loops, and reports elements it skipped. Runs locally in Node.js or in a browser worker; includes a browser converter with timeline scrubbing and ten example animations.
+
+**Limits:** Covers a subset of SVG and CSS: gradients, filters, masks, images, text, `use` elements and stepped easing are skipped or rejected.
+
+**Requires:** Node.js 22+ for the npm package and CLI.
+
+**Status:** New (created 9 December 2026; npm 0.3.1, 20 December). MIT.
 
 ## Text-to-Lottie
 

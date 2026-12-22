@@ -1,8 +1,8 @@
 # Research, Learning & Communication
 
-> 21 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Chalk it up, Diagram Design, Diagramsmith, drawio-design, Explain This and more.
+> 22 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Chalk it up, Diagram Design, Diagramsmith, drawio-design, Explain This and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 414 resources, updated 2026-12-21. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 418 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -93,6 +93,21 @@ Researches existing implementations before development through GitHub search, RE
 Eleven skills that pressure-test a business idea before launch with a simulated board and buyer panel, competitor research, pricing, unit economics, marketing, and launch planning, compiled into a business plan.
 
 **Limits:** The buyers are model-simulated, not customer evidence; not financial, legal, or tax advice.
+
+## Iris
+
+- Type: Skill collection + Python and R figure toolkit
+- GitHub: https://github.com/JLSteenwyk/iris
+- Tags: Python, Illustration, Data Visualization, Accessibility
+- Added: 2026-12-22
+
+Seventeen skills for scientific figures in Claude Code, Codex and OpenCode: a main plotting skill and specialists for reviewing, stress-testing and verifying figures, composing panels and series, journal preparation, colour-blind-safe palettes, scientific illustration, infographics and graphical abstracts. The main skill includes Python and R renderers, templates and 22 editable example projects, among them three redrawn published studies. For its templates, verifiers read the exported SVG or PDF back (tick positions, point and bar positions, record IDs and counts) and compare them with the source table without using the drawing code.
+
+**Limits:** Verifiers exist only for the bundled templates; for other figures the verification skill is instructions and the agent writes the check. In the archive's test the joint-plot verifier caught a moved point, a taller bar and a changed tick label, but not a wrong record count in the caption and alt text. On Windows, Git's line-ending conversion makes the included exports fail their checksum check.
+
+**Requires:** Python 3.12+ with matplotlib, pandas, seaborn and PyMuPDF (AGPL-3.0 or commercial); R for the R renderer.
+
+**Status:** New (v2.1.0, 19 December 2026), one maintainer. MIT; the datasets keep their own CC0 and CC BY 4.0 terms.
 
 ## iso-topology
 

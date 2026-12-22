@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 85 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
+> 87 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 414 resources, updated 2026-12-21. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 418 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 
@@ -215,6 +215,21 @@ Procedural Blender modelling and conversion to interactive browser assets, with 
 **Limits:** Larger demonstrations took several hours to produce; published performance measurements are hardware-specific, and baking cannot preserve every Blender shader property.
 
 **Requires:** Published demonstration costs include rented GPU time and image-generation credits.
+
+## Bob
+
+- Type: CLI + MCP server + skill
+- GitHub: https://github.com/bndrwe/bob
+- Tags: Procedural Generation, CAD
+- Added: 2026-12-22
+
+3D modelling, lighting and rendering engine made for coding agents, in one dependency-free binary of about 1.1 MB. The agent writes a short script in a constructive-solid-geometry language based on Sculta's (primitives, extrusions, bevels, cuts and joins), and every part comes back with checks it can read: whether it is a closed solid, how many pieces and holes it has, its volume and bounding box, and warnings for cuts that miss and parts that almost touch. A CPU path tracer renders stills, orbits and video with HDRI or physical skies, metals, glass and subsurface scattering. Models export as GLB, STL or OBJ, and a Blender add-on brings in materials, camera and lights. Batch runs and parameter sweeps build many variants in one call. Written in Anthropic's Rattle language, with compiler-proved contracts for the closed-solid check and the GLB writer.
+
+**Limits:** The release is a Linux x86-64 binary; macOS and Windows run it through Docker or WSL. Experimental GPU renderers for Apple Silicon and NVIDIA cover only some scenes. One material per part; no GLB, 3MF or STEP import, and no NURBS, UV unwrapping, remeshing or decimation. Its speed comparisons with Sculta and Blender are maintainer-reported, on its own small test parts.
+
+**Requires:** Linux x86-64, or Docker or WSL; Python 3.8+ for the MCP server. Building from source needs a Rattle checkout and Bazel.
+
+**Status:** New: created 18 December 2026, 607 commits and 14 releases in four days (1.0.3, 21 December), many co-authored by Claude. MIT.
 
 ## CAD to 3D
 
@@ -471,6 +486,21 @@ Rust/wgpu 3D engine driven by typed TypeScript scene descriptions instead of ren
 **Requires:** Seeded MP4, GIF and PNG export needs the native CLI built from source (Rust, C++ compiler), with output identical on one machine but not across GPUs. The AI-texture skill needs a paid model provider. CI runs on Linux only.
 
 **Status:** One maintainer, first release December 2026, part of the history agent-authored. MIT or Apache-2.0; built-in MP4 encoding may need an H.264 patent licence, and one showcase model is CC BY 4.0.
+
+## Navara
+
+- Type: TypeScript library + Rust/WebAssembly core + skill
+- GitHub: https://github.com/maplibre/navara
+- Tags: TypeScript, Three.js, WebGL, Data Visualization, Maps
+- Added: 2026-12-22
+
+3D globe map engine for the browser, now developed under the MapLibre organisation. A Rust/WebAssembly core parses terrain, raster imagery, vector tiles, GeoJSON, 3D Tiles and MapLibre styles in workers, and Three.js draws them. It works at four levels: declarative sources and layers; plugins for a photoreal sky and atmosphere, first-person walking, DOM overlays, CZML playback and forests of glTF models over vector tiles; an API for per-feature styling with animated transitions, picking, terrain sampling and geodetic maths; and custom mesh, effect and light shaders in its render pipeline. Version 0.4.0 adds GPU-driven moving objects, flood and tsunami simulation playback and underwater fog. The npm package includes a usage skill with reference files for coding agents.
+
+**Limits:** Pre-1.0: version 0.4.0 has five breaking changes, and plugin APIs may change between minor versions. Renders with WebGL; WebGPU is not used. The skill's photoreal recipe uses EOX's Sentinel-2 cloudless 2020 imagery, which is licensed for non-commercial use only; its terrain service is free and keyless but has no SLA.
+
+**Requires:** three r187 or later and postprocessing as peer dependencies. Building from source needs Rust, Node.js and pnpm.
+
+**Status:** Developed since November 2023 (1,254 commits); npm 0.4.0, 21 December 2026. MIT or Apache-2.0; map data keeps its providers' terms.
 
 ## oidn-webgpu
 

@@ -3,16 +3,44 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-21T00:00:00Z</updated>
+<updated>2026-12-22T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-21</id>
-<title>Catalogue updated 21 December 2026</title>
-<updated>2026-12-21T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-22</id>
+<title>Catalogue updated 22 December 2026</title>
+<updated>2026-12-22T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>414 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>418 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#bob</id>
+<title>Bob — 3D &amp; Technical Visualization</title>
+<updated>2026-12-22T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#bob"/>
+<summary>CLI + MCP server + skill. 3D modelling, lighting and rendering engine made for coding agents, in one dependency-free binary of about 1.1 MB. The agent writes a short script in a constructive-solid-geometry language based on Sculta&#x27;s (primitives, extrusions, bevels, cuts and joins), and every part comes back with checks it can read: whether it is a closed solid, how many pieces and holes it has, its volume and bounding box, and warnings for cuts that miss and parts that almost touch. A CPU path tracer renders stills, orbits and video with HDRI or physical skies, metals, glass and subsurface scattering. Models export as GLB, STL or OBJ, and a Blender add-on brings in materials, camera and lights. Batch runs and parameter sweeps build many variants in one call. Written in Anthropic&#x27;s Rattle language, with compiler-proved contracts for the closed-solid check and the GLB writer. Limits: The release is a Linux x86-64 binary; macOS and Windows run it through Docker or WSL. Experimental GPU renderers for Apple Silicon and NVIDIA cover only some scenes. One material per part; no GLB, 3MF or STEP import, and no NURBS, UV unwrapping, remeshing or decimation. Its speed comparisons with Sculta and Blender are maintainer-reported, on its own small test parts. Requires: Linux x86-64, or Docker or WSL; Python 3.8+ for the MCP server. Building from source needs a Rattle checkout and Bazel. Status: New: created 18 December 2026, 607 commits and 14 releases in four days (1.0.3, 21 December), many co-authored by Claude. MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#iris</id>
+<title>Iris — Research, Learning &amp; Communication</title>
+<updated>2026-12-22T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#iris"/>
+<summary>Skill collection + Python and R figure toolkit. Seventeen skills for scientific figures in Claude Code, Codex and OpenCode: a main plotting skill and specialists for reviewing, stress-testing and verifying figures, composing panels and series, journal preparation, colour-blind-safe palettes, scientific illustration, infographics and graphical abstracts. The main skill includes Python and R renderers, templates and 22 editable example projects, among them three redrawn published studies. For its templates, verifiers read the exported SVG or PDF back (tick positions, point and bar positions, record IDs and counts) and compare them with the source table without using the drawing code. Limits: Verifiers exist only for the bundled templates; for other figures the verification skill is instructions and the agent writes the check. In the archive&#x27;s test the joint-plot verifier caught a moved point, a taller bar and a changed tick label, but not a wrong record count in the caption and alt text. On Windows, Git&#x27;s line-ending conversion makes the included exports fail their checksum check. Requires: Python 3.12+ with matplotlib, pandas, seaborn and PyMuPDF (AGPL-3.0 or commercial); R for the R renderer. Status: New (v2.1.0, 19 December 2026), one maintainer. MIT; the datasets keep their own CC0 and CC BY 4.0 terms.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#navara</id>
+<title>Navara — 3D &amp; Technical Visualization</title>
+<updated>2026-12-22T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#navara"/>
+<summary>TypeScript library + Rust/WebAssembly core + skill. 3D globe map engine for the browser, now developed under the MapLibre organisation. A Rust/WebAssembly core parses terrain, raster imagery, vector tiles, GeoJSON, 3D Tiles and MapLibre styles in workers, and Three.js draws them. It works at four levels: declarative sources and layers; plugins for a photoreal sky and atmosphere, first-person walking, DOM overlays, CZML playback and forests of glTF models over vector tiles; an API for per-feature styling with animated transitions, picking, terrain sampling and geodetic maths; and custom mesh, effect and light shaders in its render pipeline. Version 0.4.0 adds GPU-driven moving objects, flood and tsunami simulation playback and underwater fog. The npm package includes a usage skill with reference files for coding agents. Limits: Pre-1.0: version 0.4.0 has five breaking changes, and plugin APIs may change between minor versions. Renders with WebGL; WebGPU is not used. The skill&#x27;s photoreal recipe uses EOX&#x27;s Sentinel-2 cloudless 2020 imagery, which is licensed for non-commercial use only; its terrain service is free and keyless but has no SLA. Requires: three r187 or later and postprocessing as peer dependencies. Building from source needs Rust, Node.js and pnpm. Status: Developed since November 2023 (1,254 commits); npm 0.4.0, 21 December 2026. MIT or Apache-2.0; map data keeps its providers&#x27; terms.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#svg2lottie</id>
+<title>svg2lottie — Design &amp; Visual Effects</title>
+<updated>2026-12-22T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#svg2lottie"/>
+<summary>Rust/WebAssembly compiler + npm package + CLI + skill. Compiles SVG shapes animated with CSS @keyframes into Lottie v5 JSON for lottie-web, lottie-react-native and Expo. Motion stays in readable SVG and CSS that a developer or coding agent edits and reviews in Git, and a timing change recompiles exactly instead of hand-editing keyframe arrays. Handles paths and basic shapes, solid fills and strokes, transforms and transform origins, opacity, line drawing with stroke-dashoffset, standard and cubic-bezier easing and alternating loops, and reports elements it skipped. Runs locally in Node.js or in a browser worker; includes a browser converter with timeline scrubbing and ten example animations. Limits: Covers a subset of SVG and CSS: gradients, filters, masks, images, text, `use` elements and stepped easing are skipped or rejected. Requires: Node.js 22+ for the npm package and CLI. Status: New (created 9 December 2026; npm 0.3.1, 20 December). MIT.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#chalk-it-up</id>
@@ -335,33 +363,5 @@
 <updated>2026-12-15T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pivxel"/>
 <summary>Desktop application + CLI + MCP server. A Rust and wgpu pixel-art editor in which a coding agent and the artist work on the same open document. The agent draws through MCP tools for pixel coordinates, shapes, mirroring, outlines, colour ramps, text maps, selections, palette remapping and directional shading. It checks its work with a `preview` image that has a grid and rulers, and with a `lint` tool for stray pixels, doubled corners and near-duplicate colours. The editor has layers, frames with their own durations, tags, onion skins, tilemaps, drawing symmetry, and 2.5D sprite stacking with turntable sheets. An audio track with a waveform helps time the frames. It imports Aseprite files and .gpl, .pal and .hex palettes, and exports PNG, sprite sheets, GIF and Windows cursors. A window-free CLI and sandboxed Luau mods use the same tools. Limits: Aseprite group nesting and tilemap layers are not imported, and five blend modes become Normal. Requires: The prebuilt installer and zip are for Windows x64 only; other systems build from source with Rust. The MCP server listens on 127.0.0.1 with a per-session token, and agents attach to the open window through a stdio bridge. Status: Six tagged releases from 3 to 15 December 2026 (v0.7.0), two contributors. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#portalgl</id>
-<title>PortalGL — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-15T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#portalgl"/>
-<summary>TypeScript library + Three.js integration. Keeps Three.js content aligned with elements in an ordinary HTML layout as the page scrolls. It tracks element boxes, positions a shared canvas, projects 3D objects and image planes onto their elements, clips them, and suspends views that are off screen. Your code keeps its own scenes, renderer and render loop. Views render on WebGPU with one canvas each, or on a shared WebGL2 canvas that composites overlapping views from per-view render targets. Fixed and sticky hosts and per-view post-processing are supported, and the core import tracks elements without Three.js. It is framework-independent and needs no React. Limits: Each view on the WebGL2 path costs a render target&#x27;s memory. Tracked objects must sit directly under an untransformed scene root. Its browser tests run in Chromium only. Requires: Three.js r184+ as a peer for the Three.js integration. Status: Six npm releases since 30 September 2026 (0.2.1, 7 December), from JOYCO Studio. ISC; it bundles JOYCO&#x27;s Metri measurement library (ISC).</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tear</id>
-<title>Tear — Software Development &amp; Code Quality</title>
-<updated>2026-12-15T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tear"/>
-<summary>Testing framework + CLI + skill. Property-based and model-based testing toolkit from Anomaly. Property tests run in Bun, Vitest, Jest, node:test, cargo test and Swift Testing. Model tests drive a real app, a system of processes or a browser component through seeded sequences of actions. They can run actions concurrently, choose the order of async tasks, and stand in for external services. Failures shrink to a minimal case and come with a replay token, and `tear view` steps through recorded runs. Determinism comes from an OS sandbox, a native shim injected into the process for clocks, entropy and file system calls, and runtime flags. The skill starts with one small test, proves that it catches a planted bug, and stops for the user before going further. Limits: Replay is exact on the same OS and engine; cross-OS parity is not a goal. No PHP or Python. The documentation on the default `dev` branch is ahead of the latest release. Requires: Node.js 18+ for the npm CLI, with binaries for Windows, macOS and Linux. TypeScript model tests need Bun on PATH. Rust, Swift and Kotlin hosts are also available. Status: Pre-1.0 (0.3.1, 10 December 2026); on npm since 1 December. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#treegen-studio-procthreetree</id>
-<title>TreeGen Studio (ProcThreeTree) — 3D &amp; Technical Visualization</title>
-<updated>2026-12-15T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#treegen-studio-procthreetree"/>
-<summary>Browser application + engine plugins. Generates trees and other plants in the browser from 1,365 presets, with branch drawing, a material and shader graph (realistic and anime styles), LODs, impostors, wind data, seasons and damage effects, rocks and ground tiles. Exports GLB, OBJ and its own format for the included Unity, Unreal, Godot and Blender plugins, and sprite sheets for 2D engines. A 655 KB model fine-tuned from BERT-Tiny runs in the browser and turns an English description into tree settings, with no network inference. Limits: The engine plugins and exports were not tested in the engines. The description model is evaluated on synthetic descriptions only. Requires: A browser with WebGL2; an offline ZIP is available. Status: Built from 12 to 15 December 2026 with 34 tagged releases (v2.15.0), so it changes quickly. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#codrops-discover</id>
-<title>Codrops Discover — Discovery Sources</title>
-<updated>2026-12-14T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#codrops-discover"/>
-<summary>Curated directory. Codrops&#x27; hand-reviewed directory of tools, libraries, agent skills, shaders, fonts and other resources for the creative web, in 29 topics, each entry with a permanent page, plus a weekly roundup and newsletter; launched on 10 December 2026, following the Codrops Collective link digest. Limits: Free and open-source projects are listed free; paid and freemium products pay a one-time fee to be included, and listings do not show which ones paid. Review judges quality and presentation, not whether tools work.</summary>
 </entry>
 </feed>

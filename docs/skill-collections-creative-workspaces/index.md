@@ -2,7 +2,7 @@
 
 > 8 skill collections & creative workspaces resources for creative developers, each checked against its source: Anthropic Skills, Claude Code Playground, Garden Skills, Infinite, OpenCreator, OpenDesign and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 414 resources, updated 2026-12-21. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/skill-collections-creative-workspaces/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 418 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/skill-collections-creative-workspaces/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement.
 

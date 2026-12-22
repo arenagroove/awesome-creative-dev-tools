@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 414,
+    "resources": 418,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -55,12 +55,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 85
+      "count": 87
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 67
+      "count": 68
     },
     {
       "id": "software-development--code-quality",
@@ -80,7 +80,7 @@
     {
       "id": "research-learning--communication",
       "name": "Research, Learning & Communication",
-      "count": 21
+      "count": 22
     },
     {
       "id": "skill-collections--creative-workspaces",
@@ -3607,6 +3607,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-to-web"
     },
     {
+      "id": "bob",
+      "name": "Bob",
+      "url": "https://github.com/bndrwe/bob",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "CLI + MCP server + skill",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI"
+      ],
+      "tags": [
+        "Procedural Generation",
+        "CAD"
+      ],
+      "description": "3D modelling, lighting and rendering engine made for coding agents, in one dependency-free binary of about 1.1 MB. The agent writes a short script in a constructive-solid-geometry language based on Sculta's (primitives, extrusions, bevels, cuts and joins), and every part comes back with checks it can read: whether it is a closed solid, how many pieces and holes it has, its volume and bounding box, and warnings for cuts that miss and parts that almost touch. A CPU path tracer renders stills, orbits and video with HDRI or physical skies, metals, glass and subsurface scattering. Models export as GLB, STL or OBJ, and a Blender add-on brings in materials, camera and lights. Batch runs and parameter sweeps build many variants in one call. Written in Anthropic's Rattle language, with compiler-proved contracts for the closed-solid check and the GLB writer.",
+      "limits": "The release is a Linux x86-64 binary; macOS and Windows run it through Docker or WSL. Experimental GPU renderers for Apple Silicon and NVIDIA cover only some scenes. One material per part; no GLB, 3MF or STEP import, and no NURBS, UV unwrapping, remeshing or decimation. Its speed comparisons with Sculta and Blender are maintainer-reported, on its own small test parts.",
+      "requires": "Linux x86-64, or Docker or WSL; Python 3.8+ for the MCP server. Building from source needs a Rattle checkout and Bazel.",
+      "status": "New: created 18 December 2026, 607 commits and 14 releases in four days (1.0.3, 21 December), many co-authored by Claude. MIT.",
+      "added": "2026-12-22",
+      "listed": "2026-12-22",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bob"
+    },
+    {
       "id": "cad-to-3d",
       "name": "CAD to 3D",
       "url": "https://github.com/Wangtielong/cad-to-3d",
@@ -4145,6 +4170,33 @@
       "added": "2026-12-13",
       "listed": "2026-12-13",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion-sdk"
+    },
+    {
+      "id": "navara",
+      "name": "Navara",
+      "url": "https://github.com/maplibre/navara",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "TypeScript library + Rust/WebAssembly core + skill",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Three.js",
+        "WebGL",
+        "Data Visualization",
+        "Maps"
+      ],
+      "description": "3D globe map engine for the browser, now developed under the MapLibre organisation. A Rust/WebAssembly core parses terrain, raster imagery, vector tiles, GeoJSON, 3D Tiles and MapLibre styles in workers, and Three.js draws them. It works at four levels: declarative sources and layers; plugins for a photoreal sky and atmosphere, first-person walking, DOM overlays, CZML playback and forests of glTF models over vector tiles; an API for per-feature styling with animated transitions, picking, terrain sampling and geodetic maths; and custom mesh, effect and light shaders in its render pipeline. Version 0.4.0 adds GPU-driven moving objects, flood and tsunami simulation playback and underwater fog. The npm package includes a usage skill with reference files for coding agents.",
+      "limits": "Pre-1.0: version 0.4.0 has five breaking changes, and plugin APIs may change between minor versions. Renders with WebGL; WebGPU is not used. The skill's photoreal recipe uses EOX's Sentinel-2 cloudless 2020 imagery, which is licensed for non-commercial use only; its terrain service is free and keyless but has no SLA.",
+      "requires": "three r187 or later and postprocessing as peer dependencies. Building from source needs Rust, Node.js and pnpm.",
+      "status": "Developed since November 2023 (1,254 commits); npm 0.4.0, 21 December 2026. MIT or Apache-2.0; map data keeps its providers' terms.",
+      "added": "2026-12-22",
+      "listed": "2026-12-22",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#navara"
     },
     {
       "id": "oidn-webgpu",
@@ -6843,6 +6895,31 @@
       "added": "2026-12-04",
       "listed": "2026-12-04",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg-techo"
+    },
+    {
+      "id": "svg2lottie",
+      "name": "svg2lottie",
+      "url": "https://github.com/XueHua-s/svg2lottie",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Rust/WebAssembly compiler + npm package + CLI + skill",
+      "facets": [
+        "Skill",
+        "CLI"
+      ],
+      "tags": [
+        "CSS",
+        "SVG",
+        "Animation"
+      ],
+      "description": "Compiles SVG shapes animated with CSS @keyframes into Lottie v5 JSON for lottie-web, lottie-react-native and Expo. Motion stays in readable SVG and CSS that a developer or coding agent edits and reviews in Git, and a timing change recompiles exactly instead of hand-editing keyframe arrays. Handles paths and basic shapes, solid fills and strokes, transforms and transform origins, opacity, line drawing with stroke-dashoffset, standard and cubic-bezier easing and alternating loops, and reports elements it skipped. Runs locally in Node.js or in a browser worker; includes a browser converter with timeline scrubbing and ten example animations.",
+      "limits": "Covers a subset of SVG and CSS: gradients, filters, masks, images, text, `use` elements and stepped easing are skipped or rejected.",
+      "requires": "Node.js 22+ for the npm package and CLI.",
+      "status": "New (created 9 December 2026; npm 0.3.1, 20 December). MIT.",
+      "added": "2026-12-22",
+      "listed": "2026-12-22",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg2lottie"
     },
     {
       "id": "text-to-lottie",
@@ -10012,6 +10089,32 @@
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#founder"
+    },
+    {
+      "id": "iris",
+      "name": "Iris",
+      "url": "https://github.com/JLSteenwyk/iris",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill collection + Python and R figure toolkit",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Illustration",
+        "Data Visualization",
+        "Accessibility"
+      ],
+      "description": "Seventeen skills for scientific figures in Claude Code, Codex and OpenCode: a main plotting skill and specialists for reviewing, stress-testing and verifying figures, composing panels and series, journal preparation, colour-blind-safe palettes, scientific illustration, infographics and graphical abstracts. The main skill includes Python and R renderers, templates and 22 editable example projects, among them three redrawn published studies. For its templates, verifiers read the exported SVG or PDF back (tick positions, point and bar positions, record IDs and counts) and compare them with the source table without using the drawing code.",
+      "limits": "Verifiers exist only for the bundled templates; for other figures the verification skill is instructions and the agent writes the check. In the archive's test the joint-plot verifier caught a moved point, a taller bar and a changed tick label, but not a wrong record count in the caption and alt text. On Windows, Git's line-ending conversion makes the included exports fail their checksum check.",
+      "requires": "Python 3.12+ with matplotlib, pandas, seaborn and PyMuPDF (AGPL-3.0 or commercial); R for the R renderer.",
+      "status": "New (v2.1.0, 19 December 2026), one maintainer. MIT; the datasets keep their own CC0 and CC BY 4.0 terms.",
+      "added": "2026-12-22",
+      "listed": "2026-12-22",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#iris"
     },
     {
       "id": "iso-topology",

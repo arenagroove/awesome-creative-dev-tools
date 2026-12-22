@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry says so, and inclusion is not a security endorsement."
-updated: "2026-12-21"
+updated: "2026-12-22"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 21 December 2026
+**Last updated:** 22 December 2026
 
 ## Contents
 
@@ -1124,6 +1124,15 @@ Tags: Python, Three.js, Blender, Procedural Generation, Performance
 Added: 2026-12-06  
 GitHub: <https://github.com/cth9191/blender-to-web>
 
+**Bob** · `CLI + MCP server + skill`  
+3D modelling, lighting and rendering engine made for coding agents, in one dependency-free binary of about 1.1 MB. The agent writes a short script in a constructive-solid-geometry language based on Sculta's (primitives, extrusions, bevels, cuts and joins), and every part comes back with checks it can read: whether it is a closed solid, how many pieces and holes it has, its volume and bounding box, and warnings for cuts that miss and parts that almost touch. A CPU path tracer renders stills, orbits and video with HDRI or physical skies, metals, glass and subsurface scattering. Models export as GLB, STL or OBJ, and a Blender add-on brings in materials, camera and lights. Batch runs and parameter sweeps build many variants in one call. Written in Anthropic's Rattle language, with compiler-proved contracts for the closed-solid check and the GLB writer.  
+Limits: The release is a Linux x86-64 binary; macOS and Windows run it through Docker or WSL. Experimental GPU renderers for Apple Silicon and NVIDIA cover only some scenes. One material per part; no GLB, 3MF or STEP import, and no NURBS, UV unwrapping, remeshing or decimation. Its speed comparisons with Sculta and Blender are maintainer-reported, on its own small test parts.  
+Requires: Linux x86-64, or Docker or WSL; Python 3.8+ for the MCP server. Building from source needs a Rattle checkout and Bazel.  
+Status: New: created 18 December 2026, 607 commits and 14 releases in four days (1.0.3, 21 December), many co-authored by Claude. MIT.  
+Tags: Procedural Generation, CAD  
+Added: 2026-12-22  
+GitHub: <https://github.com/bndrwe/bob>
+
 **CAD to 3D** · `Skill + Three.js toolkit`  
 Converts architectural CAD floor plans into interactive monochromatic Three.js building models using vector extraction from PDF/DXF, geometry reconstruction, multistorey layouts, 1:1 floor-plan comparisons, and verification screenshots.  
 Limits: Accuracy for arbitrary plans is unverified. Documentation predominantly Chinese.  
@@ -1281,6 +1290,15 @@ Status: One maintainer, first release December 2026, part of the history agent-a
 Tags: TypeScript, WebGL, WebGPU, Animation, Procedural Generation, Visual Effects, Physics  
 Added: 2026-12-13  
 GitHub: <https://github.com/brainfish-ai/motion>
+
+**Navara** · `TypeScript library + Rust/WebAssembly core + skill`  
+3D globe map engine for the browser, now developed under the MapLibre organisation. A Rust/WebAssembly core parses terrain, raster imagery, vector tiles, GeoJSON, 3D Tiles and MapLibre styles in workers, and Three.js draws them. It works at four levels: declarative sources and layers; plugins for a photoreal sky and atmosphere, first-person walking, DOM overlays, CZML playback and forests of glTF models over vector tiles; an API for per-feature styling with animated transitions, picking, terrain sampling and geodetic maths; and custom mesh, effect and light shaders in its render pipeline. Version 0.4.0 adds GPU-driven moving objects, flood and tsunami simulation playback and underwater fog. The npm package includes a usage skill with reference files for coding agents.  
+Limits: Pre-1.0: version 0.4.0 has five breaking changes, and plugin APIs may change between minor versions. Renders with WebGL; WebGPU is not used. The skill's photoreal recipe uses EOX's Sentinel-2 cloudless 2020 imagery, which is licensed for non-commercial use only; its terrain service is free and keyless but has no SLA.  
+Requires: three r187 or later and postprocessing as peer dependencies. Building from source needs Rust, Node.js and pnpm.  
+Status: Developed since November 2023 (1,254 commits); npm 0.4.0, 21 December 2026. MIT or Apache-2.0; map data keeps its providers' terms.  
+Tags: TypeScript, Three.js, WebGL, Data Visualization, Maps  
+Added: 2026-12-22  
+GitHub: <https://github.com/maplibre/navara>
 
 **oidn-webgpu** · `TypeScript library + experimental native APIs`  
 WebGPU port of Intel Open Image Denoise that runs OIDN's U-Net networks in WGSL compute kernels and loads the official weights, which the application serves itself (about 0.6 to 7.7 MB per model). Denoises single path-traced frames, LDR or linear HDR, with optional albedo and normal guides, from ImageData, Float32Array, GPUBuffer or GPUTexture input, using overlapping tiles for large images, with cancellation and per-layer GPU timings. Used by three-gpu-pathtracer.  
@@ -2106,6 +2124,15 @@ Status: Very early-stage; production readiness remains unverified.
 Tags: JavaScript, SVG, WebGL, Animation, Procedural Generation, Visual Effects  
 Added: 2026-12-04  
 GitHub: <https://github.com/licher255/svg-techo>
+
+**svg2lottie** · `Rust/WebAssembly compiler + npm package + CLI + skill`  
+Compiles SVG shapes animated with CSS @keyframes into Lottie v5 JSON for lottie-web, lottie-react-native and Expo. Motion stays in readable SVG and CSS that a developer or coding agent edits and reviews in Git, and a timing change recompiles exactly instead of hand-editing keyframe arrays. Handles paths and basic shapes, solid fills and strokes, transforms and transform origins, opacity, line drawing with stroke-dashoffset, standard and cubic-bezier easing and alternating loops, and reports elements it skipped. Runs locally in Node.js or in a browser worker; includes a browser converter with timeline scrubbing and ten example animations.  
+Limits: Covers a subset of SVG and CSS: gradients, filters, masks, images, text, `use` elements and stepped easing are skipped or rejected.  
+Requires: Node.js 22+ for the npm package and CLI.  
+Status: New (created 9 December 2026; npm 0.3.1, 20 December). MIT.  
+Tags: CSS, SVG, Animation  
+Added: 2026-12-22  
+GitHub: <https://github.com/XueHua-s/svg2lottie>
 
 **Text-to-Lottie** · `Skill + animation framework + preview studio`  
 Creates editable Lottie JSON animations through coding agents, with a local live-preview studio, timeline scrubbing, SVG-based source material, customization controls, and HTML embedding.  
@@ -3110,6 +3137,15 @@ Eleven skills that pressure-test a business idea before launch with a simulated 
 Limits: The buyers are model-simulated, not customer evidence; not financial, legal, or tax advice.  
 Added: 2026-11-20  
 GitHub: <https://github.com/Jakeschincariol/founder-skill>
+
+**Iris** · `Skill collection + Python and R figure toolkit`  
+Seventeen skills for scientific figures in Claude Code, Codex and OpenCode: a main plotting skill and specialists for reviewing, stress-testing and verifying figures, composing panels and series, journal preparation, colour-blind-safe palettes, scientific illustration, infographics and graphical abstracts. The main skill includes Python and R renderers, templates and 22 editable example projects, among them three redrawn published studies. For its templates, verifiers read the exported SVG or PDF back (tick positions, point and bar positions, record IDs and counts) and compare them with the source table without using the drawing code.  
+Limits: Verifiers exist only for the bundled templates; for other figures the verification skill is instructions and the agent writes the check. In the archive's test the joint-plot verifier caught a moved point, a taller bar and a changed tick label, but not a wrong record count in the caption and alt text. On Windows, Git's line-ending conversion makes the included exports fail their checksum check.  
+Requires: Python 3.12+ with matplotlib, pandas, seaborn and PyMuPDF (AGPL-3.0 or commercial); R for the R renderer.  
+Status: New (v2.1.0, 19 December 2026), one maintainer. MIT; the datasets keep their own CC0 and CC BY 4.0 terms.  
+Tags: Python, Illustration, Data Visualization, Accessibility  
+Added: 2026-12-22  
+GitHub: <https://github.com/JLSteenwyk/iris>
 
 **iso-topology** · `Skill + CLI + MCP server + local diagram editor`  
 Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions keep existing nodes and locked positions in place.  

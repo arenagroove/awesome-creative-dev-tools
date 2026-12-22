@@ -9,6 +9,7 @@ Research history of the archive. Dates are when changes were published to this r
 - Maintenance: entries can carry a Tested line that records how the project was run for the archive: when, on which platform and versions, what was run and what it showed. The test findings in 15 entries move into it, and their limits are restated as facts about the project: Anatomy Guard, app-design-md, Blender Agent Skills, Cinetic, FFmpeg Skill, Iris, NaturalGaze, Playwright CLI, Rigby2D, ruido, shrink-anything, SkillMD, Swash, UXE Skills and Visual Fidelity. Plotter and Rewrite it in Rust drop their "not run" notes, since an entry without a Tested line has not been run. The JSON dataset gains a `tested` field.
 - 1 new resource, now 424 in 11 categories: WebGPU storm clouds. 405 resources carry tags (1,351 in all, from 51).
 - 1 new resource, now 425 in 11 categories: taper. 406 resources carry tags (1,354 in all, from 51).
+- iso-topology is corrected after its maintainer's report, checked against its v0.26.0 source: a layout lock holds a node's position within its parent, not on screen, coordinates in the source override it, and unlocked nodes can move. Tags and Added date unchanged.
 
 ## 21 December 2026
 

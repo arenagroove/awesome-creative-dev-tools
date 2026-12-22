@@ -3225,8 +3225,8 @@ Added: 2026-12-22
 GitHub: <https://github.com/JLSteenwyk/iris>
 
 **iso-topology** · `Skill + CLI + MCP server + local diagram editor`  
-Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions keep existing nodes and locked positions in place.  
-Limits: Crowded insertions and connector routes can still need review.  
+Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions can reuse earlier positions.  
+Limits: A lock holds a node's position within its parent, not on screen, and coordinates written in the source override it. Unlocked nodes can move when a change needs room. Crowded insertions and connector routes can still need review.  
 Requires: Native builds for Windows, macOS and Linux; PNG export needs an external rasterizer. The optional node-appearance generator downloads the GPL-3.0 Sculta (formerly Forma) WebAssembly program.  
 Status: Most commits are co-authored by Claude. Apache-2.0.  
 Tags: SVG, Isometric, Diagrams  

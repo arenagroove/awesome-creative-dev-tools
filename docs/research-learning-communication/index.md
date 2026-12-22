@@ -118,9 +118,9 @@ Seventeen skills for scientific figures in Claude Code, Codex and OpenCode: a ma
 - Tags: SVG, Isometric, Diagrams
 - Added: 2026-12-12
 
-Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions keep existing nodes and locked positions in place.
+Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions can reuse earlier positions.
 
-**Limits:** Crowded insertions and connector routes can still need review.
+**Limits:** A lock holds a node's position within its parent, not on screen, and coordinates written in the source override it. Unlocked nodes can move when a change needs room. Crowded insertions and connector routes can still need review.
 
 **Requires:** Native builds for Windows, macOS and Linux; PNG export needs an external rasterizer. The optional node-appearance generator downloads the GPL-3.0 Sculta (formerly Forma) WebAssembly program.
 

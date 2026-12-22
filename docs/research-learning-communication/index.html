@@ -173,7 +173,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "iso-topology",
-     "description": "Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions keep existing nodes and locked positions in place. Limits: Crowded insertions and connector routes can still need review. Requires: Native builds for Windows, macOS and Linux; PNG export needs an external rasterizer. The optional node-appearance generator downloads the GPL-3.0 Sculta (formerly Forma) WebAssembly program. Status: Most commits are co-authored by Claude. Apache-2.0.",
+     "description": "Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions can reuse earlier positions. Limits: A lock holds a node's position within its parent, not on screen, and coordinates written in the source override it. Unlocked nodes can move when a change needs room. Crowded insertions and connector routes can still need review. Requires: Native builds for Windows, macOS and Linux; PNG export needs an external rasterizer. The optional node-appearance generator downloads the GPL-3.0 Sculta (formerly Forma) WebAssembly program. Status: Most commits are co-authored by Claude. Apache-2.0.",
      "url": "https://github.com/NexusFox88/iso-topology",
      "keywords": "Skill + CLI + MCP server + local diagram editor, SVG, Isometric, Diagrams",
      "codeRepository": "https://github.com/NexusFox88/iso-topology"
@@ -555,8 +555,8 @@
 <p class="entry-added">Added <time datetime="2026-12-12">12 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions keep existing nodes and locked positions in place.</p>
-<p class="entry-note"><span class="entry-note-label">Limits:</span> Crowded insertions and connector routes can still need review.</p>
+<p class="entry-description">Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions can reuse earlier positions.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> A lock holds a node&#x27;s position within its parent, not on screen, and coordinates written in the source override it. Unlocked nodes can move when a change needs room. Crowded insertions and connector routes can still need review.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Native builds for Windows, macOS and Linux; PNG export needs an external rasterizer. The optional node-appearance generator downloads the GPL-3.0 Sculta (formerly Forma) WebAssembly program.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Most commits are co-authored by Claude. Apache-2.0.</p>
 <p class="entry-tags">Tags: SVG, Isometric, Diagrams</p>

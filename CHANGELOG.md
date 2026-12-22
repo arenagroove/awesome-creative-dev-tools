@@ -7,6 +7,7 @@ Research history of the archive. Dates are when changes were published to this r
 - 4 new resources, now 418 in 11 categories: Bob, Iris, Navara and svg2lottie. 399 resources carry tags (1,327 in all, from 51).
 - 5 new resources, now 423 in 11 categories: Playwright CLI, Plotter, Rewrite it in Rust, UXE Skills and Visual Fidelity. 404 resources carry tags (1,347 in all, from 51).
 - Maintenance: entries can carry a Tested line that records how the project was run for the archive: when, on which platform and versions, what was run and what it showed. The test findings in 15 entries move into it, and their limits are restated as facts about the project: Anatomy Guard, app-design-md, Blender Agent Skills, Cinetic, FFmpeg Skill, Iris, NaturalGaze, Playwright CLI, Rigby2D, ruido, shrink-anything, SkillMD, Swash, UXE Skills and Visual Fidelity. Plotter and Rewrite it in Rust drop their "not run" notes, since an entry without a Tested line has not been run. The JSON dataset gains a `tested` field.
+- 1 new resource, now 424 in 11 categories: WebGPU storm clouds. 405 resources carry tags (1,351 in all, from 51).
 
 ## 21 December 2026
 

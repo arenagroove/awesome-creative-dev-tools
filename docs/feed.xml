@@ -12,7 +12,7 @@
 <title>Catalogue updated 22 December 2026</title>
 <updated>2026-12-22T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>423 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>424 resources in 11 categories, plus 16 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#bob</id>
@@ -76,6 +76,13 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#visual-fidelity"/>
 <summary>Skill + Node.js verification toolkit. Compares a frontend build with a reference page or screenshot in the system Edge or Chrome and gives a verdict on pixel difference and element geometry: boxes are paired by role and any shift over 1 px fails. It also runs required page checks, writes a heatmap and per-element attribution, and refuses a verdict when two renders of the build differ. With a screenshot reference the verdict is capped below &quot;ready&quot;. Limits: Pixel thresholds apply to the whole screenshot, so a defect confined to one element, such as a text colour, a 1 px smaller font, a border, a radius or a missing element, can pass; computed styles are recorded but not compared. A screenshot reference gets no geometry check and fails only changes over 2% of the image, and a JPEG reference can fail an unchanged page. Required checks fail any emoji or purple gradient. On Windows each run leaves a browser profile folder in the temporary directory. Requires: Node.js 20+ and Edge or Chrome. SKILL.md and the protocol are in Chinese. Status: Single maintainer; one code release, v0.2.0 (November 2026). MIT. Tested: December 2026 on Windows 10 with Node.js 24 and Microsoft Edge: 39 controlled variants of one test page against a page reference and a screenshot reference, run twice with identical results. With a page reference every layout change failed.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-storm-clouds</id>
+<title>WebGPU storm clouds — 3D &amp; Technical Visualization</title>
+<updated>2026-12-22T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-storm-clouds"/>
+<summary>WebGPU renderer + WGSL source viewer. Volumetric clouds and lightning from the anriku.com homepage, in TypeScript and WGSL. The GPU builds 3D density textures for white clouds and a storm, marches rays through them, redraws one of six vertical strips per frame and blends it with earlier frames, and draws lightning separately on every frame. A start-up speed check keeps a static image when frames take longer than 15 ms. The demo&#x27;s shader viewer shows each assembled shader with links to its source files, and works without WebGPU. Limits: The sky is a fixed preset; the public options control behaviour, not the shape, colour or timing of the clouds. The canvas is hidden for visitors who prefer reduced motion. The animation contains lightning flashes. Requires: A browser with WebGPU; building from source uses Bun. Status: Published 15 December 2026 by Anriku Ventures, its maker (1.0.3 on npm). MIT.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#chalk-it-up</id>
@@ -356,12 +363,5 @@
 <updated>2026-12-16T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#greenware"/>
 <summary>Python SDK + CLI + MCP server + skills. Builds 3D game assets from Python programs kept in Git. A program declares parts and how they relate, so changing a parameter moves supports, attachment points and collision with it. A build writes a GLB with material, joint, collision and attachment data, a sheet of views and a report. Checks compare versions from matching cameras, measure gaps and enforce triangle budgets, keeping the last good bundle when a build fails. Includes rigging, retopology and UV unwrapping, importers for Blender, Godot, Unity, Unreal, Roblox and Three.js that keep in-engine edits across revisions, and skills for authoring, refining, checking and remixing assets. Limits: Rendered views need a WebGPU driver. The maintainers list Mac editor imports and Linux Unity and Unreal imports as unverified. From the makers of Kiln, which covers similar ground in TypeScript. Requires: Python 3.11+; native wheels for x86-64 Windows and Linux, a portable wheel elsewhere. Status: On GitHub and PyPI since 15 December 2026 (0.1.3, 16 December). Apache-2.0; the Blender add-on is GPL-3.0-or-later; the showcase art is CC0, except fan art of third-party characters.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#openpiano</id>
-<title>OpenPiano — 3D &amp; Technical Visualization</title>
-<updated>2026-12-16T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#openpiano"/>
-<summary>Browser application + CLI + MCP server. Plays any piano MIDI file, or one of 332 bundled classical works, on a Three.js open-front upright piano with animated hands, keys, wippens and hammers and 48 kHz sampled audio. A fingering planner assigns both hands&#x27; fingers with a pruned search over hand poses, then drives wrist paths and finger placement; an automatic camera cuts at phrase ends. Exports MP4 or WebM up to 4K in the browser with WebCodecs. Agents play notes, chords, ABC notation or MIDI and control playback through eight tools, over WebMCP in the page or MCP over stdio or HTTP through a local bridge. Limits: Arms and elbows are placed by tuned formulas, not a general IK solver. The bundled MIDI files (CC BY-SA 3.0 DE) and piano samples (CC BY 3.0) keep their licences, which can apply to exported videos. The hosted site includes Vercel Analytics. Requires: A WebGL 2 browser; to run it locally, Node.js 22.12+ and pnpm 10. Status: Published 14–15 December 2026 by a single maintainer (npm 1.1.1). MIT code; other assets as listed in its NOTICE.</summary>
 </entry>
 </feed>

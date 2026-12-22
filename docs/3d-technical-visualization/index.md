@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 87 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
+> 88 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 423 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 424 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -1095,6 +1095,21 @@ Browser extension for inspecting and debugging WebGPU on any page, whatever engi
 **Requires:** Store builds for Chrome and Firefox; Safari Technology Preview only from source.
 
 **Status:** Mainly one maintainer. MIT.
+
+## WebGPU storm clouds
+
+- Type: WebGPU renderer + WGSL source viewer
+- GitHub: https://github.com/anriku-ventures/webgpu-storm-clouds
+- Tags: TypeScript, WebGPU, Shaders, Procedural Generation
+- Added: 2026-12-22
+
+Volumetric clouds and lightning from the anriku.com homepage, in TypeScript and WGSL. The GPU builds 3D density textures for white clouds and a storm, marches rays through them, redraws one of six vertical strips per frame and blends it with earlier frames, and draws lightning separately on every frame. A start-up speed check keeps a static image when frames take longer than 15 ms. The demo's shader viewer shows each assembled shader with links to its source files, and works without WebGPU.
+
+**Limits:** The sky is a fixed preset; the public options control behaviour, not the shape, colour or timing of the clouds. The canvas is hidden for visitors who prefer reduced motion. The animation contains lightning flashes.
+
+**Requires:** A browser with WebGPU; building from source uses Bun.
+
+**Status:** Published 15 December 2026 by Anriku Ventures, its maker (1.0.3 on npm). MIT.
 
 ## WebGPU Three.js TSL
 

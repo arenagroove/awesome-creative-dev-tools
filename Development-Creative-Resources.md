@@ -1701,6 +1701,15 @@ Tags: WebGPU, Performance, Debugging
 Added: 2026-12-12  
 GitHub: <https://github.com/brendan-duncan/webgpu_inspector>
 
+**WebGPU storm clouds** · `WebGPU renderer + WGSL source viewer`  
+Volumetric clouds and lightning from the anriku.com homepage, in TypeScript and WGSL. The GPU builds 3D density textures for white clouds and a storm, marches rays through them, redraws one of six vertical strips per frame and blends it with earlier frames, and draws lightning separately on every frame. A start-up speed check keeps a static image when frames take longer than 15 ms. The demo's shader viewer shows each assembled shader with links to its source files, and works without WebGPU.  
+Limits: The sky is a fixed preset; the public options control behaviour, not the shape, colour or timing of the clouds. The canvas is hidden for visitors who prefer reduced motion. The animation contains lightning flashes.  
+Requires: A browser with WebGPU; building from source uses Bun.  
+Status: Published 15 December 2026 by Anriku Ventures, its maker (1.0.3 on npm). MIT.  
+Tags: TypeScript, WebGPU, Shaders, Procedural Generation  
+Added: 2026-12-22  
+GitHub: <https://github.com/anriku-ventures/webgpu-storm-clouds>
+
 **WebGPU Three.js TSL** · `Skill`  
 Guidance and examples for Three.js WebGPU and TSL, including GPU compute, particles, node materials, post-processing, and GPU-based simulations.  
 Requires: Check compatibility with the current Three.js version.  

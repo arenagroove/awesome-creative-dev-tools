@@ -1,8 +1,8 @@
 # Video & Motion Production
 
-> 57 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
+> 58 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 436 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 442 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -271,6 +271,21 @@ Local, agent-operated video processing toolkit with 41 FFmpeg tools written in s
 Filmmaking workflow for AI video models covering Blender spatial previsualization, shot planning, transitions, continuity, color matching, and layered sound design with Freesound recordings. An optional plugin adds a web shot viewer and replay-only ComfyUI workflows.
 
 **Requires:** Generation uses your own paid API keys (Wan 3.0 on Alibaba Cloud, OpenAI for keyframe images). Python 3.10+ and FFmpeg, plus Blender 5.3 for previsualization.
+
+## FilmCraft
+
+- Type: Application + CLI + MCP server
+- GitHub: https://github.com/storytold/filmcraft
+- Tags: Animation, Visual Effects, Audio
+- Added: 2026-12-23
+
+Open-source non-linear video editor in Rust with multitrack editing, colour grading, keyframed effects, audio mixing, titles and captions, using its own codecs instead of FFmpeg. Exchanges timelines as FCP 7 XML, FCPXML, OpenTimelineIO, EDL and AAF. The interface, CLI and MCP server share one set of commands, so an agent can edit, grade and export.
+
+**Limits:** Premiere Pro project files cannot be opened, and there is no VST, Audio Units or OpenFX support. The headless MCP server is not confined to folders: it can read and write wherever the user can.
+
+**Requires:** Installers for Windows, macOS and Linux, plus a WebAssembly build. Windows and Linux are tested far less than macOS.
+
+**Status:** Alpha. MIT or Apache-2.0.
 
 ## Higgsfield Video Engineer
 

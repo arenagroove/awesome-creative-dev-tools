@@ -1,8 +1,8 @@
 # Software Development & Code Quality
 
-> 63 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
+> 67 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 436 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 442 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -393,6 +393,19 @@ Bundler-free dependency management: copies the client-side part of npm dependenc
 
 **Status:** Pre-1.0 (0.4.4). MIT.
 
+## OpenSpec
+
+- Type: CLI + skill collection
+- GitHub: https://github.com/Fission-AI/OpenSpec
+- Tags: Context Engineering
+- Added: 2026-12-23
+
+Specification workflow for coding agents: each change gets a folder of Markdown with the proposal, requirements and scenarios, technical design and task list, agreed before code is written. Finished changes are archived and merged into the project's specs. Works on existing projects and installs skills for Claude Code, Codex and other agents.
+
+**Limits:** Sharing plans across repositories is in beta.
+
+**Requires:** Node.js 22.20+ for the npm install. Anonymous usage statistics are sent unless switched off.
+
 ## PDD Kit
 
 - Type: Skill collection + CLI + agent plugins
@@ -478,6 +491,18 @@ PHP static analyzer whose version 7 runs taint (security) analysis by default al
 
 **Status:** Version 7 was released in November 2026 with frequent releases since. MIT.
 
+## REA
+
+- Type: MCP server + CLI + skill
+- GitHub: https://github.com/morluto/rea
+- Added: 2026-12-23
+
+Reverse-engineering toolkit that lets an agent inspect native binaries, JavaScript and Electron applications, websites, .NET assemblies, Android apps, firmware and saved network captures. Results come with their evidence and the limits of what was examined. Published case studies show recovered behaviour rebuilt and checked against the original.
+
+**Limits:** For software you own or are authorised to examine. Ghidra support on Windows is experimental and read-only.
+
+**Requires:** Node.js 22.23+, 24.22+ or 26.12+. Decompiling native code needs Ghidra (free), Hopper, IDA or Kuna, and Android analysis needs JADX and a JDK.
+
 ## Rector
 
 - Type: CLI + PHP refactoring toolchain
@@ -531,6 +556,34 @@ Catches coding agents weakening tests before they report success. Compares the a
 Eleven skills that study an existing app from public pages, screenshots, store listings, and your own account, then plan, rebuild, test, score parity against the original, rebrand, and prepare the launch of a clean-room version. Includes standard-library Python 3.8+ tools for layout diffs, parity scores, and leftover-branding sweeps.
 
 **Limits:** The maintainer states that it rebuilds features and flows, not code, assets, or content; trademark and legal checks remain the user's responsibility.
+
+## Repomix
+
+- Type: CLI + MCP server + browser extension
+- GitHub: https://github.com/yamadashy/repomix
+- Tags: Context Engineering
+- Added: 2026-12-23
+
+Packs a local or remote repository into one XML, Markdown, JSON or plain-text file for a language model, with include and ignore patterns, token counts per file and output splitting. Optional Tree-sitter compression keeps signatures and drops function bodies. Files matching known credential formats are left out.
+
+**Limits:** Unless started with `--sandbox`, the MCP server can read any path the user can and runs the config file of the folder it packs. Compression is experimental.
+
+**Requires:** Node.js 22+.
+
+## RES
+
+- Type: Skill + Claude plugin + Node.js scripts
+- GitHub: https://github.com/alextnetto/res
+- Tags: Design Systems, Reference Reconstruction
+- Added: 2026-12-23
+
+Studies a web product through the browser and writes a knowledge base for rebuilding it: screens and states, business rules, data model, API shapes, design tokens and obstacles to launch, plus an HTML report and a brief for a coding agent. Statements are marked as observed, captured, documented or inferred. Four safety levels limit what the agent may change, and every change is logged.
+
+**Limits:** Web products only. Many services restrict reverse engineering in their terms, so check them first.
+
+**Requires:** Node.js 22+ and an agent that can drive a browser, through Claude in Chrome, Playwright MCP or Chrome DevTools MCP. A separate trial account is recommended.
+
+**Status:** Version 0.4.0, October 2026; single maintainer, with two published example studies.
 
 ## Reticle
 

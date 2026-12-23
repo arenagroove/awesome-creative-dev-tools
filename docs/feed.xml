@@ -12,7 +12,7 @@
 <title>Catalogue updated 23 December 2026</title>
 <updated>2026-12-23T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>436 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>442 resources in 11 categories, plus 16 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#animaxxing-skills</id>
@@ -50,6 +50,13 @@
 <summary>Skill + Three.js toolkit + simulation engine. Turns a short description of a production line into one offline HTML page: a tilt-shift 3D miniature driven by a seeded discrete event simulation of stations, cycle times, batches, finite buffers, shifts, breakdowns and scrap. Throughput, the named bottleneck and the capacity controls all come from that simulation, which also runs from the command line without the renderer. Limits: Lines are trees that end in one output: no rework loops, splits, changeovers or shared labour, and conveyors do not limit capacity. A single forecast is one random run, so compare several seeds before trusting a small difference or the named bottleneck. A batch larger than the buffer before it stops the line without a warning. Requires: Node.js. Status: Published in October 2026, without tagged releases. MIT. Tested: December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: three lines with known answers came within 1% of the expected output, and the same seed gave identical results. Across 30 seeds one example ranged from 1,915 to 2,097 units a day.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#filmcraft</id>
+<title>FilmCraft — Video &amp; Motion Production</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#filmcraft"/>
+<summary>Application + CLI + MCP server. Open-source non-linear video editor in Rust with multitrack editing, colour grading, keyframed effects, audio mixing, titles and captions, using its own codecs instead of FFmpeg. Exchanges timelines as FCP 7 XML, FCPXML, OpenTimelineIO, EDL and AAF. The interface, CLI and MCP server share one set of commands, so an agent can edit, grade and export. Limits: Premiere Pro project files cannot be opened, and there is no VST, Audio Units or OpenFX support. The headless MCP server is not confined to folders: it can read and write wherever the user can. Requires: Installers for Windows, macOS and Linux, plus a WebAssembly build. Windows and Linux are tested far less than macOS. Status: Alpha. MIT or Apache-2.0.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#good-rag</id>
 <title>Good Rag — Design &amp; Visual Effects</title>
 <updated>2026-12-23T00:00:00Z</updated>
@@ -78,11 +85,46 @@
 <summary>Skill collection + Claude plugin + Python CLI. Measures the timing of an animation in a screen recording and hands it to an agent to rebuild in GSAP, CSS, Framer Motion or Lottie. FFmpeg and standard-library Python turn the change between frames into a motion curve, from which it reads holds, move lengths, easing, stagger and loops, and picks the frames worth looking at. The agent identifies what moves; the script supplies when and how fast. Limits: Easing is the nearest of seven standard curves, plus spring and back, so custom curves are approximated. Strong ease-outs read shorter than they are, and very brief jumps are not reported. On Windows the FFmpeg pass for scene cuts and freezes fails without a message. Requires: Python 3 and FFmpeg. A Gemini key is optional, for generated images. Status: Published in July 2026; no commits since 28 July. One maintainer. MIT. Tested: December 2026 on Windows 10 with eight generated clips: linear, ease-out and ease-in-out were identified exactly, custom curves approximately, and move lengths came out 2 to 21 % short. Rebuilding code was not tested.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#openspec</id>
+<title>OpenSpec — Software Development &amp; Code Quality</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#openspec"/>
+<summary>CLI + skill collection. Specification workflow for coding agents: each change gets a folder of Markdown with the proposal, requirements and scenarios, technical design and task list, agreed before code is written. Finished changes are archived and merged into the project&#x27;s specs. Works on existing projects and installs skills for Claude Code, Codex and other agents. Limits: Sharing plans across repositories is in beta. Requires: Node.js 22.20+ for the npm install. Anonymous usage statistics are sent unless switched off.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#photocraft</id>
+<title>PhotoCraft — Design &amp; Visual Effects</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#photocraft"/>
+<summary>Application + CLI + MCP server. Open-source image editor in Rust with layers, masks, adjustment layers, smart objects, type, vector shapes and a brush engine, in RGB, CMYK, Lab and grayscale up to 32 bits per channel. Opens and saves layered PSD and PSB files, carrying over data it does not model. The interface, CLI and MCP server share one set of commands, so an agent can edit files or drive the open application. Limits: No generative features or Photoshop plug-in support. The maintainers say it is not yet a replacement for daily professional work. Requires: Installers for Windows, macOS, Linux and FreeBSD, plus a WebAssembly build. The headless MCP server must be given its read and write folders. Status: Early alpha. MIT or Apache-2.0; the bundled German spelling list is CC BY-SA 4.0.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#rallybench-trollvei-84</id>
 <title>RallyBench: Trollvei 84 — 3D &amp; Technical Visualization</title>
 <updated>2026-12-23T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#rallybench-trollvei-84"/>
 <summary>WebGPU game + technical reference. One rally stage in the browser with its own renderer and vehicle physics and no game engine, written in TypeScript and WGSL. The car is a single rigid body on four wheels simulated 480 times a second in plain TypeScript, and a run can be replayed exactly from the recorded input. Separate documents explain light, vegetation, rain, road, sound and handling, and each part has its own test page. Limits: A finished game rather than a library; reuse means extracting modules. Desktop only, and the first visit loads about 220 MB. Requires: WebGPU (Chrome or Edge 113+, Safari 26, Firefox 141+ on Windows). Building needs Node.js 22.18+. Status: Published 22 December 2026; made with Claude and directed by one person. Code MIT; assets CC BY 4.0 and CC0. Tested: December 2026 on Windows 10 with Node 24: all 141 physics checks and the track and adaptive-resolution tests passed. The game was not run in a browser.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#rea</id>
+<title>REA — Software Development &amp; Code Quality</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#rea"/>
+<summary>MCP server + CLI + skill. Reverse-engineering toolkit that lets an agent inspect native binaries, JavaScript and Electron applications, websites, .NET assemblies, Android apps, firmware and saved network captures. Results come with their evidence and the limits of what was examined. Published case studies show recovered behaviour rebuilt and checked against the original. Limits: For software you own or are authorised to examine. Ghidra support on Windows is experimental and read-only. Requires: Node.js 22.23+, 24.22+ or 26.12+. Decompiling native code needs Ghidra (free), Hopper, IDA or Kuna, and Android analysis needs JADX and a JDK.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#repomix</id>
+<title>Repomix — Software Development &amp; Code Quality</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#repomix"/>
+<summary>CLI + MCP server + browser extension. Packs a local or remote repository into one XML, Markdown, JSON or plain-text file for a language model, with include and ignore patterns, token counts per file and output splitting. Optional Tree-sitter compression keeps signatures and drops function bodies. Files matching known credential formats are left out. Limits: Unless started with `--sandbox`, the MCP server can read any path the user can and runs the config file of the folder it packs. Compression is experimental. Requires: Node.js 22+.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#res</id>
+<title>RES — Software Development &amp; Code Quality</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#res"/>
+<summary>Skill + Claude plugin + Node.js scripts. Studies a web product through the browser and writes a knowledge base for rebuilding it: screens and states, business rules, data model, API shapes, design tokens and obstacles to launch, plus an HTML report and a brief for a coding agent. Statements are marked as observed, captured, documented or inferred. Four safety levels limit what the agent may change, and every change is logged. Limits: Web products only. Many services restrict reverse engineering in their terms, so check them first. Requires: Node.js 22+ and an agent that can drive a browser, through Claude in Chrome, Playwright MCP or Chrome DevTools MCP. A separate trial account is recommended. Status: Version 0.4.0, October 2026; single maintainer, with two published example studies.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#seecode</id>
@@ -321,47 +363,5 @@
 <updated>2026-12-18T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#hdrify"/>
 <summary>TypeScript library + CLI + VS Code extension. Reads and writes EXR, Radiance HDR and Ultra HDR / Adobe gain-map JPEG images in pure TypeScript for Node.js, browsers and web workers, with all major EXR compressions and four tone mappers. The CLI converts, inspects and tone-maps to PNG, WebP or JPEG. A React package and a VS Code viewer are included. Status: MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#nudeps</id>
-<title>Nudeps — Software Development &amp; Code Quality</title>
-<updated>2026-12-18T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#nudeps"/>
-<summary>CLI + import map generator + skill. Bundler-free dependency management: copies the client-side part of npm dependencies to a local folder and generates an import map, so plain specifiers like `import x from &quot;x&quot;` work in the browser without a build step. Granular cache busting per module; handles dynamic `import()`, `import.meta.resolve()`, local and Git dependencies and npm aliases. Includes a SKILL.md for coding agents. Limits: Setup adds `dependencies` and `prepare` scripts to package.json, so every npm install or uninstall regenerates the map. CommonJS support is experimental and needs a small client-side shim. On Windows, directory links are created as junctions; no Windows test run was found. Status: Pre-1.0 (0.4.4). MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#paper-shaders</id>
-<title>Paper Shaders — Design &amp; Visual Effects</title>
-<updated>2026-12-18T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#paper-shaders"/>
-<summary>WebGL shader library + React components. Thirty ready-made WebGL 2 shaders for backgrounds and image effects, including mesh gradients, grain, halftone, dithering, liquid metal, god rays, water, Voronoi and noise. They come as a zero-dependency vanilla package and as React components. Limits: Breaking changes ship under 0.0.x versions, so versions should be pinned. Status: Apache-2.0; commercial use without attribution.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pele</id>
-<title>Pele — Research, Learning &amp; Communication</title>
-<updated>2026-12-18T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pele"/>
-<summary>TypeScript library. Renders Mermaid diagrams to SVG synchronously with no runtime dependencies and no browser needed, so diagrams can be rendered in a build step or on a server. Colours and fonts come from CSS variables, diagram types can be loaded one at a time, and in a browser `mount()` adapts the layout to its container. Limits: Targets Mermaid 12.1.0 syntax with its own layout and visual style, so output differs from Mermaid&#x27;s. Status: MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#phoria2</id>
-<title>Phoria2 — 3D &amp; Technical Visualization</title>
-<updated>2026-12-18T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#phoria2"/>
-<summary>WebGL 2 3D library + Web Component + skill. Small 3D library for business visuals such as charts, labelled scenes, diagrams, dashboards, floor plans and product viewers. Its own WebGL 2 renderer has PBR materials, shadows, instancing, labels, picking, particles, glTF, STL, OBJ and Gaussian-splat loading, and short GLSL hooks inside its shaders. Views redraw only when something changes, and many views can share one context. Option checks name the fix. A Claude plugin skill ships a check script and JSON schemas for scenes and charts. Status: Started October 2026 as a successor to Phoria, with frequent releases. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#purejsimage</id>
-<title>PureJsImage — Design &amp; Visual Effects</title>
-<updated>2026-12-18T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#purejsimage"/>
-<summary>TypeScript image library. Image processing for Node.js and browsers in TypeScript with no runtime dependencies. It opens, resizes, crops, converts and writes JPEG, PNG, WebP, AVIF, JPEG XL, GIF, TIFF and other formats, and reads over a hundred scientific and geographic raster formats. Some formats are processed by rows, strips or tiles to limit memory. Optional WebAssembly speeds up selected codecs and downscaling. Limits: Per the project&#x27;s own benchmark, Sharp is faster where native binaries work. Lossy JPEG XL animation writing is experimental. Low-memory processing applies only to some formats. Requires: Node.js 22 or later, or a modern browser. Status: Pre-1.0 (0.26), frequent releases. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#weedsjs</id>
-<title>WeedsJS — 3D &amp; Technical Visualization</title>
-<updated>2026-12-18T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#weedsjs"/>
-<summary>Three.js procedural vegetation library. Procedural grass, crops, vines, gardens, woodland, moss and lichen for Three.js: 164 catalogue entries in 39 biomes, grown from a seed and functions that describe the terrain. Covers placement and contact on terrain, levels of detail, seasons, wind response from your scene, climbers that follow surfaces, and harvest and regrowth. Geometry and material maps are generated in JavaScript; the geometry API also runs in workers and Node.js. Limits: Its materials are TSL for `WebGPURenderer`, whose WebGL 2 fallback runs them. With the classic `WebGLRenderer` only the geometry API is supported, with your own material. Requires: Three.js r185.1 to r187. Not published on npm; install from GitHub. Status: Published 14 December 2026 with near-daily releases; one author. MIT.</summary>
 </entry>
 </feed>

@@ -224,6 +224,15 @@ Tags: Blender, Audio
 Added: 2026-11-27  
 GitHub: <https://github.com/memoryoffish/film-director-skill-plugin>
 
+**FilmCraft** · `Application + CLI + MCP server`  
+Open-source non-linear video editor in Rust with multitrack editing, colour grading, keyframed effects, audio mixing, titles and captions, using its own codecs instead of FFmpeg. Exchanges timelines as FCP 7 XML, FCPXML, OpenTimelineIO, EDL and AAF. The interface, CLI and MCP server share one set of commands, so an agent can edit, grade and export.  
+Limits: Premiere Pro project files cannot be opened, and there is no VST, Audio Units or OpenFX support. The headless MCP server is not confined to folders: it can read and write wherever the user can.  
+Requires: Installers for Windows, macOS and Linux, plus a WebAssembly build. Windows and Linux are tested far less than macOS.  
+Status: Alpha. MIT or Apache-2.0.  
+Tags: Animation, Visual Effects, Audio  
+Added: 2026-12-23  
+GitHub: <https://github.com/storytold/filmcraft>
+
 **Higgsfield Video Engineer** · `Skill + WebGPU path tracer + example film`  
 Agent skill for short films written as code: models, rigs, animation, cameras and lights are JavaScript modules, each frame a deterministic function of its number, rendered by the project's own offline WGSL path tracer in headless Chrome. The renderer has SAH BVHs, Sobol sampling with next-event estimation and multiple importance sampling, glass, fabric-sheen and translucent materials, fog and smoke volumes, depth of field, motion blur, an à-trous denoiser and AgX tone mapping; Three.js is not used. Includes a music beat-map analyser, synthesised sound effects, FFmpeg encoding and a complete 20-second example film; finished frames are kept as files, so renders resume and single frames can be redone.  
 Limits: The workflow uses generated concept images and music as references; the example's are not included, and it encodes with sound effects only. About 43 s per 1440×1080 frame on an M4 Max is maintainer-reported; the craft materials are approximations and the denoiser is spatial only.  
@@ -2093,6 +2102,15 @@ Status: SAM, LaMa and FLUX.2 [klein] 4B are Apache 2.0; SDXL inpainting carries 
 Added: 2026-12-07  
 GitHub: <https://github.com/jlange91/photo-retouch>
 
+**PhotoCraft** · `Application + CLI + MCP server`  
+Open-source image editor in Rust with layers, masks, adjustment layers, smart objects, type, vector shapes and a brush engine, in RGB, CMYK, Lab and grayscale up to 32 bits per channel. Opens and saves layered PSD and PSB files, carrying over data it does not model. The interface, CLI and MCP server share one set of commands, so an agent can edit files or drive the open application.  
+Limits: No generative features or Photoshop plug-in support. The maintainers say it is not yet a replacement for daily professional work.  
+Requires: Installers for Windows, macOS, Linux and FreeBSD, plus a WebAssembly build. The headless MCP server must be given its read and write folders.  
+Status: Early alpha. MIT or Apache-2.0; the bundled German spelling list is CC BY-SA 4.0.  
+Tags: Image Processing  
+Added: 2026-12-23  
+GitHub: <https://github.com/storytold/photocraft>
+
 **Pivxel** · `Desktop application + CLI + MCP server`  
 A Rust and wgpu pixel-art editor in which a coding agent and the artist work on the same open document. The agent draws through MCP tools for pixel coordinates, shapes, mirroring, outlines, colour ramps, text maps, selections, palette remapping and directional shading. It checks its work with a `preview` image that has a grid and rulers, and with a `lint` tool for stray pixels, doubled corners and near-duplicate colours. The editor has layers, frames with their own durations, tags, onion skins, tilemaps, drawing symmetry, and 2.5D sprite stacking with turntable sheets. An audio track with a waveform helps time the frames. It imports Aseprite files and .gpl, .pal and .hex palettes, and exports PNG, sprite sheets, GIF and Windows cursors. A window-free CLI and sandboxed Luau mods use the same tools.  
 Limits: Aseprite group nesting and tilemap layers are not imported, and five blend modes become Normal.  
@@ -2626,6 +2644,14 @@ Tags: JavaScript
 Added: 2026-12-18  
 GitHub: <https://github.com/nudeps/nudeps>
 
+**OpenSpec** · `CLI + skill collection`  
+Specification workflow for coding agents: each change gets a folder of Markdown with the proposal, requirements and scenarios, technical design and task list, agreed before code is written. Finished changes are archived and merged into the project's specs. Works on existing projects and installs skills for Claude Code, Codex and other agents.  
+Limits: Sharing plans across repositories is in beta.  
+Requires: Node.js 22.20+ for the npm install. Anonymous usage statistics are sent unless switched off.  
+Tags: Context Engineering  
+Added: 2026-12-23  
+GitHub: <https://github.com/Fission-AI/OpenSpec>
+
 **PDD Kit** · `Skill collection + CLI + agent plugins`  
 Proof-driven development from Microsoft Research and GitHub Next. The agent asks plain-language questions to settle what a function should do, writes that as a formal spec next to the code, proves the code against it, and adds the proof check to CI. Backends: Lean, Verus for Rust, LemmaScript for TypeScript, and Pulse for C and C#; protocols and state machines get a TLA+ model tied to the code by tests. Mutation and differential checks test whether the spec itself is too strict or too loose. Reports mark each property as proven, tested or trusted.  
 Limits: A proof covers only what the spec states. Languages without a backend, such as Python, Go and PHP, stay trusted code checked by tests. A TLA+ model proof does not prove the implementation.  
@@ -2679,6 +2705,13 @@ Tags: PHP, Security, Code Quality
 Added: 2026-12-11  
 GitHub: <https://github.com/vimeo/psalm>
 
+**REA** · `MCP server + CLI + skill`  
+Reverse-engineering toolkit that lets an agent inspect native binaries, JavaScript and Electron applications, websites, .NET assemblies, Android apps, firmware and saved network captures. Results come with their evidence and the limits of what was examined. Published case studies show recovered behaviour rebuilt and checked against the original.  
+Limits: For software you own or are authorised to examine. Ghidra support on Windows is experimental and read-only.  
+Requires: Node.js 22.23+, 24.22+ or 26.12+. Decompiling native code needs Ghidra (free), Hopper, IDA or Kuna, and Android analysis needs JADX and a JDK.  
+Added: 2026-12-23  
+GitHub: <https://github.com/morluto/rea>
+
 **Rector** · `CLI + PHP refactoring toolchain`  
 Automated PHP upgrades and refactoring with roughly 850 rules grouped in sets: PHP version upgrades from 5.3, dead code, code quality, type declarations and coding style, bundled Symfony, Doctrine, PHPUnit and Pest sets, and downgrade sets that rewrite modern PHP to older syntax for distribution. Shows changes as a diff with a dry run, outputs JSON for CI, supports gradual adoption by level, and accepts custom rules written in PHP against the syntax tree.  
 Limits: Rewritten code needs a separate coding-standard tool for formatting, files mixing PHP and HTML such as templates need manual review, and parallel mode can fail on Windows under PowerShell 7. Core has no WordPress set; community sets cover WordPress.  
@@ -2711,6 +2744,23 @@ Limits: The maintainer states that it rebuilds features and flows, not code, ass
 Tags: Reference Reconstruction, Testing  
 Added: 2026-11-20  
 GitHub: <https://github.com/Jakeschincariol/replica-skill>
+
+**Repomix** · `CLI + MCP server + browser extension`  
+Packs a local or remote repository into one XML, Markdown, JSON or plain-text file for a language model, with include and ignore patterns, token counts per file and output splitting. Optional Tree-sitter compression keeps signatures and drops function bodies. Files matching known credential formats are left out.  
+Limits: Unless started with `--sandbox`, the MCP server can read any path the user can and runs the config file of the folder it packs. Compression is experimental.  
+Requires: Node.js 22+.  
+Tags: Context Engineering  
+Added: 2026-12-23  
+GitHub: <https://github.com/yamadashy/repomix>
+
+**RES** · `Skill + Claude plugin + Node.js scripts`  
+Studies a web product through the browser and writes a knowledge base for rebuilding it: screens and states, business rules, data model, API shapes, design tokens and obstacles to launch, plus an HTML report and a brief for a coding agent. Statements are marked as observed, captured, documented or inferred. Four safety levels limit what the agent may change, and every change is logged.  
+Limits: Web products only. Many services restrict reverse engineering in their terms, so check them first.  
+Requires: Node.js 22+ and an agent that can drive a browser, through Claude in Chrome, Playwright MCP or Chrome DevTools MCP. A separate trial account is recommended.  
+Status: Version 0.4.0, October 2026; single maintainer, with two published example studies.  
+Tags: Design Systems, Reference Reconstruction  
+Added: 2026-12-23  
+GitHub: <https://github.com/alextnetto/res>
 
 **Reticle** · `MCP server + CLI + application verification SDK`  
 Verifies application behavior using network responses, application state, console errors, and observable side effects, distinguishing pass, fail, and unknown outcomes; supports replay of saved interaction sequences without a model.  

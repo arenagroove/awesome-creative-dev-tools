@@ -1,8 +1,8 @@
 # Research, Learning & Communication
 
-> 22 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Chalk it up, Diagram Design, Diagramsmith, drawio-design, Explain This and more.
+> 23 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Chalk it up, Diagram Design, Diagramsmith, drawio-design, Explain This and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 430 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 436 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -212,6 +212,23 @@ Research and writing workflow in which an agent gathers primary sources and coun
 **Requires:** Python 3.10+ and a host agent with web search.
 
 **Status:** Developed since June 2026 (4.4.0, 17 December 2026). MIT.
+
+## SeeCode
+
+- Type: Skill + CLI tool + diagram renderer
+- GitHub: https://github.com/Aryanutkarsh/SeeCode
+- Tags: JavaScript, HTML, SVG, Animation, Isometric, Diagrams, Data Visualization
+- Added: 2026-12-23
+
+Turns a validated JSON specification into diagrams, charts and isometric drawings as standalone HTML, using its own layout and connector routing. It covers 45 diagram types and imports Mermaid, Graphviz DOT, PlantUML, D2, draw.io, Excalidraw, SQL, CSV and OpenAPI. Specifications with overlapping nodes, missing targets, unknown fields or labels that are too long are rejected with a suggested fix. Also exports SVG, GIF and MP4.
+
+**Limits:** A connector label with no clear space is left out of the drawing with only a warning. Brand colours are changed where contrast is too low, and the change is reported. Pages load Google Fonts unless system fonts are set, and carry a watermark that can be turned off.
+
+**Requires:** Node.js 20+; Chrome or Edge for GIF and MP4 export from the command line.
+
+**Status:** v0.6.5, November 2026. MIT.
+
+**Tested:** December 2026 on Windows 10 with Node.js 24: its own tests passed (233, one skipped), and faulty specifications with a shared cell, a missing target, an unknown field and a long label were rejected. SVG, GIF and MP4 export were not run.
 
 ## Service Blueprint Brainstorm
 

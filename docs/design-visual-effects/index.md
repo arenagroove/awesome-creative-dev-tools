@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 70 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 71 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 430 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 436 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -102,6 +102,19 @@ Creative coding skills with reusable engines, templates, and examples for risogr
 **Requires:** Some workflows require paid generation services.
 
 **Status:** Imported code, assets, and artistic references may have separate rights conditions.
+
+## css-doodle
+
+- Type: Web Component + CSS pattern language
+- GitHub: https://github.com/css-doodle/css-doodle
+- Tags: JavaScript, CSS, SVG, Web Components, Shaders, Generative Art
+- Added: 2026-12-23
+
+Web component for generative patterns, backgrounds and decorations written as CSS: one set of rules is evaluated for every cell of a grid, with random values, maths, shapes, inline SVG and shader-based painting. A `seed` attribute repeats a pattern exactly. Works from a single script file, without a build step.
+
+**Status:** Developed since 2017 and actively released. MPL-2.0: commercial use is allowed, and changes to its own files must stay under the same licence.
+
+**Tested:** December 2026 on Windows 10 with Chrome and Firefox: grid and inline SVG patterns drew without network requests, and equal seeds gave equal patterns. Shader painting was not tested.
 
 ## Delineate
 

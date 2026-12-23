@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 90 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
+> 93 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 430 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 436 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -261,6 +261,23 @@ Converts architectural CAD floor plans into interactive monochromatic Three.js b
 
 **Status:** Developed since November 2026 by Optelos and Flatlogic (0.4.0, 14 December 2026). GPL-3.0-only. The local editor is free; CADground Cloud is a separate hosted service with free and paid plans. The demo scans are CC BY 4.0 and CC BY-SA 4.0.
 
+## Claymation
+
+- Type: Skill + Three.js toolkit + CLI renderer
+- GitHub: https://github.com/fournarin/claymation
+- Tags: JavaScript, Three.js, Animation, Procedural Generation
+- Added: 2026-12-23
+
+Builds stop-motion clay scenes in code, without 3D models or image generation: signed-distance shapes are sculpted into meshes with lumps, thumb marks and baked shadow, then posed 12 times a second under a miniature-set light and lens. One scene file can play live on a web page, become a small game, render to stills, MP4, WebP or GIF without a browser, or export as GLB or OBJ.
+
+**Limits:** One visual style. In the author's first evaluation of ten prompts, three results were rated good, five ok and two weak, after several rounds each. Pinned to three.js 0.162, which the example pages load from a CDN.
+
+**Requires:** Node.js 22+ for rendering without a browser, and FFmpeg for video.
+
+**Status:** Single maintainer; first released December 2026, v1.3.0. MIT.
+
+**Tested:** December 2026 on Windows 10 with Chrome and Firefox: two example scenes loaded without errors. Rendering without a browser and model export were not run.
+
 ## Cutaway
 
 - Type: Skill + Three.js toolkit
@@ -295,6 +312,23 @@ Rust and Python runtime that lets an agent or script find and run tools inside c
 Builds interactive, rotatable stylized 3D dioramas using reusable Three.js components, constrained palettes, motion recipes, and per-entity frame verification.
 
 **Requires:** No React required.
+
+## Factory
+
+- Type: Skill + Three.js toolkit + simulation engine
+- GitHub: https://github.com/AirsupHQ/factory-skill
+- Tags: JavaScript, HTML, Three.js, Procedural Generation, Explainers
+- Added: 2026-12-23
+
+Turns a short description of a production line into one offline HTML page: a tilt-shift 3D miniature driven by a seeded discrete event simulation of stations, cycle times, batches, finite buffers, shifts, breakdowns and scrap. Throughput, the named bottleneck and the capacity controls all come from that simulation, which also runs from the command line without the renderer.
+
+**Limits:** Lines are trees that end in one output: no rework loops, splits, changeovers or shared labour, and conveyors do not limit capacity. A single forecast is one random run, so compare several seeds before trusting a small difference or the named bottleneck. A batch larger than the buffer before it stops the line without a warning.
+
+**Requires:** Node.js.
+
+**Status:** Published in October 2026, without tagged releases. MIT.
+
+**Tested:** December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: three lines with known answers came within 1% of the expected output, and the same seed gave identical results. Across 30 seeds one example ranged from 1,915 to 2,097 units a day.
 
 ## GeoLibre
 
@@ -345,6 +379,23 @@ Builds 3D game assets from Python programs kept in Git. A program declares parts
 **Requires:** Python 3.11+; native wheels for x86-64 Windows and Linux, a portable wheel elsewhere.
 
 **Status:** On GitHub and PyPI since 15 December 2026 (0.1.3, 16 December). Apache-2.0; the Blender add-on is GPL-3.0-or-later; the showcase art is CC0, except fan art of third-party characters.
+
+## HD-2D World Builder
+
+- Type: Skill + Three.js toolkit + verification scripts
+- GitHub: https://github.com/Return7-T/hd2d-world-builder
+- Tags: JavaScript, Three.js, Blender, Procedural Generation, Games
+- Added: 2026-12-23
+
+Plans small HD-2D game maps (pixel characters in a 3D world) and turns a JSON description of floors, stairs, bridges and walls into a walkable blockout: an offline Three.js page, a GLB and a Godot project. A checker walks each supplied route and reports blocked passages, low headroom, gaps and steps that are too high. Later stages guide the agent through modelling, textures and engine setup.
+
+**Limits:** Only the supplied routes are checked, so an unreachable area passes with a warning if no route leads to it. Floors are axis-aligned rectangles and ramps are straight. The scripts make the blockout; detailed models and pixel art are left to the agent.
+
+**Requires:** Node.js 18+; Blender for the finished-model clearance check. The skill and viewer are in Chinese; the README is also in English and Japanese.
+
+**Status:** First released December 2026, v0.3.0. MIT.
+
+**Tested:** December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: both example maps and 17 route cases. Narrow gaps, low beams and bridges, high steps, a 0.4 m hole and walls were blocked at the stated limits; a 1 mm gap in the floor passed. The Godot and Blender steps were not run.
 
 ## Heightmap Level Generator
 

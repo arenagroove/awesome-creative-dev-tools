@@ -1,8 +1,8 @@
 # Web Animation & Interactive Experiences
 
-> 41 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Aura Clash UI, Awesome Gamedev Agent Skills, CharAI and more.
+> 42 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 430 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 436 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -42,6 +42,19 @@ Collection of 176 interactive animation techniques implemented in native HTML, C
 Applies the twelve classical animation principles to code-driven motion, including anticipation, arcs, timing, weight, follow-through, and overlapping action.
 
 **Limits:** A motion-design critique reference rather than a rendering engine.
+
+## Animaxxing Skills
+
+- Type: Skill collection
+- GitHub: https://github.com/johnpolacek/animaxxing-skills
+- Tags: TypeScript, WebGL, GSAP, Animation
+- Added: 2026-12-23
+
+GSAP skills for the parts of page animation that tend to break: the state before first paint, exits and page transitions, back and forward navigation, a script that fails to load, reduced motion and cleanup. There are versions for plain HTML sites, Next.js, Astro, SvelteKit, Nuxt, React Router and TanStack Router, alongside framework-free TypeScript recipes for text, scroll, layout and hover effects, and WebGL image effects built on OGL.
+
+**Limits:** Meant to sit on top of the official GSAP Skills, which cover the GSAP API. The style skill carries the author's own art direction.
+
+**Status:** Single maintainer; last updated October 2026. MIT. Browser tests are kept in a separate repository.
 
 ## Aura Clash UI
 

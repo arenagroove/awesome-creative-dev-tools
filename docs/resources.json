@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 430,
+    "resources": 436,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -46,7 +46,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 41
+      "count": 42
     },
     {
       "id": "browser-inspection--automation",
@@ -56,12 +56,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 90
+      "count": 93
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 70
+      "count": 71
     },
     {
       "id": "software-development--code-quality",
@@ -81,7 +81,7 @@
     {
       "id": "research-learning--communication",
       "name": "Research, Learning & Communication",
-      "count": 22
+      "count": 23
     },
     {
       "id": "skill-collections--creative-workspaces",
@@ -1979,6 +1979,32 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animation-principles"
+    },
+    {
+      "id": "animaxxing-skills",
+      "name": "Animaxxing Skills",
+      "url": "https://github.com/johnpolacek/animaxxing-skills",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "tags": [
+        "TypeScript",
+        "WebGL",
+        "GSAP",
+        "Animation"
+      ],
+      "description": "GSAP skills for the parts of page animation that tend to break: the state before first paint, exits and page transitions, back and forward navigation, a script that fails to load, reduced motion and cleanup. There are versions for plain HTML sites, Next.js, Astro, SvelteKit, Nuxt, React Router and TanStack Router, alongside framework-free TypeScript recipes for text, scroll, layout and hover effects, and WebGL image effects built on OGL.",
+      "limits": "Meant to sit on top of the official GSAP Skills, which cover the GSAP API. The style skill carries the author's own art direction.",
+      "requires": null,
+      "status": "Single maintainer; last updated October 2026. MIT. Browser tests are kept in a separate repository.",
+      "tested": null,
+      "added": "2026-12-23",
+      "listed": "2026-12-23",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animaxxing-skills"
     },
     {
       "id": "aura-clash-ui",
@@ -3992,6 +4018,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cadground"
     },
     {
+      "id": "claymation",
+      "name": "Claymation",
+      "url": "https://github.com/fournarin/claymation",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js toolkit + CLI renderer",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "Animation",
+        "Procedural Generation"
+      ],
+      "description": "Builds stop-motion clay scenes in code, without 3D models or image generation: signed-distance shapes are sculpted into meshes with lumps, thumb marks and baked shadow, then posed 12 times a second under a miniature-set light and lens. One scene file can play live on a web page, become a small game, render to stills, MP4, WebP or GIF without a browser, or export as GLB or OBJ.",
+      "limits": "One visual style. In the author's first evaluation of ten prompts, three results were rated good, five ok and two weak, after several rounds each. Pinned to three.js 0.162, which the example pages load from a CDN.",
+      "requires": "Node.js 22+ for rendering without a browser, and FFmpeg for video.",
+      "status": "Single maintainer; first released December 2026, v1.3.0. MIT.",
+      "tested": "December 2026 on Windows 10 with Chrome and Firefox: two example scenes loaded without errors. Rendering without a browser and model export were not run.",
+      "added": "2026-12-23",
+      "listed": "2026-12-23",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#claymation"
+    },
+    {
       "id": "cutaway",
       "name": "Cutaway",
       "url": "https://github.com/Nyxera0x/cutaway",
@@ -4068,6 +4122,34 @@
       "added": "2026-11-21",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#diorama"
+    },
+    {
+      "id": "factory",
+      "name": "Factory",
+      "url": "https://github.com/AirsupHQ/factory-skill",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js toolkit + simulation engine",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "Three.js",
+        "Procedural Generation",
+        "Explainers"
+      ],
+      "description": "Turns a short description of a production line into one offline HTML page: a tilt-shift 3D miniature driven by a seeded discrete event simulation of stations, cycle times, batches, finite buffers, shifts, breakdowns and scrap. Throughput, the named bottleneck and the capacity controls all come from that simulation, which also runs from the command line without the renderer.",
+      "limits": "Lines are trees that end in one output: no rework loops, splits, changeovers or shared labour, and conveyors do not limit capacity. A single forecast is one random run, so compare several seeds before trusting a small difference or the named bottleneck. A batch larger than the buffer before it stops the line without a warning.",
+      "requires": "Node.js.",
+      "status": "Published in October 2026, without tagged releases. MIT.",
+      "tested": "December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: three lines with known answers came within 1% of the expected output, and the same seed gave identical results. Across 30 seeds one example ranged from 1,915 to 2,097 units a day.",
+      "added": "2026-12-23",
+      "listed": "2026-12-23",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#factory"
     },
     {
       "id": "geolibre",
@@ -4184,6 +4266,34 @@
       "added": "2026-12-16",
       "listed": "2026-12-16",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#greenware"
+    },
+    {
+      "id": "hd-2d-world-builder",
+      "name": "HD-2D World Builder",
+      "url": "https://github.com/Return7-T/hd2d-world-builder",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js toolkit + verification scripts",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "Blender",
+        "Procedural Generation",
+        "Games"
+      ],
+      "description": "Plans small HD-2D game maps (pixel characters in a 3D world) and turns a JSON description of floors, stairs, bridges and walls into a walkable blockout: an offline Three.js page, a GLB and a Godot project. A checker walks each supplied route and reports blocked passages, low headroom, gaps and steps that are too high. Later stages guide the agent through modelling, textures and engine setup.",
+      "limits": "Only the supplied routes are checked, so an unreachable area passes with a warning if no route leads to it. Floors are axis-aligned rectangles and ramps are straight. The scripts make the blockout; detailed models and pixel art are left to the agent.",
+      "requires": "Node.js 18+; Blender for the finished-model clearance check. The skill and viewer are in Chinese; the README is also in English and Japanese.",
+      "status": "First released December 2026, v0.3.0. MIT.",
+      "tested": "December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: both example maps and 17 route cases. Narrow gaps, low beams and bridges, high steps, a 0.4 m hole and walls were blocked at the stated limits; a 1 mm gap in the floor passed. The Godot and Blender steps were not run.",
+      "added": "2026-12-23",
+      "listed": "2026-12-23",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hd-2d-world-builder"
     },
     {
       "id": "heightmap-level-generator",
@@ -6123,6 +6233,34 @@
       "added": "2026-12-05",
       "listed": "2026-12-05",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#creative-skills"
+    },
+    {
+      "id": "css-doodle",
+      "name": "css-doodle",
+      "url": "https://github.com/css-doodle/css-doodle",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Web Component + CSS pattern language",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "CSS",
+        "SVG",
+        "Web Components",
+        "Shaders",
+        "Generative Art"
+      ],
+      "description": "Web component for generative patterns, backgrounds and decorations written as CSS: one set of rules is evaluated for every cell of a grid, with random values, maths, shapes, inline SVG and shader-based painting. A `seed` attribute repeats a pattern exactly. Works from a single script file, without a build step.",
+      "limits": null,
+      "requires": null,
+      "status": "Developed since 2017 and actively released. MPL-2.0: commercial use is allowed, and changes to its own files must stay under the same licence.",
+      "tested": "December 2026 on Windows 10 with Chrome and Firefox: grid and inline SVG patterns drew without network requests, and equal seeds gave equal patterns. Shader painting was not tested.",
+      "added": "2026-12-23",
+      "listed": "2026-12-23",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#css-doodle"
     },
     {
       "id": "delineate",
@@ -11040,6 +11178,37 @@
       "added": "2026-12-17",
       "listed": "2026-12-17",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#research-toolkit"
+    },
+    {
+      "id": "seecode",
+      "name": "SeeCode",
+      "url": "https://github.com/Aryanutkarsh/SeeCode",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + CLI tool + diagram renderer",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "SVG",
+        "Animation",
+        "Isometric",
+        "Diagrams",
+        "Data Visualization"
+      ],
+      "description": "Turns a validated JSON specification into diagrams, charts and isometric drawings as standalone HTML, using its own layout and connector routing. It covers 45 diagram types and imports Mermaid, Graphviz DOT, PlantUML, D2, draw.io, Excalidraw, SQL, CSV and OpenAPI. Specifications with overlapping nodes, missing targets, unknown fields or labels that are too long are rejected with a suggested fix. Also exports SVG, GIF and MP4.",
+      "limits": "A connector label with no clear space is left out of the drawing with only a warning. Brand colours are changed where contrast is too low, and the change is reported. Pages load Google Fonts unless system fonts are set, and carry a watermark that can be turned off.",
+      "requires": "Node.js 20+; Chrome or Edge for GIF and MP4 export from the command line.",
+      "status": "v0.6.5, November 2026. MIT.",
+      "tested": "December 2026 on Windows 10 with Node.js 24: its own tests passed (233, one skipped), and faulty specifications with a shared cell, a missing target, an unknown field and a long label were rejected. SVG, GIF and MP4 export were not run.",
+      "added": "2026-12-23",
+      "listed": "2026-12-23",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#seecode"
     },
     {
       "id": "service-blueprint-brainstorm",

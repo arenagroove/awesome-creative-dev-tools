@@ -614,6 +614,14 @@ Tags: Animation
 Added: 2026-11-29  
 GitHub: <https://github.com/dylantarre/animation-principles>
 
+**Animaxxing Skills** · `Skill collection`  
+GSAP skills for the parts of page animation that tend to break: the state before first paint, exits and page transitions, back and forward navigation, a script that fails to load, reduced motion and cleanup. There are versions for plain HTML sites, Next.js, Astro, SvelteKit, Nuxt, React Router and TanStack Router, alongside framework-free TypeScript recipes for text, scroll, layout and hover effects, and WebGL image effects built on OGL.  
+Limits: Meant to sit on top of the official GSAP Skills, which cover the GSAP API. The style skill carries the author's own art direction.  
+Status: Single maintainer; last updated October 2026. MIT. Browser tests are kept in a separate repository.  
+Tags: TypeScript, WebGL, GSAP, Animation  
+Added: 2026-12-23  
+GitHub: <https://github.com/johnpolacek/animaxxing-skills>
+
 **Aura Clash UI** · `JavaScript library + Web Components`  
 Twelve native Web Components with real-time WebGL2 shader and particle effects inspired by fighting games, distributed as individual ES modules without runtime dependencies or a mandatory build process.  
 Limits: GPU performance and accessibility require testing.  
@@ -1217,6 +1225,16 @@ Tags: Three.js, CAD
 Added: 2026-12-16  
 GitHub: <https://github.com/flatlogic/cadground>
 
+**Claymation** · `Skill + Three.js toolkit + CLI renderer`  
+Builds stop-motion clay scenes in code, without 3D models or image generation: signed-distance shapes are sculpted into meshes with lumps, thumb marks and baked shadow, then posed 12 times a second under a miniature-set light and lens. One scene file can play live on a web page, become a small game, render to stills, MP4, WebP or GIF without a browser, or export as GLB or OBJ.  
+Limits: One visual style. In the author's first evaluation of ten prompts, three results were rated good, five ok and two weak, after several rounds each. Pinned to three.js 0.162, which the example pages load from a CDN.  
+Requires: Node.js 22+ for rendering without a browser, and FFmpeg for video.  
+Status: Single maintainer; first released December 2026, v1.3.0. MIT.  
+Tested: December 2026 on Windows 10 with Chrome and Firefox: two example scenes loaded without errors. Rendering without a browser and model export were not run.  
+Tags: JavaScript, Three.js, Animation, Procedural Generation  
+Added: 2026-12-23  
+GitHub: <https://github.com/fournarin/claymation>
+
 **Cutaway** · `Skill + Three.js toolkit`  
 Agent-guided reconstruction of mechanical reference images as procedural Three.js geometry, with animated disassembly, still-image approval, reference comparisons, and video export.  
 Limits: Does not guarantee accurate image-to-3D conversion.  
@@ -1238,6 +1256,16 @@ Requires: No React required.
 Tags: JavaScript, Three.js, Animation  
 Added: 2026-11-21  
 GitHub: <https://github.com/sloemo01/diorama>
+
+**Factory** · `Skill + Three.js toolkit + simulation engine`  
+Turns a short description of a production line into one offline HTML page: a tilt-shift 3D miniature driven by a seeded discrete event simulation of stations, cycle times, batches, finite buffers, shifts, breakdowns and scrap. Throughput, the named bottleneck and the capacity controls all come from that simulation, which also runs from the command line without the renderer.  
+Limits: Lines are trees that end in one output: no rework loops, splits, changeovers or shared labour, and conveyors do not limit capacity. A single forecast is one random run, so compare several seeds before trusting a small difference or the named bottleneck. A batch larger than the buffer before it stops the line without a warning.  
+Requires: Node.js.  
+Status: Published in October 2026, without tagged releases. MIT.  
+Tested: December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: three lines with known answers came within 1% of the expected output, and the same seed gave identical results. Across 30 seeds one example ranged from 1,915 to 2,097 units a day.  
+Tags: JavaScript, HTML, Three.js, Procedural Generation, Explainers  
+Added: 2026-12-23  
+GitHub: <https://github.com/AirsupHQ/factory-skill>
 
 **GeoLibre** · `Application + Python library + CLI + MCP server + skills`  
 Open-source GIS that runs in the browser, as a Windows, macOS and Linux desktop app, on Android and iOS, and in Jupyter, with MapLibre, Cesium, Mapbox or ArcGIS rendering, over 1,000 in-browser geoprocessing tools, CityJSON city models, 3D Tiles and I3S scene layers, story maps, print layouts, and editable JSON projects with reactive parameter controls. A Python library, an MCP server and two agent skills author projects; a headless CLI renders a project's inline GeoJSON layers (no basemap or rasters) to PNG, SVG, GeoPDF or an atlas, and diffs projects structurally or pixel by pixel.  
@@ -1269,6 +1297,16 @@ Status: On GitHub and PyPI since 15 December 2026 (0.1.3, 16 December). Apache-2
 Tags: Python, Procedural Generation, Games  
 Added: 2026-12-16  
 GitHub: <https://github.com/instruktlabs/greenware>
+
+**HD-2D World Builder** · `Skill + Three.js toolkit + verification scripts`  
+Plans small HD-2D game maps (pixel characters in a 3D world) and turns a JSON description of floors, stairs, bridges and walls into a walkable blockout: an offline Three.js page, a GLB and a Godot project. A checker walks each supplied route and reports blocked passages, low headroom, gaps and steps that are too high. Later stages guide the agent through modelling, textures and engine setup.  
+Limits: Only the supplied routes are checked, so an unreachable area passes with a warning if no route leads to it. Floors are axis-aligned rectangles and ramps are straight. The scripts make the blockout; detailed models and pixel art are left to the agent.  
+Requires: Node.js 18+; Blender for the finished-model clearance check. The skill and viewer are in Chinese; the README is also in English and Japanese.  
+Status: First released December 2026, v0.3.0. MIT.  
+Tested: December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: both example maps and 17 route cases. Narrow gaps, low beams and bridges, high steps, a 0.4 m hole and walls were blocked at the stated limits; a 1 mm gap in the floor passed. The Godot and Blender steps were not run.  
+Tags: JavaScript, Three.js, Blender, Procedural Generation, Games  
+Added: 2026-12-23  
+GitHub: <https://github.com/Return7-T/hd2d-world-builder>
 
 **Heightmap Level Generator** · `Browser application`  
 Generates synthetic terrain in the browser from a seed and parameters with WebGPU compute shaders: hills, mountains, cliffs and rock terraces, hydraulic erosion with virtual pipes plus thermal slumping, rivers and lakes from priority-flood drainage, and grade-limited roads between towns routed with Dijkstra. Previews in 3D with Three.js in four textured biomes and exports 16-bit PNG and .r16 heightmaps sized for Unreal, Unity, Godot or three.js with their import values, a splatmap, a colour map, slope, normal, curvature and flow maps, road, town and water masks, a 16-bit water-level map, a layout JSON of towns, roads, rivers and lakes in metres, and a GLB mesh.  
@@ -1854,6 +1892,14 @@ Status: Imported code, assets, and artistic references may have separate rights 
 Tags: JavaScript, SVG, Canvas, Three.js, Animation, Illustration, Procedural Generation, Generative Art  
 Added: 2026-12-05  
 GitHub: <https://github.com/IshaanKalra2103/creative-skills>
+
+**css-doodle** · `Web Component + CSS pattern language`  
+Web component for generative patterns, backgrounds and decorations written as CSS: one set of rules is evaluated for every cell of a grid, with random values, maths, shapes, inline SVG and shader-based painting. A `seed` attribute repeats a pattern exactly. Works from a single script file, without a build step.  
+Status: Developed since 2017 and actively released. MPL-2.0: commercial use is allowed, and changes to its own files must stay under the same licence.  
+Tested: December 2026 on Windows 10 with Chrome and Firefox: grid and inline SVG patterns drew without network requests, and equal seeds gave equal patterns. Shader painting was not tested.  
+Tags: JavaScript, CSS, SVG, Web Components, Shaders, Generative Art  
+Added: 2026-12-23  
+GitHub: <https://github.com/css-doodle/css-doodle>
 
 **Delineate** · `Skill collection + creative coding examples`  
 Interactive illustration and creative coding experiments with eleven reusable skills and source implementations, including layered SVG, procedural gardens, raymarched glass, WebGL2 optical effects, embroidery, and spring-driven micro-interactions.  
@@ -3334,6 +3380,16 @@ Status: Developed since June 2026 (4.4.0, 17 December 2026). MIT.
 Tags: Python  
 Added: 2026-12-17  
 GitHub: <https://github.com/rrrrrredy/research-toolkit>
+
+**SeeCode** · `Skill + CLI tool + diagram renderer`  
+Turns a validated JSON specification into diagrams, charts and isometric drawings as standalone HTML, using its own layout and connector routing. It covers 45 diagram types and imports Mermaid, Graphviz DOT, PlantUML, D2, draw.io, Excalidraw, SQL, CSV and OpenAPI. Specifications with overlapping nodes, missing targets, unknown fields or labels that are too long are rejected with a suggested fix. Also exports SVG, GIF and MP4.  
+Limits: A connector label with no clear space is left out of the drawing with only a warning. Brand colours are changed where contrast is too low, and the change is reported. Pages load Google Fonts unless system fonts are set, and carry a watermark that can be turned off.  
+Requires: Node.js 20+; Chrome or Edge for GIF and MP4 export from the command line.  
+Status: v0.6.5, November 2026. MIT.  
+Tested: December 2026 on Windows 10 with Node.js 24: its own tests passed (233, one skipped), and faulty specifications with a shared cell, a missing target, an unknown field and a long label were rejected. SVG, GIF and MP4 export were not run.  
+Tags: JavaScript, HTML, SVG, Animation, Isometric, Diagrams, Data Visualization  
+Added: 2026-12-23  
+GitHub: <https://github.com/Aryanutkarsh/SeeCode>
 
 **Service Blueprint Brainstorm** · `Skill + standalone HTML template`  
 Creates interactive service blueprints with service layers, actor filtering, stage inspection, alternative process branches, bottleneck analysis, and inventory mapping. Includes a standalone HTML implementation without CDN dependencies.  

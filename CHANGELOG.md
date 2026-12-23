@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 23 December 2026
 
 - 5 new resources, now 430 in 11 categories: Clipy, Good Rag, microinteractions.dev, motiscope and RallyBench: Trollvei 84. 411 resources carry tags (1,376 in all, from 51).
+- 6 new resources, now 436 in 11 categories: Animaxxing Skills, Claymation, css-doodle, Factory, HD-2D World Builder and SeeCode. 417 resources carry tags (1,407 in all, from 51).
 
 ## 22 December 2026
 

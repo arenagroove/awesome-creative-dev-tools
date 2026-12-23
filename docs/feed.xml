@@ -12,7 +12,21 @@
 <title>Catalogue updated 23 December 2026</title>
 <updated>2026-12-23T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>430 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>436 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#animaxxing-skills</id>
+<title>Animaxxing Skills — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#animaxxing-skills"/>
+<summary>Skill collection. GSAP skills for the parts of page animation that tend to break: the state before first paint, exits and page transitions, back and forward navigation, a script that fails to load, reduced motion and cleanup. There are versions for plain HTML sites, Next.js, Astro, SvelteKit, Nuxt, React Router and TanStack Router, alongside framework-free TypeScript recipes for text, scroll, layout and hover effects, and WebGL image effects built on OGL. Limits: Meant to sit on top of the official GSAP Skills, which cover the GSAP API. The style skill carries the author&#x27;s own art direction. Status: Single maintainer; last updated October 2026. MIT. Browser tests are kept in a separate repository.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#claymation</id>
+<title>Claymation — 3D &amp; Technical Visualization</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#claymation"/>
+<summary>Skill + Three.js toolkit + CLI renderer. Builds stop-motion clay scenes in code, without 3D models or image generation: signed-distance shapes are sculpted into meshes with lumps, thumb marks and baked shadow, then posed 12 times a second under a miniature-set light and lens. One scene file can play live on a web page, become a small game, render to stills, MP4, WebP or GIF without a browser, or export as GLB or OBJ. Limits: One visual style. In the author&#x27;s first evaluation of ten prompts, three results were rated good, five ok and two weak, after several rounds each. Pinned to three.js 0.162, which the example pages load from a CDN. Requires: Node.js 22+ for rendering without a browser, and FFmpeg for video. Status: Single maintainer; first released December 2026, v1.3.0. MIT. Tested: December 2026 on Windows 10 with Chrome and Firefox: two example scenes loaded without errors. Rendering without a browser and model export were not run.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#clipy</id>
@@ -22,11 +36,32 @@
 <summary>Screen recorder + CLI + Claude plugins + open recording format. Turns a screen recording or an existing video into a folder an agent can read: a Markdown file in the open AREC format with the timestamped transcript, plus still images. In its own recordings, clicks, pointer rests, pen marks and highlights decide which stills are kept. The `/watch` plugin does the same for YouTube, Loom and X links and for local files. Recording, transcription and import can run entirely on the computer. Limits: The agent sees stills, not motion, so easing, stutter and brief glitches between them are lost. Imported local files get evenly spaced stills, and choosing moments from speech needs a language model. The CLI&#x27;s source is in a separate repository. Requires: Node.js 18.17+ and FFmpeg for the CLI. On-device transcription downloads about 140 MB once. The hosted service is optional and paid after a trial. Status: Repository public since November 2026; frequent releases. Apache-2.0. Tested: December 2026 on Windows 10 with CLI 0.24.0: a 14-second file with supplied captions was imported without an account and gave a valid AREC file, but its three stills missed a 0.2-second fault that the captions pointed out. Recording and transcription were not tested.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#css-doodle</id>
+<title>css-doodle — Design &amp; Visual Effects</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#css-doodle"/>
+<summary>Web Component + CSS pattern language. Web component for generative patterns, backgrounds and decorations written as CSS: one set of rules is evaluated for every cell of a grid, with random values, maths, shapes, inline SVG and shader-based painting. A `seed` attribute repeats a pattern exactly. Works from a single script file, without a build step. Status: Developed since 2017 and actively released. MPL-2.0: commercial use is allowed, and changes to its own files must stay under the same licence. Tested: December 2026 on Windows 10 with Chrome and Firefox: grid and inline SVG patterns drew without network requests, and equal seeds gave equal patterns. Shader painting was not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#factory</id>
+<title>Factory — 3D &amp; Technical Visualization</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#factory"/>
+<summary>Skill + Three.js toolkit + simulation engine. Turns a short description of a production line into one offline HTML page: a tilt-shift 3D miniature driven by a seeded discrete event simulation of stations, cycle times, batches, finite buffers, shifts, breakdowns and scrap. Throughput, the named bottleneck and the capacity controls all come from that simulation, which also runs from the command line without the renderer. Limits: Lines are trees that end in one output: no rework loops, splits, changeovers or shared labour, and conveyors do not limit capacity. A single forecast is one random run, so compare several seeds before trusting a small difference or the named bottleneck. A batch larger than the buffer before it stops the line without a warning. Requires: Node.js. Status: Published in October 2026, without tagged releases. MIT. Tested: December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: three lines with known answers came within 1% of the expected output, and the same seed gave identical results. Across 30 seeds one example ranged from 1,915 to 2,097 units a day.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#good-rag</id>
 <title>Good Rag — Design &amp; Visual Effects</title>
 <updated>2026-12-23T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#good-rag"/>
 <summary>JavaScript library + browser panel + CLI. Sets left-aligned web paragraphs with even line ends. It chooses the breaks for the whole paragraph, avoids one-word last lines, and adjusts letter and word spacing slightly on each line. Runs from one script tag or as an ES module, without a framework; a local proxy adds a tuning panel to any development site, including WordPress. Limits: Rebuilds the paragraph&#x27;s nodes, so listeners attached directly to links or buttons inside it are lost, copied text contains line breaks, and `textContent` joins words at the breaks. Hyphenates English only and replaces the browser&#x27;s own hyphenation, which gives evener German. Runs on the main thread again at each width change, so it suits selected text more than long pages. Status: On npm since 17 December 2026; early 0.x with frequent releases. MIT. Tested: December 2026 on Windows 10 in Chrome 159 and Firefox 162, with 15 English, German and Spanish paragraphs at six widths: line ends were evener than with the default, `text-wrap: pretty` or `balance`, wording was unchanged, and `restore` returned the original HTML. About 8 to 12 ms per paragraph.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#hd-2d-world-builder</id>
+<title>HD-2D World Builder — 3D &amp; Technical Visualization</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#hd-2d-world-builder"/>
+<summary>Skill + Three.js toolkit + verification scripts. Plans small HD-2D game maps (pixel characters in a 3D world) and turns a JSON description of floors, stairs, bridges and walls into a walkable blockout: an offline Three.js page, a GLB and a Godot project. A checker walks each supplied route and reports blocked passages, low headroom, gaps and steps that are too high. Later stages guide the agent through modelling, textures and engine setup. Limits: Only the supplied routes are checked, so an unreachable area passes with a warning if no route leads to it. Floors are axis-aligned rectangles and ramps are straight. The scripts make the blockout; detailed models and pixel art are left to the agent. Requires: Node.js 18+; Blender for the finished-model clearance check. The skill and viewer are in Chinese; the README is also in English and Japanese. Status: First released December 2026, v0.3.0. MIT. Tested: December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: both example maps and 17 route cases. Narrow gaps, low beams and bridges, high steps, a 0.4 m hole and walls were blocked at the stated limits; a 1 mm gap in the floor passed. The Godot and Blender steps were not run.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#microinteractionsdev</id>
@@ -48,6 +83,13 @@
 <updated>2026-12-23T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#rallybench-trollvei-84"/>
 <summary>WebGPU game + technical reference. One rally stage in the browser with its own renderer and vehicle physics and no game engine, written in TypeScript and WGSL. The car is a single rigid body on four wheels simulated 480 times a second in plain TypeScript, and a run can be replayed exactly from the recorded input. Separate documents explain light, vegetation, rain, road, sound and handling, and each part has its own test page. Limits: A finished game rather than a library; reuse means extracting modules. Desktop only, and the first visit loads about 220 MB. Requires: WebGPU (Chrome or Edge 113+, Safari 26, Firefox 141+ on Windows). Building needs Node.js 22.18+. Status: Published 22 December 2026; made with Claude and directed by one person. Code MIT; assets CC BY 4.0 and CC0. Tested: December 2026 on Windows 10 with Node 24: all 141 physics checks and the track and adaptive-resolution tests passed. The game was not run in a browser.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#seecode</id>
+<title>SeeCode — Research, Learning &amp; Communication</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#seecode"/>
+<summary>Skill + CLI tool + diagram renderer. Turns a validated JSON specification into diagrams, charts and isometric drawings as standalone HTML, using its own layout and connector routing. It covers 45 diagram types and imports Mermaid, Graphviz DOT, PlantUML, D2, draw.io, Excalidraw, SQL, CSV and OpenAPI. Specifications with overlapping nodes, missing targets, unknown fields or labels that are too long are rejected with a suggested fix. Also exports SVG, GIF and MP4. Limits: A connector label with no clear space is left out of the drawing with only a warning. Brand colours are changed where contrast is too low, and the change is reported. Pages load Google Fonts unless system fonts are set, and carry a watermark that can be turned off. Requires: Node.js 20+; Chrome or Edge for GIF and MP4 export from the command line. Status: v0.6.5, November 2026. MIT. Tested: December 2026 on Windows 10 with Node.js 24: its own tests passed (233, one skipped), and faulty specifications with a shared cell, a missing target, an unknown field and a long label were rejected. SVG, GIF and MP4 export were not run.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#bob</id>
@@ -321,47 +363,5 @@
 <updated>2026-12-18T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#weedsjs"/>
 <summary>Three.js procedural vegetation library. Procedural grass, crops, vines, gardens, woodland, moss and lichen for Three.js: 164 catalogue entries in 39 biomes, grown from a seed and functions that describe the terrain. Covers placement and contact on terrain, levels of detail, seasons, wind response from your scene, climbers that follow surfaces, and harvest and regrowth. Geometry and material maps are generated in JavaScript; the geometry API also runs in workers and Node.js. Limits: Its materials are TSL for `WebGPURenderer`, whose WebGL 2 fallback runs them. With the classic `WebGLRenderer` only the geometry API is supported, with your own material. Requires: Three.js r185.1 to r187. Not published on npm; install from GitHub. Status: Published 14 December 2026 with near-daily releases; one author. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#x18n</id>
-<title>x18n — Software Development &amp; Code Quality</title>
-<updated>2026-12-18T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#x18n"/>
-<summary>CLI + language server + editor extensions + skills. Framework-agnostic i18n toolkit and successor to i18n-ally. It detects over 45 frameworks and reads JSON, YAML, PO, Fluent, PHP and other locale formats. It lints missing, unused and invalid keys, placeholder mismatches and stale translations, extracts hard-coded strings, and searches by text. Its CLI gives JSON output for CI and agents, with a language server, VS Code and Zed extensions and three skills. Limits: PHP support is a gettext preset that must be enabled by hand. WordPress functions such as `_e` and `esc_html__`, its language-file layout, and Polylang or ACF strings are not covered without custom configuration. Requires: Optional AI translation needs a model provider or the Vercel AI Gateway. Status: Pre-1.0 (0.2), started October 2026. Install `@x18n/cli`; the npm package `x18n` is unrelated. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#blender-anything</id>
-<title>Blender Anything — 3D &amp; Technical Visualization</title>
-<updated>2026-12-17T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#blender-anything"/>
-<summary>Skill + Python toolkit. Rebuilds real places filmed on a phone as editable Blender scenes at real size. The agent marks points across frames; a NumPy solver places cameras, flat surfaces and points together with a standard error for each, then measurements, phone LiDAR or RealityScan scans set the scale, and a scene kit builds the geometry. Every object is recorded as measured, estimated or guessed, with its error, in an evidence table delivered with the .blend. Limits: Not one-click: the agent marks points and iterates, and a detailed room can take an hour or more. Published accuracy comes from two synthetic test films; the real-footage demo was also corrected by hand. Trees, water, glass and crowds work badly. Requires: Blender 5, FFmpeg and Python 3.10+ with NumPy, SciPy and Pillow. Status: Beta (0.1.0, 16 December 2026), single maintainer. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#everyinfra-seo-skills</id>
-<title>EveryInfra SEO Skills — Software Development &amp; Code Quality</title>
-<updated>2026-12-17T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#everyinfra-seo-skills"/>
-<summary>Skill + Python toolkit. SEO audit skill with 104 standard-library Python scripts: hreflang clusters, head, sitemap and redirect checks, link graphs and backlink import, `llms.txt`, IndexNow, field Core Web Vitals, Search Console and GA4 import, monitoring and a GitHub Action for CI regression gates. Reference material for 18 language markets and workflows for launches, site moves and weekly reports. Limits: Search Console and GA4 need your own Google OAuth setup. The README promotes the maintainer&#x27;s paid search and data API, which the scripts do not require. Requires: Python 3; the one-line installer is a bash script. Status: Developed since September 2026 (0.48.5, 14 December 2026); many commits are automated. Apache-2.0.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#research-toolkit</id>
-<title>Research Toolkit — Research, Learning &amp; Communication</title>
-<updated>2026-12-17T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#research-toolkit"/>
-<summary>Skill + Python toolkit + CLI + plugins. Research and writing workflow in which an agent gathers primary sources and counterevidence and then has independent, non-author reviewers check the result. Local standard-library tools lock reviewed versions by fingerprint, keep a ledger of calculations and flag conflicting figures, units and directions, reuse reviews of unchanged sections, and validate a whole delivery before marking it complete. Routes for deep research, writing from fixed materials and review only. Limits: The default deep route uses three reviewer groups across seven perspectives, which is costly for small tasks. Reviewer contexts come from the host agent or model backends you configure. Requires: Python 3.10+ and a host agent with web search. Status: Developed since June 2026 (4.4.0, 17 December 2026). MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#yanshi</id>
-<title>Yanshi — Design &amp; Visual Effects</title>
-<updated>2026-12-17T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#yanshi"/>
-<summary>Painting engine + MCP server + skills. Headless painting engine in which an agent paints through MCP tools: brush strokes with pressure, layers, blending media and vector tracing, each edit an atom appended to a log so the picture is the fold of that log and a `.yanshi` package rebuilds it elsewhere. One Rust kernel renders natively and as WebAssembly in the browser viewer, with oil, watercolour, pencil, marker, pixel and ink media, 211 brushes, RAW photo development and timelapse output. Skills cover painting, photo styling, vector tracing and font identification. Limits: Tool counts differ between its documents (151 core, 234 with every group). Most commits are automated. The gallery is a showcase, not acceptance evidence. Requires: Prebuilt binaries for macOS, Linux and Windows (an MSI in the nightly); no paid service. An access key is needed only when serving beyond localhost. Status: Developed since September 2026; stable 0.3.2 (31 October 2026) and a nightly build (17 December 2026). MIT; brushes and textures CC0, a lens-data subset CC BY-SA 3.0.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#arachne</id>
-<title>Arachne — 3D &amp; Technical Visualization</title>
-<updated>2026-12-16T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#arachne"/>
-<summary>Desktop application + Rust CLI + built-in agent. Open-source 3D content-creation application in which a person and a coding agent edit the same project: mesh modelling and UV editing, layered PBR painting across texture sets and UDIM tiles, 2D vector and pixel drawing with text layers, keyframe and skeletal animation, and a native path tracer with Open Image Denoise. Agents work through a Rust CLI with offline self-describing schemas, revision-checked writes that refuse to overwrite concurrent edits, JSON receipts, previews and undo, while the workbench shows the changes live. A plugin declared once appears in the interface, the CLI, the built-in agent and MCP clients; an optional bridge runs Blender operators. Imports GLB and OBJ. Limits: The maintainer&#x27;s comparison with Blender MCP is a single run with one model. Most documentation is in Chinese; the README, the manual and part of the docs are in English. Four releases in four days, so it changes quickly. Requires: Windows x64 (unsigned installer or portable zip) or macOS 14+ on Apple Silicon (not notarised); other systems run from source with Node.js 24 and Rust. The built-in agent is off by default and uses an OpenAI-compatible endpoint, which can be local. Status: Early-stage (0.3.0, 15 December 2026), developed since November 2026 by one main author and five contributors. GPL-3.0-only.</summary>
 </entry>
 </feed>

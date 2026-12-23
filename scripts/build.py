@@ -357,10 +357,10 @@ def json_ld_item(e) -> dict:
     return item
 
 
-# Topics: under the heading of a large category, its most used tags, each a link that shows the
+# Topics: under the heading of every category but the smallest, its most used tags, each a link that shows the
 # category's entries with that tag. Tags on nearly every entry of the category narrow nothing, and
 # languages say how a resource is built, not what it is for.
-TOPIC_MIN_ENTRIES = 25
+TOPIC_MIN_ENTRIES = 15
 TOPIC_COUNT = 6
 TOPIC_MAX_SHARE = 0.75
 

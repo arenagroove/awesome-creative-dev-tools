@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 89 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
+> 90 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 425 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 430 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -672,6 +672,23 @@ Physically based render pipeline for the three.js WebGPU renderer with shaders i
 Designs and animates folding paper mechanisms for pop-up cards and books; exports layered SVG cut, fold, and assembly sheets.
 
 **Requires:** Blender 5.0+.
+
+## RallyBench: Trollvei 84
+
+- Type: WebGPU game + technical reference
+- GitHub: https://github.com/matthewthedude/rallybench
+- Tags: TypeScript, WebGPU, Shaders, Physics, Audio, Games
+- Added: 2026-12-23
+
+One rally stage in the browser with its own renderer and vehicle physics and no game engine, written in TypeScript and WGSL. The car is a single rigid body on four wheels simulated 480 times a second in plain TypeScript, and a run can be replayed exactly from the recorded input. Separate documents explain light, vegetation, rain, road, sound and handling, and each part has its own test page.
+
+**Limits:** A finished game rather than a library; reuse means extracting modules. Desktop only, and the first visit loads about 220 MB.
+
+**Requires:** WebGPU (Chrome or Edge 113+, Safari 26, Firefox 141+ on Windows). Building needs Node.js 22.18+.
+
+**Status:** Published 22 December 2026; made with Claude and directed by one person. Code MIT; assets CC BY 4.0 and CC0.
+
+**Tested:** December 2026 on Windows 10 with Node 24: all 141 physics checks and the track and adaptive-resolution tests passed. The game was not run in a browser.
 
 ## runout
 

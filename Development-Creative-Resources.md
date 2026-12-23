@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement."
-updated: "2026-12-22"
+updated: "2026-12-23"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 22 December 2026
+**Last updated:** 23 December 2026
 
 ## Contents
 
@@ -733,6 +733,26 @@ Tags: Shaders, Animation, Procedural Generation, Visual Effects, Games
 Added: 2026-12-01  
 GitHub: <https://github.com/francosae/maneki-vfx>
 
+**microinteractions.dev** · `Interactive reference + component registry + skill`  
+Fourteen studies of small interface interactions, among them hold to confirm, tab indicator, edge-aware tooltip, drag to reorder and resize handle. Each has a live demo with an inspector, its timing, an article, and a written specification of behaviour, accessibility and what to avoid. The source comes as plain CSS and JavaScript custom elements, as a Tailwind version, and as a React component installed through the shadcn CLI. The skill helps an agent copy, adapt or only consult a study.  
+Limits: The plain version is copied from each study's page; only the React version has an installer. The skill reads the studies from the website.  
+Requires: React, Tailwind CSS 4 and shadcn for the installer; nothing for the plain version.  
+Status: First published in October 2026; one maintainer, last commit 12 December 2026. MIT.  
+Tested: December 2026 on Windows 10 in Chrome 159 and Firefox 162: hold to confirm on the live site fired once after a full hold by mouse or Space, and not after an early release or sliding off. The other studies were not tested.  
+Tags: JavaScript, CSS, Web Components, React, Animation, Interface Design  
+Added: 2026-12-23  
+GitHub: <https://github.com/juandinella/microinteractions.dev>
+
+**motiscope** · `Skill collection + Claude plugin + Python CLI`  
+Measures the timing of an animation in a screen recording and hands it to an agent to rebuild in GSAP, CSS, Framer Motion or Lottie. FFmpeg and standard-library Python turn the change between frames into a motion curve, from which it reads holds, move lengths, easing, stagger and loops, and picks the frames worth looking at. The agent identifies what moves; the script supplies when and how fast.  
+Limits: Easing is the nearest of seven standard curves, plus spring and back, so custom curves are approximated. Strong ease-outs read shorter than they are, and very brief jumps are not reported. On Windows the FFmpeg pass for scene cuts and freezes fails without a message.  
+Requires: Python 3 and FFmpeg. A Gemini key is optional, for generated images.  
+Status: Published in July 2026; no commits since 28 July. One maintainer. MIT.  
+Tested: December 2026 on Windows 10 with eight generated clips: linear, ease-out and ease-in-out were identified exactly, custom curves approximately, and move lengths came out 2 to 21 % short. Rebuilding code was not tested.  
+Tags: Python, CSS, GSAP, FFmpeg, Animation, Reference Reconstruction  
+Added: 2026-12-23  
+GitHub: <https://github.com/KumarSashank/motiscope>
+
 **OpenGame** · `Application + skill collection + MCP server`  
 Local agent-assisted browser-game creation and testing environment with editable HTML5/Three.js templates, development handbooks, automated playtesting, and playable HTML exports.  
 Requires: Node.js 22.18+, Git, and Git LFS; some generative asset workflows require external API keys.  
@@ -925,6 +945,16 @@ Browser-native Chrome debugging and automation with computed CSS inspection, net
 Tags: Performance, Debugging  
 Added: 2026-11-26  
 GitHub: <https://github.com/ChromeDevTools/chrome-devtools-mcp>
+
+**Clipy** · `Screen recorder + CLI + Claude plugins + open recording format`  
+Turns a screen recording or an existing video into a folder an agent can read: a Markdown file in the open AREC format with the timestamped transcript, plus still images. In its own recordings, clicks, pointer rests, pen marks and highlights decide which stills are kept. The `/watch` plugin does the same for YouTube, Loom and X links and for local files. Recording, transcription and import can run entirely on the computer.  
+Limits: The agent sees stills, not motion, so easing, stutter and brief glitches between them are lost. Imported local files get evenly spaced stills, and choosing moments from speech needs a language model. The CLI's source is in a separate repository.  
+Requires: Node.js 18.17+ and FFmpeg for the CLI. On-device transcription downloads about 140 MB once. The hosted service is optional and paid after a trial.  
+Status: Repository public since November 2026; frequent releases. Apache-2.0.  
+Tested: December 2026 on Windows 10 with CLI 0.24.0: a 14-second file with supplied captions was imported without an account and gave a valid AREC file, but its three stills missed a 0.2-second fault that the captions pointed out. Recording and transcription were not tested.  
+Tags: FFmpeg, Debugging  
+Added: 2026-12-23  
+GitHub: <https://github.com/clipy-recorder/clipy>
 
 **Design Mode** · `Browser extension + MCP server + CLI`  
 Browser extension for visually editing rendered websites (CSS properties, typography, spacing, layout, text, DOM elements and CSS custom-property design tokens), then handing the changes to a coding agent as selector-level old and new values through Markdown, CSS, SCSS, Tailwind or JSX exports, or MCP tools.  
@@ -1441,6 +1471,16 @@ Tags: SVG, Blender, Animation
 Added: 2026-11-21  
 GitHub: <https://github.com/Liatach/Pop-UpPro>
 
+**RallyBench: Trollvei 84** · `WebGPU game + technical reference`  
+One rally stage in the browser with its own renderer and vehicle physics and no game engine, written in TypeScript and WGSL. The car is a single rigid body on four wheels simulated 480 times a second in plain TypeScript, and a run can be replayed exactly from the recorded input. Separate documents explain light, vegetation, rain, road, sound and handling, and each part has its own test page.  
+Limits: A finished game rather than a library; reuse means extracting modules. Desktop only, and the first visit loads about 220 MB.  
+Requires: WebGPU (Chrome or Edge 113+, Safari 26, Firefox 141+ on Windows). Building needs Node.js 22.18+.  
+Status: Published 22 December 2026; made with Claude and directed by one person. Code MIT; assets CC BY 4.0 and CC0.  
+Tested: December 2026 on Windows 10 with Node 24: all 141 physics checks and the track and adaptive-resolution tests passed. The game was not run in a browser.  
+Tags: TypeScript, WebGPU, Shaders, Physics, Audio, Games  
+Added: 2026-12-23  
+GitHub: <https://github.com/matthewthedude/rallybench>
+
 **runout** · `Python library + CLI`  
 Geometry verification for mechanical assemblies using NVIDIA Warp, including clearance, collisions, overlap volumes, continuous disassembly checks, rigid-body poses, and wall thickness.  
 Limits: Does not establish structural or physical accuracy.  
@@ -1868,6 +1908,15 @@ Limits: Rendering performance and suitability for specific projects require test
 Tags: WebGL, Shaders, Procedural Generation, Visual Effects  
 Added: 2026-12-03  
 GitHub: <https://github.com/gokayfem/glsl-studies>
+
+**Good Rag** · `JavaScript library + browser panel + CLI`  
+Sets left-aligned web paragraphs with even line ends. It chooses the breaks for the whole paragraph, avoids one-word last lines, and adjusts letter and word spacing slightly on each line. Runs from one script tag or as an ES module, without a framework; a local proxy adds a tuning panel to any development site, including WordPress.  
+Limits: Rebuilds the paragraph's nodes, so listeners attached directly to links or buttons inside it are lost, copied text contains line breaks, and `textContent` joins words at the breaks. Hyphenates English only and replaces the browser's own hyphenation, which gives evener German. Runs on the main thread again at each width change, so it suits selected text more than long pages.  
+Status: On npm since 17 December 2026; early 0.x with frequent releases. MIT.  
+Tested: December 2026 on Windows 10 in Chrome 159 and Firefox 162, with 15 English, German and Spanish paragraphs at six widths: line ends were evener than with the default, `text-wrap: pretty` or `balance`, wording was unchanged, and `restore` returned the original HTML. About 8 to 12 ms per paragraph.  
+Tags: JavaScript, Typography  
+Added: 2026-12-23  
+GitHub: <https://github.com/jeanxcrj/good-rag>
 
 **Google Fonts MCP** · `MCP server + skill + Python CLI`  
 Typography research toolkit with categorized Google Fonts, font pairings, modular type scales, browsable examples, and CSS custom property generation.  

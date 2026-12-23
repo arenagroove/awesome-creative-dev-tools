@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 69 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 70 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 425 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 430 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -189,6 +189,21 @@ Reusable image-transition shaders with configurable parameters, an interactive g
 Collection of over 450 procedural shader studies with GLSL source and rendered previews, covering terrain, water, atmospheric optics, volumetric effects, textiles, minerals, vegetation, and materials. Complements Shader Skills as a source of reusable implementations.
 
 **Limits:** Rendering performance and suitability for specific projects require testing.
+
+## Good Rag
+
+- Type: JavaScript library + browser panel + CLI
+- GitHub: https://github.com/jeanxcrj/good-rag
+- Tags: JavaScript, Typography
+- Added: 2026-12-23
+
+Sets left-aligned web paragraphs with even line ends. It chooses the breaks for the whole paragraph, avoids one-word last lines, and adjusts letter and word spacing slightly on each line. Runs from one script tag or as an ES module, without a framework; a local proxy adds a tuning panel to any development site, including WordPress.
+
+**Limits:** Rebuilds the paragraph's nodes, so listeners attached directly to links or buttons inside it are lost, copied text contains line breaks, and `textContent` joins words at the breaks. Hyphenates English only and replaces the browser's own hyphenation, which gives evener German. Runs on the main thread again at each width change, so it suits selected text more than long pages.
+
+**Status:** On npm since 17 December 2026; early 0.x with frequent releases. MIT.
+
+**Tested:** December 2026 on Windows 10 in Chrome 159 and Firefox 162, with 15 English, German and Spanish paragraphs at six widths: line ends were evener than with the default, `text-wrap: pretty` or `balance`, wording was unchanged, and `restore` returned the original HTML. About 8 to 12 ms per paragraph.
 
 ## Google Fonts MCP
 

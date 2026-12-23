@@ -1,8 +1,8 @@
 # Browser Inspection & Automation
 
-> 18 browser inspection & automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Design Mode and more.
+> 19 browser inspection & automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Clipy and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 425 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 430 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -64,6 +64,23 @@ Chrome DevTools Protocol automation with reusable Python interaction helpers and
 - Added: 2026-11-26
 
 Browser-native Chrome debugging and automation with computed CSS inspection, network and console diagnostics, performance tracing, request mocking, and screenshots; complements Firefox MCP and Playwright MCP.
+
+## Clipy
+
+- Type: Screen recorder + CLI + Claude plugins + open recording format
+- GitHub: https://github.com/clipy-recorder/clipy
+- Tags: FFmpeg, Debugging
+- Added: 2026-12-23
+
+Turns a screen recording or an existing video into a folder an agent can read: a Markdown file in the open AREC format with the timestamped transcript, plus still images. In its own recordings, clicks, pointer rests, pen marks and highlights decide which stills are kept. The `/watch` plugin does the same for YouTube, Loom and X links and for local files. Recording, transcription and import can run entirely on the computer.
+
+**Limits:** The agent sees stills, not motion, so easing, stutter and brief glitches between them are lost. Imported local files get evenly spaced stills, and choosing moments from speech needs a language model. The CLI's source is in a separate repository.
+
+**Requires:** Node.js 18.17+ and FFmpeg for the CLI. On-device transcription downloads about 140 MB once. The hosted service is optional and paid after a trial.
+
+**Status:** Repository public since November 2026; frequent releases. Apache-2.0.
+
+**Tested:** December 2026 on Windows 10 with CLI 0.24.0: a 14-second file with supplied captions was imported without an account and gave a valid AREC file, but its three stills missed a 0.2-second fault that the captions pointed out. Recording and transcription were not tested.
 
 ## Design Mode
 

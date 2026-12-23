@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 425,
+    "resources": 430,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -46,22 +46,22 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 39
+      "count": 41
     },
     {
       "id": "browser-inspection--automation",
       "name": "Browser Inspection & Automation",
-      "count": 18
+      "count": 19
     },
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 89
+      "count": 90
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 69
+      "count": 70
     },
     {
       "id": "software-development--code-quality",
@@ -2419,6 +2419,65 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#maneki-vfx"
     },
     {
+      "id": "microinteractionsdev",
+      "name": "microinteractions.dev",
+      "url": "https://github.com/juandinella/microinteractions.dev",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Interactive reference + component registry + skill",
+      "facets": [
+        "Skill",
+        "Reference"
+      ],
+      "tags": [
+        "JavaScript",
+        "CSS",
+        "Web Components",
+        "React",
+        "Animation",
+        "Interface Design"
+      ],
+      "description": "Fourteen studies of small interface interactions, among them hold to confirm, tab indicator, edge-aware tooltip, drag to reorder and resize handle. Each has a live demo with an inspector, its timing, an article, and a written specification of behaviour, accessibility and what to avoid. The source comes as plain CSS and JavaScript custom elements, as a Tailwind version, and as a React component installed through the shadcn CLI. The skill helps an agent copy, adapt or only consult a study.",
+      "limits": "The plain version is copied from each study's page; only the React version has an installer. The skill reads the studies from the website.",
+      "requires": "React, Tailwind CSS 4 and shadcn for the installer; nothing for the plain version.",
+      "status": "First published in October 2026; one maintainer, last commit 12 December 2026. MIT.",
+      "tested": "December 2026 on Windows 10 in Chrome 159 and Firefox 162: hold to confirm on the live site fired once after a full hold by mouse or Space, and not after an early release or sliding off. The other studies were not tested.",
+      "added": "2026-12-23",
+      "listed": "2026-12-23",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#microinteractionsdev"
+    },
+    {
+      "id": "motiscope",
+      "name": "motiscope",
+      "url": "https://github.com/KumarSashank/motiscope",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill collection + Claude plugin + Python CLI",
+      "facets": [
+        "Skill collection",
+        "CLI",
+        "Plugin"
+      ],
+      "tags": [
+        "Python",
+        "CSS",
+        "GSAP",
+        "FFmpeg",
+        "Animation",
+        "Reference Reconstruction"
+      ],
+      "description": "Measures the timing of an animation in a screen recording and hands it to an agent to rebuild in GSAP, CSS, Framer Motion or Lottie. FFmpeg and standard-library Python turn the change between frames into a motion curve, from which it reads holds, move lengths, easing, stagger and loops, and picks the frames worth looking at. The agent identifies what moves; the script supplies when and how fast.",
+      "limits": "Easing is the nearest of seven standard curves, plus spring and back, so custom curves are approximated. Strong ease-outs read shorter than they are, and very brief jumps are not reported. On Windows the FFmpeg pass for scene cuts and freezes fails without a message.",
+      "requires": "Python 3 and FFmpeg. A Gemini key is optional, for generated images.",
+      "status": "Published in July 2026; no commits since 28 July. One maintainer. MIT.",
+      "tested": "December 2026 on Windows 10 with eight generated clips: linear, ease-out and ease-in-out were identified exactly, custom curves approximately, and move lengths came out 2 to 21 % short. Rebuilding code was not tested.",
+      "added": "2026-12-23",
+      "listed": "2026-12-23",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motiscope"
+    },
+    {
       "id": "opengame",
       "name": "OpenGame",
       "url": "https://github.com/nexu-io/opengame",
@@ -3086,6 +3145,31 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#chrome-devtools-mcp"
+    },
+    {
+      "id": "clipy",
+      "name": "Clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "Screen recorder + CLI + Claude plugins + open recording format",
+      "facets": [
+        "CLI",
+        "Plugin"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Debugging"
+      ],
+      "description": "Turns a screen recording or an existing video into a folder an agent can read: a Markdown file in the open AREC format with the timestamped transcript, plus still images. In its own recordings, clicks, pointer rests, pen marks and highlights decide which stills are kept. The `/watch` plugin does the same for YouTube, Loom and X links and for local files. Recording, transcription and import can run entirely on the computer.",
+      "limits": "The agent sees stills, not motion, so easing, stutter and brief glitches between them are lost. Imported local files get evenly spaced stills, and choosing moments from speech needs a language model. The CLI's source is in a separate repository.",
+      "requires": "Node.js 18.17+ and FFmpeg for the CLI. On-device transcription downloads about 140 MB once. The hosted service is optional and paid after a trial.",
+      "status": "Repository public since November 2026; frequent releases. Apache-2.0.",
+      "tested": "December 2026 on Windows 10 with CLI 0.24.0: a 14-second file with supplied captions was imported without an account and gave a valid AREC file, but its three stills missed a 0.2-second fault that the captions pointed out. Recording and transcription were not tested.",
+      "added": "2026-12-23",
+      "listed": "2026-12-23",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#clipy"
     },
     {
       "id": "design-mode",
@@ -4783,6 +4867,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pop-up-pro"
     },
     {
+      "id": "rallybench-trollvei-84",
+      "name": "RallyBench: Trollvei 84",
+      "url": "https://github.com/matthewthedude/rallybench",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "WebGPU game + technical reference",
+      "facets": [
+        "Reference"
+      ],
+      "tags": [
+        "TypeScript",
+        "WebGPU",
+        "Shaders",
+        "Physics",
+        "Audio",
+        "Games"
+      ],
+      "description": "One rally stage in the browser with its own renderer and vehicle physics and no game engine, written in TypeScript and WGSL. The car is a single rigid body on four wheels simulated 480 times a second in plain TypeScript, and a run can be replayed exactly from the recorded input. Separate documents explain light, vegetation, rain, road, sound and handling, and each part has its own test page.",
+      "limits": "A finished game rather than a library; reuse means extracting modules. Desktop only, and the first visit loads about 220 MB.",
+      "requires": "WebGPU (Chrome or Edge 113+, Safari 26, Firefox 141+ on Windows). Building needs Node.js 22.18+.",
+      "status": "Published 22 December 2026; made with Claude and directed by one person. Code MIT; assets CC BY 4.0 and CC0.",
+      "tested": "December 2026 on Windows 10 with Node 24: all 141 physics checks and the track and adaptive-resolution tests passed. The game was not run in a browser.",
+      "added": "2026-12-23",
+      "listed": "2026-12-23",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#rallybench-trollvei-84"
+    },
+    {
       "id": "runout",
       "name": "runout",
       "url": "https://github.com/Axial-Compute/runout",
@@ -6205,6 +6317,31 @@
       "added": "2026-12-03",
       "listed": "2026-12-03",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#glsl-studies"
+    },
+    {
+      "id": "good-rag",
+      "name": "Good Rag",
+      "url": "https://github.com/jeanxcrj/good-rag",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "JavaScript library + browser panel + CLI",
+      "facets": [
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Typography"
+      ],
+      "description": "Sets left-aligned web paragraphs with even line ends. It chooses the breaks for the whole paragraph, avoids one-word last lines, and adjusts letter and word spacing slightly on each line. Runs from one script tag or as an ES module, without a framework; a local proxy adds a tuning panel to any development site, including WordPress.",
+      "limits": "Rebuilds the paragraph's nodes, so listeners attached directly to links or buttons inside it are lost, copied text contains line breaks, and `textContent` joins words at the breaks. Hyphenates English only and replaces the browser's own hyphenation, which gives evener German. Runs on the main thread again at each width change, so it suits selected text more than long pages.",
+      "requires": null,
+      "status": "On npm since 17 December 2026; early 0.x with frequent releases. MIT.",
+      "tested": "December 2026 on Windows 10 in Chrome 159 and Firefox 162, with 15 English, German and Spanish paragraphs at six widths: line ends were evener than with the default, `text-wrap: pretty` or `balance`, wording was unchanged, and `restore` returned the original HTML. About 8 to 12 ms per paragraph.",
+      "added": "2026-12-23",
+      "listed": "2026-12-23",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#good-rag"
     },
     {
       "id": "google-fonts-mcp",

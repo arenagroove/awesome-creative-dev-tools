@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 23 December 2026
+
+- 5 new resources, now 430 in 11 categories: Clipy, Good Rag, microinteractions.dev, motiscope and RallyBench: Trollvei 84. 411 resources carry tags (1,376 in all, from 51).
+
 ## 22 December 2026
 
 - 4 new resources, now 418 in 11 categories: Bob, Iris, Navara and svg2lottie. 399 resources carry tags (1,327 in all, from 51).

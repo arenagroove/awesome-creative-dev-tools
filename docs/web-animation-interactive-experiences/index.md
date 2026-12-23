@@ -1,8 +1,8 @@
 # Web Animation & Interactive Experiences
 
-> 39 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Aura Clash UI, Awesome Gamedev Agent Skills, CharAI and more.
+> 41 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Aura Clash UI, Awesome Gamedev Agent Skills, CharAI and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 425 resources, updated 2026-12-22. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 430 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -232,6 +232,40 @@ Procedural visual-effects toolkit for Godot with JSON-defined effect layers, tim
 **Limits:** Effects are not directly portable to Three.js.
 
 **Requires:** Godot 4.7+, a GPU, and a POSIX-compatible shell.
+
+## microinteractions.dev
+
+- Type: Interactive reference + component registry + skill
+- GitHub: https://github.com/juandinella/microinteractions.dev
+- Tags: JavaScript, CSS, Web Components, React, Animation, Interface Design
+- Added: 2026-12-23
+
+Fourteen studies of small interface interactions, among them hold to confirm, tab indicator, edge-aware tooltip, drag to reorder and resize handle. Each has a live demo with an inspector, its timing, an article, and a written specification of behaviour, accessibility and what to avoid. The source comes as plain CSS and JavaScript custom elements, as a Tailwind version, and as a React component installed through the shadcn CLI. The skill helps an agent copy, adapt or only consult a study.
+
+**Limits:** The plain version is copied from each study's page; only the React version has an installer. The skill reads the studies from the website.
+
+**Requires:** React, Tailwind CSS 4 and shadcn for the installer; nothing for the plain version.
+
+**Status:** First published in October 2026; one maintainer, last commit 12 December 2026. MIT.
+
+**Tested:** December 2026 on Windows 10 in Chrome 159 and Firefox 162: hold to confirm on the live site fired once after a full hold by mouse or Space, and not after an early release or sliding off. The other studies were not tested.
+
+## motiscope
+
+- Type: Skill collection + Claude plugin + Python CLI
+- GitHub: https://github.com/KumarSashank/motiscope
+- Tags: Python, CSS, GSAP, FFmpeg, Animation, Reference Reconstruction
+- Added: 2026-12-23
+
+Measures the timing of an animation in a screen recording and hands it to an agent to rebuild in GSAP, CSS, Framer Motion or Lottie. FFmpeg and standard-library Python turn the change between frames into a motion curve, from which it reads holds, move lengths, easing, stagger and loops, and picks the frames worth looking at. The agent identifies what moves; the script supplies when and how fast.
+
+**Limits:** Easing is the nearest of seven standard curves, plus spring and back, so custom curves are approximated. Strong ease-outs read shorter than they are, and very brief jumps are not reported. On Windows the FFmpeg pass for scene cuts and freezes fails without a message.
+
+**Requires:** Python 3 and FFmpeg. A Gemini key is optional, for generated images.
+
+**Status:** Published in July 2026; no commits since 28 July. One maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10 with eight generated clips: linear, ease-out and ease-in-out were identified exactly, custom curves approximately, and move lengths came out 2 to 21 % short. Rebuilding code was not tested.
 
 ## OpenGame
 

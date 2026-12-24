@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 456,
+    "resources": 455,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -61,7 +61,7 @@
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 74
+      "count": 73
     },
     {
       "id": "software-development--code-quality",
@@ -4249,10 +4249,10 @@
         "Shaders"
       ],
       "description": "Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code.",
-      "limits": null,
+      "limits": "On WebGPU, stepped lines can show in shallow water near the shore; WebGL 2 draws it cleanly.",
       "requires": "Three.js r187 or later. Not on npm yet; build it from the repository.",
       "status": "Version 0.1 preview, published 16 December 2026. MIT.",
-      "tested": "December 2026 in Chrome on Windows 10 with integrated graphics: the same scene looked alike on both renderers and ran at 57 fps or more at 1080p.",
+      "tested": "December 2026 in Chrome on Windows 10 with integrated graphics: a new cove with a pier and boat ran at 60 fps at 720p on both renderers. WebGL looked clean; WebGPU showed the stepped lines, also with the README's own island.",
       "added": "2026-12-24",
       "listed": "2026-12-24",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cozywater"
@@ -5130,7 +5130,7 @@
       "limits": "One format: a cube-shaped island with a scene on top and something set into each of its four sides.",
       "requires": "Node.js 20.12+ and Chrome or Edge with WebGPU; the optional desktop app needs Rust.",
       "status": "Published 22 December 2026 by a single maintainer. MIT.",
-      "tested": "December 2026 on Windows 10 with integrated graphics: both example worlds ran at 63 to 161 fps at 1080p. No new world was built.",
+      "tested": "December 2026 on Windows 10 with integrated graphics: a new windmill world was built and ran at 86 fps at 1080p; the two example worlds ran at 63 to 161 fps.",
       "added": "2026-12-24",
       "listed": "2026-12-24",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-worlds"
@@ -5655,7 +5655,7 @@
       "limits": "Needs opaque colour and depth, so transparent layers are composited separately. Small bright sources can shimmer.",
       "requires": "Three.js r187, a perspective camera and `WebGPURenderer` (WebGPU or its WebGL 2 fallback).",
       "status": "Version 0.1, published 18 December 2026 by a single maintainer. MIT.",
-      "tested": "December 2026 in Chrome on Windows 10 with integrated graphics: the demo ran at 51 fps at 1080p with the effect and 98 without.",
+      "tested": "December 2026 in Chrome on Windows 10 with integrated graphics: in a new scene at 720p it gave cleaner edges and truer highlights than Three.js's own depth of field, at 24 fps in full resolution and 60 in half.",
       "added": "2026-12-24",
       "listed": "2026-12-24",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#three-cinematic-dof"
@@ -7991,33 +7991,6 @@
       "added": "2026-12-05",
       "listed": "2026-12-05",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#texturecraft"
-    },
-    {
-      "id": "tsubunova",
-      "name": "TsubuNova",
-      "url": "https://github.com/HarukiExplorer/tsubunova",
-      "kind": "resource",
-      "category": "Design & Visual Effects",
-      "category_id": "design--visual-effects",
-      "type": "Local browser VFX editor + MCP server",
-      "facets": [
-        "MCP server",
-        "Application"
-      ],
-      "tags": [
-        "WebGL",
-        "Shaders",
-        "Visual Effects",
-        "Games"
-      ],
-      "description": "Editor for 3D game effects that runs offline in the browser: layer particles, ribbons and animated shaders, start from 256 parts or 88 combinations, time them on a timeline, and playtest them as skills. Exports to Unreal Engine, Unity and Godot, or as a transparent PNG sprite sheet. A local MCP server lets a coding agent create, preview and export effects.",
-      "limits": "The optional AI requests use your own provider key and may cost money; optional sound generation needs a separate model under its own licence.",
-      "requires": "A browser with WebGL 2. Windows x64 download, or Node.js 22.15+ on other systems.",
-      "status": "Published 15 December 2026 with frequent releases. MIT; the bundled sound recordings are CC0.",
-      "tested": "December 2026 on Windows 10: the editor ran in Chrome and one effect exported to packages for all three engines, which were not opened in the engines.",
-      "added": "2026-12-24",
-      "listed": "2026-12-24",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tsubunova"
     },
     {
       "id": "typography-skills",

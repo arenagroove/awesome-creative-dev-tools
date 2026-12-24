@@ -2,7 +2,7 @@
 
 > 21 browser inspection & automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Browser Sense, Chrome DevTools MCP and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 456 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 455 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 

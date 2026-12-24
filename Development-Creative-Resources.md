@@ -1305,9 +1305,10 @@ GitHub: <https://github.com/fournarin/claymation>
 
 **Cozywater** · `Three.js water library`  
 Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code.  
+Limits: On WebGPU, stepped lines can show in shallow water near the shore; WebGL 2 draws it cleanly.  
 Requires: Three.js r187 or later. Not on npm yet; build it from the repository.  
 Status: Version 0.1 preview, published 16 December 2026. MIT.  
-Tested: December 2026 in Chrome on Windows 10 with integrated graphics: the same scene looked alike on both renderers and ran at 57 fps or more at 1080p.  
+Tested: December 2026 in Chrome on Windows 10 with integrated graphics: a new cove with a pier and boat ran at 60 fps at 720p on both renderers. WebGL looked clean; WebGPU showed the stepped lines, also with the README's own island.  
 Tags: TypeScript, Three.js, WebGL, WebGPU, Shaders  
 Added: 2026-12-24  
 GitHub: <https://github.com/LeanEntropy/cozywater>
@@ -1567,7 +1568,7 @@ Builds small floating worlds in Three.js on WebGPU, cel-shaded or in pixel art. 
 Limits: One format: a cube-shaped island with a scene on top and something set into each of its four sides.  
 Requires: Node.js 20.12+ and Chrome or Edge with WebGPU; the optional desktop app needs Rust.  
 Status: Published 22 December 2026 by a single maintainer. MIT.  
-Tested: December 2026 on Windows 10 with integrated graphics: both example worlds ran at 63 to 161 fps at 1080p. No new world was built.  
+Tested: December 2026 on Windows 10 with integrated graphics: a new windmill world was built and ran at 86 fps at 1080p; the two example worlds ran at 63 to 161 fps.  
 Tags: JavaScript, Three.js, WebGPU, Procedural Generation, Pixel Art  
 Added: 2026-12-24  
 GitHub: <https://github.com/aimrdy/pixel-worlds>
@@ -1732,7 +1733,7 @@ Depth of field for Three.js with photographic controls: focus distance, focal le
 Limits: Needs opaque colour and depth, so transparent layers are composited separately. Small bright sources can shimmer.  
 Requires: Three.js r187, a perspective camera and `WebGPURenderer` (WebGPU or its WebGL 2 fallback).  
 Status: Version 0.1, published 18 December 2026 by a single maintainer. MIT.  
-Tested: December 2026 in Chrome on Windows 10 with integrated graphics: the demo ran at 51 fps at 1080p with the effect and 98 without.  
+Tested: December 2026 in Chrome on Windows 10 with integrated graphics: in a new scene at 720p it gave cleaner edges and truer highlights than Three.js's own depth of field, at 24 fps in full resolution and 60 in half.  
 Tags: JavaScript, Three.js, WebGPU, Shaders, Visual Effects  
 Added: 2026-12-24  
 GitHub: <https://github.com/kajukabla/three-cinematic-dof>
@@ -2423,16 +2424,6 @@ Requires: Release packages are published for Windows, macOS, Linux, and FreeBSD,
 Tags: Procedural Generation  
 Added: 2026-12-05  
 GitHub: <https://github.com/storytold/texturecraft>
-
-**TsubuNova** · `Local browser VFX editor + MCP server`  
-Editor for 3D game effects that runs offline in the browser: layer particles, ribbons and animated shaders, start from 256 parts or 88 combinations, time them on a timeline, and playtest them as skills. Exports to Unreal Engine, Unity and Godot, or as a transparent PNG sprite sheet. A local MCP server lets a coding agent create, preview and export effects.  
-Limits: The optional AI requests use your own provider key and may cost money; optional sound generation needs a separate model under its own licence.  
-Requires: A browser with WebGL 2. Windows x64 download, or Node.js 22.15+ on other systems.  
-Status: Published 15 December 2026 with frequent releases. MIT; the bundled sound recordings are CC0.  
-Tested: December 2026 on Windows 10: the editor ran in Chrome and one effect exported to packages for all three engines, which were not opened in the engines.  
-Tags: WebGL, Shaders, Visual Effects, Games  
-Added: 2026-12-24  
-GitHub: <https://github.com/HarukiExplorer/tsubunova>
 
 **Typography Skills** · `Skill collection + technical references`  
 Focused typography guidance derived from established typography books, covering microtypography, editorial composition, layout systems, variable fonts, multilingual typesetting, accessibility, design tokens, critique, and font-loading performance.  

@@ -12,7 +12,7 @@
 <title>Catalogue updated 24 December 2026</title>
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>456 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>455 resources in 11 categories, plus 16 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#agent-strace</id>
@@ -40,7 +40,7 @@
 <title>Cozywater — 3D &amp; Technical Visualization</title>
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cozywater"/>
-<summary>Three.js water library. Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code. Requires: Three.js r187 or later. Not on npm yet; build it from the repository. Status: Version 0.1 preview, published 16 December 2026. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: the same scene looked alike on both renderers and ran at 57 fps or more at 1080p.</summary>
+<summary>Three.js water library. Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code. Limits: On WebGPU, stepped lines can show in shallow water near the shore; WebGL 2 draws it cleanly. Requires: Three.js r187 or later. Not on npm yet; build it from the repository. Status: Version 0.1 preview, published 16 December 2026. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: a new cove with a pier and boat ran at 60 fps at 720p on both renderers. WebGL looked clean; WebGPU showed the stepped lines, also with the README&#x27;s own island.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#difftape</id>
@@ -82,7 +82,7 @@
 <title>Pixel Worlds — 3D &amp; Technical Visualization</title>
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-worlds"/>
-<summary>Skill + Three.js WebGPU kit. Builds small floating worlds in Three.js on WebGPU, cel-shaded or in pixel art. The skill supplies the engine code, a project script, two finished worlds (a lighthouse and a garden) and tools that check composition, flicker and timed events. Limits: One format: a cube-shaped island with a scene on top and something set into each of its four sides. Requires: Node.js 20.12+ and Chrome or Edge with WebGPU; the optional desktop app needs Rust. Status: Published 22 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 with integrated graphics: both example worlds ran at 63 to 161 fps at 1080p. No new world was built.</summary>
+<summary>Skill + Three.js WebGPU kit. Builds small floating worlds in Three.js on WebGPU, cel-shaded or in pixel art. The skill supplies the engine code, a project script, two finished worlds (a lighthouse and a garden) and tools that check composition, flicker and timed events. Limits: One format: a cube-shaped island with a scene on top and something set into each of its four sides. Requires: Node.js 20.12+ and Chrome or Edge with WebGPU; the optional desktop app needs Rust. Status: Published 22 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 with integrated graphics: a new windmill world was built and ran at 86 fps at 1080p; the two example worlds ran at 63 to 161 fps.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#reverse-api-engineer</id>
@@ -103,14 +103,7 @@
 <title>three-cinematic-dof — 3D &amp; Technical Visualization</title>
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#three-cinematic-dof"/>
-<summary>Three.js library. Depth of field for Three.js with photographic controls: focus distance, focal length, aperture, blade count and curvature, and anamorphic squeeze. Highlights take the shape of the aperture, and focus can be pulled without rebuilding the pipeline. A separate module lowers the resolution to hold a target frame rate. Limits: Needs opaque colour and depth, so transparent layers are composited separately. Small bright sources can shimmer. Requires: Three.js r187, a perspective camera and `WebGPURenderer` (WebGPU or its WebGL 2 fallback). Status: Version 0.1, published 18 December 2026 by a single maintainer. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: the demo ran at 51 fps at 1080p with the effect and 98 without.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tsubunova</id>
-<title>TsubuNova — Design &amp; Visual Effects</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tsubunova"/>
-<summary>Local browser VFX editor + MCP server. Editor for 3D game effects that runs offline in the browser: layer particles, ribbons and animated shaders, start from 256 parts or 88 combinations, time them on a timeline, and playtest them as skills. Exports to Unreal Engine, Unity and Godot, or as a transparent PNG sprite sheet. A local MCP server lets a coding agent create, preview and export effects. Limits: The optional AI requests use your own provider key and may cost money; optional sound generation needs a separate model under its own licence. Requires: A browser with WebGL 2. Windows x64 download, or Node.js 22.15+ on other systems. Status: Published 15 December 2026 with frequent releases. MIT; the bundled sound recordings are CC0. Tested: December 2026 on Windows 10: the editor ran in Chrome and one effect exported to packages for all three engines, which were not opened in the engines.</summary>
+<summary>Three.js library. Depth of field for Three.js with photographic controls: focus distance, focal length, aperture, blade count and curvature, and anamorphic squeeze. Highlights take the shape of the aperture, and focus can be pulled without rebuilding the pipeline. A separate module lowers the resolution to hold a target frame rate. Limits: Needs opaque colour and depth, so transparent layers are composited separately. Small bright sources can shimmer. Requires: Three.js r187, a perspective camera and `WebGPURenderer` (WebGPU or its WebGL 2 fallback). Status: Version 0.1, published 18 December 2026 by a single maintainer. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: in a new scene at 720p it gave cleaner edges and truer highlights than Three.js&#x27;s own depth of field, at 24 fps in full resolution and 60 in half.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-agent-skills</id>
@@ -363,5 +356,12 @@
 <updated>2026-12-20T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#mote"/>
 <summary>WebGPU rendering engine + live demo. Research engine in TypeScript and hand-written WGSL that draws a whole planet as Gaussian splats generated on the GPU from a density field, with no capture or training: 29 levels of detail from orbit down to millimetre grit, splats that blend from parent to child without pops or cracks, brick creation, culling and drawing decided in compute shaders, a 64-bit atomic depth test instead of sorting, per-pixel sun shadows, sky light and bounce light, an atmosphere with a day cycle, temporal anti-aliasing and an upscaler derived from FSR 2. A check script compiles every shader in Chrome and compares frames pixel by pixel with ray-marched references, and a dated log records measurements and decisions. Limits: Terrain only: buildings, trees, water and characters are not built yet. A demo engine rather than a packaged library. Frame times in the documentation are the maintainer&#x27;s measurements. Requires: Desktop Chrome or Edge 157+ and a GPU with WebGPU 64-bit atomics, subgroups and 25 KB of workgroup memory; Firefox, Safari and phones cannot run it. Status: Published 19 December 2026 by one maintainer (0.1.0), with one outside contribution. MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pdd-kit</id>
+<title>PDD Kit — Software Development &amp; Code Quality</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pdd-kit"/>
+<summary>Skill collection + CLI + agent plugins. Proof-driven development from Microsoft Research and GitHub Next. The agent asks plain-language questions to settle what a function should do, writes that as a formal spec next to the code, proves the code against it, and adds the proof check to CI. Backends: Lean, Verus for Rust, LemmaScript for TypeScript, and Pulse for C and C#; protocols and state machines get a TLA+ model tied to the code by tests. Mutation and differential checks test whether the spec itself is too strict or too loose. Reports mark each property as proven, tested or trusted. Limits: A proof covers only what the spec states. Languages without a backend, such as Python, Go and PHP, stay trusted code checked by tests. A TLA+ model proof does not prove the implementation. Requires: Node.js (current LTS) on macOS, Linux or Windows, x64 or arm64. Proof tools are downloaded on first use; TLA+ checks need Java, Verus on Linux needs glibc 2.38+, and the C# backend installs .NET and OCaml. Status: Research prototype; can change significantly between releases (0.0.14, 20 December 2026). MIT; downloaded tools keep their own open-source licences.</summary>
 </entry>
 </feed>

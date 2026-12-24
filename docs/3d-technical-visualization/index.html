@@ -329,7 +329,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Cozywater",
-     "description": "Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code. Requires: Three.js r187 or later. Not on npm yet; build it from the repository. Status: Version 0.1 preview, published 16 December 2026. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: the same scene looked alike on both renderers and ran at 57 fps or more at 1080p.",
+     "description": "Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code. Limits: On WebGPU, stepped lines can show in shallow water near the shore; WebGL 2 draws it cleanly. Requires: Three.js r187 or later. Not on npm yet; build it from the repository. Status: Version 0.1 preview, published 16 December 2026. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: a new cove with a pier and boat ran at 60 fps at 720p on both renderers. WebGL looked clean; WebGPU showed the stepped lines, also with the README's own island.",
      "url": "https://github.com/LeanEntropy/cozywater",
      "keywords": "Three.js water library, TypeScript, Three.js, WebGL, WebGPU, Shaders",
      "codeRepository": "https://github.com/LeanEntropy/cozywater"
@@ -745,7 +745,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "Pixel Worlds",
-     "description": "Builds small floating worlds in Three.js on WebGPU, cel-shaded or in pixel art. The skill supplies the engine code, a project script, two finished worlds (a lighthouse and a garden) and tools that check composition, flicker and timed events. Limits: One format: a cube-shaped island with a scene on top and something set into each of its four sides. Requires: Node.js 20.12+ and Chrome or Edge with WebGPU; the optional desktop app needs Rust. Status: Published 22 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 with integrated graphics: both example worlds ran at 63 to 161 fps at 1080p. No new world was built.",
+     "description": "Builds small floating worlds in Three.js on WebGPU, cel-shaded or in pixel art. The skill supplies the engine code, a project script, two finished worlds (a lighthouse and a garden) and tools that check composition, flicker and timed events. Limits: One format: a cube-shaped island with a scene on top and something set into each of its four sides. Requires: Node.js 20.12+ and Chrome or Edge with WebGPU; the optional desktop app needs Rust. Status: Published 22 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 with integrated graphics: a new windmill world was built and ran at 86 fps at 1080p; the two example worlds ran at 63 to 161 fps.",
      "url": "https://github.com/aimrdy/pixel-worlds",
      "keywords": "Skill + Three.js WebGPU kit, JavaScript, Three.js, WebGPU, Procedural Generation, Pixel Art",
      "codeRepository": "https://github.com/aimrdy/pixel-worlds"
@@ -1005,7 +1005,7 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "three-cinematic-dof",
-     "description": "Depth of field for Three.js with photographic controls: focus distance, focal length, aperture, blade count and curvature, and anamorphic squeeze. Highlights take the shape of the aperture, and focus can be pulled without rebuilding the pipeline. A separate module lowers the resolution to hold a target frame rate. Limits: Needs opaque colour and depth, so transparent layers are composited separately. Small bright sources can shimmer. Requires: Three.js r187, a perspective camera and `WebGPURenderer` (WebGPU or its WebGL 2 fallback). Status: Version 0.1, published 18 December 2026 by a single maintainer. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: the demo ran at 51 fps at 1080p with the effect and 98 without.",
+     "description": "Depth of field for Three.js with photographic controls: focus distance, focal length, aperture, blade count and curvature, and anamorphic squeeze. Highlights take the shape of the aperture, and focus can be pulled without rebuilding the pipeline. A separate module lowers the resolution to hold a target frame rate. Limits: Needs opaque colour and depth, so transparent layers are composited separately. Small bright sources can shimmer. Requires: Three.js r187, a perspective camera and `WebGPURenderer` (WebGPU or its WebGL 2 fallback). Status: Version 0.1, published 18 December 2026 by a single maintainer. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: in a new scene at 720p it gave cleaner edges and truer highlights than Three.js's own depth of field, at 24 fps in full resolution and 60 in half.",
      "url": "https://github.com/kajukabla/three-cinematic-dof",
      "keywords": "Three.js library, JavaScript, Three.js, WebGPU, Shaders, Visual Effects",
      "codeRepository": "https://github.com/kajukabla/three-cinematic-dof"
@@ -1312,7 +1312,7 @@
 <a class="skip-link" href="#catalogue">Skip to the catalogue</a>
 <div class="page">
 <header class="masthead">
-<p class="masthead-back"><a href="../">Development &amp; Creative Resources</a> · 456 resources in 11 categories</p>
+<p class="masthead-back"><a href="../">Development &amp; Creative Resources</a> · 455 resources in 11 categories</p>
 <h1 class="page-title">3D &amp; Technical Visualization</h1>
 <p class="lead">96 3D &amp; technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.</p>
 <div class="masthead-meta">
@@ -1723,9 +1723,10 @@
 </div>
 <div class="entry-body">
 <p class="entry-description">Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> On WebGPU, stepped lines can show in shallow water near the shore; WebGL 2 draws it cleanly.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Three.js r187 or later. Not on npm yet; build it from the repository.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Version 0.1 preview, published 16 December 2026. MIT.</p>
-<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 in Chrome on Windows 10 with integrated graphics: the same scene looked alike on both renderers and ran at 57 fps or more at 1080p.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 in Chrome on Windows 10 with integrated graphics: a new cove with a pier and boat ran at 60 fps at 720p on both renderers. WebGL looked clean; WebGPU showed the stepped lines, also with the README&#x27;s own island.</p>
 <p class="entry-tags">Tags: TypeScript, Three.js, WebGL, WebGPU, Shaders</p>
 <p class="entry-links"><a href="https://github.com/LeanEntropy/cozywater"><span class="visually-hidden">GitHub: </span>github.com/LeanEntropy/cozywater</a> <a class="entry-copy" href="#cozywater"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Cozywater</span></a></p>
 </div>
@@ -2177,7 +2178,7 @@
 <p class="entry-note"><span class="entry-note-label">Limits:</span> One format: a cube-shaped island with a scene on top and something set into each of its four sides.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Node.js 20.12+ and Chrome or Edge with WebGPU; the optional desktop app needs Rust.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Published 22 December 2026 by a single maintainer. MIT.</p>
-<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10 with integrated graphics: both example worlds ran at 63 to 161 fps at 1080p. No new world was built.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10 with integrated graphics: a new windmill world was built and ran at 86 fps at 1080p; the two example worlds ran at 63 to 161 fps.</p>
 <p class="entry-tags">Tags: JavaScript, Three.js, WebGPU, Procedural Generation, Pixel Art</p>
 <p class="entry-links"><a href="https://github.com/aimrdy/pixel-worlds"><span class="visually-hidden">GitHub: </span>github.com/aimrdy/pixel-worlds</a> <a class="entry-copy" href="#pixel-worlds"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Pixel Worlds</span></a></p>
 </div>
@@ -2461,7 +2462,7 @@
 <p class="entry-note"><span class="entry-note-label">Limits:</span> Needs opaque colour and depth, so transparent layers are composited separately. Small bright sources can shimmer.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Three.js r187, a perspective camera and `WebGPURenderer` (WebGPU or its WebGL 2 fallback).</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Version 0.1, published 18 December 2026 by a single maintainer. MIT.</p>
-<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 in Chrome on Windows 10 with integrated graphics: the demo ran at 51 fps at 1080p with the effect and 98 without.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 in Chrome on Windows 10 with integrated graphics: in a new scene at 720p it gave cleaner edges and truer highlights than Three.js&#x27;s own depth of field, at 24 fps in full resolution and 60 in half.</p>
 <p class="entry-tags">Tags: JavaScript, Three.js, WebGPU, Shaders, Visual Effects</p>
 <p class="entry-links"><a href="https://github.com/kajukabla/three-cinematic-dof"><span class="visually-hidden">GitHub: </span>github.com/kajukabla/three-cinematic-dof</a> <a class="entry-copy" href="#three-cinematic-dof"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to three-cinematic-dof</span></a></p>
 </div>
@@ -2787,7 +2788,7 @@
 </section>
 <div class="empty-state" id="empty_state" hidden>
 <p>No entries match in 3D &amp; Technical Visualization.</p>
-<p><a class="search-all" href="../#catalogue">Search all 456 resources</a></p>
+<p><a class="search-all" href="../#catalogue">Search all 455 resources</a></p>
 <button class="button" type="button" id="filter_reset">Clear search and filters</button>
 </div>
 </main>
@@ -2798,7 +2799,7 @@
 <li><a href="../audio-sound-design/">Audio &amp; Sound Design</a><span class="count">9</span></li>
 <li><a href="../web-animation-interactive-experiences/">Web Animation &amp; Interactive Experiences</a><span class="count">43</span></li>
 <li><a href="../browser-inspection-automation/">Browser Inspection &amp; Automation</a><span class="count">21</span></li>
-<li><a href="../design-visual-effects/">Design &amp; Visual Effects</a><span class="count">74</span></li>
+<li><a href="../design-visual-effects/">Design &amp; Visual Effects</a><span class="count">73</span></li>
 <li><a href="../software-development-code-quality/">Software Development &amp; Code Quality</a><span class="count">68</span></li>
 <li><a href="../wordpress-development/">WordPress Development</a><span class="count">30</span></li>
 <li><a href="../agent-systems-skill-management/">Agent Systems &amp; Skill Management</a><span class="count">23</span></li>

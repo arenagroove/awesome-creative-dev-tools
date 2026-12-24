@@ -6,6 +6,8 @@ Research history of the archive. Dates are when changes were published to this r
 
 - 18 new resources, now 460 in 11 categories: agent-strace, Browser Sense, Character Rig Craft, Cozywater, DiffTape, Dolly, FireyJS, GeoloJS, Glassbox, KonstruktJS, Living Atlas, Pixel Grove, Pixel Worlds, Reverse API Engineer, Shaderera, three-cinematic-dof, TsubuNova and wp-agent-skills. 440 resources carry tags (1,485 in all, from 51).
 - FireyJS, GeoloJS, KonstruktJS and WeedsJS are removed after the curator tested them, now 456 resources. 436 resources carry tags (1,465 in all, from 51).
+- TsubuNova is removed after a second test, now 455 resources. 435 resources carry tags (1,461 in all, from 51).
+- Cozywater, Pixel Worlds and three-cinematic-dof are tested again with new scenes, and their Tested lines are rewritten. Cozywater gains a limit: on WebGPU, stepped lines can show in shallow water near the shore.
 
 ## 23 December 2026
 

@@ -2,7 +2,7 @@
 
 > 96 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 456 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 455 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -304,11 +304,13 @@ Builds stop-motion clay scenes in code, without 3D models or image generation: s
 
 Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code.
 
+**Limits:** On WebGPU, stepped lines can show in shallow water near the shore; WebGL 2 draws it cleanly.
+
 **Requires:** Three.js r187 or later. Not on npm yet; build it from the repository.
 
 **Status:** Version 0.1 preview, published 16 December 2026. MIT.
 
-**Tested:** December 2026 in Chrome on Windows 10 with integrated graphics: the same scene looked alike on both renderers and ran at 57 fps or more at 1080p.
+**Tested:** December 2026 in Chrome on Windows 10 with integrated graphics: a new cove with a pier and boat ran at 60 fps at 720p on both renderers. WebGL looked clean; WebGPU showed the stepped lines, also with the README's own island.
 
 ## Cutaway
 
@@ -732,7 +734,7 @@ Builds small floating worlds in Three.js on WebGPU, cel-shaded or in pixel art. 
 
 **Status:** Published 22 December 2026 by a single maintainer. MIT.
 
-**Tested:** December 2026 on Windows 10 with integrated graphics: both example worlds ran at 63 to 161 fps at 1080p. No new world was built.
+**Tested:** December 2026 on Windows 10 with integrated graphics: a new windmill world was built and ran at 86 fps at 1080p; the two example worlds ran at 63 to 161 fps.
 
 ## Polystrata
 
@@ -1001,7 +1003,7 @@ Depth of field for Three.js with photographic controls: focus distance, focal le
 
 **Status:** Version 0.1, published 18 December 2026 by a single maintainer. MIT.
 
-**Tested:** December 2026 in Chrome on Windows 10 with integrated graphics: the demo ran at 51 fps at 1080p with the effect and 98 without.
+**Tested:** December 2026 in Chrome on Windows 10 with integrated graphics: in a new scene at 720p it gave cleaner edges and truer highlights than Three.js's own depth of field, at 24 fps in full resolution and 60 in half.
 
 ## three-gpu-pathtracer
 

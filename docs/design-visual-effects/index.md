@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 74 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 73 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 456 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 455 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -818,23 +818,6 @@ Rust-based 3D texture-painting application with layered PBR materials, masks, pr
 **Limits:** GPU performance, installation, and MCP interoperability remain independently untested.
 
 **Requires:** Release packages are published for Windows, macOS, Linux, and FreeBSD, with a WebAssembly browser build.
-
-## TsubuNova
-
-- Type: Local browser VFX editor + MCP server
-- GitHub: https://github.com/HarukiExplorer/tsubunova
-- Tags: WebGL, Shaders, Visual Effects, Games
-- Added: 2026-12-24
-
-Editor for 3D game effects that runs offline in the browser: layer particles, ribbons and animated shaders, start from 256 parts or 88 combinations, time them on a timeline, and playtest them as skills. Exports to Unreal Engine, Unity and Godot, or as a transparent PNG sprite sheet. A local MCP server lets a coding agent create, preview and export effects.
-
-**Limits:** The optional AI requests use your own provider key and may cost money; optional sound generation needs a separate model under its own licence.
-
-**Requires:** A browser with WebGL 2. Windows x64 download, or Node.js 22.15+ on other systems.
-
-**Status:** Published 15 December 2026 with frequent releases. MIT; the bundled sound recordings are CC0.
-
-**Tested:** December 2026 on Windows 10: the editor ran in Chrome and one effect exported to packages for all three engines, which were not opened in the engines.
 
 ## Typography Skills
 

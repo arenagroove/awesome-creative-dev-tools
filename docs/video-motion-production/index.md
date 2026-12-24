@@ -1,8 +1,8 @@
 # Video & Motion Production
 
-> 58 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
+> 60 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 442 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 460 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -350,6 +350,23 @@ Library of 99 code-driven film styles across 15 categories, with demonstration f
 
 **Requires:** Rendering can be computationally demanding.
 
+## Living Atlas
+
+- Type: Skill + Python animation renderer
+- GitHub: https://github.com/pradeepxkapoor/living-atlas
+- Tags: Python, FFmpeg, Animation, Illustration, Audio
+- Added: 2026-12-24
+
+Draws ink-and-wash animated films in Python: the agent writes each scene as code, and one thing turns into the next in a continuous drawing. The skill supplies the paper, ink and wash rendering, easing and camera helpers, a synthesiser for original scores, proof sheets, and a checker that inspects the decoded movie for flat frames, repeats and jumps. Fifteen example scenes and a map project are included, all editable.
+
+**Limits:** One house style. The checker measures frames and timing, not drawing quality.
+
+**Requires:** Python with skia-python, NumPy, SciPy and OpenCV; no paid API.
+
+**Status:** Published 21 December 2026 by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10: a new six-second scene rendered to H.264 at 640×360 in about 10 seconds and passed the strict movie check. Sound was not tested.
+
 ## lottie-render
 
 - Type: JavaScript library + CLI + self-hosted HTTP service
@@ -611,6 +628,23 @@ Nine procedural risograph films and three print series, each a single HTML file 
 **Limits:** The skills and tools assume this repository's layout.
 
 **Status:** MIT, except Window Seat's CC BY 3.0 piano recordings and Eclosion's CC BY-SA 4.0 wing geometry. Single-maintainer project completed in October 2026.
+
+## Shaderera
+
+- Type: TypeScript video toolkit + CLI + MCP server
+- GitHub: https://github.com/shaderera/shaderera
+- Tags: TypeScript, Canvas, Three.js, WebGPU, FFmpeg, Animation
+- Added: 2026-12-24
+
+Makes video from code in which a film is a function from time to a frame, drawn with Canvas 2D, Three.js, raw WebGPU, a DOM page or footage. Before rendering it draws the same moments in two orders and compares pixels, naming the time at which a film depends on earlier frames or on chance. Renders H.264 or ProRes through FFmpeg, produces stills and contact sheets for an agent to inspect, reviews text fit, blank frames and safe areas, and prepares delivery versions per placement.
+
+**Limits:** Large install, about 700 MB of packages. The local studio page sends usage counts unless telemetry is turned off. Sharing uses the maintainers' hosted service and is optional.
+
+**Requires:** Node.js 24+ and FFmpeg; Chrome for DOM pages and in-page WebGPU.
+
+**Status:** Developed since October 2026, version 0.6. MIT; the name and logo are trademarks.
+
+**Tested:** December 2026 on Windows 10 with a Canvas 2D film: the check passed a deterministic version and failed two broken ones, and two renders were byte-identical. Three.js, DOM and delivery were not run.
 
 ## ShotDepth
 

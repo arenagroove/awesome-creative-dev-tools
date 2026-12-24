@@ -3,16 +3,142 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-23T00:00:00Z</updated>
+<updated>2026-12-24T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-23</id>
-<title>Catalogue updated 23 December 2026</title>
-<updated>2026-12-23T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-24</id>
+<title>Catalogue updated 24 December 2026</title>
+<updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>442 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>460 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#agent-strace</id>
+<title>agent-strace — Agent Systems &amp; Skill Management</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#agent-strace"/>
+<summary>CLI + agent hooks + GitHub Action. Records a coding agent&#x27;s session as local files and reports what the session proved before its pull request is merged: which claims have evidence, whether tests ran after the last edit, and whether files outside the request changed. Works from recorded sessions without calling a model. Unlike AgentTrace, which examines cost, latency and failures, it checks claims against evidence. Limits: Problems do not fail the check by default: sessions with a false test claim still ended in &quot;pass&quot; until stricter options were set. Usage telemetry is on by default. Setup for Codex replaces the existing hooks file. Status: Developed since March 2026 with frequent releases; described by its author as experimental. MIT. The repository is named agent-trace. Tested: December 2026 on Windows 10 with eight made-up Claude Code sessions: it told real test runs from false, stale and failed ones and removed two planted keys. Live hooks were not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#browser-sense</id>
+<title>Browser Sense — Browser Inspection &amp; Automation</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#browser-sense"/>
+<summary>Skill + Python CLI. Lets a coding agent wait for something to happen in the browser instead of polling or being told. It sleeps until a watched part of the page changes, then receives the new text, so a person can sign in or decide something and the agent carries on. A small chat in the page lets the person interrupt, and the agent reads it before its next click. Also makes contact sheets of what happened over time. Built on Playwright CLI. Limits: Pairing it with your own Chrome uses Microsoft&#x27;s Playwright Extension, and the agent then acts with your logins. Requires: Google Chrome, Node.js 20+ and Python 3.9+. Checks GitHub once a day for a new version. Status: Published 22 December 2026, with several contributors. Apache-2.0. Tested: December 2026 on Windows 10 in headless Chrome: it ignored unrelated page changes, woke about a second after the watched list changed, and timed out correctly. Pairing and the in-page chat were not run.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#character-rig-craft</id>
+<title>Character Rig Craft — 3D &amp; Technical Visualization</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#character-rig-craft"/>
+<summary>Skill + Blender diagnostic scripts. Finds rigging and skinning faults in a Blender character before a person does. Read-only scripts bend the joints and report stretching, thinning, pits, stray weight islands and left-right differences with their positions, and a reference of 728 entries covers rigging, corrective shapes and animation. Complements Anatomy Guard, which checks joint limits in browser animation rather than skin. Limits: Written in Chinese, including the script output. Compares poses with the rest pose, so a fault already present in the rest shape is missed. Tuned on one character. Requires: Blender and Python 3. Status: Published 22 December 2026 as a single commit. MIT. Tested: December 2026 on Windows 10 with Blender 5.3 and four small rigs: it caught stray weights and an unblended elbow, listed only ordinary folding on the clean rig, and missed a dent in the rest shape.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cozywater</id>
+<title>Cozywater — 3D &amp; Technical Visualization</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cozywater"/>
+<summary>Three.js water library. Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code. Requires: Three.js r187 or later. Not on npm yet; build it from the repository. Status: Version 0.1 preview, published 16 December 2026. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: the same scene looked alike on both renderers and ran at 57 fps or more at 1080p.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#difftape</id>
+<title>DiffTape — Software Development &amp; Code Quality</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#difftape"/>
+<summary>Browser editor + CLI + JavaScript library. Turns a git diff into a looping animated SVG for a README, release note or article: code that moves is followed, deleted tokens fade and new ones are highlighted. The file has no scripts or remote fonts and plays as an ordinary image. The editor works offline and also exports GIF and PNG. Limits: The animation still contains the deleted code. Without `--no-metadata`, the SVG also embeds the editable project. Requires: A browser, or Node.js 20+ for the CLI. Status: Published 14 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: a PHP patch became a 15 KB animated SVG that displayed in Chrome.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#dolly</id>
+<title>Dolly — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#dolly"/>
+<summary>CSS library. Scroll animations in plain CSS, without JavaScript: 34 camera-style moves and 13 exits, each set with one `data-dolly` attribute and tuned with custom properties. Runs on native scroll and view timelines. Content is hidden only inside keyframes, so a browser without scroll timelines, or a visitor who prefers reduced motion, sees the whole page. Requires: By its documentation, Chrome or Edge 115+, Safari 26+ or Firefox 159+ for the motion. Status: Version 0.4.1; last updated in October 2026. MIT. Tested: December 2026 in Chrome 159: the moves page ran on native view and scroll timelines. Firefox and Safari were not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#fireyjs</id>
+<title>FireyJS — 3D &amp; Technical Visualization</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#fireyjs"/>
+<summary>Three.js fire library. Procedural fire for Three.js: campfires, torches, gas flames, forest fire, molten rock and rocket exhaust, with smoke, sparks and matching light. Flames can be lit, put out and moved by wind. Limits: With the classic `WebGLRenderer` drawing straight to the screen, flames are paler and show contour bands; the documentation recommends compositing in a linear HDR target. `WebGPURenderer` and its WebGL 2 fallback look right. Requires: Three.js r185.1 to r187. Not on npm; install from GitHub. Status: Published 21 December 2026 as a single commit, by the author of WeedsJS. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: campfire and gas flame at 60 fps, forest fire at 18 fps.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#geolojs</id>
+<title>GeoloJS — 3D &amp; Technical Visualization</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#geolojs"/>
+<summary>Three.js procedural rock library. Grows rock formations, loose stones and gravel from a seed: basalt columns, hoodoos, concretions and tsingy, modelled on real places, with controls such as cooling speed and erosion. Meshes are closed, come in three levels of detail and need no model files. The geometry core also runs in workers and Node.js, and pieces can be exported as GLB. Requires: Three.js r185 to r187 for the adapters. Not on npm; install from GitHub. Status: Published 17 December 2026 by the author of WeedsJS. MIT; the optional surface scans are CC0. Tested: December 2026 on Windows 10: basalt and hoodoo scenes rendered on WebGPU in Chrome, and 29 selected geometry tests passed.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#glassbox</id>
+<title>Glassbox — Research, Learning &amp; Communication</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#glassbox"/>
+<summary>Skill + JavaScript figure kit. Explains algorithms, machine learning and computer architecture with step-through figures in which every number comes from running the real computation. The agent writes a model, a view and a check that compares the model with an independent reference. A second checker opens the page in Chrome and looks for overlapping or tiny text, low contrast and numbers that disagree with the model, in light and dark themes and at phone width. Output is one standalone HTML file; eleven examples are included. Limits: Correctness depends on the reference check the agent writes for each figure. Requires: Node.js 20.10+; Chrome or Chromium for the page check. Status: Version 0.1, published 21 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: all eleven examples passed their model checks, and a new figure of Bresenham&#x27;s line algorithm passed both checkers.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#konstruktjs</id>
+<title>KonstruktJS — 3D &amp; Technical Visualization</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#konstruktjs"/>
+<summary>Three.js procedural structure library. Builds garden and landscape structures for Three.js from a path, dimensions and terrain samples: 94 generators for fences, bridges, pergolas, greenhouses, steps, walls, roads, drains and play equipment. Posts stay upright on slopes while rails follow the grade. Each model comes with a plan of named parts, connection points and a reversible assembly sequence, and gates, vents and swings move. Requires: Three.js r185.1 to r187. Not on npm; install from GitHub. Status: Published 16 December 2026 by the author of WeedsJS. MIT. Tested: December 2026 on Windows 10: the studio and brook garden rendered in Chrome, and all 474 tests passed.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#living-atlas</id>
+<title>Living Atlas — Video &amp; Motion Production</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#living-atlas"/>
+<summary>Skill + Python animation renderer. Draws ink-and-wash animated films in Python: the agent writes each scene as code, and one thing turns into the next in a continuous drawing. The skill supplies the paper, ink and wash rendering, easing and camera helpers, a synthesiser for original scores, proof sheets, and a checker that inspects the decoded movie for flat frames, repeats and jumps. Fifteen example scenes and a map project are included, all editable. Limits: One house style. The checker measures frames and timing, not drawing quality. Requires: Python with skia-python, NumPy, SciPy and OpenCV; no paid API. Status: Published 21 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: a new six-second scene rendered to H.264 at 640×360 in about 10 seconds and passed the strict movie check. Sound was not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-grove</id>
+<title>Pixel Grove — Design &amp; Visual Effects</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-grove"/>
+<summary>Pixel art sprite library. 20,000 animated pixel art sprites written as JavaScript drawing functions rather than images: 4,000 subjects redrawn in five styles. A web catalogue offers search and export to PNG, sprite sheet, GIF, SVG and code. Limits: An asset library, not a generator. About 190 MB of JavaScript in all, so load only the files you need. The sprites were made with an AI coding model. Status: Published 21 December 2026. CC0. Tested: December 2026 in Chrome: 1,900 random sprites drew without an error, an empty image or a duplicate. The catalogue&#x27;s exports were not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-worlds</id>
+<title>Pixel Worlds — 3D &amp; Technical Visualization</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-worlds"/>
+<summary>Skill + Three.js WebGPU kit. Builds small floating worlds in Three.js on WebGPU, cel-shaded or in pixel art. The skill supplies the engine code, a project script, two finished worlds (a lighthouse and a garden) and tools that check composition, flicker and timed events. Limits: One format: a cube-shaped island with a scene on top and something set into each of its four sides. Requires: Node.js 20.12+ and Chrome or Edge with WebGPU; the optional desktop app needs Rust. Status: Published 22 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 with integrated graphics: both example worlds ran at 63 to 161 fps at 1080p. No new world was built.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#reverse-api-engineer</id>
+<title>Reverse API Engineer — Browser Inspection &amp; Automation</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#reverse-api-engineer"/>
+<summary>CLI + browser capture + client generator. Records a website&#x27;s network traffic to a HAR file, by hand or with a browser agent, and has a coding agent write a typed client for the calls it finds, in Python, JavaScript, TypeScript and other languages, optionally with a CLI and an MCP server. A scan stops the run when generated code contains hardcoded credentials. An isolated mode reduces the capture to its structure and uses only a local Ollama model. Compared with API Anything, a model writes the client, and it covers writes as well as reads. Limits: Outside isolated mode, the capture keeps real cookies and tokens, and the model reads them. Coding agents run with permission prompts off. Manual capture includes scripts that hide automation from bot detection. Many sites&#x27; terms restrict automated access. Requires: Python 3.11+ and a supported coding agent, provider key or local model. Status: Developed since December 2025, with many contributors and frequent releases. MIT. Tested: December 2026 on Windows 10 with made-up credentials: the scan caught a hardcoded token and a JWT, and the isolated reduction removed every credential but kept a username in a URL path. Capture and client generation were not run.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#shaderera</id>
+<title>Shaderera — Video &amp; Motion Production</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#shaderera"/>
+<summary>TypeScript video toolkit + CLI + MCP server. Makes video from code in which a film is a function from time to a frame, drawn with Canvas 2D, Three.js, raw WebGPU, a DOM page or footage. Before rendering it draws the same moments in two orders and compares pixels, naming the time at which a film depends on earlier frames or on chance. Renders H.264 or ProRes through FFmpeg, produces stills and contact sheets for an agent to inspect, reviews text fit, blank frames and safe areas, and prepares delivery versions per placement. Limits: Large install, about 700 MB of packages. The local studio page sends usage counts unless telemetry is turned off. Sharing uses the maintainers&#x27; hosted service and is optional. Requires: Node.js 24+ and FFmpeg; Chrome for DOM pages and in-page WebGPU. Status: Developed since October 2026, version 0.6. MIT; the name and logo are trademarks. Tested: December 2026 on Windows 10 with a Canvas 2D film: the check passed a deterministic version and failed two broken ones, and two renders were byte-identical. Three.js, DOM and delivery were not run.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#three-cinematic-dof</id>
+<title>three-cinematic-dof — 3D &amp; Technical Visualization</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#three-cinematic-dof"/>
+<summary>Three.js library. Depth of field for Three.js with photographic controls: focus distance, focal length, aperture, blade count and curvature, and anamorphic squeeze. Highlights take the shape of the aperture, and focus can be pulled without rebuilding the pipeline. A separate module lowers the resolution to hold a target frame rate. Limits: Needs opaque colour and depth, so transparent layers are composited separately. Small bright sources can shimmer. Requires: Three.js r187, a perspective camera and `WebGPURenderer` (WebGPU or its WebGL 2 fallback). Status: Version 0.1, published 18 December 2026 by a single maintainer. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: the demo ran at 51 fps at 1080p with the effect and 98 without.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tsubunova</id>
+<title>TsubuNova — Design &amp; Visual Effects</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tsubunova"/>
+<summary>Local browser VFX editor + MCP server. Editor for 3D game effects that runs offline in the browser: layer particles, ribbons and animated shaders, start from 256 parts or 88 combinations, time them on a timeline, and playtest them as skills. Exports to Unreal Engine, Unity and Godot, or as a transparent PNG sprite sheet. A local MCP server lets a coding agent create, preview and export effects. Limits: The optional AI requests use your own provider key and may cost money; optional sound generation needs a separate model under its own licence. Requires: A browser with WebGL 2. Windows x64 download, or Node.js 22.15+ on other systems. Status: Published 15 December 2026 with frequent releases. MIT; the bundled sound recordings are CC0. Tested: December 2026 on Windows 10: the editor ran in Chrome and one effect exported to packages for all three engines, which were not opened in the engines.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-agent-skills</id>
+<title>wp-agent-skills — WordPress Development</title>
+<updated>2026-12-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-agent-skills"/>
+<summary>Skill collection. 253 skills for WordPress plugin and theme development in 24 groups. Beyond core topics such as security, blocks, REST and classic themes, it covers extending or staying compatible with ACF, Polylang, WPML, WooCommerce, Elementor, WP Rocket, Rank Math, LearnDash and Fluent plugins. Skills state the versions they were checked against, up to WordPress 7.2. Install only the groups a project uses. Limits: Documentation for an agent, with no test runner. Some core topics overlap with the official WordPress skills, and several groups cover the author&#x27;s own or Hungarian plugins. The repository is MIT, but some skills declare GPL in their headers. Status: Developed since April 2026 by one main maintainer. Tested: December 2026: function names in the PHP examples of the core, scaffolding, theme and Polylang groups were compared with WordPress and Polylang source, and nearly all were found. The advice itself was not run.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#animaxxing-skills</id>
@@ -237,131 +363,5 @@
 <updated>2026-12-21T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#redhand"/>
 <summary>Skill + CLI + MCP server + agent hooks. Catches coding agents weakening tests before they report success. Compares the agent&#x27;s changes with a baseline and blocks removed, skipped or loosened assertions, tests dropped from runner or CI configuration, `@ts-ignore` and `as any`, emptied `catch` blocks, unimplemented stubs, broken imports and callers left on an old API. Equivalent rewrites of an assertion pass. Runs as a Stop hook in Claude Code and Codex, a follow-up in Cursor and Antigravity, or a Git pre-commit hook; reads source text only and calls no model. Limits: Static heuristics: dynamic imports, custom matchers and complex rewrites can evade it, and intentional test changes can trigger findings. Covers JavaScript, TypeScript, Python, Go and Rust; no PHP. Its benchmark (21 shortcuts caught, 21 controls clean) is maintainer-reported. Requires: Node.js 20+ for checks and hooks; the review skill alone needs no Node.js. Status: New (1.4.1, 20 December 2026; seven releases in two days). MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#skillssh</id>
-<title>skills.sh — Discovery Sources</title>
-<updated>2026-12-21T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#skillssh"/>
-<summary>Discovery index. Vercel&#x27;s directory of agent skills installed with `npx skills add`, ranked by anonymous install counts over all time, the last 24 hours and a &quot;hot&quot; view, with security audit results from Gen Agent Trust Hub, Socket and Snyk on each skill page. Limits: Install counts can be inflated: on 21 December 2026 the 24-hour list was led by look-alike skill packs with near-identical counts. The three audits often disagree on the same skill.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#world-taste</id>
-<title>world-taste — 3D &amp; Technical Visualization</title>
-<updated>2026-12-21T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#world-taste"/>
-<summary>Skill + Three.js kit. Art direction for browser 3D worlds in Three.js, react-three-fiber or WebGPU: the agent picks one of twenty art directions with set values for sun angle and colour, fog, exposure and palette, collects free-licence reference photos from Wikimedia Commons for every planned camera, then builds one system at a time. After each one it screenshots the world from fixed cameras in a real browser, measures the frames, and compares them with the references. Includes a WebGPU kit (sky and time of day, terrain, grass, trees, water, camera director) and a valley template. Limits: Quality depends on the agent&#x27;s judgement of the screenshots; the &quot;twenty-plus shipped worlds&quot; behind its rules are the author&#x27;s own. Requires: Node.js; Playwright or an installed Chrome for the browser check. Status: Developed since November 2026. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#mote</id>
-<title>mote — 3D &amp; Technical Visualization</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#mote"/>
-<summary>WebGPU rendering engine + live demo. Research engine in TypeScript and hand-written WGSL that draws a whole planet as Gaussian splats generated on the GPU from a density field, with no capture or training: 29 levels of detail from orbit down to millimetre grit, splats that blend from parent to child without pops or cracks, brick creation, culling and drawing decided in compute shaders, a 64-bit atomic depth test instead of sorting, per-pixel sun shadows, sky light and bounce light, an atmosphere with a day cycle, temporal anti-aliasing and an upscaler derived from FSR 2. A check script compiles every shader in Chrome and compares frames pixel by pixel with ray-marched references, and a dated log records measurements and decisions. Limits: Terrain only: buildings, trees, water and characters are not built yet. A demo engine rather than a packaged library. Frame times in the documentation are the maintainer&#x27;s measurements. Requires: Desktop Chrome or Edge 157+ and a GPU with WebGPU 64-bit atomics, subgroups and 25 KB of workgroup memory; Firefox, Safari and phones cannot run it. Status: Published 19 December 2026 by one maintainer (0.1.0), with one outside contribution. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pdd-kit</id>
-<title>PDD Kit — Software Development &amp; Code Quality</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pdd-kit"/>
-<summary>Skill collection + CLI + agent plugins. Proof-driven development from Microsoft Research and GitHub Next. The agent asks plain-language questions to settle what a function should do, writes that as a formal spec next to the code, proves the code against it, and adds the proof check to CI. Backends: Lean, Verus for Rust, LemmaScript for TypeScript, and Pulse for C and C#; protocols and state machines get a TLA+ model tied to the code by tests. Mutation and differential checks test whether the spec itself is too strict or too loose. Reports mark each property as proven, tested or trusted. Limits: A proof covers only what the spec states. Languages without a backend, such as Python, Go and PHP, stay trusted code checked by tests. A TLA+ model proof does not prove the implementation. Requires: Node.js (current LTS) on macOS, Linux or Windows, x64 or arm64. Proof tools are downloaded on first use; TLA+ checks need Java, Verus on Linux needs glibc 2.38+, and the C# backend installs .NET and OCaml. Status: Research prototype; can change significantly between releases (0.0.14, 20 December 2026). MIT; downloaded tools keep their own open-source licences.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pscat</id>
-<title>pscat — Design &amp; Visual Effects</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pscat"/>
-<summary>PostScript interpreter + CLI + MCP server + skills. PostScript and EPS renderer in Rust for exact vector work and generative art: renders to PNG, SVG and PDF from the command line, a Rust library, WebAssembly in the browser, or an MCP server. Libraries cover page templates, charts, QR codes, handwriting, watercolour and oil painting, printmaking and a LaTeX chalkboard, all as seeded programs that re-render identically. Can show a program drawing stroke by stroke. Output is tested against Ghostscript. Ships agent skills and plugins for Claude Code and Codex, and has a browser playground. Limits: Programs are written in PostScript. The optional hosted MCP server receives the programs and images it renders. Requires: A release binary for macOS, Linux or Windows, or Rust via `cargo install pscat`; the WebAssembly renderer is on npm. Status: Pre-1.0 (0.8.0, 4 December 2026). MIT or Apache-2.0; embedded fonts are OFL-1.1 and LPPL-1.3c, and colour emoji CC BY 4.0, which needs attribution.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ruido</id>
-<title>ruido — Audio &amp; Sound Design</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ruido"/>
-<summary>TypeScript library. Interaction sounds for websites, synthesised live with Web Audio instead of audio files: eleven cues (tap, type, select, toggle, open, close, success, warning, error, notify, loading) in three themes (glass, wood and FM synth), each a stack of tones, FM voices, filtered noise and struck modal objects with its own envelope, filter and pan. Emphasis rearranges a cue rather than only changing its volume, a cue can be held while work runs, and elements can be bound through data attributes. Layers, effects and themes use the same open API as the built-ins, any cue renders offline to an AudioBuffer, and small adapters cover React, Vue and Svelte. Limits: Matching themes by measured loudness is the maintainer&#x27;s claim. Requires: A browser with Web Audio; no runtime dependencies. Status: Published 18 December 2026 by one maintainer (0.2.0 on npm). MIT. Tested: December 2026 on Windows 10 in Chromium: the npm release rendered all 33 cue and theme combinations offline without silence or clipping, and subtle, normal and strong emphasis came out progressively louder.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#shrink-anything</id>
-<title>shrink-anything — Software Development &amp; Code Quality</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#shrink-anything"/>
-<summary>CLI + MCP server + skill + Claude and Codex plugins. Removes dead code, unused files, unused dependencies and unreferenced images, fonts and sounds, then runs the project&#x27;s own check after every cut: a cut stays only if the check passes with at least as many tests as before, failing batches are split until the breaking cut is found and put back, and `undo` restores files byte for byte. Finds unused definitions by counting name mentions in 18 languages, unused files in Python, JavaScript and TypeScript, PHP, Ruby, Dart and Lua, and unused dependencies for npm, pnpm, yarn, bun, Cargo, pip and Go modules. Duplicate code, public APIs and anything it cannot prove unused go to an agent instead. Also weighs a build folder by file type. Limits: Without tests it can only scan. Counting names can miss dead code; names that a string could build are spared, and code reached in ways the scanner cannot see is caught only if a test fails. Assets in folders served as-is need `--aggressive`. Requires: Prebuilt binaries for Windows, macOS and Linux through npm, or Cargo with Rust 1.89+. Status: One main maintainer since November 2026 (v0.5.5, 8 December 2026). MIT. Tested: December 2026 on Windows 10 with the npm release 0.5.5, on copies of its Python and web examples: it found the planted dead code and three unused assets, put back a function that a test reached through a name the scanner could not see, and `undo` restored the project exactly.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tla-ts</id>
-<title>TLA-ts — Software Development &amp; Code Quality</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tla-ts"/>
-<summary>CLI + TypeScript library + skill. Model-checks TypeScript and JavaScript state: transpiles a file into TLA+ and explores every reachable sequence of its exported actions with a TypeScript reimplementation of the TLC model checker, so no Java is needed. Exported checks act as invariants; a violation comes back with the steps that cause it. Also checks hand-written TLA+ specs, temporal properties and TLAPM proofs. Includes an agent skill. Limits: Checks bounded values only: by default a `number` ranges over −3 to 3 and arrays hold up to 3 items, so a bug outside the bounds can go unnoticed. Speed comparisons with TLC are maintainer-reported. Requires: Node.js; run with `npx tla`. Status: Pre-1.0 (0.0.22 on npm as `tla`, 18 December 2026). MIT with added conditions: using the code as AI training or evaluation data, or selling it as a hosted or paid service built mainly on TLA-ts, needs the author&#x27;s written permission. The npm metadata says plain MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#unslop-godot</id>
-<title>Unslop Godot — Software Development &amp; Code Quality</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#unslop-godot"/>
-<summary>Skill + CLI + MCP server. Finds the mistakes coding agents make in Godot 4 projects: scans GDScript, scenes, signal connections, resources, shaders and project settings offline against class names, signatures and Godot 3 to 4 renames generated from the engine&#x27;s own source for each version from 4.0 to 4.8. Fixes come in three tiers: automatic, shown as a diff for review, or described for the user to make. A runtime probe plays a scene at 30 and 144 FPS and at different physics rates to catch frame-rate-dependent movement. Fixes can be tested on a copy of the game. Installs a skill and hooks for Codex, Claude Code and Cursor. Limits: Godot 4 only; Godot 3 code is reported as such, not checked in depth. Some findings are marked as leads rather than verdicts. Requires: Node.js 20+ and Git; the Godot version the game uses for runtime tests. Status: Early (0.3.0, 16 December 2026). MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#anatomy-guard</id>
-<title>Anatomy Guard — Video &amp; Motion Production</title>
-<updated>2026-12-19T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#anatomy-guard"/>
-<summary>Skill + Node.js checker. Keeps animated human bodies within real joint limits. A JavaScript module gives ranges of motion with sources and arm and leg solvers that place the elbow and knee from where the hand or foot has to go. The checker opens the animation page in Chromium, samples the joints the page exposes 60 times a second, and reports wrists, elbows and knees bent past their limits or the wrong way, implausible speed, acceleration and jerk, sliding feet and frozen bodies, with times and values. It exits with an error on any fault, so a render script can refuse to export. Includes 2D and three.js examples. Limits: Export blocking is a snippet the agent adds to the render script, not enforced by the tool. Judges joints and motion only, not cloth, hair, props or taste; in flat drawings, twists hidden by depth are not judged. The page must expose its joints through `window.bodyJoints(t)`. Only one of the cited range-of-motion sources was re-read by the maintainer. Requires: Node.js with Playwright and Chromium. Status: Published 18 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 with Node.js 24: the shipped examples and a separately written figure. The valid pose passed, and an elbow and a knee bent the wrong way were each reported.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cinetic</id>
-<title>Cinetic — Video &amp; Motion Production</title>
-<updated>2026-12-19T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cinetic"/>
-<summary>Two agent skills + Claude and Codex plugins + Python review tools. Motion-design skills for launch films, product updates and explainers made in code. The Studio skill (v3) works with any renderer: it guides script, timing, type, compositing and sound, and ships local Python tools for timed script rehearsal, lettering shaped and measured with HarfBuzz and Skia, compositing effects with masks, motion study of a reference clip with optional OpenCV tracking, comparing music at equal EBU R128 loudness, and export review (frame cadence, decoded audio, Rec.709 colour tags, picture sheets, reading time per line). The plugins also include the earlier Remotion kit with a motion library and frame checks. Limits: The tools point to frames and passages to inspect; they do not judge artistic quality. Music and sound-effect listings link to third-party sources whose terms must be checked before publishing. No minimum FFmpeg version is documented, and the export review uses an option that FFmpeg 5.0 lacks. Requires: Python 3.10 or later and FFmpeg with libx264 and ffprobe; NumPy, SciPy, skia-python, uharfbuzz and OpenCV for the full tool set. The optional Remotion kit needs Node 22, and Remotion requires a paid company licence for for-profit organisations with more than three employees. Status: Developed since September 2026 by one main maintainer; v3.0.0 released 16 December 2026. MIT. Tested: December 2026 on Windows 10 with FFmpeg 5.0 (March 2022 build): the export review of a three-second clip stopped with &quot;Unrecognized option &#x27;fps_mode&#x27;&quot;.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#naturalgaze</id>
-<title>NaturalGaze — Video &amp; Motion Production</title>
-<updated>2026-12-19T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#naturalgaze"/>
-<summary>Python library + Blender integration + JSON CLI + skill. Animates the eyes and head of a 3D character from where it should look: gaze stabilisation with VOR-like counter-rotation during head turns and movement, coordinated gaze shifts with saccades and a variable head contribution, head-free smooth pursuit with catch-up saccades, vergence between near and far targets, and optional strabismus. Can apply only the eye directions to keep an existing head performance. Bakes onto Blender rigs; other hosts pipe a JSON scene through the command line. The agent skill covers binding a rig and directing attention across cuts, and the model notes cite the eye-movement research behind each choice. Limits: Vertical misalignment, ocular torsion, accommodation, lid rigging and microsaccades are outside the model, and it does not choose what to look at. Requires: Python 3.10+ with no other dependencies; Blender for rig baking. Status: Published 18 December 2026 as a single commit by one maintainer (v0.3.0). MIT. Tested: December 2026 on Windows 10 with Python 3.13: the README example (481 poses, no problems reported) and all 56 unit tests passed. The Blender integration was not run.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#rigby2d</id>
-<title>Rigby2D — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-19T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#rigby2d"/>
-<summary>Application + JavaScript runtime + CLI + MCP server. Open-source 2D skeletal animation editor for games and film, in the browser or as a desktop app for Windows, macOS and Linux. AutoRig turns a layered PSD, SVG or set of PNG layers into an editable rig with bones, a weighted body mesh and IK on arms and legs; animation adds meshes, skins, clipping, IK, transform, path and physics constraints and a graph editor. A Film workspace adds a camera, audio tracks and lip-sync from your own recording, and renders PNG sequences, WebM with alpha and MP4. Exports skeleton JSON or binary with texture atlases for its own runtimes for Godot, Unity, Defold, Cocos Creator, Phaser, PixiJS, Ren&#x27;Py and Rust, and a dependency-free JavaScript core with a WebGL renderer. Python scripting, a `rigby` command line, and a separate optional MCP server with 70 tools that edits project files only inside the folders it is given. Limits: AutoRig needs the body parts as separate layers. Lip-sync transcription downloads a Whisper model from Hugging Face on first use. The web editor on the project&#x27;s site counts usage with GoatCounter; the desktop app and local builds do not. Status: Developed since October 2026 by one main maintainer (v0.6.2, 30 November 2026). MIT or Apache-2.0; the name, logos, interface icons and mascot are trademarks, and contributions need a contributor licence agreement. Tested: December 2026 on Windows 10 with Node.js 24: 657 of 668 tests in its own suite passed; the other 11 needed npm packages that were not installed.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#skillmd</id>
-<title>SkillMD — Discovery Sources</title>
-<updated>2026-12-19T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#skillmd"/>
-<summary>Discovery index. Searchable registry of agent skills and plugins collected from public repositories, sortable by newest, stars or installs and filtered by agent, publisher verification and its own review. Limits: Very large and unfiltered, with many copies of the same skills. Its lint and security labels read only the SKILL.md text, so bundled scripts are not checked. Tested: December 2026 on Windows 10 with Node.js 24 and get-skill 1.5.2: its scanner labelled a skill whose bundled script sends an API key over the network as documentation-only.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#swash</id>
-<title>Swash — 3D &amp; Technical Visualization</title>
-<updated>2026-12-19T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#swash"/>
-<summary>WebGPU simulation application + lab benches. Real-time beach in the browser, built on Three.js WebGPU with the simulation in WGSL compute shaders. A shallow-water solver on a staggered grid (Stelling and Duinmeijer, 2003) carries bores, run-up, backwash and drying over the sand. Swell comes from JONSWAP spectra and shorter wind waves from an inverse FFT of an Elfouhaily spectrum. Sand moves as Meyer-Peter–Müller bedload, slumps at its angle of repose and keeps its moisture; it can be dug, heaped and shaped. Stones are Rapier rigid bodies that interact with water and sand, and the surf sound is synthesised live from the simulation. Separate lab pages test each system with numeric checks, including a sea-field solver tested against an analytic solution around a conical island, and a GPU timing read-out drives adaptive render resolution. Limits: In deep water, gravity is reduced where waves would exceed the solver&#x27;s stability limit, so they run slower than they should; foam, spray and the breaking roller are rendering effects, not simulated. The sea-field solver is tested in the lab but not yet used by the app. Modules are written against the app&#x27;s own interfaces, so reuse means extracting them. It is GPU-heavy. Requires: WebGPU (Chrome or Edge 113 or later), with no WebGL fallback. Building from source needs Node 22 and Git LFS. Status: Published 18 December 2026 by a single maintainer. MIT; stones and plants come from CC0 Poly Haven scans and TreeGen Studio (MIT). Tested: December 2026 on Windows 10 in a Chromium-based browser: the beach, waves, run-up and wet sand rendered, and the app&#x27;s timing read-out showed about 100 ms of GPU work per frame at 60 % resolution. Interaction was not tried.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#app-design-md</id>
-<title>app-design-md — Design &amp; Visual Effects</title>
-<updated>2026-12-18T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#app-design-md"/>
-<summary>Skill + Python CLI + Claude plugin. Measures a design system from screenshots or screen recordings without AI or network access. It reads flat colours, font sizes from cap height, weights, line heights, margins, gutters, paddings, radii, shadows and simple components (buttons, chips, fields). It writes CSS custom properties, Tailwind, SwiftUI, Compose and React Native themes, a DESIGN.md and an offline preview that shows the box each value was read from. Values it cannot read are marked &quot;not measured&quot;. Limits: Built for mobile screenshots. Desktop images need `--platform web --scale N`, or every value is wrong. It misses 1 px borders. Display headings outside the iOS type ladder are left out of the CSS tokens. Compressed JPEGs, 1x screenshots and resized images give wrong text colours and components. Font sizes assume one of five built-in fonts unless a cap-height ratio is given. Requires: Python 3.10+, with OpenCV and RapidOCR (about 280 MB installed). Status: First published 17 December 2026. MIT. Tested: December 2026 on Windows 10 with Python 3.13, on screenshots of test pages with known CSS: 2x and 3x PNGs gave exact colours and sizes within about 1 px. The limits above were found in the same tests.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ffmate</id>
-<title>FFmate — Video &amp; Motion Production</title>
-<updated>2026-12-18T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ffmate"/>
-<summary>Media processing server + REST API + MCP server + web UI. Automation layer on FFmpeg. A REST API, web UI and MCP server queue transcoding tasks by priority with retries, presets, wildcards in paths and commands, watchfolders, webhooks and pre- and post-processing commands. Tasks persist in SQLite. Several instances can share PostgreSQL as a cluster, with labels deciding which machine takes which task. Limits: The server listens on all interfaces without authentication unless basic auth or API keys are set up, and pre- and post-processing run arbitrary commands, so it should not be reachable from untrusted networks. Anonymous telemetry is on by default (`--send-telemetry=false` turns it off). Requires: FFmpeg. Builds for Windows, macOS and Linux, plus Docker. Status: AGPL-3.0.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#hdrify</id>
-<title>HDRify — Design &amp; Visual Effects</title>
-<updated>2026-12-18T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#hdrify"/>
-<summary>TypeScript library + CLI + VS Code extension. Reads and writes EXR, Radiance HDR and Ultra HDR / Adobe gain-map JPEG images in pure TypeScript for Node.js, browsers and web workers, with all major EXR compressions and four tone mappers. The CLI converts, inspects and tone-maps to PNG, WebP or JPEG. A React package and a VS Code viewer are included. Status: MIT.</summary>
 </entry>
 </feed>

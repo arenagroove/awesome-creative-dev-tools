@@ -1,8 +1,8 @@
 # WordPress Development
 
-> 29 WordPress development resources for creative developers, each checked against its source: blueprint, Plugin Check, Query Monitor, Reprint, WordPress DevKit, WordPress MCP Adapter and more.
+> 30 WordPress development resources for creative developers, each checked against its source: blueprint, Plugin Check, Query Monitor, Reprint, WordPress DevKit, WordPress MCP Adapter and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 442 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/wordpress-development/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 460 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/wordpress-development/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -170,6 +170,21 @@ Official WordPress skill for static and runtime verification of ability annotati
 Official WordPress skill for designing ability contracts, including input and output schemas, caller requirements, behavior, permissions, and compatibility with existing consumers. Complements ability registration, audit, and verification workflows.
 
 **Requires:** Targets WordPress 7.0+.
+
+## wp-agent-skills
+
+- Type: Skill collection
+- GitHub: https://github.com/Lonsdale201/wp-agent-skills
+- Tags: PHP, WordPress
+- Added: 2026-12-24
+
+253 skills for WordPress plugin and theme development in 24 groups. Beyond core topics such as security, blocks, REST and classic themes, it covers extending or staying compatible with ACF, Polylang, WPML, WooCommerce, Elementor, WP Rocket, Rank Math, LearnDash and Fluent plugins. Skills state the versions they were checked against, up to WordPress 7.2. Install only the groups a project uses.
+
+**Limits:** Documentation for an agent, with no test runner. Some core topics overlap with the official WordPress skills, and several groups cover the author's own or Hungarian plugins. The repository is MIT, but some skills declare GPL in their headers.
+
+**Status:** Developed since April 2026 by one main maintainer.
+
+**Tested:** December 2026: function names in the PHP examples of the core, scaffolding, theme and Polylang groups were compared with WordPress and Polylang source, and nearly all were found. The advice itself was not run.
 
 ## wp-block-development
 

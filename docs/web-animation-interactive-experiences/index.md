@@ -1,8 +1,8 @@
 # Web Animation & Interactive Experiences
 
-> 42 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
+> 43 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 442 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 460 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -105,6 +105,21 @@ Dependency-free WebGL globe with a dotted world map, markers and arcs between co
 **Requires:** WebGL 2 with a WebGL 1 fallback.
 
 **Status:** Single main maintainer since 2021. MIT, with the land texture credited to a CC BY-SA/GFDL Wikimedia Commons map.
+
+## Dolly
+
+- Type: CSS library
+- GitHub: https://github.com/eakbulut/dolly
+- Tags: CSS, Animation
+- Added: 2026-12-24
+
+Scroll animations in plain CSS, without JavaScript: 34 camera-style moves and 13 exits, each set with one `data-dolly` attribute and tuned with custom properties. Runs on native scroll and view timelines. Content is hidden only inside keyframes, so a browser without scroll timelines, or a visitor who prefers reduced motion, sees the whole page.
+
+**Requires:** By its documentation, Chrome or Edge 115+, Safari 26+ or Firefox 159+ for the motion.
+
+**Status:** Version 0.4.1; last updated in October 2026. MIT.
+
+**Tested:** December 2026 in Chrome 159: the moves page ran on native view and scroll timelines. Firefox and Safari were not tested.
 
 ## Dragology
 

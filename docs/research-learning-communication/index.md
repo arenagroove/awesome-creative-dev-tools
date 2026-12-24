@@ -1,8 +1,8 @@
 # Research, Learning & Communication
 
-> 23 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Chalk it up, Diagram Design, Diagramsmith, drawio-design, Explain This and more.
+> 24 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Chalk it up, Diagram Design, Diagramsmith, drawio-design, Explain This and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 442 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 460 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -93,6 +93,23 @@ Researches existing implementations before development through GitHub search, RE
 Eleven skills that pressure-test a business idea before launch with a simulated board and buyer panel, competitor research, pricing, unit economics, marketing, and launch planning, compiled into a business plan.
 
 **Limits:** The buyers are model-simulated, not customer evidence; not financial, legal, or tax advice.
+
+## Glassbox
+
+- Type: Skill + JavaScript figure kit
+- GitHub: https://github.com/GeorgeKiritsis/glassbox
+- Tags: JavaScript, HTML, SVG, Explainers
+- Added: 2026-12-24
+
+Explains algorithms, machine learning and computer architecture with step-through figures in which every number comes from running the real computation. The agent writes a model, a view and a check that compares the model with an independent reference. A second checker opens the page in Chrome and looks for overlapping or tiny text, low contrast and numbers that disagree with the model, in light and dark themes and at phone width. Output is one standalone HTML file; eleven examples are included.
+
+**Limits:** Correctness depends on the reference check the agent writes for each figure.
+
+**Requires:** Node.js 20.10+; Chrome or Chromium for the page check.
+
+**Status:** Version 0.1, published 21 December 2026 by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10: all eleven examples passed their model checks, and a new figure of Bresenham's line algorithm passed both checkers.
 
 ## Iris
 

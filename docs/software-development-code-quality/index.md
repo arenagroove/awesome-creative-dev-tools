@@ -1,8 +1,8 @@
 # Software Development & Code Quality
 
-> 67 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
+> 68 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 442 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 460 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -159,6 +159,23 @@ Provides browser-based review of coding-agent plans, code diffs, running web app
 33 database review rules covering MySQL 8+, PostgreSQL, and SQLite, with guidance on transaction integrity, concurrency, indexing, unsafe SQL, N+1 queries, and migrations. Distinguishes confirmed defects from investigation leads and requires evidence for performance findings.
 
 **Limits:** Application-layer guidance primarily targets JavaScript and TypeScript libraries; do not blindly apply generic schema recommendations to WordPress core tables.
+
+## DiffTape
+
+- Type: Browser editor + CLI + JavaScript library
+- GitHub: https://github.com/Hugohong258/difftape
+- Tags: JavaScript, SVG, Animation
+- Added: 2026-12-24
+
+Turns a git diff into a looping animated SVG for a README, release note or article: code that moves is followed, deleted tokens fade and new ones are highlighted. The file has no scripts or remote fonts and plays as an ordinary image. The editor works offline and also exports GIF and PNG.
+
+**Limits:** The animation still contains the deleted code. Without `--no-metadata`, the SVG also embeds the editable project.
+
+**Requires:** A browser, or Node.js 20+ for the CLI.
+
+**Status:** Published 14 December 2026 by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10: a PHP patch became a 15 KB animated SVG that displayed in Chrome.
 
 ## EveryInfra SEO Skills
 

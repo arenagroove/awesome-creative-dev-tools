@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 24 December 2026
+
+- 18 new resources, now 460 in 11 categories: agent-strace, Browser Sense, Character Rig Craft, Cozywater, DiffTape, Dolly, FireyJS, GeoloJS, Glassbox, KonstruktJS, Living Atlas, Pixel Grove, Pixel Worlds, Reverse API Engineer, Shaderera, three-cinematic-dof, TsubuNova and wp-agent-skills. 440 resources carry tags (1,485 in all, from 51).
+
 ## 23 December 2026
 
 - 5 new resources, now 430 in 11 categories: Clipy, Good Rag, microinteractions.dev, motiscope and RallyBench: Trollvei 84. 411 resources carry tags (1,376 in all, from 51).

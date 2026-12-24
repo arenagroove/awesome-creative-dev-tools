@@ -1,8 +1,8 @@
 # Agent Systems & Skill Management
 
-> 22 agent systems & skill management resources for creative developers, each checked against its source: Agent Skills for Context Engineering, AgentLint, AgentTrace, AutoRAG Agent, Chisle, Claude Ready and more.
+> 23 agent systems & skill management resources for creative developers, each checked against its source: Agent Skills for Context Engineering, agent-strace, AgentLint, AgentTrace, AutoRAG Agent, Chisle and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 442 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/agent-systems-skill-management/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 460 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/agent-systems-skill-management/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -14,6 +14,21 @@ Descriptions are based on each project's published documentation and source. The
 - Added: 2026-11-20
 
 Skills covering context degradation, compression, memory, evaluation, and agent-system design; useful for diagnosing context and workflow failures.
+
+## agent-strace
+
+- Type: CLI + agent hooks + GitHub Action
+- GitHub: https://github.com/Siddhant-K-code/agent-trace
+- Tags: Testing, Code Quality
+- Added: 2026-12-24
+
+Records a coding agent's session as local files and reports what the session proved before its pull request is merged: which claims have evidence, whether tests ran after the last edit, and whether files outside the request changed. Works from recorded sessions without calling a model. Unlike AgentTrace, which examines cost, latency and failures, it checks claims against evidence.
+
+**Limits:** Problems do not fail the check by default: sessions with a false test claim still ended in "pass" until stricter options were set. Usage telemetry is on by default. Setup for Codex replaces the existing hooks file.
+
+**Status:** Developed since March 2026 with frequent releases; described by its author as experimental. MIT. The repository is named agent-trace.
+
+**Tested:** December 2026 on Windows 10 with eight made-up Claude Code sessions: it told real test runs from false, stale and failed ones and removed two planted keys. Live hooks were not tested.
 
 ## AgentLint
 

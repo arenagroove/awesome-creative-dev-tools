@@ -1,8 +1,8 @@
 # Browser Inspection & Automation
 
-> 19 browser inspection & automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Chrome DevTools MCP, Clipy and more.
+> 21 browser inspection & automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Browser Sense, Chrome DevTools MCP and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 442 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 460 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -55,6 +55,23 @@ Learns reusable read operations from a website's own data requests, captured in 
 Chrome DevTools Protocol automation with reusable Python interaction helpers and domain-specific skills. Use an isolated browser profile rather than unrestricted production-session access.
 
 **Status:** The engine is now integrated into Browser Use.
+
+## Browser Sense
+
+- Type: Skill + Python CLI
+- GitHub: https://github.com/Veer376/browser-sense
+- Tags: Agent Efficiency
+- Added: 2026-12-24
+
+Lets a coding agent wait for something to happen in the browser instead of polling or being told. It sleeps until a watched part of the page changes, then receives the new text, so a person can sign in or decide something and the agent carries on. A small chat in the page lets the person interrupt, and the agent reads it before its next click. Also makes contact sheets of what happened over time. Built on Playwright CLI.
+
+**Limits:** Pairing it with your own Chrome uses Microsoft's Playwright Extension, and the agent then acts with your logins.
+
+**Requires:** Google Chrome, Node.js 20+ and Python 3.9+. Checks GitHub once a day for a new version.
+
+**Status:** Published 22 December 2026, with several contributors. Apache-2.0.
+
+**Tested:** December 2026 on Windows 10 in headless Chrome: it ignored unrelated page changes, woke about a second after the watched list changed, and timed out correctly. Pairing and the in-page chat were not run.
 
 ## Chrome DevTools MCP
 
@@ -163,6 +180,23 @@ Direct Chromium automation through the Chrome DevTools Protocol, with compact ac
 **Limits:** Reported token and time savings come from a maintainer-designed September 2026 benchmark against Agent Browser 0.38.1; broader efficiency gains and subscription savings are unverified.
 
 **Requires:** Node.js 20+ and a Chromium browser.
+
+## Reverse API Engineer
+
+- Type: CLI + browser capture + client generator
+- GitHub: https://github.com/kalil0321/reverse-api-engineer
+- Tags: JavaScript, TypeScript, Python
+- Added: 2026-12-24
+
+Records a website's network traffic to a HAR file, by hand or with a browser agent, and has a coding agent write a typed client for the calls it finds, in Python, JavaScript, TypeScript and other languages, optionally with a CLI and an MCP server. A scan stops the run when generated code contains hardcoded credentials. An isolated mode reduces the capture to its structure and uses only a local Ollama model. Compared with API Anything, a model writes the client, and it covers writes as well as reads.
+
+**Limits:** Outside isolated mode, the capture keeps real cookies and tokens, and the model reads them. Coding agents run with permission prompts off. Manual capture includes scripts that hide automation from bot detection. Many sites' terms restrict automated access.
+
+**Requires:** Python 3.11+ and a supported coding agent, provider key or local model.
+
+**Status:** Developed since December 2025, with many contributors and frequent releases. MIT.
+
+**Tested:** December 2026 on Windows 10 with made-up credentials: the scan caught a hardcoded token and a JWT, and the isolated reduction removed every credential but kept a username in a URL path. Capture and client generation were not run.
 
 ## TabRetake
 

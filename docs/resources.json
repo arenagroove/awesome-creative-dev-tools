@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 442,
+    "resources": 460,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -36,7 +36,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 58
+      "count": 60
     },
     {
       "id": "audio--sound-design",
@@ -46,42 +46,42 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 42
+      "count": 43
     },
     {
       "id": "browser-inspection--automation",
       "name": "Browser Inspection & Automation",
-      "count": 19
+      "count": 21
     },
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 93
+      "count": 100
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 72
+      "count": 74
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 67
+      "count": 68
     },
     {
       "id": "wordpress-development",
       "name": "WordPress Development",
-      "count": 29
+      "count": 30
     },
     {
       "id": "agent-systems--skill-management",
       "name": "Agent Systems & Skill Management",
-      "count": 22
+      "count": 23
     },
     {
       "id": "research-learning--communication",
       "name": "Research, Learning & Communication",
-      "count": 23
+      "count": 24
     },
     {
       "id": "skill-collections--creative-workspaces",
@@ -816,6 +816,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#lemo-opuscar"
     },
     {
+      "id": "living-atlas",
+      "name": "Living Atlas",
+      "url": "https://github.com/pradeepxkapoor/living-atlas",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + Python animation renderer",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "FFmpeg",
+        "Animation",
+        "Illustration",
+        "Audio"
+      ],
+      "description": "Draws ink-and-wash animated films in Python: the agent writes each scene as code, and one thing turns into the next in a continuous drawing. The skill supplies the paper, ink and wash rendering, easing and camera helpers, a synthesiser for original scores, proof sheets, and a checker that inspects the decoded movie for flat frames, repeats and jumps. Fifteen example scenes and a map project are included, all editable.",
+      "limits": "One house style. The checker measures frames and timing, not drawing quality.",
+      "requires": "Python with skia-python, NumPy, SciPy and OpenCV; no paid API.",
+      "status": "Published 21 December 2026 by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10: a new six-second scene rendered to H.264 at 640×360 in about 10 seconds and passed the strict movie check. Sound was not tested.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#living-atlas"
+    },
+    {
       "id": "lottie-render",
       "name": "lottie-render",
       "url": "https://github.com/steven-panxd/lottie-render",
@@ -1374,6 +1402,36 @@
       "added": "2026-12-10",
       "listed": "2026-12-10",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#riso-windowseat"
+    },
+    {
+      "id": "shaderera",
+      "name": "Shaderera",
+      "url": "https://github.com/shaderera/shaderera",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "TypeScript video toolkit + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Toolkit"
+      ],
+      "tags": [
+        "TypeScript",
+        "Canvas",
+        "Three.js",
+        "WebGPU",
+        "FFmpeg",
+        "Animation"
+      ],
+      "description": "Makes video from code in which a film is a function from time to a frame, drawn with Canvas 2D, Three.js, raw WebGPU, a DOM page or footage. Before rendering it draws the same moments in two orders and compares pixels, naming the time at which a film depends on earlier frames or on chance. Renders H.264 or ProRes through FFmpeg, produces stills and contact sheets for an agent to inspect, reviews text fit, blank frames and safe areas, and prepares delivery versions per placement.",
+      "limits": "Large install, about 700 MB of packages. The local studio page sends usage counts unless telemetry is turned off. Sharing uses the maintainers' hosted service and is optional.",
+      "requires": "Node.js 24+ and FFmpeg; Chrome for DOM pages and in-page WebGPU.",
+      "status": "Developed since October 2026, version 0.6. MIT; the name and logo are trademarks.",
+      "tested": "December 2026 on Windows 10 with a Canvas 2D film: the check passed a deterministic version and failed two broken ones, and two renders were byte-identical. Three.js, DOM and delivery were not run.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#shaderera"
     },
     {
       "id": "shotdepth",
@@ -2144,6 +2202,30 @@
       "added": "2026-12-12",
       "listed": "2026-12-12",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cobe"
+    },
+    {
+      "id": "dolly",
+      "name": "Dolly",
+      "url": "https://github.com/eakbulut/dolly",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "CSS library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "CSS",
+        "Animation"
+      ],
+      "description": "Scroll animations in plain CSS, without JavaScript: 34 camera-style moves and 13 exits, each set with one `data-dolly` attribute and tuned with custom properties. Runs on native scroll and view timelines. Content is hidden only inside keyframes, so a browser without scroll timelines, or a visitor who prefers reduced motion, sees the whole page.",
+      "limits": null,
+      "requires": "By its documentation, Chrome or Edge 115+, Safari 26+ or Firefox 159+ for the motion.",
+      "status": "Version 0.4.1; last updated in October 2026. MIT.",
+      "tested": "December 2026 in Chrome 159: the moves page ran on native view and scroll timelines. Firefox and Safari were not tested.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#dolly"
     },
     {
       "id": "dragology",
@@ -3174,6 +3256,30 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#browser-harness"
     },
     {
+      "id": "browser-sense",
+      "name": "Browser Sense",
+      "url": "https://github.com/Veer376/browser-sense",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "Skill + Python CLI",
+      "facets": [
+        "Skill",
+        "CLI"
+      ],
+      "tags": [
+        "Agent Efficiency"
+      ],
+      "description": "Lets a coding agent wait for something to happen in the browser instead of polling or being told. It sleeps until a watched part of the page changes, then receives the new text, so a person can sign in or decide something and the agent carries on. A small chat in the page lets the person interrupt, and the agent reads it before its next click. Also makes contact sheets of what happened over time. Built on Playwright CLI.",
+      "limits": "Pairing it with your own Chrome uses Microsoft's Playwright Extension, and the agent then acts with your logins.",
+      "requires": "Google Chrome, Node.js 20+ and Python 3.9+. Checks GitHub once a day for a new version.",
+      "status": "Published 22 December 2026, with several contributors. Apache-2.0.",
+      "tested": "December 2026 on Windows 10 in headless Chrome: it ignored unrelated page changes, woke about a second after the watched list changed, and timed out correctly. Pairing and the in-page chat were not run.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#browser-sense"
+    },
+    {
       "id": "chrome-devtools-mcp",
       "name": "Chrome DevTools MCP",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
@@ -3391,6 +3497,32 @@
       "added": "2026-12-01",
       "listed": "2026-12-01",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#public-browser"
+    },
+    {
+      "id": "reverse-api-engineer",
+      "name": "Reverse API Engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "CLI + browser capture + client generator",
+      "facets": [
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "TypeScript",
+        "Python"
+      ],
+      "description": "Records a website's network traffic to a HAR file, by hand or with a browser agent, and has a coding agent write a typed client for the calls it finds, in Python, JavaScript, TypeScript and other languages, optionally with a CLI and an MCP server. A scan stops the run when generated code contains hardcoded credentials. An isolated mode reduces the capture to its structure and uses only a local Ollama model. Compared with API Anything, a model writes the client, and it covers writes as well as reads.",
+      "limits": "Outside isolated mode, the capture keeps real cookies and tokens, and the model reads them. Coding agents run with permission prompts off. Manual capture includes scripts that hide automation from bot detection. Many sites' terms restrict automated access.",
+      "requires": "Python 3.11+ and a supported coding agent, provider key or local model.",
+      "status": "Developed since December 2025, with many contributors and frequent releases. MIT.",
+      "tested": "December 2026 on Windows 10 with made-up credentials: the scan caught a hardcoded token and a JWT, and the isolated reduction removed every credential but kept a username in a URL path. Capture and client generation were not run.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#reverse-api-engineer"
     },
     {
       "id": "tabretake",
@@ -4045,6 +4177,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cadground"
     },
     {
+      "id": "character-rig-craft",
+      "name": "Character Rig Craft",
+      "url": "https://github.com/YILING0013/character-rig-craft",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Blender diagnostic scripts",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Blender",
+        "Animation"
+      ],
+      "description": "Finds rigging and skinning faults in a Blender character before a person does. Read-only scripts bend the joints and report stretching, thinning, pits, stray weight islands and left-right differences with their positions, and a reference of 728 entries covers rigging, corrective shapes and animation. Complements Anatomy Guard, which checks joint limits in browser animation rather than skin.",
+      "limits": "Written in Chinese, including the script output. Compares poses with the rest pose, so a fault already present in the rest shape is missed. Tuned on one character.",
+      "requires": "Blender and Python 3.",
+      "status": "Published 22 December 2026 as a single commit. MIT.",
+      "tested": "December 2026 on Windows 10 with Blender 5.3 and four small rigs: it caught stray weights and an unblended elbow, listed only ordinary folding on the clean rig, and missed a dent in the rest shape.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#character-rig-craft"
+    },
+    {
       "id": "claymation",
       "name": "Claymation",
       "url": "https://github.com/fournarin/claymation",
@@ -4071,6 +4229,33 @@
       "added": "2026-12-23",
       "listed": "2026-12-23",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#claymation"
+    },
+    {
+      "id": "cozywater",
+      "name": "Cozywater",
+      "url": "https://github.com/LeanEntropy/cozywater",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Three.js water library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Three.js",
+        "WebGL",
+        "WebGPU",
+        "Shaders"
+      ],
+      "description": "Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code.",
+      "limits": null,
+      "requires": "Three.js r187 or later. Not on npm yet; build it from the repository.",
+      "status": "Version 0.1 preview, published 16 December 2026. MIT.",
+      "tested": "December 2026 in Chrome on Windows 10 with integrated graphics: the same scene looked alike on both renderers and ran at 57 fps or more at 1080p.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cozywater"
     },
     {
       "id": "cutaway",
@@ -4179,6 +4364,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#factory"
     },
     {
+      "id": "fireyjs",
+      "name": "FireyJS",
+      "url": "https://github.com/maxliebscher/FireyJS",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Three.js fire library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGL",
+        "WebGPU",
+        "Procedural Generation",
+        "Visual Effects"
+      ],
+      "description": "Procedural fire for Three.js: campfires, torches, gas flames, forest fire, molten rock and rocket exhaust, with smoke, sparks and matching light. Flames can be lit, put out and moved by wind.",
+      "limits": "With the classic `WebGLRenderer` drawing straight to the screen, flames are paler and show contour bands; the documentation recommends compositing in a linear HDR target. `WebGPURenderer` and its WebGL 2 fallback look right.",
+      "requires": "Three.js r185.1 to r187. Not on npm; install from GitHub.",
+      "status": "Published 21 December 2026 as a single commit, by the author of WeedsJS. MIT.",
+      "tested": "December 2026 in Chrome on Windows 10 with integrated graphics: campfire and gas flame at 60 fps, forest fire at 18 fps.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#fireyjs"
+    },
+    {
       "id": "geolibre",
       "name": "GeoLibre",
       "url": "https://github.com/opengeos/GeoLibre",
@@ -4206,6 +4419,33 @@
       "added": "2026-12-08",
       "listed": "2026-12-08",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#geolibre"
+    },
+    {
+      "id": "geolojs",
+      "name": "GeoloJS",
+      "url": "https://github.com/maxliebscher/GeoloJS",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Three.js procedural rock library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGL",
+        "WebGPU",
+        "Procedural Generation"
+      ],
+      "description": "Grows rock formations, loose stones and gravel from a seed: basalt columns, hoodoos, concretions and tsingy, modelled on real places, with controls such as cooling speed and erosion. Meshes are closed, come in three levels of detail and need no model files. The geometry core also runs in workers and Node.js, and pieces can be exported as GLB.",
+      "limits": null,
+      "requires": "Three.js r185 to r187 for the adapters. Not on npm; install from GitHub.",
+      "status": "Published 17 December 2026 by the author of WeedsJS. MIT; the optional surface scans are CC0.",
+      "tested": "December 2026 on Windows 10: basalt and hoodoo scenes rendered on WebGPU in Chrome, and 29 selected geometry tests passed.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#geolojs"
     },
     {
       "id": "ghibli-threejs",
@@ -4490,6 +4730,33 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#kiln"
+    },
+    {
+      "id": "konstruktjs",
+      "name": "KonstruktJS",
+      "url": "https://github.com/maxliebscher/KonstruktJS",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Three.js procedural structure library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGL",
+        "WebGPU",
+        "Procedural Generation"
+      ],
+      "description": "Builds garden and landscape structures for Three.js from a path, dimensions and terrain samples: 94 generators for fences, bridges, pergolas, greenhouses, steps, walls, roads, drains and play equipment. Posts stay upright on slopes while rails follow the grade. Each model comes with a plan of named parts, connection points and a reversible assembly sequence, and gates, vents and swings move.",
+      "limits": null,
+      "requires": "Three.js r185.1 to r187. Not on npm; install from GitHub.",
+      "status": "Published 16 December 2026 by the author of WeedsJS. MIT.",
+      "tested": "December 2026 on Windows 10: the studio and brook garden rendered in Chrome, and all 474 tests passed.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#konstruktjs"
     },
     {
       "id": "machine-skill",
@@ -4922,6 +5189,33 @@
       "added": "2026-12-18",
       "listed": "2026-12-18",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#phoria2"
+    },
+    {
+      "id": "pixel-worlds",
+      "name": "Pixel Worlds",
+      "url": "https://github.com/aimrdy/pixel-worlds",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js WebGPU kit",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGPU",
+        "Procedural Generation",
+        "Pixel Art"
+      ],
+      "description": "Builds small floating worlds in Three.js on WebGPU, cel-shaded or in pixel art. The skill supplies the engine code, a project script, two finished worlds (a lighthouse and a garden) and tools that check composition, flicker and timed events.",
+      "limits": "One format: a cube-shaped island with a scene on top and something set into each of its four sides.",
+      "requires": "Node.js 20.12+ and Chrome or Edge with WebGPU; the optional desktop app needs Rust.",
+      "status": "Published 22 December 2026 by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10 with integrated graphics: both example worlds ran at 63 to 161 fps at 1080p. No new world was built.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-worlds"
     },
     {
       "id": "polystrata",
@@ -5420,6 +5714,33 @@
       "added": "2026-12-09",
       "listed": "2026-12-09",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#three-avbd"
+    },
+    {
+      "id": "three-cinematic-dof",
+      "name": "three-cinematic-dof",
+      "url": "https://github.com/kajukabla/three-cinematic-dof",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Three.js library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGPU",
+        "Shaders",
+        "Visual Effects"
+      ],
+      "description": "Depth of field for Three.js with photographic controls: focus distance, focal length, aperture, blade count and curvature, and anamorphic squeeze. Highlights take the shape of the aperture, and focus can be pulled without rebuilding the pipeline. A separate module lowers the resolution to hold a target frame rate.",
+      "limits": "Needs opaque colour and depth, so transparent layers are composited separately. Small bright sources can shimmer.",
+      "requires": "Three.js r187, a perspective camera and `WebGPURenderer` (WebGPU or its WebGL 2 fallback).",
+      "status": "Version 0.1, published 18 December 2026 by a single maintainer. MIT.",
+      "tested": "December 2026 in Chrome on Windows 10 with integrated graphics: the demo ran at 51 fps at 1080p with the effect and 98 without.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#three-cinematic-dof"
     },
     {
       "id": "three-gpu-pathtracer",
@@ -7010,6 +7331,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pivxel"
     },
     {
+      "id": "pixel-grove",
+      "name": "Pixel Grove",
+      "url": "https://github.com/goemon-labs/pixel-grove",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Pixel art sprite library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Canvas",
+        "Pixel Art",
+        "Games"
+      ],
+      "description": "20,000 animated pixel art sprites written as JavaScript drawing functions rather than images: 4,000 subjects redrawn in five styles. A web catalogue offers search and export to PNG, sprite sheet, GIF, SVG and code.",
+      "limits": "An asset library, not a generator. About 190 MB of JavaScript in all, so load only the files you need. The sprites were made with an AI coding model.",
+      "requires": null,
+      "status": "Published 21 December 2026. CC0.",
+      "tested": "December 2026 in Chrome: 1,900 random sprites drew without an error, an empty image or a duplicate. The catalogue's exports were not tested.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-grove"
+    },
+    {
       "id": "pixel-snapper",
       "name": "Pixel Snapper",
       "url": "https://github.com/Hugo-Dz/spritefusion-pixel-snapper",
@@ -7754,6 +8101,33 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#texturecraft"
     },
     {
+      "id": "tsubunova",
+      "name": "TsubuNova",
+      "url": "https://github.com/HarukiExplorer/tsubunova",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Local browser VFX editor + MCP server",
+      "facets": [
+        "MCP server",
+        "Application"
+      ],
+      "tags": [
+        "WebGL",
+        "Shaders",
+        "Visual Effects",
+        "Games"
+      ],
+      "description": "Editor for 3D game effects that runs offline in the browser: layer particles, ribbons and animated shaders, start from 256 parts or 88 combinations, time them on a timeline, and playtest them as skills. Exports to Unreal Engine, Unity and Godot, or as a transparent PNG sprite sheet. A local MCP server lets a coding agent create, preview and export effects.",
+      "limits": "The optional AI requests use your own provider key and may cost money; optional sound generation needs a separate model under its own licence.",
+      "requires": "A browser with WebGL 2. Windows x64 download, or Node.js 22.15+ on other systems.",
+      "status": "Published 15 December 2026 with frequent releases. MIT; the bundled sound recordings are CC0.",
+      "tested": "December 2026 on Windows 10: the editor ran in Chrome and one effect exported to packages for all three engines, which were not opened in the engines.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tsubunova"
+    },
+    {
       "id": "typography-skills",
       "name": "Typography Skills",
       "url": "https://github.com/jpoindexter/typography-skills",
@@ -8311,6 +8685,33 @@
       "added": "2026-12-05",
       "listed": "2026-12-05",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#database-deslop"
+    },
+    {
+      "id": "difftape",
+      "name": "DiffTape",
+      "url": "https://github.com/Hugohong258/difftape",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Browser editor + CLI + JavaScript library",
+      "facets": [
+        "CLI",
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "SVG",
+        "Animation"
+      ],
+      "description": "Turns a git diff into a looping animated SVG for a README, release note or article: code that moves is followed, deleted tokens fade and new ones are highlighted. The file has no scripts or remote fonts and plays as an ordinary image. The editor works offline and also exports GIF and PNG.",
+      "limits": "The animation still contains the deleted code. Without `--no-metadata`, the SVG also embeds the editable project.",
+      "requires": "A browser, or Node.js 20+ for the CLI.",
+      "status": "Published 14 December 2026 by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10: a PHP patch became a 15 KB animated SVG that displayed in Chrome.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#difftape"
     },
     {
       "id": "everyinfra-seo-skills",
@@ -9989,6 +10390,30 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-ability-development"
     },
     {
+      "id": "wp-agent-skills",
+      "name": "wp-agent-skills",
+      "url": "https://github.com/Lonsdale201/wp-agent-skills",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Skill collection",
+      "facets": [
+        "Skill collection"
+      ],
+      "tags": [
+        "PHP",
+        "WordPress"
+      ],
+      "description": "253 skills for WordPress plugin and theme development in 24 groups. Beyond core topics such as security, blocks, REST and classic themes, it covers extending or staying compatible with ACF, Polylang, WPML, WooCommerce, Elementor, WP Rocket, Rank Math, LearnDash and Fluent plugins. Skills state the versions they were checked against, up to WordPress 7.2. Install only the groups a project uses.",
+      "limits": "Documentation for an agent, with no test runner. Some core topics overlap with the official WordPress skills, and several groups cover the author's own or Hungarian plugins. The repository is MIT, but some skills declare GPL in their headers.",
+      "requires": null,
+      "status": "Developed since April 2026 by one main maintainer.",
+      "tested": "December 2026: function names in the PHP examples of the core, scaffolding, theme and Polylang groups were compared with WordPress and Polylang source, and nearly all were found. The advice itself was not run.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-agent-skills"
+    },
+    {
       "id": "wp-block-development",
       "name": "wp-block-development",
       "url": "https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-block-development",
@@ -10406,6 +10831,31 @@
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agent-skills-for-context-engineering"
+    },
+    {
+      "id": "agent-strace",
+      "name": "agent-strace",
+      "url": "https://github.com/Siddhant-K-code/agent-trace",
+      "kind": "resource",
+      "category": "Agent Systems & Skill Management",
+      "category_id": "agent-systems--skill-management",
+      "type": "CLI + agent hooks + GitHub Action",
+      "facets": [
+        "CLI",
+        "Toolkit"
+      ],
+      "tags": [
+        "Testing",
+        "Code Quality"
+      ],
+      "description": "Records a coding agent's session as local files and reports what the session proved before its pull request is merged: which claims have evidence, whether tests ran after the last edit, and whether files outside the request changed. Works from recorded sessions without calling a model. Unlike AgentTrace, which examines cost, latency and failures, it checks claims against evidence.",
+      "limits": "Problems do not fail the check by default: sessions with a false test claim still ended in \"pass\" until stricter options were set. Usage telemetry is on by default. Setup for Codex replaces the existing hooks file.",
+      "requires": null,
+      "status": "Developed since March 2026 with frequent releases; described by its author as experimental. MIT. The repository is named agent-trace.",
+      "tested": "December 2026 on Windows 10 with eight made-up Claude Code sessions: it told real test runs from false, stale and failed ones and removed two planted keys. Live hooks were not tested.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agent-strace"
     },
     {
       "id": "agentlint",
@@ -11101,6 +11551,32 @@
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#founder"
+    },
+    {
+      "id": "glassbox",
+      "name": "Glassbox",
+      "url": "https://github.com/GeorgeKiritsis/glassbox",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + JavaScript figure kit",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "SVG",
+        "Explainers"
+      ],
+      "description": "Explains algorithms, machine learning and computer architecture with step-through figures in which every number comes from running the real computation. The agent writes a model, a view and a check that compares the model with an independent reference. A second checker opens the page in Chrome and looks for overlapping or tiny text, low contrast and numbers that disagree with the model, in light and dark themes and at phone width. Output is one standalone HTML file; eleven examples are included.",
+      "limits": "Correctness depends on the reference check the agent writes for each figure.",
+      "requires": "Node.js 20.10+; Chrome or Chromium for the page check.",
+      "status": "Version 0.1, published 21 December 2026 by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10: all eleven examples passed their model checks, and a new figure of Bresenham's line algorithm passed both checkers.",
+      "added": "2026-12-24",
+      "listed": "2026-12-24",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#glassbox"
     },
     {
       "id": "iris",

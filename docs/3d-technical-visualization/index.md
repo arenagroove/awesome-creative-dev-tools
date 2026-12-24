@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 93 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
+> 100 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 442 resources, updated 2026-12-23. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 460 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -261,6 +261,23 @@ Converts architectural CAD floor plans into interactive monochromatic Three.js b
 
 **Status:** Developed since November 2026 by Optelos and Flatlogic (0.4.0, 14 December 2026). GPL-3.0-only. The local editor is free; CADground Cloud is a separate hosted service with free and paid plans. The demo scans are CC BY 4.0 and CC BY-SA 4.0.
 
+## Character Rig Craft
+
+- Type: Skill + Blender diagnostic scripts
+- GitHub: https://github.com/YILING0013/character-rig-craft
+- Tags: Python, Blender, Animation
+- Added: 2026-12-24
+
+Finds rigging and skinning faults in a Blender character before a person does. Read-only scripts bend the joints and report stretching, thinning, pits, stray weight islands and left-right differences with their positions, and a reference of 728 entries covers rigging, corrective shapes and animation. Complements Anatomy Guard, which checks joint limits in browser animation rather than skin.
+
+**Limits:** Written in Chinese, including the script output. Compares poses with the rest pose, so a fault already present in the rest shape is missed. Tuned on one character.
+
+**Requires:** Blender and Python 3.
+
+**Status:** Published 22 December 2026 as a single commit. MIT.
+
+**Tested:** December 2026 on Windows 10 with Blender 5.3 and four small rigs: it caught stray weights and an unblended elbow, listed only ordinary folding on the clean rig, and missed a dent in the rest shape.
+
 ## Claymation
 
 - Type: Skill + Three.js toolkit + CLI renderer
@@ -277,6 +294,21 @@ Builds stop-motion clay scenes in code, without 3D models or image generation: s
 **Status:** Single maintainer; first released December 2026, v1.3.0. MIT.
 
 **Tested:** December 2026 on Windows 10 with Chrome and Firefox: two example scenes loaded without errors. Rendering without a browser and model export were not run.
+
+## Cozywater
+
+- Type: Three.js water library
+- GitHub: https://github.com/LeanEntropy/cozywater
+- Tags: TypeScript, Three.js, WebGL, WebGPU, Shaders
+- Added: 2026-12-24
+
+Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code.
+
+**Requires:** Three.js r187 or later. Not on npm yet; build it from the repository.
+
+**Status:** Version 0.1 preview, published 16 December 2026. MIT.
+
+**Tested:** December 2026 in Chrome on Windows 10 with integrated graphics: the same scene looked alike on both renderers and ran at 57 fps or more at 1080p.
 
 ## Cutaway
 
@@ -330,6 +362,23 @@ Turns a short description of a production line into one offline HTML page: a til
 
 **Tested:** December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: three lines with known answers came within 1% of the expected output, and the same seed gave identical results. Across 30 seeds one example ranged from 1,915 to 2,097 units a day.
 
+## FireyJS
+
+- Type: Three.js fire library
+- GitHub: https://github.com/maxliebscher/FireyJS
+- Tags: JavaScript, Three.js, WebGL, WebGPU, Procedural Generation, Visual Effects
+- Added: 2026-12-24
+
+Procedural fire for Three.js: campfires, torches, gas flames, forest fire, molten rock and rocket exhaust, with smoke, sparks and matching light. Flames can be lit, put out and moved by wind.
+
+**Limits:** With the classic `WebGLRenderer` drawing straight to the screen, flames are paler and show contour bands; the documentation recommends compositing in a linear HDR target. `WebGPURenderer` and its WebGL 2 fallback look right.
+
+**Requires:** Three.js r185.1 to r187. Not on npm; install from GitHub.
+
+**Status:** Published 21 December 2026 as a single commit, by the author of WeedsJS. MIT.
+
+**Tested:** December 2026 in Chrome on Windows 10 with integrated graphics: campfire and gas flame at 60 fps, forest fire at 18 fps.
+
 ## GeoLibre
 
 - Type: Application + Python library + CLI + MCP server + skills
@@ -340,6 +389,21 @@ Turns a short description of a production line into one offline HTML page: a til
 Open-source GIS that runs in the browser, as a Windows, macOS and Linux desktop app, on Android and iOS, and in Jupyter, with MapLibre, Cesium, Mapbox or ArcGIS rendering, over 1,000 in-browser geoprocessing tools, CityJSON city models, 3D Tiles and I3S scene layers, story maps, print layouts, and editable JSON projects with reactive parameter controls. A Python library, an MCP server and two agent skills author projects; a headless CLI renders a project's inline GeoJSON layers (no basemap or rasters) to PNG, SVG, GeoPDF or an atlas, and diffs projects structurally or pixel by pixel.
 
 **Requires:** HTML export embeds the hosted or a self-hosted GeoLibre viewer in an iframe, so it needs network access. The default basemap needs no key; the Mapbox renderer needs a Mapbox token and Google 3D Tiles a Google Maps key, and the optional AI assistant needs your own provider key.
+
+## GeoloJS
+
+- Type: Three.js procedural rock library
+- GitHub: https://github.com/maxliebscher/GeoloJS
+- Tags: JavaScript, Three.js, WebGL, WebGPU, Procedural Generation
+- Added: 2026-12-24
+
+Grows rock formations, loose stones and gravel from a seed: basalt columns, hoodoos, concretions and tsingy, modelled on real places, with controls such as cooling speed and erosion. Meshes are closed, come in three levels of detail and need no model files. The geometry core also runs in workers and Node.js, and pieces can be exported as GLB.
+
+**Requires:** Three.js r185 to r187 for the adapters. Not on npm; install from GitHub.
+
+**Status:** Published 17 December 2026 by the author of WeedsJS. MIT; the optional surface scans are CC0.
+
+**Tested:** December 2026 on Windows 10: basalt and hoodoo scenes rendered on WebGPU in Chrome, and 29 selected geometry tests passed.
 
 ## Ghibli Three.js
 
@@ -474,6 +538,21 @@ Procedural 3D asset production with editable geometry and material source, previ
 **Requires:** Runs locally; requires Node.js 22 or 24.
 
 **Status:** Individual asset collections have separate licensing conditions.
+
+## KonstruktJS
+
+- Type: Three.js procedural structure library
+- GitHub: https://github.com/maxliebscher/KonstruktJS
+- Tags: JavaScript, Three.js, WebGL, WebGPU, Procedural Generation
+- Added: 2026-12-24
+
+Builds garden and landscape structures for Three.js from a path, dimensions and terrain samples: 94 generators for fences, bridges, pergolas, greenhouses, steps, walls, roads, drains and play equipment. Posts stay upright on slopes while rails follow the grade. Each model comes with a plan of named parts, connection points and a reversible assembly sequence, and gates, vents and swings move.
+
+**Requires:** Three.js r185.1 to r187. Not on npm; install from GitHub.
+
+**Status:** Published 16 December 2026 by the author of WeedsJS. MIT.
+
+**Tested:** December 2026 on Windows 10: the studio and brook garden rendered in Chrome, and all 474 tests passed.
 
 ## Machine Skill
 
@@ -684,6 +763,23 @@ Creates interactive digital paper dioramas, games, and pop-up scenes with proced
 Small 3D library for business visuals such as charts, labelled scenes, diagrams, dashboards, floor plans and product viewers. Its own WebGL 2 renderer has PBR materials, shadows, instancing, labels, picking, particles, glTF, STL, OBJ and Gaussian-splat loading, and short GLSL hooks inside its shaders. Views redraw only when something changes, and many views can share one context. Option checks name the fix. A Claude plugin skill ships a check script and JSON schemas for scenes and charts.
 
 **Status:** Started October 2026 as a successor to Phoria, with frequent releases. MIT.
+
+## Pixel Worlds
+
+- Type: Skill + Three.js WebGPU kit
+- GitHub: https://github.com/aimrdy/pixel-worlds
+- Tags: JavaScript, Three.js, WebGPU, Procedural Generation, Pixel Art
+- Added: 2026-12-24
+
+Builds small floating worlds in Three.js on WebGPU, cel-shaded or in pixel art. The skill supplies the engine code, a project script, two finished worlds (a lighthouse and a garden) and tools that check composition, flicker and timed events.
+
+**Limits:** One format: a cube-shaped island with a scene on top and something set into each of its four sides.
+
+**Requires:** Node.js 20.12+ and Chrome or Edge with WebGPU; the optional desktop app needs Rust.
+
+**Status:** Published 22 December 2026 by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10 with integrated graphics: both example worlds ran at 63 to 161 fps at 1080p. No new world was built.
 
 ## Polystrata
 
@@ -936,6 +1032,23 @@ GPU physics for Three.js written in TypeScript and WebGPU compute, using Augment
 **Requires:** A hardware WebGPU adapter (no WebGL fallback) and Three.js r186+.
 
 **Status:** Version 0.4 is a release candidate. Single maintainer, very active since September 2026.
+
+## three-cinematic-dof
+
+- Type: Three.js library
+- GitHub: https://github.com/kajukabla/three-cinematic-dof
+- Tags: JavaScript, Three.js, WebGPU, Shaders, Visual Effects
+- Added: 2026-12-24
+
+Depth of field for Three.js with photographic controls: focus distance, focal length, aperture, blade count and curvature, and anamorphic squeeze. Highlights take the shape of the aperture, and focus can be pulled without rebuilding the pipeline. A separate module lowers the resolution to hold a target frame rate.
+
+**Limits:** Needs opaque colour and depth, so transparent layers are composited separately. Small bright sources can shimmer.
+
+**Requires:** Three.js r187, a perspective camera and `WebGPURenderer` (WebGPU or its WebGL 2 fallback).
+
+**Status:** Version 0.1, published 18 December 2026 by a single maintainer. MIT.
+
+**Tested:** December 2026 in Chrome on Windows 10 with integrated graphics: the demo ran at 51 fps at 1080p with the effect and 98 without.
 
 ## three-gpu-pathtracer
 

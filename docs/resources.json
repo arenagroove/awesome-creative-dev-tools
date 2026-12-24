@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 453,
+    "resources": 452,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -36,7 +36,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 60
+      "count": 59
     },
     {
       "id": "audio--sound-design",
@@ -814,34 +814,6 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#lemo-opuscar"
-    },
-    {
-      "id": "living-atlas",
-      "name": "Living Atlas",
-      "url": "https://github.com/pradeepxkapoor/living-atlas",
-      "kind": "resource",
-      "category": "Video & Motion Production",
-      "category_id": "video--motion-production",
-      "type": "Skill + Python animation renderer",
-      "facets": [
-        "Skill",
-        "Toolkit"
-      ],
-      "tags": [
-        "Python",
-        "FFmpeg",
-        "Animation",
-        "Illustration",
-        "Audio"
-      ],
-      "description": "Draws ink-and-wash animated films in Python: the agent writes each scene as code, and one thing turns into the next in a continuous drawing. The skill supplies the paper, ink and wash rendering, easing and camera helpers, a synthesiser for original scores, proof sheets, and a checker that inspects the decoded movie for flat frames, repeats and jumps. Fifteen example scenes and a map project are included, all editable.",
-      "limits": "One house style. The checker measures frames and timing, not drawing quality.",
-      "requires": "Python with skia-python, NumPy, SciPy and OpenCV; no paid API.",
-      "status": "Published 21 December 2026 by a single maintainer. MIT.",
-      "tested": "December 2026 on Windows 10: a new six-second scene rendered to H.264 at 640×360 in about 10 seconds and passed the strict movie check. Sound was not tested.",
-      "added": "2026-12-24",
-      "listed": "2026-12-24",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#living-atlas"
     },
     {
       "id": "lottie-render",

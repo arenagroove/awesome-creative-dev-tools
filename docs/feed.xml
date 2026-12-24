@@ -12,7 +12,7 @@
 <title>Catalogue updated 24 December 2026</title>
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>453 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>452 resources in 11 categories, plus 16 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#agent-strace</id>
@@ -48,13 +48,6 @@
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#glassbox"/>
 <summary>Skill + JavaScript figure kit. Explains algorithms, machine learning and computer architecture with step-through figures in which every number comes from running the real computation. The agent writes a model, a view and a check that compares the model with an independent reference. A second checker opens the page in Chrome and looks for overlapping or tiny text, low contrast and numbers that disagree with the model, in light and dark themes and at phone width. Output is one standalone HTML file; eleven examples are included. Limits: Correctness depends on the reference check the agent writes for each figure. Requires: Node.js 20.10+; Chrome or Chromium for the page check. Status: Version 0.1, published 21 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: all eleven examples passed their model checks, and a new figure of Bresenham&#x27;s line algorithm passed both checkers.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#living-atlas</id>
-<title>Living Atlas — Video &amp; Motion Production</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#living-atlas"/>
-<summary>Skill + Python animation renderer. Draws ink-and-wash animated films in Python: the agent writes each scene as code, and one thing turns into the next in a continuous drawing. The skill supplies the paper, ink and wash rendering, easing and camera helpers, a synthesiser for original scores, proof sheets, and a checker that inspects the decoded movie for flat frames, repeats and jumps. Fifteen example scenes and a map project are included, all editable. Limits: One house style. The checker measures frames and timing, not drawing quality. Requires: Python with skia-python, NumPy, SciPy and OpenCV; no paid API. Status: Published 21 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: a new six-second scene rendered to H.264 at 640×360 in about 10 seconds and passed the strict movie check. Sound was not tested.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-grove</id>
@@ -363,5 +356,12 @@
 <updated>2026-12-20T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ruido"/>
 <summary>TypeScript library. Interaction sounds for websites, synthesised live with Web Audio instead of audio files: eleven cues (tap, type, select, toggle, open, close, success, warning, error, notify, loading) in three themes (glass, wood and FM synth), each a stack of tones, FM voices, filtered noise and struck modal objects with its own envelope, filter and pan. Emphasis rearranges a cue rather than only changing its volume, a cue can be held while work runs, and elements can be bound through data attributes. Layers, effects and themes use the same open API as the built-ins, any cue renders offline to an AudioBuffer, and small adapters cover React, Vue and Svelte. Limits: Matching themes by measured loudness is the maintainer&#x27;s claim. Requires: A browser with Web Audio; no runtime dependencies. Status: Published 18 December 2026 by one maintainer (0.2.0 on npm). MIT. Tested: December 2026 on Windows 10 in Chromium: the npm release rendered all 33 cue and theme combinations offline without silence or clipping, and subtle, normal and strong emphasis came out progressively louder.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#shrink-anything</id>
+<title>shrink-anything — Software Development &amp; Code Quality</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#shrink-anything"/>
+<summary>CLI + MCP server + skill + Claude and Codex plugins. Removes dead code, unused files, unused dependencies and unreferenced images, fonts and sounds, then runs the project&#x27;s own check after every cut: a cut stays only if the check passes with at least as many tests as before, failing batches are split until the breaking cut is found and put back, and `undo` restores files byte for byte. Finds unused definitions by counting name mentions in 18 languages, unused files in Python, JavaScript and TypeScript, PHP, Ruby, Dart and Lua, and unused dependencies for npm, pnpm, yarn, bun, Cargo, pip and Go modules. Duplicate code, public APIs and anything it cannot prove unused go to an agent instead. Also weighs a build folder by file type. Limits: Without tests it can only scan. Counting names can miss dead code; names that a string could build are spared, and code reached in ways the scanner cannot see is caught only if a test fails. Assets in folders served as-is need `--aggressive`. Requires: Prebuilt binaries for Windows, macOS and Linux through npm, or Cargo with Rust 1.89+. Status: One main maintainer since November 2026 (v0.5.5, 8 December 2026). MIT. Tested: December 2026 on Windows 10 with the npm release 0.5.5, on copies of its Python and web examples: it found the planted dead code and three unused assets, put back a function that a test reached through a name the scanner could not see, and `undo` restored the project exactly.</summary>
 </entry>
 </feed>

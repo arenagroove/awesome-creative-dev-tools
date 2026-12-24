@@ -1,8 +1,8 @@
 # Video & Motion Production
 
-> 60 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
+> 59 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 453 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 452 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -349,23 +349,6 @@ Library of 99 code-driven film styles across 15 categories, with demonstration f
 **Limits:** Installer creates a shared directory outside individual projects.
 
 **Requires:** Rendering can be computationally demanding.
-
-## Living Atlas
-
-- Type: Skill + Python animation renderer
-- GitHub: https://github.com/pradeepxkapoor/living-atlas
-- Tags: Python, FFmpeg, Animation, Illustration, Audio
-- Added: 2026-12-24
-
-Draws ink-and-wash animated films in Python: the agent writes each scene as code, and one thing turns into the next in a continuous drawing. The skill supplies the paper, ink and wash rendering, easing and camera helpers, a synthesiser for original scores, proof sheets, and a checker that inspects the decoded movie for flat frames, repeats and jumps. Fifteen example scenes and a map project are included, all editable.
-
-**Limits:** One house style. The checker measures frames and timing, not drawing quality.
-
-**Requires:** Python with skia-python, NumPy, SciPy and OpenCV; no paid API.
-
-**Status:** Published 21 December 2026 by a single maintainer. MIT.
-
-**Tested:** December 2026 on Windows 10: a new six-second scene rendered to H.264 at 640×360 in about 10 seconds and passed the strict movie check. Sound was not tested.
 
 ## lottie-render
 

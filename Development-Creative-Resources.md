@@ -272,16 +272,6 @@ Tags: Canvas, Three.js, WebGL, Blender, Animation, Procedural Generation
 Added: 2026-11-29  
 GitHub: <https://github.com/lemomo-ai/lemo-opuscar>
 
-**Living Atlas** · `Skill + Python animation renderer`  
-Draws ink-and-wash animated films in Python: the agent writes each scene as code, and one thing turns into the next in a continuous drawing. The skill supplies the paper, ink and wash rendering, easing and camera helpers, a synthesiser for original scores, proof sheets, and a checker that inspects the decoded movie for flat frames, repeats and jumps. Fifteen example scenes and a map project are included, all editable.  
-Limits: One house style. The checker measures frames and timing, not drawing quality.  
-Requires: Python with skia-python, NumPy, SciPy and OpenCV; no paid API.  
-Status: Published 21 December 2026 by a single maintainer. MIT.  
-Tested: December 2026 on Windows 10: a new six-second scene rendered to H.264 at 640×360 in about 10 seconds and passed the strict movie check. Sound was not tested.  
-Tags: Python, FFmpeg, Animation, Illustration, Audio  
-Added: 2026-12-24  
-GitHub: <https://github.com/pradeepxkapoor/living-atlas>
-
 **lottie-render** · `JavaScript library + CLI + self-hosted HTTP service`  
 Converts existing Lottie animations to MP4 through frame-by-frame Chromium rendering and FFmpeg encoding, with batch processing and configurable resolution and frame rate.  
 Limits: No audio or transparency in output, external asset requests are blocked, and frame-rate changes may alter duration unless resampling is selected.  

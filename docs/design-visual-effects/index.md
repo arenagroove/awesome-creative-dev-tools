@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 73 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 72 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 452 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 451 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -455,21 +455,6 @@ A Rust and wgpu pixel-art editor in which a coding agent and the artist work on 
 **Requires:** The prebuilt installer and zip are for Windows x64 only; other systems build from source with Rust. The MCP server listens on 127.0.0.1 with a per-session token, and agents attach to the open window through a stdio bridge.
 
 **Status:** Six tagged releases from 3 to 15 December 2026 (v0.7.0), two contributors. MIT.
-
-## Pixel Grove
-
-- Type: Pixel art sprite library
-- GitHub: https://github.com/goemon-labs/pixel-grove
-- Tags: JavaScript, Canvas, Pixel Art, Games
-- Added: 2026-12-24
-
-20,000 animated pixel art sprites written as JavaScript drawing functions rather than images: 4,000 subjects redrawn in five styles. A web catalogue offers search and export to PNG, sprite sheet, GIF, SVG and code.
-
-**Limits:** An asset library, not a generator. About 190 MB of JavaScript in all, so load only the files you need. The sprites were made with an AI coding model.
-
-**Status:** Published 21 December 2026. CC0.
-
-**Tested:** December 2026 in Chrome: 1,900 random sprites drew without an error, an empty image or a duplicate. The catalogue's exports were not tested.
 
 ## Pixel Snapper
 

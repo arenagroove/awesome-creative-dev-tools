@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 452,
+    "resources": 451,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -61,7 +61,7 @@
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 73
+      "count": 72
     },
     {
       "id": "software-development--code-quality",
@@ -7166,32 +7166,6 @@
       "added": "2026-12-15",
       "listed": "2026-12-15",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pivxel"
-    },
-    {
-      "id": "pixel-grove",
-      "name": "Pixel Grove",
-      "url": "https://github.com/goemon-labs/pixel-grove",
-      "kind": "resource",
-      "category": "Design & Visual Effects",
-      "category_id": "design--visual-effects",
-      "type": "Pixel art sprite library",
-      "facets": [
-        "Library"
-      ],
-      "tags": [
-        "JavaScript",
-        "Canvas",
-        "Pixel Art",
-        "Games"
-      ],
-      "description": "20,000 animated pixel art sprites written as JavaScript drawing functions rather than images: 4,000 subjects redrawn in five styles. A web catalogue offers search and export to PNG, sprite sheet, GIF, SVG and code.",
-      "limits": "An asset library, not a generator. About 190 MB of JavaScript in all, so load only the files you need. The sprites were made with an AI coding model.",
-      "requires": null,
-      "status": "Published 21 December 2026. CC0.",
-      "tested": "December 2026 in Chrome: 1,900 random sprites drew without an error, an empty image or a duplicate. The catalogue's exports were not tested.",
-      "added": "2026-12-24",
-      "listed": "2026-12-24",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-grove"
     },
     {
       "id": "pixel-snapper",

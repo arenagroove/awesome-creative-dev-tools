@@ -2180,15 +2180,6 @@ Tags: Animation, Pixel Art, Games
 Added: 2026-12-15  
 GitHub: <https://github.com/Pivxel/Pivxel>
 
-**Pixel Grove** · `Pixel art sprite library`  
-20,000 animated pixel art sprites written as JavaScript drawing functions rather than images: 4,000 subjects redrawn in five styles. A web catalogue offers search and export to PNG, sprite sheet, GIF, SVG and code.  
-Limits: An asset library, not a generator. About 190 MB of JavaScript in all, so load only the files you need. The sprites were made with an AI coding model.  
-Status: Published 21 December 2026. CC0.  
-Tested: December 2026 in Chrome: 1,900 random sprites drew without an error, an empty image or a duplicate. The catalogue's exports were not tested.  
-Tags: JavaScript, Canvas, Pixel Art, Games  
-Added: 2026-12-24  
-GitHub: <https://github.com/goemon-labs/pixel-grove>
-
 **Pixel Snapper** · `CLI + WebAssembly library`  
 Repairs pixel art made by image models, whose pixels vary in size and drift off the grid. It first reduces the image to a palette with seeded k-means, then finds the hidden pixel size from peaks in the horizontal and vertical gradient profiles, places the grid lines on both axes, and redraws each cell in its most common colour, optionally mapped to a fixed hex palette. A Rust command-line tool that also processes whole folders, with a WebAssembly build for the browser.  
 Limits: Uses one estimated pixel size for both axes, and falls back to a fixed number of segments when it finds no grid.  

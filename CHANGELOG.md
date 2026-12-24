@@ -11,6 +11,7 @@ Research history of the archive. Dates are when changes were published to this r
 - DiffTape is removed, now 454 resources. 434 resources carry tags (1,458 in all, from 51).
 - Cozywater is removed, now 453 resources. 433 resources carry tags (1,453 in all, from 51).
 - Living Atlas is removed, now 452 resources. 432 resources carry tags (1,448 in all, from 51).
+- Pixel Grove is removed, now 451 resources. 431 resources carry tags (1,444 in all, from 51).
 
 ## 23 December 2026
 

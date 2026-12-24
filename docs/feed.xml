@@ -12,7 +12,7 @@
 <title>Catalogue updated 24 December 2026</title>
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>452 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>451 resources in 11 categories, plus 16 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#agent-strace</id>
@@ -48,13 +48,6 @@
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#glassbox"/>
 <summary>Skill + JavaScript figure kit. Explains algorithms, machine learning and computer architecture with step-through figures in which every number comes from running the real computation. The agent writes a model, a view and a check that compares the model with an independent reference. A second checker opens the page in Chrome and looks for overlapping or tiny text, low contrast and numbers that disagree with the model, in light and dark themes and at phone width. Output is one standalone HTML file; eleven examples are included. Limits: Correctness depends on the reference check the agent writes for each figure. Requires: Node.js 20.10+; Chrome or Chromium for the page check. Status: Version 0.1, published 21 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: all eleven examples passed their model checks, and a new figure of Bresenham&#x27;s line algorithm passed both checkers.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-grove</id>
-<title>Pixel Grove — Design &amp; Visual Effects</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-grove"/>
-<summary>Pixel art sprite library. 20,000 animated pixel art sprites written as JavaScript drawing functions rather than images: 4,000 subjects redrawn in five styles. A web catalogue offers search and export to PNG, sprite sheet, GIF, SVG and code. Limits: An asset library, not a generator. About 190 MB of JavaScript in all, so load only the files you need. The sprites were made with an AI coding model. Status: Published 21 December 2026. CC0. Tested: December 2026 in Chrome: 1,900 random sprites drew without an error, an empty image or a duplicate. The catalogue&#x27;s exports were not tested.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-worlds</id>
@@ -363,5 +356,12 @@
 <updated>2026-12-20T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#shrink-anything"/>
 <summary>CLI + MCP server + skill + Claude and Codex plugins. Removes dead code, unused files, unused dependencies and unreferenced images, fonts and sounds, then runs the project&#x27;s own check after every cut: a cut stays only if the check passes with at least as many tests as before, failing batches are split until the breaking cut is found and put back, and `undo` restores files byte for byte. Finds unused definitions by counting name mentions in 18 languages, unused files in Python, JavaScript and TypeScript, PHP, Ruby, Dart and Lua, and unused dependencies for npm, pnpm, yarn, bun, Cargo, pip and Go modules. Duplicate code, public APIs and anything it cannot prove unused go to an agent instead. Also weighs a build folder by file type. Limits: Without tests it can only scan. Counting names can miss dead code; names that a string could build are spared, and code reached in ways the scanner cannot see is caught only if a test fails. Assets in folders served as-is need `--aggressive`. Requires: Prebuilt binaries for Windows, macOS and Linux through npm, or Cargo with Rust 1.89+. Status: One main maintainer since November 2026 (v0.5.5, 8 December 2026). MIT. Tested: December 2026 on Windows 10 with the npm release 0.5.5, on copies of its Python and web examples: it found the planted dead code and three unused assets, put back a function that a test reached through a name the scanner could not see, and `undo` restored the project exactly.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tla-ts</id>
+<title>TLA-ts — Software Development &amp; Code Quality</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tla-ts"/>
+<summary>CLI + TypeScript library + skill. Model-checks TypeScript and JavaScript state: transpiles a file into TLA+ and explores every reachable sequence of its exported actions with a TypeScript reimplementation of the TLC model checker, so no Java is needed. Exported checks act as invariants; a violation comes back with the steps that cause it. Also checks hand-written TLA+ specs, temporal properties and TLAPM proofs. Includes an agent skill. Limits: Checks bounded values only: by default a `number` ranges over −3 to 3 and arrays hold up to 3 items, so a bug outside the bounds can go unnoticed. Speed comparisons with TLC are maintainer-reported. Requires: Node.js; run with `npx tla`. Status: Pre-1.0 (0.0.22 on npm as `tla`, 18 December 2026). MIT with added conditions: using the code as AI training or evaluation data, or selling it as a hosted or paid service built mainly on TLA-ts, needs the author&#x27;s written permission. The npm metadata says plain MIT.</summary>
 </entry>
 </feed>

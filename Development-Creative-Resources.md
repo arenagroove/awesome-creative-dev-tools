@@ -2588,16 +2588,6 @@ Tags: Performance, Security, Code Quality
 Added: 2026-12-05  
 GitHub: <https://github.com/reylosql/database-deslop>
 
-**DiffTape** · `Browser editor + CLI + JavaScript library`  
-Turns a git diff into a looping animated SVG for a README, release note or article: code that moves is followed, deleted tokens fade and new ones are highlighted. The file has no scripts or remote fonts and plays as an ordinary image. The editor works offline and also exports GIF and PNG.  
-Limits: The animation still contains the deleted code. Without `--no-metadata`, the SVG also embeds the editable project.  
-Requires: A browser, or Node.js 20+ for the CLI.  
-Status: Published 14 December 2026 by a single maintainer. MIT.  
-Tested: December 2026 on Windows 10: a PHP patch became a 15 KB animated SVG that displayed in Chrome.  
-Tags: JavaScript, SVG, Animation  
-Added: 2026-12-24  
-GitHub: <https://github.com/Hugohong258/difftape>
-
 **EveryInfra SEO Skills** · `Skill + Python toolkit`  
 SEO audit skill with 104 standard-library Python scripts: hreflang clusters, head, sitemap and redirect checks, link graphs and backlink import, `llms.txt`, IndexNow, field Core Web Vitals, Search Console and GA4 import, monitoring and a GitHub Action for CI regression gates. Reference material for 18 language markets and workflows for launches, site moves and weekly reports.  
 Limits: Search Console and GA4 need your own Google OAuth setup. The README promotes the maintainer's paid search and data API, which the scripts do not require.  

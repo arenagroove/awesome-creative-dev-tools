@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 455,
+    "resources": 454,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -66,7 +66,7 @@
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 68
+      "count": 67
     },
     {
       "id": "wordpress-development",
@@ -8550,33 +8550,6 @@
       "added": "2026-12-05",
       "listed": "2026-12-05",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#database-deslop"
-    },
-    {
-      "id": "difftape",
-      "name": "DiffTape",
-      "url": "https://github.com/Hugohong258/difftape",
-      "kind": "resource",
-      "category": "Software Development & Code Quality",
-      "category_id": "software-development--code-quality",
-      "type": "Browser editor + CLI + JavaScript library",
-      "facets": [
-        "CLI",
-        "Application",
-        "Library"
-      ],
-      "tags": [
-        "JavaScript",
-        "SVG",
-        "Animation"
-      ],
-      "description": "Turns a git diff into a looping animated SVG for a README, release note or article: code that moves is followed, deleted tokens fade and new ones are highlighted. The file has no scripts or remote fonts and plays as an ordinary image. The editor works offline and also exports GIF and PNG.",
-      "limits": "The animation still contains the deleted code. Without `--no-metadata`, the SVG also embeds the editable project.",
-      "requires": "A browser, or Node.js 20+ for the CLI.",
-      "status": "Published 14 December 2026 by a single maintainer. MIT.",
-      "tested": "December 2026 on Windows 10: a PHP patch became a 15 KB animated SVG that displayed in Chrome.",
-      "added": "2026-12-24",
-      "listed": "2026-12-24",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#difftape"
     },
     {
       "id": "everyinfra-seo-skills",

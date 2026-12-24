@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 100 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
+> 96 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 460 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 456 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -362,23 +362,6 @@ Turns a short description of a production line into one offline HTML page: a til
 
 **Tested:** December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: three lines with known answers came within 1% of the expected output, and the same seed gave identical results. Across 30 seeds one example ranged from 1,915 to 2,097 units a day.
 
-## FireyJS
-
-- Type: Three.js fire library
-- GitHub: https://github.com/maxliebscher/FireyJS
-- Tags: JavaScript, Three.js, WebGL, WebGPU, Procedural Generation, Visual Effects
-- Added: 2026-12-24
-
-Procedural fire for Three.js: campfires, torches, gas flames, forest fire, molten rock and rocket exhaust, with smoke, sparks and matching light. Flames can be lit, put out and moved by wind.
-
-**Limits:** With the classic `WebGLRenderer` drawing straight to the screen, flames are paler and show contour bands; the documentation recommends compositing in a linear HDR target. `WebGPURenderer` and its WebGL 2 fallback look right.
-
-**Requires:** Three.js r185.1 to r187. Not on npm; install from GitHub.
-
-**Status:** Published 21 December 2026 as a single commit, by the author of WeedsJS. MIT.
-
-**Tested:** December 2026 in Chrome on Windows 10 with integrated graphics: campfire and gas flame at 60 fps, forest fire at 18 fps.
-
 ## GeoLibre
 
 - Type: Application + Python library + CLI + MCP server + skills
@@ -389,21 +372,6 @@ Procedural fire for Three.js: campfires, torches, gas flames, forest fire, molte
 Open-source GIS that runs in the browser, as a Windows, macOS and Linux desktop app, on Android and iOS, and in Jupyter, with MapLibre, Cesium, Mapbox or ArcGIS rendering, over 1,000 in-browser geoprocessing tools, CityJSON city models, 3D Tiles and I3S scene layers, story maps, print layouts, and editable JSON projects with reactive parameter controls. A Python library, an MCP server and two agent skills author projects; a headless CLI renders a project's inline GeoJSON layers (no basemap or rasters) to PNG, SVG, GeoPDF or an atlas, and diffs projects structurally or pixel by pixel.
 
 **Requires:** HTML export embeds the hosted or a self-hosted GeoLibre viewer in an iframe, so it needs network access. The default basemap needs no key; the Mapbox renderer needs a Mapbox token and Google 3D Tiles a Google Maps key, and the optional AI assistant needs your own provider key.
-
-## GeoloJS
-
-- Type: Three.js procedural rock library
-- GitHub: https://github.com/maxliebscher/GeoloJS
-- Tags: JavaScript, Three.js, WebGL, WebGPU, Procedural Generation
-- Added: 2026-12-24
-
-Grows rock formations, loose stones and gravel from a seed: basalt columns, hoodoos, concretions and tsingy, modelled on real places, with controls such as cooling speed and erosion. Meshes are closed, come in three levels of detail and need no model files. The geometry core also runs in workers and Node.js, and pieces can be exported as GLB.
-
-**Requires:** Three.js r185 to r187 for the adapters. Not on npm; install from GitHub.
-
-**Status:** Published 17 December 2026 by the author of WeedsJS. MIT; the optional surface scans are CC0.
-
-**Tested:** December 2026 on Windows 10: basalt and hoodoo scenes rendered on WebGPU in Chrome, and 29 selected geometry tests passed.
 
 ## Ghibli Three.js
 
@@ -538,21 +506,6 @@ Procedural 3D asset production with editable geometry and material source, previ
 **Requires:** Runs locally; requires Node.js 22 or 24.
 
 **Status:** Individual asset collections have separate licensing conditions.
-
-## KonstruktJS
-
-- Type: Three.js procedural structure library
-- GitHub: https://github.com/maxliebscher/KonstruktJS
-- Tags: JavaScript, Three.js, WebGL, WebGPU, Procedural Generation
-- Added: 2026-12-24
-
-Builds garden and landscape structures for Three.js from a path, dimensions and terrain samples: 94 generators for fences, bridges, pergolas, greenhouses, steps, walls, roads, drains and play equipment. Posts stay upright on slopes while rails follow the grade. Each model comes with a plan of named parts, connection points and a reversible assembly sequence, and gates, vents and swings move.
-
-**Requires:** Three.js r185.1 to r187. Not on npm; install from GitHub.
-
-**Status:** Published 16 December 2026 by the author of WeedsJS. MIT.
-
-**Tested:** December 2026 on Windows 10: the studio and brook garden rendered in Chrome, and all 474 tests passed.
 
 ## Machine Skill
 
@@ -1332,21 +1285,6 @@ Experimental WebGPU engine that streams very detailed meshes from static hosting
 **Requires:** Preprocessing needs g++ with C++20 and OpenMP, Node.js 20+ and Python 3 with Pillow AVIF support; build scripts assume a POSIX shell, custom meshes are imported as OBJ, and the host must support Range requests.
 
 **Status:** First published December 2026 by a single maintainer.
-
-## WeedsJS
-
-- Type: Three.js procedural vegetation library
-- GitHub: https://github.com/maxliebscher/WeedsJS
-- Tags: JavaScript, Three.js, WebGPU, Procedural Generation
-- Added: 2026-12-18
-
-Procedural grass, crops, vines, gardens, woodland, moss and lichen for Three.js: 164 catalogue entries in 39 biomes, grown from a seed and functions that describe the terrain. Covers placement and contact on terrain, levels of detail, seasons, wind response from your scene, climbers that follow surfaces, and harvest and regrowth. Geometry and material maps are generated in JavaScript; the geometry API also runs in workers and Node.js.
-
-**Limits:** Its materials are TSL for `WebGPURenderer`, whose WebGL 2 fallback runs them. With the classic `WebGLRenderer` only the geometry API is supported, with your own material.
-
-**Requires:** Three.js r185.1 to r187. Not published on npm; install from GitHub.
-
-**Status:** Published 14 December 2026 with near-daily releases; one author. MIT.
 
 ## world-taste
 

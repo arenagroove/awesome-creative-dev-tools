@@ -12,7 +12,7 @@
 <title>Catalogue updated 24 December 2026</title>
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>460 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>456 resources in 11 categories, plus 16 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#agent-strace</id>
@@ -57,32 +57,11 @@
 <summary>CSS library. Scroll animations in plain CSS, without JavaScript: 34 camera-style moves and 13 exits, each set with one `data-dolly` attribute and tuned with custom properties. Runs on native scroll and view timelines. Content is hidden only inside keyframes, so a browser without scroll timelines, or a visitor who prefers reduced motion, sees the whole page. Requires: By its documentation, Chrome or Edge 115+, Safari 26+ or Firefox 159+ for the motion. Status: Version 0.4.1; last updated in October 2026. MIT. Tested: December 2026 in Chrome 159: the moves page ran on native view and scroll timelines. Firefox and Safari were not tested.</summary>
 </entry>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#fireyjs</id>
-<title>FireyJS — 3D &amp; Technical Visualization</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#fireyjs"/>
-<summary>Three.js fire library. Procedural fire for Three.js: campfires, torches, gas flames, forest fire, molten rock and rocket exhaust, with smoke, sparks and matching light. Flames can be lit, put out and moved by wind. Limits: With the classic `WebGLRenderer` drawing straight to the screen, flames are paler and show contour bands; the documentation recommends compositing in a linear HDR target. `WebGPURenderer` and its WebGL 2 fallback look right. Requires: Three.js r185.1 to r187. Not on npm; install from GitHub. Status: Published 21 December 2026 as a single commit, by the author of WeedsJS. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: campfire and gas flame at 60 fps, forest fire at 18 fps.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#geolojs</id>
-<title>GeoloJS — 3D &amp; Technical Visualization</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#geolojs"/>
-<summary>Three.js procedural rock library. Grows rock formations, loose stones and gravel from a seed: basalt columns, hoodoos, concretions and tsingy, modelled on real places, with controls such as cooling speed and erosion. Meshes are closed, come in three levels of detail and need no model files. The geometry core also runs in workers and Node.js, and pieces can be exported as GLB. Requires: Three.js r185 to r187 for the adapters. Not on npm; install from GitHub. Status: Published 17 December 2026 by the author of WeedsJS. MIT; the optional surface scans are CC0. Tested: December 2026 on Windows 10: basalt and hoodoo scenes rendered on WebGPU in Chrome, and 29 selected geometry tests passed.</summary>
-</entry>
-<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#glassbox</id>
 <title>Glassbox — Research, Learning &amp; Communication</title>
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#glassbox"/>
 <summary>Skill + JavaScript figure kit. Explains algorithms, machine learning and computer architecture with step-through figures in which every number comes from running the real computation. The agent writes a model, a view and a check that compares the model with an independent reference. A second checker opens the page in Chrome and looks for overlapping or tiny text, low contrast and numbers that disagree with the model, in light and dark themes and at phone width. Output is one standalone HTML file; eleven examples are included. Limits: Correctness depends on the reference check the agent writes for each figure. Requires: Node.js 20.10+; Chrome or Chromium for the page check. Status: Version 0.1, published 21 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: all eleven examples passed their model checks, and a new figure of Bresenham&#x27;s line algorithm passed both checkers.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#konstruktjs</id>
-<title>KonstruktJS — 3D &amp; Technical Visualization</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#konstruktjs"/>
-<summary>Three.js procedural structure library. Builds garden and landscape structures for Three.js from a path, dimensions and terrain samples: 94 generators for fences, bridges, pergolas, greenhouses, steps, walls, roads, drains and play equipment. Posts stay upright on slopes while rails follow the grade. Each model comes with a plan of named parts, connection points and a reversible assembly sequence, and gates, vents and swings move. Requires: Three.js r185.1 to r187. Not on npm; install from GitHub. Status: Published 16 December 2026 by the author of WeedsJS. MIT. Tested: December 2026 on Windows 10: the studio and brook garden rendered in Chrome, and all 474 tests passed.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#living-atlas</id>
@@ -363,5 +342,26 @@
 <updated>2026-12-21T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#redhand"/>
 <summary>Skill + CLI + MCP server + agent hooks. Catches coding agents weakening tests before they report success. Compares the agent&#x27;s changes with a baseline and blocks removed, skipped or loosened assertions, tests dropped from runner or CI configuration, `@ts-ignore` and `as any`, emptied `catch` blocks, unimplemented stubs, broken imports and callers left on an old API. Equivalent rewrites of an assertion pass. Runs as a Stop hook in Claude Code and Codex, a follow-up in Cursor and Antigravity, or a Git pre-commit hook; reads source text only and calls no model. Limits: Static heuristics: dynamic imports, custom matchers and complex rewrites can evade it, and intentional test changes can trigger findings. Covers JavaScript, TypeScript, Python, Go and Rust; no PHP. Its benchmark (21 shortcuts caught, 21 controls clean) is maintainer-reported. Requires: Node.js 20+ for checks and hooks; the review skill alone needs no Node.js. Status: New (1.4.1, 20 December 2026; seven releases in two days). MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#skillssh</id>
+<title>skills.sh — Discovery Sources</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#skillssh"/>
+<summary>Discovery index. Vercel&#x27;s directory of agent skills installed with `npx skills add`, ranked by anonymous install counts over all time, the last 24 hours and a &quot;hot&quot; view, with security audit results from Gen Agent Trust Hub, Socket and Snyk on each skill page. Limits: Install counts can be inflated: on 21 December 2026 the 24-hour list was led by look-alike skill packs with near-identical counts. The three audits often disagree on the same skill.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#world-taste</id>
+<title>world-taste — 3D &amp; Technical Visualization</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#world-taste"/>
+<summary>Skill + Three.js kit. Art direction for browser 3D worlds in Three.js, react-three-fiber or WebGPU: the agent picks one of twenty art directions with set values for sun angle and colour, fog, exposure and palette, collects free-licence reference photos from Wikimedia Commons for every planned camera, then builds one system at a time. After each one it screenshots the world from fixed cameras in a real browser, measures the frames, and compares them with the references. Includes a WebGPU kit (sky and time of day, terrain, grass, trees, water, camera director) and a valley template. Limits: Quality depends on the agent&#x27;s judgement of the screenshots; the &quot;twenty-plus shipped worlds&quot; behind its rules are the author&#x27;s own. Requires: Node.js; Playwright or an installed Chrome for the browser check. Status: Developed since November 2026. MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#mote</id>
+<title>mote — 3D &amp; Technical Visualization</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#mote"/>
+<summary>WebGPU rendering engine + live demo. Research engine in TypeScript and hand-written WGSL that draws a whole planet as Gaussian splats generated on the GPU from a density field, with no capture or training: 29 levels of detail from orbit down to millimetre grit, splats that blend from parent to child without pops or cracks, brick creation, culling and drawing decided in compute shaders, a 64-bit atomic depth test instead of sorting, per-pixel sun shadows, sky light and bounce light, an atmosphere with a day cycle, temporal anti-aliasing and an upscaler derived from FSR 2. A check script compiles every shader in Chrome and compares frames pixel by pixel with ray-marched references, and a dated log records measurements and decisions. Limits: Terrain only: buildings, trees, water and characters are not built yet. A demo engine rather than a packaged library. Frame times in the documentation are the maintainer&#x27;s measurements. Requires: Desktop Chrome or Edge 157+ and a GPU with WebGPU 64-bit atomics, subgroups and 25 KB of workgroup memory; Firefox, Safari and phones cannot run it. Status: Published 19 December 2026 by one maintainer (0.1.0), with one outside contribution. MIT.</summary>
 </entry>
 </feed>

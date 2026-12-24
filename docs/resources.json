@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 460,
+    "resources": 456,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -56,7 +56,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 100
+      "count": 96
     },
     {
       "id": "design--visual-effects",
@@ -4364,34 +4364,6 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#factory"
     },
     {
-      "id": "fireyjs",
-      "name": "FireyJS",
-      "url": "https://github.com/maxliebscher/FireyJS",
-      "kind": "resource",
-      "category": "3D & Technical Visualization",
-      "category_id": "3d--technical-visualization",
-      "type": "Three.js fire library",
-      "facets": [
-        "Library"
-      ],
-      "tags": [
-        "JavaScript",
-        "Three.js",
-        "WebGL",
-        "WebGPU",
-        "Procedural Generation",
-        "Visual Effects"
-      ],
-      "description": "Procedural fire for Three.js: campfires, torches, gas flames, forest fire, molten rock and rocket exhaust, with smoke, sparks and matching light. Flames can be lit, put out and moved by wind.",
-      "limits": "With the classic `WebGLRenderer` drawing straight to the screen, flames are paler and show contour bands; the documentation recommends compositing in a linear HDR target. `WebGPURenderer` and its WebGL 2 fallback look right.",
-      "requires": "Three.js r185.1 to r187. Not on npm; install from GitHub.",
-      "status": "Published 21 December 2026 as a single commit, by the author of WeedsJS. MIT.",
-      "tested": "December 2026 in Chrome on Windows 10 with integrated graphics: campfire and gas flame at 60 fps, forest fire at 18 fps.",
-      "added": "2026-12-24",
-      "listed": "2026-12-24",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#fireyjs"
-    },
-    {
       "id": "geolibre",
       "name": "GeoLibre",
       "url": "https://github.com/opengeos/GeoLibre",
@@ -4419,33 +4391,6 @@
       "added": "2026-12-08",
       "listed": "2026-12-08",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#geolibre"
-    },
-    {
-      "id": "geolojs",
-      "name": "GeoloJS",
-      "url": "https://github.com/maxliebscher/GeoloJS",
-      "kind": "resource",
-      "category": "3D & Technical Visualization",
-      "category_id": "3d--technical-visualization",
-      "type": "Three.js procedural rock library",
-      "facets": [
-        "Library"
-      ],
-      "tags": [
-        "JavaScript",
-        "Three.js",
-        "WebGL",
-        "WebGPU",
-        "Procedural Generation"
-      ],
-      "description": "Grows rock formations, loose stones and gravel from a seed: basalt columns, hoodoos, concretions and tsingy, modelled on real places, with controls such as cooling speed and erosion. Meshes are closed, come in three levels of detail and need no model files. The geometry core also runs in workers and Node.js, and pieces can be exported as GLB.",
-      "limits": null,
-      "requires": "Three.js r185 to r187 for the adapters. Not on npm; install from GitHub.",
-      "status": "Published 17 December 2026 by the author of WeedsJS. MIT; the optional surface scans are CC0.",
-      "tested": "December 2026 on Windows 10: basalt and hoodoo scenes rendered on WebGPU in Chrome, and 29 selected geometry tests passed.",
-      "added": "2026-12-24",
-      "listed": "2026-12-24",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#geolojs"
     },
     {
       "id": "ghibli-threejs",
@@ -4730,33 +4675,6 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#kiln"
-    },
-    {
-      "id": "konstruktjs",
-      "name": "KonstruktJS",
-      "url": "https://github.com/maxliebscher/KonstruktJS",
-      "kind": "resource",
-      "category": "3D & Technical Visualization",
-      "category_id": "3d--technical-visualization",
-      "type": "Three.js procedural structure library",
-      "facets": [
-        "Library"
-      ],
-      "tags": [
-        "JavaScript",
-        "Three.js",
-        "WebGL",
-        "WebGPU",
-        "Procedural Generation"
-      ],
-      "description": "Builds garden and landscape structures for Three.js from a path, dimensions and terrain samples: 94 generators for fences, bridges, pergolas, greenhouses, steps, walls, roads, drains and play equipment. Posts stay upright on slopes while rails follow the grade. Each model comes with a plan of named parts, connection points and a reversible assembly sequence, and gates, vents and swings move.",
-      "limits": null,
-      "requires": "Three.js r185.1 to r187. Not on npm; install from GitHub.",
-      "status": "Published 16 December 2026 by the author of WeedsJS. MIT.",
-      "tested": "December 2026 on Windows 10: the studio and brook garden rendered in Chrome, and all 474 tests passed.",
-      "added": "2026-12-24",
-      "listed": "2026-12-24",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#konstruktjs"
     },
     {
       "id": "machine-skill",
@@ -6313,32 +6231,6 @@
       "added": "2026-12-08",
       "listed": "2026-12-08",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-virtual-mesh"
-    },
-    {
-      "id": "weedsjs",
-      "name": "WeedsJS",
-      "url": "https://github.com/maxliebscher/WeedsJS",
-      "kind": "resource",
-      "category": "3D & Technical Visualization",
-      "category_id": "3d--technical-visualization",
-      "type": "Three.js procedural vegetation library",
-      "facets": [
-        "Library"
-      ],
-      "tags": [
-        "JavaScript",
-        "Three.js",
-        "WebGPU",
-        "Procedural Generation"
-      ],
-      "description": "Procedural grass, crops, vines, gardens, woodland, moss and lichen for Three.js: 164 catalogue entries in 39 biomes, grown from a seed and functions that describe the terrain. Covers placement and contact on terrain, levels of detail, seasons, wind response from your scene, climbers that follow surfaces, and harvest and regrowth. Geometry and material maps are generated in JavaScript; the geometry API also runs in workers and Node.js.",
-      "limits": "Its materials are TSL for `WebGPURenderer`, whose WebGL 2 fallback runs them. With the classic `WebGLRenderer` only the geometry API is supported, with your own material.",
-      "requires": "Three.js r185.1 to r187. Not published on npm; install from GitHub.",
-      "status": "Published 14 December 2026 with near-daily releases; one author. MIT.",
-      "tested": null,
-      "added": "2026-12-18",
-      "listed": "2026-12-18",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#weedsjs"
     },
     {
       "id": "world-taste",

@@ -1344,31 +1344,12 @@ Tags: JavaScript, HTML, Three.js, Procedural Generation, Explainers
 Added: 2026-12-23  
 GitHub: <https://github.com/AirsupHQ/factory-skill>
 
-**FireyJS** · `Three.js fire library`  
-Procedural fire for Three.js: campfires, torches, gas flames, forest fire, molten rock and rocket exhaust, with smoke, sparks and matching light. Flames can be lit, put out and moved by wind.  
-Limits: With the classic `WebGLRenderer` drawing straight to the screen, flames are paler and show contour bands; the documentation recommends compositing in a linear HDR target. `WebGPURenderer` and its WebGL 2 fallback look right.  
-Requires: Three.js r185.1 to r187. Not on npm; install from GitHub.  
-Status: Published 21 December 2026 as a single commit, by the author of WeedsJS. MIT.  
-Tested: December 2026 in Chrome on Windows 10 with integrated graphics: campfire and gas flame at 60 fps, forest fire at 18 fps.  
-Tags: JavaScript, Three.js, WebGL, WebGPU, Procedural Generation, Visual Effects  
-Added: 2026-12-24  
-GitHub: <https://github.com/maxliebscher/FireyJS>
-
 **GeoLibre** · `Application + Python library + CLI + MCP server + skills`  
 Open-source GIS that runs in the browser, as a Windows, macOS and Linux desktop app, on Android and iOS, and in Jupyter, with MapLibre, Cesium, Mapbox or ArcGIS rendering, over 1,000 in-browser geoprocessing tools, CityJSON city models, 3D Tiles and I3S scene layers, story maps, print layouts, and editable JSON projects with reactive parameter controls. A Python library, an MCP server and two agent skills author projects; a headless CLI renders a project's inline GeoJSON layers (no basemap or rasters) to PNG, SVG, GeoPDF or an atlas, and diffs projects structurally or pixel by pixel.  
 Requires: HTML export embeds the hosted or a self-hosted GeoLibre viewer in an iframe, so it needs network access. The default basemap needs no key; the Mapbox renderer needs a Mapbox token and Google 3D Tiles a Google Maps key, and the optional AI assistant needs your own provider key.  
 Tags: Python, Data Visualization, Maps  
 Added: 2026-12-08  
 GitHub: <https://github.com/opengeos/GeoLibre>
-
-**GeoloJS** · `Three.js procedural rock library`  
-Grows rock formations, loose stones and gravel from a seed: basalt columns, hoodoos, concretions and tsingy, modelled on real places, with controls such as cooling speed and erosion. Meshes are closed, come in three levels of detail and need no model files. The geometry core also runs in workers and Node.js, and pieces can be exported as GLB.  
-Requires: Three.js r185 to r187 for the adapters. Not on npm; install from GitHub.  
-Status: Published 17 December 2026 by the author of WeedsJS. MIT; the optional surface scans are CC0.  
-Tested: December 2026 on Windows 10: basalt and hoodoo scenes rendered on WebGPU in Chrome, and 29 selected geometry tests passed.  
-Tags: JavaScript, Three.js, WebGL, WebGPU, Procedural Generation  
-Added: 2026-12-24  
-GitHub: <https://github.com/maxliebscher/GeoloJS>
 
 **Ghibli Three.js** · `Skill collection + technical implementation references`  
 31 project-derived Three.js skills covering GPU butterflies, shader-driven character motion, stylized rock materials, fish schooling, shell fur, guided camera paths, and Blender-to-GLB asset preparation. Documents coordinate, UV, vertex-color, and compression pitfalls.  
@@ -1451,15 +1432,6 @@ Status: Individual asset collections have separate licensing conditions.
 Tags: JavaScript, TypeScript, Procedural Generation  
 Added: 2026-11-29  
 GitHub: <https://github.com/instruktlabs/kiln>
-
-**KonstruktJS** · `Three.js procedural structure library`  
-Builds garden and landscape structures for Three.js from a path, dimensions and terrain samples: 94 generators for fences, bridges, pergolas, greenhouses, steps, walls, roads, drains and play equipment. Posts stay upright on slopes while rails follow the grade. Each model comes with a plan of named parts, connection points and a reversible assembly sequence, and gates, vents and swings move.  
-Requires: Three.js r185.1 to r187. Not on npm; install from GitHub.  
-Status: Published 16 December 2026 by the author of WeedsJS. MIT.  
-Tested: December 2026 on Windows 10: the studio and brook garden rendered in Chrome, and all 474 tests passed.  
-Tags: JavaScript, Three.js, WebGL, WebGPU, Procedural Generation  
-Added: 2026-12-24  
-GitHub: <https://github.com/maxliebscher/KonstruktJS>
 
 **Machine Skill** · `Skill + Three.js toolkit`  
 Creates standalone interactive mechanical simulations with procedural geometry, machine-specific mathematical models, controls, exploded views, and section cuts.  
@@ -1937,15 +1909,6 @@ Status: First published December 2026 by a single maintainer.
 Tags: TypeScript, WebGPU, Shaders, Performance  
 Added: 2026-12-08  
 GitHub: <https://github.com/ericflo/webgpu-virtual-mesh>
-
-**WeedsJS** · `Three.js procedural vegetation library`  
-Procedural grass, crops, vines, gardens, woodland, moss and lichen for Three.js: 164 catalogue entries in 39 biomes, grown from a seed and functions that describe the terrain. Covers placement and contact on terrain, levels of detail, seasons, wind response from your scene, climbers that follow surfaces, and harvest and regrowth. Geometry and material maps are generated in JavaScript; the geometry API also runs in workers and Node.js.  
-Limits: Its materials are TSL for `WebGPURenderer`, whose WebGL 2 fallback runs them. With the classic `WebGLRenderer` only the geometry API is supported, with your own material.  
-Requires: Three.js r185.1 to r187. Not published on npm; install from GitHub.  
-Status: Published 14 December 2026 with near-daily releases; one author. MIT.  
-Tags: JavaScript, Three.js, WebGPU, Procedural Generation  
-Added: 2026-12-18  
-GitHub: <https://github.com/maxliebscher/WeedsJS>
 
 **world-taste** · `Skill + Three.js kit`  
 Art direction for browser 3D worlds in Three.js, react-three-fiber or WebGPU: the agent picks one of twenty art directions with set values for sun angle and colour, fog, exposure and palette, collects free-licence reference photos from Wikimedia Commons for every planned camera, then builds one system at a time. After each one it screenshots the world from fixed cameras in a real browser, measures the frames, and compares them with the references. Includes a WebGPU kit (sky and time of day, terrain, grass, trees, water, camera director) and a valley template.  

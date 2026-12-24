@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 96 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
+> 95 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 454 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 453 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -294,23 +294,6 @@ Builds stop-motion clay scenes in code, without 3D models or image generation: s
 **Status:** Single maintainer; first released December 2026, v1.3.0. MIT.
 
 **Tested:** December 2026 on Windows 10 with Chrome and Firefox: two example scenes loaded without errors. Rendering without a browser and model export were not run.
-
-## Cozywater
-
-- Type: Three.js water library
-- GitHub: https://github.com/LeanEntropy/cozywater
-- Tags: TypeScript, Three.js, WebGL, WebGPU, Shaders
-- Added: 2026-12-24
-
-Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code.
-
-**Limits:** On WebGPU, stepped lines can show in shallow water near the shore; WebGL 2 draws it cleanly.
-
-**Requires:** Three.js r187 or later. Not on npm yet; build it from the repository.
-
-**Status:** Version 0.1 preview, published 16 December 2026. MIT.
-
-**Tested:** December 2026 in Chrome on Windows 10 with integrated graphics: a new cove with a pier and boat ran at 60 fps at 720p on both renderers. WebGL looked clean; WebGPU showed the stepped lines, also with the README's own island.
 
 ## Cutaway
 

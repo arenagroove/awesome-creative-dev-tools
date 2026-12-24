@@ -12,7 +12,7 @@
 <title>Catalogue updated 24 December 2026</title>
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>454 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>453 resources in 11 categories, plus 16 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#agent-strace</id>
@@ -34,13 +34,6 @@
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#character-rig-craft"/>
 <summary>Skill + Blender diagnostic scripts. Finds rigging and skinning faults in a Blender character before a person does. Read-only scripts bend the joints and report stretching, thinning, pits, stray weight islands and left-right differences with their positions, and a reference of 728 entries covers rigging, corrective shapes and animation. Complements Anatomy Guard, which checks joint limits in browser animation rather than skin. Limits: Written in Chinese, including the script output. Compares poses with the rest pose, so a fault already present in the rest shape is missed. Tuned on one character. Requires: Blender and Python 3. Status: Published 22 December 2026 as a single commit. MIT. Tested: December 2026 on Windows 10 with Blender 5.3 and four small rigs: it caught stray weights and an unblended elbow, listed only ordinary folding on the clean rig, and missed a dent in the rest shape.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cozywater</id>
-<title>Cozywater — 3D &amp; Technical Visualization</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cozywater"/>
-<summary>Three.js water library. Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code. Limits: On WebGPU, stepped lines can show in shallow water near the shore; WebGL 2 draws it cleanly. Requires: Three.js r187 or later. Not on npm yet; build it from the repository. Status: Version 0.1 preview, published 16 December 2026. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: a new cove with a pier and boat ran at 60 fps at 720p on both renderers. WebGL looked clean; WebGPU showed the stepped lines, also with the README&#x27;s own island.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#dolly</id>
@@ -363,5 +356,12 @@
 <updated>2026-12-20T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pscat"/>
 <summary>PostScript interpreter + CLI + MCP server + skills. PostScript and EPS renderer in Rust for exact vector work and generative art: renders to PNG, SVG and PDF from the command line, a Rust library, WebAssembly in the browser, or an MCP server. Libraries cover page templates, charts, QR codes, handwriting, watercolour and oil painting, printmaking and a LaTeX chalkboard, all as seeded programs that re-render identically. Can show a program drawing stroke by stroke. Output is tested against Ghostscript. Ships agent skills and plugins for Claude Code and Codex, and has a browser playground. Limits: Programs are written in PostScript. The optional hosted MCP server receives the programs and images it renders. Requires: A release binary for macOS, Linux or Windows, or Rust via `cargo install pscat`; the WebAssembly renderer is on npm. Status: Pre-1.0 (0.8.0, 4 December 2026). MIT or Apache-2.0; embedded fonts are OFL-1.1 and LPPL-1.3c, and colour emoji CC BY 4.0, which needs attribution.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ruido</id>
+<title>ruido — Audio &amp; Sound Design</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ruido"/>
+<summary>TypeScript library. Interaction sounds for websites, synthesised live with Web Audio instead of audio files: eleven cues (tap, type, select, toggle, open, close, success, warning, error, notify, loading) in three themes (glass, wood and FM synth), each a stack of tones, FM voices, filtered noise and struck modal objects with its own envelope, filter and pan. Emphasis rearranges a cue rather than only changing its volume, a cue can be held while work runs, and elements can be bound through data attributes. Layers, effects and themes use the same open API as the built-ins, any cue renders offline to an AudioBuffer, and small adapters cover React, Vue and Svelte. Limits: Matching themes by measured loudness is the maintainer&#x27;s claim. Requires: A browser with Web Audio; no runtime dependencies. Status: Published 18 December 2026 by one maintainer (0.2.0 on npm). MIT. Tested: December 2026 on Windows 10 in Chromium: the npm release rendered all 33 cue and theme combinations offline without silence or clipping, and subtle, normal and strong emphasis came out progressively louder.</summary>
 </entry>
 </feed>

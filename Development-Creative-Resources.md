@@ -1303,16 +1303,6 @@ Tags: JavaScript, Three.js, Animation, Procedural Generation
 Added: 2026-12-23  
 GitHub: <https://github.com/fournarin/claymation>
 
-**Cozywater** · `Three.js water library`  
-Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code.  
-Limits: On WebGPU, stepped lines can show in shallow water near the shore; WebGL 2 draws it cleanly.  
-Requires: Three.js r187 or later. Not on npm yet; build it from the repository.  
-Status: Version 0.1 preview, published 16 December 2026. MIT.  
-Tested: December 2026 in Chrome on Windows 10 with integrated graphics: a new cove with a pier and boat ran at 60 fps at 720p on both renderers. WebGL looked clean; WebGPU showed the stepped lines, also with the README's own island.  
-Tags: TypeScript, Three.js, WebGL, WebGPU, Shaders  
-Added: 2026-12-24  
-GitHub: <https://github.com/LeanEntropy/cozywater>
-
 **Cutaway** · `Skill + Three.js toolkit`  
 Agent-guided reconstruction of mechanical reference images as procedural Three.js geometry, with animated disassembly, still-image approval, reference comparisons, and video export.  
 Limits: Does not guarantee accurate image-to-3D conversion.  

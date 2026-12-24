@@ -9,6 +9,7 @@ Research history of the archive. Dates are when changes were published to this r
 - TsubuNova is removed after a second test, now 455 resources. 435 resources carry tags (1,461 in all, from 51).
 - Cozywater, Pixel Worlds and three-cinematic-dof are tested again with new scenes, and their Tested lines are rewritten. Cozywater gains a limit: on WebGPU, stepped lines can show in shallow water near the shore.
 - DiffTape is removed, now 454 resources. 434 resources carry tags (1,458 in all, from 51).
+- Cozywater is removed, now 453 resources. 433 resources carry tags (1,453 in all, from 51).
 
 ## 23 December 2026
 

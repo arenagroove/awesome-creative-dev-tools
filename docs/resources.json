@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 454,
+    "resources": 453,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -56,7 +56,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 96
+      "count": 95
     },
     {
       "id": "design--visual-effects",
@@ -4229,33 +4229,6 @@
       "added": "2026-12-23",
       "listed": "2026-12-23",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#claymation"
-    },
-    {
-      "id": "cozywater",
-      "name": "Cozywater",
-      "url": "https://github.com/LeanEntropy/cozywater",
-      "kind": "resource",
-      "category": "3D & Technical Visualization",
-      "category_id": "3d--technical-visualization",
-      "type": "Three.js water library",
-      "facets": [
-        "Library"
-      ],
-      "tags": [
-        "TypeScript",
-        "Three.js",
-        "WebGL",
-        "WebGPU",
-        "Shaders"
-      ],
-      "description": "Stylised water for Three.js: waves that run up the beach and drain back, broken foam, wet sand that dries, wakes, planar reflections and river currents, with pond, lake, river and sea presets. Height and flow can be queried on the CPU, so objects float on the same swell that is drawn. Works with the classic `WebGLRenderer` and with WebGPU, and generates its textures in code.",
-      "limits": "On WebGPU, stepped lines can show in shallow water near the shore; WebGL 2 draws it cleanly.",
-      "requires": "Three.js r187 or later. Not on npm yet; build it from the repository.",
-      "status": "Version 0.1 preview, published 16 December 2026. MIT.",
-      "tested": "December 2026 in Chrome on Windows 10 with integrated graphics: a new cove with a pier and boat ran at 60 fps at 720p on both renderers. WebGL looked clean; WebGPU showed the stepped lines, also with the README's own island.",
-      "added": "2026-12-24",
-      "listed": "2026-12-24",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cozywater"
     },
     {
       "id": "cutaway",

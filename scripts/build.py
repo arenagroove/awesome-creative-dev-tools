@@ -762,16 +762,25 @@ def render_category_md(archive: Archive, s) -> str:
     return "\n".join(out).rstrip() + "\n"
 
 
+def sitemap_pages(archive: Archive) -> list[str]:
+    m = archive.meta
+    return [site(m)] + [site(m, page_slug(s.id) + "/") for s in archive.sections if has_page(s)]
+
+
 def render_sitemap(archive: Archive) -> str:
     m = archive.meta
-    pages = [site(m)] + [site(m, page_slug(s.id) + "/") for s in archive.sections if has_page(s)]
-    urls = "\n".join(f"<url><loc>{h(u)}</loc><lastmod>{m['updated']}</lastmod></url>" for u in pages)
+    urls = "\n".join(f"<url><loc>{h(u)}</loc><lastmod>{m['updated']}</lastmod></url>" for u in sitemap_pages(archive))
     return f"""\
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {urls}
 </urlset>
 """
+
+
+def render_sitemap_txt(archive: Archive) -> str:
+    """The same addresses as plain text: Search Console could not fetch sitemap.xml."""
+    return "\n".join(sitemap_pages(archive)) + "\n"
 
 
 def render_robots(archive: Archive) -> str:
@@ -882,6 +891,7 @@ def outputs(archive: Archive) -> dict[Path, str | bytes]:
         DOCS / "resources.json": render_json(archive),
         DOCS / "feed.xml": render_feed(archive),
         DOCS / "sitemap.xml": render_sitemap(archive),
+        DOCS / "sitemap.txt": render_sitemap_txt(archive),
         DOCS / "robots.txt": render_robots(archive),
         DOCS / "llms.txt": render_llms(archive),
         DOCS / "llms-full.txt": render_llms_full(archive),

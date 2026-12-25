@@ -140,8 +140,7 @@ def render_readme(archive: Archive) -> str:
         for e in s.entries:
             text = e.full_text
             if e.warning:
-                warning = f"Warning: {e.warning}"
-                text = f"**⚠️ {warning}**" + text.removeprefix(warning)
+                text = f"**⚠️ Warning: {e.warning}**" + text.removeprefix(f"Warning: {e.warning_text}")
             out.append(f"- [{e.name}]({e.url}) `{e.type}` — {text}")
         out.append("")
 
@@ -228,8 +227,9 @@ def render_entry(e: Entry, link=lambda text, own_id: h(text), show_category=True
     # A category page omits the category line: the page's title names it.
     category = (f'<p class="entry-category">Category: {h(e.section)}</p>\n' if show_category else "")
     tags = (f'<p class="entry-tags">Tags: {h(", ".join(e.tags))}</p>\n' if e.tags else "")
+    warning_html = catalogue.WARNING_LINK_RE.sub(r'<a href="\2">\1</a>', link(e.warning or "", e.id))
     warning = (f'<p class="entry-warning"><strong class="entry-warning-label">Warning</strong> '
-               f"{link(e.warning, e.id)}</p>\n" if e.warning else "")
+               f"{warning_html}</p>\n" if e.warning else "")
     notes = "".join(f'<p class="entry-note"><span class="entry-note-label">{h(label)}:</span> {link(text, e.id)}</p>\n'
                     for label, text in e.notes.items())
     return f"""<li class="entry" id="{h(e.id)}" data-category="{h(e.section_id)}" data-facets="{h('|'.join(e.facets))}" data-tags="{h('|'.join(e.tags))}"{added}{listed}>
@@ -692,7 +692,7 @@ def render_json(archive: Archive) -> str:
                 "facets": e.facets,
                 "tags": e.tags,
                 "description": e.description,
-                "warning": e.warning,
+                "warning": e.warning_text,
                 "limits": e.notes.get("Limits"),
                 "requires": e.notes.get("Requires"),
                 "status": e.notes.get("Status"),

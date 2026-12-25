@@ -3804,7 +3804,7 @@ Added: 2026-12-19
 Website: <https://skillmd.com/>
 
 **skills.sh** · `Discovery index`  
-Warning: Do not install a skill because it ranks high here or shows passed security audits. In December 2026 security researchers reported about 10,000 malicious skills on this site, many copying the names of popular ones; one reached first place on the Trending list while showing three passed audits. Before installing, check who owns the GitHub repository and read the skill's scripts.  
+Warning: Do not install a skill because it ranks high here or shows passed security audits. In December 2026 security researchers at [JFrog](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) reported about 10,000 malicious skills on this site, many copying the names of popular ones, and [AIR](https://www.air.security/blog-posts/skillroulette) reported one that reached first place on the Trending list while showing three passed audits. Before installing, check who owns the GitHub repository and read the skill's scripts.  
 Vercel's directory of agent skills installed with `npx skills add`, ranked by anonymous install counts over all time, the last 24 hours and a "hot" view, with security audit results from Gen Agent Trust Hub, Socket and Snyk on each skill page.  
 Added: 2026-12-21  
 Website: <https://www.skills.sh/>

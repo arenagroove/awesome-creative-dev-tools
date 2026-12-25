@@ -39,7 +39,7 @@ GitHub: <https://github.com/owner/repository>
 
 The `Limits:`, `Requires:`, `Status:` and `Tested:` lines are optional. Use them when an entry has more to say than fits in a short description, each at most once and in that order, after the description. Each holds whole sentences that belong under its label; anything else stays in the description. A short entry can keep its caveats in the description.
 
-`Warning:` is only for a safety risk the reader must know before using an entry, such as reported malware. It goes just under the name, before the description, and the website shows it in a box above everything else. Ordinary drawbacks belong in `Limits:`.
+`Warning:` is only for a safety risk the reader must know before using an entry, such as reported malware. It goes just under the name, before the description, and the website shows it in a box above everything else. Link the source of the claim as `[name](https://address)`. Ordinary drawbacks belong in `Limits:`.
 
 `Tested:` records a run of the project for this archive, and only one that took place: the month, the operating system and the runtime, browser or application versions that matter, what was run and what it showed. Limits found in the run are stated in `Limits:` as facts about the project; `Tested:` says how they were established. An entry with no `Tested:` line has not been run for the archive, so it needs no "not tested" note.
 

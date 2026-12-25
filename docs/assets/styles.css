@@ -662,6 +662,10 @@ button:focus-visible {
   color: var(--color-background);
 }
 
+.entry-warning a {
+  text-decoration-color: currentColor;
+}
+
 .entry-warning-label {
   display: block;
   font-size: var(--text-item-title);

@@ -83,6 +83,8 @@ NOTE_RE = re.compile(r"^(?P<label>Limits|Requires|Status|Tested):\s*(?P<text>.*?
 # An optional safety warning, just under the name and before the description, so that every
 # output shows it first.
 WARNING_RE = re.compile(r"^Warning:\s*(?P<text>.*?)\s*$")
+# A warning may link its sources, written [name](https://address).
+WARNING_LINK_RE = re.compile(r"\[([^\]]+)\]\((https://[^\s)]+)\)")
 
 
 @dataclass
@@ -102,9 +104,14 @@ class Entry:
     warning: str | None = None  # safety warning from the optional Warning line
 
     @property
+    def warning_text(self) -> str | None:
+        """The warning as plain text, each link as its name and address."""
+        return WARNING_LINK_RE.sub(r"\1 (\2)", self.warning) if self.warning else None
+
+    @property
     def full_text(self) -> str:
         """The warning, the description and its labelled lines, for plain-text outputs."""
-        warning = [f"Warning: {self.warning}"] if self.warning else []
+        warning = [f"Warning: {self.warning_text}"] if self.warning else []
         return " ".join(warning + [self.description] + [f"{label}: {text}" for label, text in self.notes.items()])
 
     @property

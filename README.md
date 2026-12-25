@@ -5,7 +5,7 @@
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
 Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder · Less Rain GmbH.  
-**457 resources · 11 categories · 16 discovery sources · updated 25 December 2026**
+**458 resources · 11 categories · 16 discovery sources · updated 25 December 2026**
 
 [Searchable catalogue](https://arenagroove.github.io/awesome-creative-dev-tools/) · [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json) · [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml) · [Canonical source](Development-Creative-Resources.md) · [How resources are chosen](ABOUT.md)
 
@@ -14,7 +14,7 @@ Descriptions are based on each project's published documentation and source. The
 ## Contents
 
 - [Video & Motion Production](#video--motion-production) (61)
-- [Audio & Sound Design](#audio--sound-design) (9)
+- [Audio & Sound Design](#audio--sound-design) (10)
 - [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (43)
 - [Browser Inspection & Automation](#browser-inspection--automation) (21)
 - [3D & Technical Visualization](#3d--technical-visualization) (96)
@@ -93,6 +93,7 @@ Descriptions are based on each project's published documentation and source. The
 
 ## Audio & Sound Design
 
+- [audio (audiojs)](https://github.com/audiojs/audio) `JavaScript library + CLI + MCP server + skill` — Loads, edits, cleans up, analyses and plays sound in browsers and Node.js without FFmpeg. Edits are non-destructive and can be undone, and cover trimming, fades, equalisation, noise and hum removal, time stretching and pitch shifting. It also sets loudness for podcast, Spotify, broadcast or audiobook delivery and checks a file against those specifications. Limits: In version 2.20.0 the command line, and with it the MCP server and the skill, does not start on Windows: it exits without a message. The library itself works there. Key detection and `clip()` can fail unless the file has finished loading first. Requires: Node.js 18+ or a current browser. Status: On GitHub since 2016 and in active development, mainly by one maintainer. The library is MIT, but installing it also brings in GPL decoders for AAC/M4A, AC-3 and DTS, and key and chord detection need further GPL packages; check this before use in closed-source products. Tested: December 2026 on Windows 10 with version 2.20.0 and Node.js 24: podcast loudness, time stretching and pitch shifting were accurate when measured separately, and hiss was reduced by about 15 dB. Loudness, pitch and M4A decoding also worked in Chrome 159 and Firefox 162. The AI-based plugins, recording and live playback were not tested.
 - [Audio as Code](https://github.com/joaoCarvalho1000/audio-as-code) `Python framework + CLI + skill` — Local programmable music synthesis with structured scores, 70 instrument entries, and WAV, MIDI, and JSON exports. Limits: Procedural instrument models do not establish realistic acoustic reproduction. Requires: Supports project-local Python environments on Windows.
 - [Audio Creator Skill](https://github.com/hec-ovi/audio-creator-skill) `Skill + JavaScript synthesizer` — Produces instrumental music from structured JSON scores and editable synthesizer patches, with 24 instruments, eight musical styles, track effects, deterministic WAV rendering, and a local browser studio. Limits: Musical quality requires listening tests. Requires: No runtime npm dependencies.
 - [Earshot](https://github.com/Leonxlnx/earshot) `CLI + agent skills + Claude plugin` — Local sound-design and audio-analysis toolkit combining procedural synthesis with sound designs derived from public-domain recordings, including acoustic measurements, classification, texture synthesis, soundtrack assembly, and mastering. Limits: Finite sound catalogue; does not generate speech, singing, or complete melodies. Complex mixes and subjective quality require listening tests.

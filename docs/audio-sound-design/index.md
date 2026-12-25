@@ -1,10 +1,27 @@
 # Audio & Sound Design
 
-> 9 audio & sound design resources for creative developers, each checked against its source: Audio as Code, Audio Creator Skill, Earshot, music-skill, plinkfx, ruido and more.
+> 10 audio & sound design resources for creative developers, each checked against its source: audio (audiojs), Audio as Code, Audio Creator Skill, Earshot, music-skill, plinkfx and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 457 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 458 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
+
+## audio (audiojs)
+
+- Type: JavaScript library + CLI + MCP server + skill
+- GitHub: https://github.com/audiojs/audio
+- Tags: JavaScript, Audio
+- Added: 2026-12-25
+
+Loads, edits, cleans up, analyses and plays sound in browsers and Node.js without FFmpeg. Edits are non-destructive and can be undone, and cover trimming, fades, equalisation, noise and hum removal, time stretching and pitch shifting. It also sets loudness for podcast, Spotify, broadcast or audiobook delivery and checks a file against those specifications.
+
+**Limits:** In version 2.20.0 the command line, and with it the MCP server and the skill, does not start on Windows: it exits without a message. The library itself works there. Key detection and `clip()` can fail unless the file has finished loading first.
+
+**Requires:** Node.js 18+ or a current browser.
+
+**Status:** On GitHub since 2016 and in active development, mainly by one maintainer. The library is MIT, but installing it also brings in GPL decoders for AAC/M4A, AC-3 and DTS, and key and chord detection need further GPL packages; check this before use in closed-source products.
+
+**Tested:** December 2026 on Windows 10 with version 2.20.0 and Node.js 24: podcast loudness, time stretching and pitch shifting were accurate when measured separately, and hiss was reduced by about 15 dB. Loudness, pitch and M4A decoding also worked in Chrome 159 and Firefox 162. The AI-based plugins, recording and live playback were not tested.
 
 ## Audio as Code
 

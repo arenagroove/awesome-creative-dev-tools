@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 25 December 2026
 
 - 6 new resources, now 457 in 11 categories: Code Animation, MicroLighter, Nemo Kit, Peel, tinyjs and Water Shader Lab. 437 resources carry tags (1,466 in all, from 51).
+- 1 new resource, now 458 in 11 categories: audio (audiojs). 438 resources carry tags (1,468 in all, from 51).
 
 ## 24 December 2026
 

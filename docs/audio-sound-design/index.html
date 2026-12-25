@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Audio &amp; Sound Design · Creative Coding Tools</title>
-<meta name="description" content="9 audio &amp; sound design resources for creative developers, each checked against its source: Audio as Code, Audio Creator Skill, Earshot, music-skill, plinkfx, ruido and more.">
+<meta name="description" content="10 audio &amp; sound design resources for creative developers, each checked against its source: audio (audiojs), Audio as Code, Audio Creator Skill, Earshot, music-skill, plinkfx and more.">
 <meta name="author" content="Luis Alberto Martinez Riancho">
 <link rel="canonical" href="https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/">
 <link rel="alternate" type="text/markdown" title="Audio &amp; Sound Design as Markdown" href="index.md">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Development &amp; Creative Resources">
 <meta property="og:title" content="Audio &amp; Sound Design: Development &amp; Creative Resources">
-<meta property="og:description" content="9 audio &amp; sound design resources for creative developers, each checked against its source: Audio as Code, Audio Creator Skill, Earshot, music-skill, plinkfx, ruido and more.">
+<meta property="og:description" content="10 audio &amp; sound design resources for creative developers, each checked against its source: audio (audiojs), Audio as Code, Audio Creator Skill, Earshot, music-skill, plinkfx and more.">
 <meta property="og:url" content="https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/">
 <meta property="og:image" content="https://arenagroove.github.io/awesome-creative-dev-tools/assets/og-image.png?v=b914c806d6">
 <meta property="og:image:type" content="image/png">
@@ -30,7 +30,7 @@
  "@context": "https://schema.org",
  "@type": "CollectionPage",
  "name": "Audio & Sound Design: Development & Creative Resources",
- "description": "9 audio & sound design resources for creative developers, each checked against its source: Audio as Code, Audio Creator Skill, Earshot, music-skill, plinkfx, ruido and more.",
+ "description": "10 audio & sound design resources for creative developers, each checked against its source: audio (audiojs), Audio as Code, Audio Creator Skill, Earshot, music-skill, plinkfx and more.",
  "url": "https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/",
  "inLanguage": "en",
  "dateModified": "2026-12-25",
@@ -47,11 +47,24 @@
  "isBasedOn": "https://github.com/arenagroove/awesome-creative-dev-tools/blob/main/Development-Creative-Resources.md",
  "mainEntity": {
   "@type": "ItemList",
-  "numberOfItems": 9,
+  "numberOfItems": 10,
   "itemListElement": [
    {
     "@type": "ListItem",
     "position": 1,
+    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/#audio-audiojs",
+    "item": {
+     "@type": "SoftwareSourceCode",
+     "name": "audio (audiojs)",
+     "description": "Loads, edits, cleans up, analyses and plays sound in browsers and Node.js without FFmpeg. Edits are non-destructive and can be undone, and cover trimming, fades, equalisation, noise and hum removal, time stretching and pitch shifting. It also sets loudness for podcast, Spotify, broadcast or audiobook delivery and checks a file against those specifications. Limits: In version 2.20.0 the command line, and with it the MCP server and the skill, does not start on Windows: it exits without a message. The library itself works there. Key detection and `clip()` can fail unless the file has finished loading first. Requires: Node.js 18+ or a current browser. Status: On GitHub since 2016 and in active development, mainly by one maintainer. The library is MIT, but installing it also brings in GPL decoders for AAC/M4A, AC-3 and DTS, and key and chord detection need further GPL packages; check this before use in closed-source products. Tested: December 2026 on Windows 10 with version 2.20.0 and Node.js 24: podcast loudness, time stretching and pitch shifting were accurate when measured separately, and hiss was reduced by about 15 dB. Loudness, pitch and M4A decoding also worked in Chrome 159 and Firefox 162. The AI-based plugins, recording and live playback were not tested.",
+     "url": "https://github.com/audiojs/audio",
+     "keywords": "JavaScript library + CLI + MCP server + skill, JavaScript, Audio",
+     "codeRepository": "https://github.com/audiojs/audio"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/#audio-as-code",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -64,7 +77,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 2,
+    "position": 3,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/#audio-creator-skill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -77,7 +90,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 3,
+    "position": 4,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/#earshot",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -90,7 +103,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 4,
+    "position": 5,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/#music-skill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -103,7 +116,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 5,
+    "position": 6,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/#plinkfx",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -116,7 +129,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 6,
+    "position": 7,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/#ruido",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -129,7 +142,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 7,
+    "position": 8,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/#undertone",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -142,7 +155,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 8,
+    "position": 9,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/#walzer",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -155,7 +168,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 9,
+    "position": 10,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/#web-audio-studio",
     "item": {
      "@type": "CreativeWork",
@@ -180,12 +193,12 @@
 <a class="skip-link" href="#catalogue">Skip to the catalogue</a>
 <div class="page">
 <header class="masthead">
-<p class="masthead-back"><a href="../">Development &amp; Creative Resources</a> · 457 resources in 11 categories</p>
+<p class="masthead-back"><a href="../">Development &amp; Creative Resources</a> · 458 resources in 11 categories</p>
 <h1 class="page-title">Audio &amp; Sound Design</h1>
-<p class="lead">9 audio &amp; sound design resources for creative developers, each checked against its source: Audio as Code, Audio Creator Skill, Earshot, music-skill, plinkfx, ruido and more.</p>
+<p class="lead">10 audio &amp; sound design resources for creative developers, each checked against its source: audio (audiojs), Audio as Code, Audio Creator Skill, Earshot, music-skill, plinkfx and more.</p>
 <div class="masthead-meta">
 <p>Curated by Luis Alberto Martinez Riancho · Technical Director &amp; Creative Coder · Less Rain GmbH</p>
-<p>Updated <time datetime="2026-12-25">25 December 2026</time> · <a class="state-link" href="?sort=newest#catalogue">1 new entry on 20 December 2026</a></p>
+<p>Updated <time datetime="2026-12-25">25 December 2026</time> · <a class="state-link" href="?sort=newest#catalogue">1 new entry</a></p>
 <p><a href="../#about">How resources are chosen</a></p>
 </div>
 <p class="masthead-note">Descriptions are based on each project&#x27;s published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.</p>
@@ -204,13 +217,13 @@
 <div class="filter-group" role="group" aria-labelledby="filter_type_label">
 <p class="label" id="filter_type_label">Type</p>
 <div class="chip-list">
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill">Skill <span class="chip-count">4</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill">Skill <span class="chip-count">5</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill collection">Skill collection <span class="chip-count">1</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="MCP server">MCP server <span class="chip-count">1</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="CLI">CLI <span class="chip-count">4</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="MCP server">MCP server <span class="chip-count">2</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="CLI">CLI <span class="chip-count">5</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Plugin">Plugin <span class="chip-count">2</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Application">Application <span class="chip-count">2</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Library">Library <span class="chip-count">5</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Library">Library <span class="chip-count">6</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Framework">Framework <span class="chip-count">1</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Toolkit">Toolkit <span class="chip-count">2</span></label>
 </div>
@@ -218,9 +231,9 @@
 <div class="filter-group" role="group" aria-labelledby="filter_tag_label">
 <p class="label" id="filter_tag_label">Tag</p>
 <div class="chip-list">
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Audio">Audio <span class="chip-count">9</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Audio">Audio <span class="chip-count">10</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Debugging">Debugging <span class="chip-count">1</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="JavaScript">JavaScript <span class="chip-count">6</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="JavaScript">JavaScript <span class="chip-count">7</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Procedural Generation">Procedural Generation <span class="chip-count">7</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Python">Python <span class="chip-count">2</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Rust">Rust <span class="chip-count">1</span></label>
@@ -247,9 +260,25 @@
 <section class="category" id="audio--sound-design" aria-labelledby="audio--sound-design-title">
 <div class="category-heading">
 <h2 class="category-title visually-hidden" id="audio--sound-design-title">Audio &amp; Sound Design</h2>
-<p class="count">9 entries</p>
+<p class="count">10 entries</p>
 </div>
 <ol class="entries">
+<li class="entry" id="audio-audiojs" data-category="audio--sound-design" data-facets="Skill|MCP server|CLI|Library" data-tags="JavaScript|Audio" data-added="2026-12-25" data-listed="2026-12-25">
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/audiojs/audio">audio (audiojs)</a></h3>
+<p class="entry-type"><span class="visually-hidden">Type: </span>JavaScript library + CLI + MCP server + skill</p>
+<p class="entry-added">Added <time datetime="2026-12-25">25 December 2026</time></p>
+</div>
+<div class="entry-body">
+<p class="entry-description">Loads, edits, cleans up, analyses and plays sound in browsers and Node.js without FFmpeg. Edits are non-destructive and can be undone, and cover trimming, fades, equalisation, noise and hum removal, time stretching and pitch shifting. It also sets loudness for podcast, Spotify, broadcast or audiobook delivery and checks a file against those specifications.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> In version 2.20.0 the command line, and with it the MCP server and the skill, does not start on Windows: it exits without a message. The library itself works there. Key detection and `clip()` can fail unless the file has finished loading first.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Node.js 18+ or a current browser.</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> On GitHub since 2016 and in active development, mainly by one maintainer. The library is MIT, but installing it also brings in GPL decoders for AAC/M4A, AC-3 and DTS, and key and chord detection need further GPL packages; check this before use in closed-source products.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10 with version 2.20.0 and Node.js 24: podcast loudness, time stretching and pitch shifting were accurate when measured separately, and hiss was reduced by about 15 dB. Loudness, pitch and M4A decoding also worked in Chrome 159 and Firefox 162. The AI-based plugins, recording and live playback were not tested.</p>
+<p class="entry-tags">Tags: JavaScript, Audio</p>
+<p class="entry-links"><a href="https://github.com/audiojs/audio"><span class="visually-hidden">GitHub: </span>github.com/audiojs/audio</a> <a class="entry-copy" href="#audio-audiojs"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to audio (audiojs)</span></a></p>
+</div>
+</li>
 <li class="entry" id="audio-as-code" data-category="audio--sound-design" data-facets="Skill|CLI|Framework" data-tags="Python|Procedural Generation|Audio" data-added="2026-11-30" data-listed="2026-11-30">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/joaoCarvalho1000/audio-as-code">Audio as Code</a></h3>
@@ -383,7 +412,7 @@
 </section>
 <div class="empty-state" id="empty_state" hidden>
 <p>No entries match in Audio &amp; Sound Design.</p>
-<p><a class="search-all" href="../#catalogue">Search all 457 resources</a></p>
+<p><a class="search-all" href="../#catalogue">Search all 458 resources</a></p>
 <button class="button" type="button" id="filter_reset">Clear search and filters</button>
 </div>
 </main>

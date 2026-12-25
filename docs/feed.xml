@@ -12,7 +12,14 @@
 <title>Catalogue updated 25 December 2026</title>
 <updated>2026-12-25T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>457 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>458 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#audio-audiojs</id>
+<title>audio (audiojs) — Audio &amp; Sound Design</title>
+<updated>2026-12-25T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#audio-audiojs"/>
+<summary>JavaScript library + CLI + MCP server + skill. Loads, edits, cleans up, analyses and plays sound in browsers and Node.js without FFmpeg. Edits are non-destructive and can be undone, and cover trimming, fades, equalisation, noise and hum removal, time stretching and pitch shifting. It also sets loudness for podcast, Spotify, broadcast or audiobook delivery and checks a file against those specifications. Limits: In version 2.20.0 the command line, and with it the MCP server and the skill, does not start on Windows: it exits without a message. The library itself works there. Key detection and `clip()` can fail unless the file has finished loading first. Requires: Node.js 18+ or a current browser. Status: On GitHub since 2016 and in active development, mainly by one maintainer. The library is MIT, but installing it also brings in GPL decoders for AAC/M4A, AC-3 and DTS, and key and chord detection need further GPL packages; check this before use in closed-source products. Tested: December 2026 on Windows 10 with version 2.20.0 and Node.js 24: podcast loudness, time stretching and pitch shifting were accurate when measured separately, and hiss was reduced by about 15 dB. Loudness, pitch and M4A decoding also worked in Chrome 159 and Firefox 162. The AI-based plugins, recording and live playback were not tested.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#code-animation</id>
@@ -356,12 +363,5 @@
 <updated>2026-12-21T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#skillssh"/>
 <summary>Discovery index. Vercel&#x27;s directory of agent skills installed with `npx skills add`, ranked by anonymous install counts over all time, the last 24 hours and a &quot;hot&quot; view, with security audit results from Gen Agent Trust Hub, Socket and Snyk on each skill page. Limits: Install counts can be inflated: on 21 December 2026 the 24-hour list was led by look-alike skill packs with near-identical counts. The three audits often disagree on the same skill.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#world-taste</id>
-<title>world-taste — 3D &amp; Technical Visualization</title>
-<updated>2026-12-21T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#world-taste"/>
-<summary>Skill + Three.js kit. Art direction for browser 3D worlds in Three.js, react-three-fiber or WebGPU: the agent picks one of twenty art directions with set values for sun angle and colour, fog, exposure and palette, collects free-licence reference photos from Wikimedia Commons for every planned camera, then builds one system at a time. After each one it screenshots the world from fixed cameras in a real browser, measures the frames, and compares them with the references. Includes a WebGPU kit (sky and time of day, terrain, grass, trees, water, camera director) and a valley template. Limits: Quality depends on the agent&#x27;s judgement of the screenshots; the &quot;twenty-plus shipped worlds&quot; behind its rules are the author&#x27;s own. Requires: Node.js; Playwright or an installed Chrome for the browser check. Status: Developed since November 2026. MIT.</summary>
 </entry>
 </feed>

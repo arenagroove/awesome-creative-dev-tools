@@ -555,6 +555,16 @@ GitHub: <https://github.com/voyager-so/vork>
 
 ## Audio & Sound Design
 
+**audio (audiojs)** · `JavaScript library + CLI + MCP server + skill`  
+Loads, edits, cleans up, analyses and plays sound in browsers and Node.js without FFmpeg. Edits are non-destructive and can be undone, and cover trimming, fades, equalisation, noise and hum removal, time stretching and pitch shifting. It also sets loudness for podcast, Spotify, broadcast or audiobook delivery and checks a file against those specifications.  
+Limits: In version 2.20.0 the command line, and with it the MCP server and the skill, does not start on Windows: it exits without a message. The library itself works there. Key detection and `clip()` can fail unless the file has finished loading first.  
+Requires: Node.js 18+ or a current browser.  
+Status: On GitHub since 2016 and in active development, mainly by one maintainer. The library is MIT, but installing it also brings in GPL decoders for AAC/M4A, AC-3 and DTS, and key and chord detection need further GPL packages; check this before use in closed-source products.  
+Tested: December 2026 on Windows 10 with version 2.20.0 and Node.js 24: podcast loudness, time stretching and pitch shifting were accurate when measured separately, and hiss was reduced by about 15 dB. Loudness, pitch and M4A decoding also worked in Chrome 159 and Firefox 162. The AI-based plugins, recording and live playback were not tested.  
+Tags: JavaScript, Audio  
+Added: 2026-12-25  
+GitHub: <https://github.com/audiojs/audio>
+
 **Audio as Code** · `Python framework + CLI + skill`  
 Local programmable music synthesis with structured scores, 70 instrument entries, and WAV, MIDI, and JSON exports.  
 Limits: Procedural instrument models do not establish realistic acoustic reproduction.  

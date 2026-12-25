@@ -121,7 +121,7 @@
   const indexEntry = (el) => {
     if (textIndex.has(el)) return textIndex.get(el);
     const indexed = [];
-    for (const part of el.querySelectorAll(".entry-title, .entry-type, .entry-description, .entry-note, .entry-tags, .entry-links a:not(.entry-copy)")) {
+    for (const part of el.querySelectorAll(".entry-title, .entry-type, .entry-warning, .entry-description, .entry-note, .entry-tags, .entry-links a:not(.entry-copy)")) {
       const walker = document.createTreeWalker(part, NodeFilter.SHOW_TEXT);
       for (let node = walker.nextNode(); node; node = walker.nextNode()) {
         if (node.parentElement.closest(".visually-hidden")) continue;

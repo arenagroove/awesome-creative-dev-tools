@@ -138,7 +138,11 @@ def render_readme(archive: Archive) -> str:
         if s.note:
             out += [s.note, ""]
         for e in s.entries:
-            out.append(f"- [{e.name}]({e.url}) `{e.type}` — {e.full_text}")
+            text = e.full_text
+            if e.warning:
+                warning = f"Warning: {e.warning}"
+                text = f"**⚠️ {warning}**" + text.removeprefix(warning)
+            out.append(f"- [{e.name}]({e.url}) `{e.type}` — {text}")
         out.append("")
 
     out += [
@@ -224,6 +228,8 @@ def render_entry(e: Entry, link=lambda text, own_id: h(text), show_category=True
     # A category page omits the category line: the page's title names it.
     category = (f'<p class="entry-category">Category: {h(e.section)}</p>\n' if show_category else "")
     tags = (f'<p class="entry-tags">Tags: {h(", ".join(e.tags))}</p>\n' if e.tags else "")
+    warning = (f'<p class="entry-warning"><strong class="entry-warning-label">Warning</strong> '
+               f"{link(e.warning, e.id)}</p>\n" if e.warning else "")
     notes = "".join(f'<p class="entry-note"><span class="entry-note-label">{h(label)}:</span> {link(text, e.id)}</p>\n'
                     for label, text in e.notes.items())
     return f"""<li class="entry" id="{h(e.id)}" data-category="{h(e.section_id)}" data-facets="{h('|'.join(e.facets))}" data-tags="{h('|'.join(e.tags))}"{added}{listed}>
@@ -232,7 +238,7 @@ def render_entry(e: Entry, link=lambda text, own_id: h(text), show_category=True
 <p class="entry-type"><span class="visually-hidden">Type: </span>{h(e.type)}</p>
 {added_text}</div>
 <div class="entry-body">
-<p class="entry-description">{link(e.description, e.id)}</p>
+{warning}<p class="entry-description">{link(e.description, e.id)}</p>
 {notes}{category}{tags}<p class="entry-links"><a href="{h(e.url)}"><span class="visually-hidden">{h(e.link_label)}: </span>{h(shown)}</a> <a class="entry-copy" href="#{h(e.id)}"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to {h(e.name)}</span></a></p>
 </div>
 </li>"""
@@ -661,6 +667,8 @@ def render_json(archive: Archive) -> str:
             "facets": "Normalised types derived from the type label for filtering.",
             "tags": "Curator-assigned tags from a controlled vocabulary; resources only, "
                     "and possibly empty.",
+            "warning": "Safety warning to read before using the entry, from the optional Warning "
+                       "line; null where the entry has none.",
             "limits": "What limits the project, from the entry's optional Limits line; null "
                       "where the entry has none.",
             "requires": "What the project needs to run (platforms, dependencies, accounts, "
@@ -684,6 +692,7 @@ def render_json(archive: Archive) -> str:
                 "facets": e.facets,
                 "tags": e.tags,
                 "description": e.description,
+                "warning": e.warning,
                 "limits": e.notes.get("Limits"),
                 "requires": e.notes.get("Requires"),
                 "status": e.notes.get("Status"),
@@ -756,6 +765,8 @@ def render_category_md(archive: Archive, s) -> str:
             out.append(f"- Tags: {', '.join(e.tags)}")
         if e.added:
             out.append(f"- Added: {e.added}")
+        if e.warning:
+            out += ["", f"**Warning: {e.warning}**"]
         out += ["", e.description, ""]
         for label, text in e.notes.items():
             out += [f"**{label}:** {text}", ""]

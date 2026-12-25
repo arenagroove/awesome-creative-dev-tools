@@ -129,6 +129,8 @@ def main(argv: list[str]) -> int:
                 break
         if e.description and not e.description.endswith("."):
             warnings.append(f"{where}: description does not end with a full stop")
+        if e.warning and not e.warning.endswith("."):
+            warnings.append(f"{where}: Warning line does not end with a full stop")
         for label, text in e.notes.items():
             if text and not text.endswith("."):
                 warnings.append(f"{where}: {label} line does not end with a full stop")

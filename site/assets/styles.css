@@ -652,6 +652,23 @@ button:focus-visible {
   max-inline-size: 65ch;
 }
 
+/* A safety warning, above the description: the page's colours reversed, so it is the first thing
+   seen in the entry. The border keeps the box where forced colours remove the background. */
+.entry-warning {
+  max-inline-size: 65ch;
+  padding: var(--gap-box);
+  border: var(--icon-line) solid var(--color-foreground);
+  background-color: var(--color-foreground);
+  color: var(--color-background);
+}
+
+.entry-warning-label {
+  display: block;
+  font-size: var(--text-item-title);
+  font-weight: 700;
+  line-height: var(--line-height-heading);
+}
+
 /* An entry's labelled lines (Limits, Requires, Status): part of the text, each on its own line,
    with the label in bold. A little space sets the group apart from the description above and the
    tags below. */

@@ -80,6 +80,10 @@ ADDED_RE = re.compile(r"^Added:\s*(?P<date>.*?)\s*$")
 NOTE_LABELS = ["Limits", "Requires", "Status", "Tested"]
 NOTE_RE = re.compile(r"^(?P<label>Limits|Requires|Status|Tested):\s*(?P<text>.*?)\s*$")
 
+# An optional safety warning, just under the name and before the description, so that every
+# output shows it first.
+WARNING_RE = re.compile(r"^Warning:\s*(?P<text>.*?)\s*$")
+
 
 @dataclass
 class Entry:
@@ -95,11 +99,13 @@ class Entry:
     added: str | None = None  # ISO date from the Added line
     listed: str | None = None  # first date the URL appears in git history
     notes: dict[str, str] = field(default_factory=dict)  # label -> text, from the labelled lines
+    warning: str | None = None  # safety warning from the optional Warning line
 
     @property
     def full_text(self) -> str:
-        """The description followed by its labelled lines, for plain-text outputs."""
-        return " ".join([self.description] + [f"{label}: {text}" for label, text in self.notes.items()])
+        """The warning, the description and its labelled lines, for plain-text outputs."""
+        warning = [f"Warning: {self.warning}"] if self.warning else []
+        return " ".join(warning + [self.description] + [f"{label}: {text}" for label, text in self.notes.items()])
 
     @property
     def tags(self) -> list[str]:
@@ -266,8 +272,9 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
     raw_tags: list[str] = []
     added = None
     notes: dict[str, str] = {}
+    warning = None
     meta_seen = False  # a Tags, Added or link line has been read
-    # Line order: description, Limits, Requires, Status and Tested (optional), Tags (optional),
+    # Line order: Warning (optional), description, Limits, Requires, Status and Tested (optional), Tags (optional),
     # Added (optional), link.
     has_added = any(ADDED_RE.match(text.strip()) for text in block[1:])
     for offset, text in enumerate(block[1:], start=1):
@@ -275,6 +282,7 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
         tags = TAGS_RE.match(text.strip())
         date = ADDED_RE.match(text.strip())
         note = NOTE_RE.match(text.strip())
+        warn = WARNING_RE.match(text.strip())
         if link or tags or date:
             meta_seen = True
         if link:
@@ -299,6 +307,12 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
                     problems.append((line + offset, f"Added '{added}' is not written YYYY-MM-DD"))
             if offset != len(block) - 2:
                 problems.append((line + offset, "Added line is not just before the link line"))
+        elif warn:
+            if offset != 1:
+                problems.append((line + offset, "Warning line is not just under the name"))
+            if not warn.group("text"):
+                problems.append((line + offset, "Warning line is empty"))
+            warning = warn.group("text")
         elif note:
             label = note.group("label")
             if not note.group("text"):
@@ -328,6 +342,7 @@ def build_entry(match: re.Match, block: list[str], section: str, line: int,
         raw_tags=raw_tags,
         added=added,
         notes=notes,
+        warning=warning,
     )
 
 

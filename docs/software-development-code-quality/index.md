@@ -1,8 +1,8 @@
 # Software Development & Code Quality
 
-> 67 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
+> 69 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 451 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 457 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -344,6 +344,23 @@ Rust-based PHP toolchain with a type-inferring static analyzer, a linter with 19
 **Limits:** No LSP or agent integration. Performance claims are maintainer-reported, and equivalent coverage to PHPStan or WordPress Coding Standards workflows is not established.
 
 **Requires:** Standalone binaries, including x86-64 Windows, need no PHP runtime; the Composer wrapper requires PHP 8.1+ and downloads the binary on first run.
+
+## MicroLighter
+
+- Type: JavaScript library + Web Component
+- GitHub: https://github.com/davatron5000/microlighter
+- Tags: JavaScript, CSS, Web Components
+- Added: 2026-12-25
+
+Colours code blocks with the browser's CSS Custom Highlight API instead of wrapping every token in an element, so the markup stays clean and the code can remain editable. About 2 KB compressed, with no dependencies, around 40 languages loaded on demand (PHP and SCSS among them) and bundled themes.
+
+**Limits:** Less accurate and with fewer languages than larger highlighters such as Shiki, as its README says. CDN addresses need `/dist/` in the path, which the README leaves out.
+
+**Requires:** A browser with the CSS Custom Highlight API.
+
+**Status:** Version 2.2.0, September 2026, by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10 with Chrome 159 and Firefox 162: PHP, JavaScript, CSS, SCSS, HTML and TypeScript samples were coloured correctly.
 
 ## Mint
 
@@ -698,6 +715,21 @@ Property-based and model-based testing toolkit from Anomaly. Property tests run 
 **Requires:** Node.js 18+ for the npm CLI, with binaries for Windows, macOS and Linux. TypeScript model tests need Bun on PATH. Rust, Swift and Kotlin hosts are also available.
 
 **Status:** Pre-1.0 (0.3.1, 10 December 2026); on npm since 1 December. MIT.
+
+## tinyjs
+
+- Type: JavaScript desktop app framework + CLI + skill
+- GitHub: https://github.com/tarwin/tinyjsapp
+- Tags: JavaScript
+- Added: 2026-12-25
+
+Builds small desktop applications from plain HTML, CSS and JavaScript, using the system's own browser engine instead of shipping one. A JavaScript backend gives access to files, windows, menus and SQLite. No bundler or front-end framework is needed, and new projects include an agent skill.
+
+**Limits:** The backend has full access to the computer and by default every page in the app can call it; restrict this before loading outside websites. macOS is the main platform, and several native features are missing on Windows.
+
+**Status:** Version 0.83, in development since July 2026 with releases every few days, almost entirely by one maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10: a new app with a SQLite query was built and run. It took 7.5 MB on disk.
 
 ## TLA-ts
 

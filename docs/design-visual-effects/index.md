@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 72 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 73 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 451 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 457 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -398,6 +398,21 @@ Procedural paper that unfolds from crumpled balls, accordions, folded notes and 
 **Limits:** Paper, desk, font, audio and generated-frame assets are not included, and without them the paper grain is not applied. A visual approximation, not physical simulation.
 
 **Status:** Early-stage, single maintainer; MIT licensed.
+
+## Peel
+
+- Type: Browser application
+- GitHub: https://github.com/cobanov/peel
+- Tags: Image Processing
+- Added: 2026-12-25
+
+Cuts flat, repeating textures out of ordinary photos. It corrects the perspective, closes the seams, makes normal, roughness, ambient-occlusion and height maps, packs everything into an atlas and can paint the result onto a GLB, OBJ or FBX model. Photos stay on the device.
+
+**Limits:** Strong stains or shadows in the photo remain visible when the texture repeats. The optional AI depth downloads a model from Hugging Face.
+
+**Status:** Published December 2026 by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10 with Chrome 159: a patch of the sample brick wall was cut, stitched and given a normal map. Export was not tested.
 
 ## photo-kit
 

@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 95 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
+> 96 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 451 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 457 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -1214,6 +1214,23 @@ Houdini-inspired procedural modelling editor implemented in native HTML, CSS, an
 **Limits:** Not a full Houdini replacement, and rendering and geometry-processing performance require testing.
 
 **Status:** The repository has no licence file.
+
+## Water Shader Lab
+
+- Type: Interactive Three.js demo + technical reference
+- GitHub: https://github.com/dxu/water-shader-lab
+- Tags: JavaScript, Three.js, WebGL, Shaders, Visual Effects, Explainers
+- Added: 2026-12-25
+
+A realistic forest pond in the browser that explains how its water is made. A guided breakdown starts with a flat surface and adds eleven effects one at a time, including absorption, reflections, refraction, caustics, foam and spray; each can also be switched on and off by hand. Written in plain JavaScript and GLSL with no build step.
+
+**Limits:** A worked example to study, not a packaged library. The assets are over 100 MB.
+
+**Requires:** A browser with WebGL 2 and floating-point render targets.
+
+**Status:** Published December 2026 by a single maintainer. MIT; the scene uses Poly Haven assets.
+
+**Tested:** December 2026 on Windows 10 with integrated graphics: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162.
 
 ## WebGPU Inspector
 

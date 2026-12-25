@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 451,
+    "resources": 457,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -36,7 +36,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 59
+      "count": 61
     },
     {
       "id": "audio--sound-design",
@@ -56,17 +56,17 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 95
+      "count": 96
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 72
+      "count": 73
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 67
+      "count": 69
     },
     {
       "id": "wordpress-development",
@@ -376,6 +376,38 @@
       "added": "2026-12-19",
       "listed": "2026-12-19",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cinetic"
+    },
+    {
+      "id": "code-animation",
+      "name": "Code Animation",
+      "url": "https://github.com/krisuuu2/code-animation-skill",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + browser film examples",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Python",
+        "Canvas",
+        "Three.js",
+        "WebGL",
+        "Blender",
+        "Animation",
+        "Illustration",
+        "Procedural Generation"
+      ],
+      "description": "Makes short films in which code draws every frame, with no AI image or video model. Ten style recipes cover folk art, oil paint, woodblock, light painting, claymation and others, and the agent has to look at its own frames and fix the weakest points. Four finished browser films come with full source.",
+      "limits": "The six Blender styles have recipes and a starter scene, but no finished source.",
+      "requires": "Node.js 20+, Chrome and FFmpeg; Blender and a graphics card for the Blender styles.",
+      "status": "Published 22 December 2026 by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10: frames of the Folk Art film rendered in Chrome 159 and Firefox 162, and of the Living Oil Paint film in Chrome. No new film was made with the skill.",
+      "added": "2026-12-25",
+      "listed": "2026-12-25",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#code-animation"
     },
     {
       "id": "cozyclay",
@@ -1062,6 +1094,30 @@
       "added": "2026-12-19",
       "listed": "2026-12-19",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#naturalgaze"
+    },
+    {
+      "id": "nemo-kit",
+      "name": "Nemo Kit",
+      "url": "https://github.com/mysteropodes/nemo-for-blender",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Blender add-on",
+      "facets": [
+        "Plugin"
+      ],
+      "tags": [
+        "Blender",
+        "Animation"
+      ],
+      "description": "Turns Blender into a layer-based motion graphics tool in the manner of After Effects, with compositions, layers, text animated by letter, word or line, effects, JavaScript expressions and 2D drawing. Everything is stored as ordinary Blender objects and curves, so files also open and render without the add-on.",
+      "limits": "After Effects scripts (`.jsx`) are only partly supported. Code comments are in French.",
+      "requires": "Blender 5.2+ on Windows or Linux (64-bit Intel or AMD), or a Mac with Apple silicon.",
+      "status": "Version 0.8.1, published December 2026 by a single maintainer. GPL-3.0 or later.",
+      "tested": "December 2026 on Windows 10 with Blender 5.3.1: a scripted text animation rendered correctly, and one of its frames was rendered again with the add-on removed. The interface was not tested by hand.",
+      "added": "2026-12-25",
+      "listed": "2026-12-25",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#nemo-kit"
     },
     {
       "id": "openfilm",
@@ -6074,6 +6130,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vortex-fx"
     },
     {
+      "id": "water-shader-lab",
+      "name": "Water Shader Lab",
+      "url": "https://github.com/dxu/water-shader-lab",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Interactive Three.js demo + technical reference",
+      "facets": [
+        "Reference"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGL",
+        "Shaders",
+        "Visual Effects",
+        "Explainers"
+      ],
+      "description": "A realistic forest pond in the browser that explains how its water is made. A guided breakdown starts with a flat surface and adds eleven effects one at a time, including absorption, reflections, refraction, caustics, foam and spray; each can also be switched on and off by hand. Written in plain JavaScript and GLSL with no build step.",
+      "limits": "A worked example to study, not a packaged library. The assets are over 100 MB.",
+      "requires": "A browser with WebGL 2 and floating-point render targets.",
+      "status": "Published December 2026 by a single maintainer. MIT; the scene uses Poly Haven assets.",
+      "tested": "December 2026 on Windows 10 with integrated graphics: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162.",
+      "added": "2026-12-25",
+      "listed": "2026-12-25",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#water-shader-lab"
+    },
+    {
       "id": "webgpu-inspector",
       "name": "WebGPU Inspector",
       "url": "https://github.com/brendan-duncan/webgpu_inspector",
@@ -7063,6 +7147,29 @@
       "added": "2026-12-09",
       "listed": "2026-12-09",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#paper-unfold-mesh"
+    },
+    {
+      "id": "peel",
+      "name": "Peel",
+      "url": "https://github.com/cobanov/peel",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Browser application",
+      "facets": [
+        "Application"
+      ],
+      "tags": [
+        "Image Processing"
+      ],
+      "description": "Cuts flat, repeating textures out of ordinary photos. It corrects the perspective, closes the seams, makes normal, roughness, ambient-occlusion and height maps, packs everything into an atlas and can paint the result onto a GLB, OBJ or FBX model. Photos stay on the device.",
+      "limits": "Strong stains or shadows in the photo remain visible when the texture repeats. The optional AI depth downloads a model from Hugging Face.",
+      "requires": null,
+      "status": "Published December 2026 by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10 with Chrome 159: a patch of the sample brick wall was cut, stitched and given a normal map. Export was not tested.",
+      "added": "2026-12-25",
+      "listed": "2026-12-25",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#peel"
     },
     {
       "id": "photo-kit",
@@ -8844,6 +8951,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#mago"
     },
     {
+      "id": "microlighter",
+      "name": "MicroLighter",
+      "url": "https://github.com/davatron5000/microlighter",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "JavaScript library + Web Component",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "CSS",
+        "Web Components"
+      ],
+      "description": "Colours code blocks with the browser's CSS Custom Highlight API instead of wrapping every token in an element, so the markup stays clean and the code can remain editable. About 2 KB compressed, with no dependencies, around 40 languages loaded on demand (PHP and SCSS among them) and bundled themes.",
+      "limits": "Less accurate and with fewer languages than larger highlighters such as Shiki, as its README says. CDN addresses need `/dist/` in the path, which the README leaves out.",
+      "requires": "A browser with the CSS Custom Highlight API.",
+      "status": "Version 2.2.0, September 2026, by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10 with Chrome 159 and Firefox 162: PHP, JavaScript, CSS, SCSS, HTML and TypeScript samples were coloured correctly.",
+      "added": "2026-12-25",
+      "listed": "2026-12-25",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#microlighter"
+    },
+    {
       "id": "mint",
       "name": "Mint",
       "url": "https://github.com/nujovich/mint",
@@ -9531,6 +9663,31 @@
       "added": "2026-12-15",
       "listed": "2026-12-15",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tear"
+    },
+    {
+      "id": "tinyjs",
+      "name": "tinyjs",
+      "url": "https://github.com/tarwin/tinyjsapp",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "JavaScript desktop app framework + CLI + skill",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Framework"
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "description": "Builds small desktop applications from plain HTML, CSS and JavaScript, using the system's own browser engine instead of shipping one. A JavaScript backend gives access to files, windows, menus and SQLite. No bundler or front-end framework is needed, and new projects include an agent skill.",
+      "limits": "The backend has full access to the computer and by default every page in the app can call it; restrict this before loading outside websites. macOS is the main platform, and several native features are missing on Windows.",
+      "requires": null,
+      "status": "Version 0.83, in development since July 2026 with releases every few days, almost entirely by one maintainer. MIT.",
+      "tested": "December 2026 on Windows 10: a new app with a SQLite query was built and run. It took 7.5 MB on disk.",
+      "added": "2026-12-25",
+      "listed": "2026-12-25",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#tinyjs"
     },
     {
       "id": "tla-ts",

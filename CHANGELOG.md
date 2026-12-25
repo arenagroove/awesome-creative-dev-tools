@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 25 December 2026
+
+- 6 new resources, now 457 in 11 categories: Code Animation, MicroLighter, Nemo Kit, Peel, tinyjs and Water Shader Lab. 437 resources carry tags (1,466 in all, from 51).
+
 ## 24 December 2026
 
 - 18 new resources, now 460 in 11 categories: agent-strace, Browser Sense, Character Rig Craft, Cozywater, DiffTape, Dolly, FireyJS, GeoloJS, Glassbox, KonstruktJS, Living Atlas, Pixel Grove, Pixel Worlds, Reverse API Engineer, Shaderera, three-cinematic-dof, TsubuNova and wp-agent-skills. 440 resources carry tags (1,485 in all, from 51).

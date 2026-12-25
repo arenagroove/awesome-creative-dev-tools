@@ -3,16 +3,58 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-24T00:00:00Z</updated>
+<updated>2026-12-25T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-24</id>
-<title>Catalogue updated 24 December 2026</title>
-<updated>2026-12-24T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-25</id>
+<title>Catalogue updated 25 December 2026</title>
+<updated>2026-12-25T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>451 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>457 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#code-animation</id>
+<title>Code Animation — Video &amp; Motion Production</title>
+<updated>2026-12-25T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#code-animation"/>
+<summary>Skill + browser film examples. Makes short films in which code draws every frame, with no AI image or video model. Ten style recipes cover folk art, oil paint, woodblock, light painting, claymation and others, and the agent has to look at its own frames and fix the weakest points. Four finished browser films come with full source. Limits: The six Blender styles have recipes and a starter scene, but no finished source. Requires: Node.js 20+, Chrome and FFmpeg; Blender and a graphics card for the Blender styles. Status: Published 22 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: frames of the Folk Art film rendered in Chrome 159 and Firefox 162, and of the Living Oil Paint film in Chrome. No new film was made with the skill.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#microlighter</id>
+<title>MicroLighter — Software Development &amp; Code Quality</title>
+<updated>2026-12-25T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#microlighter"/>
+<summary>JavaScript library + Web Component. Colours code blocks with the browser&#x27;s CSS Custom Highlight API instead of wrapping every token in an element, so the markup stays clean and the code can remain editable. About 2 KB compressed, with no dependencies, around 40 languages loaded on demand (PHP and SCSS among them) and bundled themes. Limits: Less accurate and with fewer languages than larger highlighters such as Shiki, as its README says. CDN addresses need `/dist/` in the path, which the README leaves out. Requires: A browser with the CSS Custom Highlight API. Status: Version 2.2.0, September 2026, by a single maintainer. MIT. Tested: December 2026 on Windows 10 with Chrome 159 and Firefox 162: PHP, JavaScript, CSS, SCSS, HTML and TypeScript samples were coloured correctly.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#nemo-kit</id>
+<title>Nemo Kit — Video &amp; Motion Production</title>
+<updated>2026-12-25T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#nemo-kit"/>
+<summary>Blender add-on. Turns Blender into a layer-based motion graphics tool in the manner of After Effects, with compositions, layers, text animated by letter, word or line, effects, JavaScript expressions and 2D drawing. Everything is stored as ordinary Blender objects and curves, so files also open and render without the add-on. Limits: After Effects scripts (`.jsx`) are only partly supported. Code comments are in French. Requires: Blender 5.2+ on Windows or Linux (64-bit Intel or AMD), or a Mac with Apple silicon. Status: Version 0.8.1, published December 2026 by a single maintainer. GPL-3.0 or later. Tested: December 2026 on Windows 10 with Blender 5.3.1: a scripted text animation rendered correctly, and one of its frames was rendered again with the add-on removed. The interface was not tested by hand.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#peel</id>
+<title>Peel — Design &amp; Visual Effects</title>
+<updated>2026-12-25T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#peel"/>
+<summary>Browser application. Cuts flat, repeating textures out of ordinary photos. It corrects the perspective, closes the seams, makes normal, roughness, ambient-occlusion and height maps, packs everything into an atlas and can paint the result onto a GLB, OBJ or FBX model. Photos stay on the device. Limits: Strong stains or shadows in the photo remain visible when the texture repeats. The optional AI depth downloads a model from Hugging Face. Status: Published December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 with Chrome 159: a patch of the sample brick wall was cut, stitched and given a normal map. Export was not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tinyjs</id>
+<title>tinyjs — Software Development &amp; Code Quality</title>
+<updated>2026-12-25T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tinyjs"/>
+<summary>JavaScript desktop app framework + CLI + skill. Builds small desktop applications from plain HTML, CSS and JavaScript, using the system&#x27;s own browser engine instead of shipping one. A JavaScript backend gives access to files, windows, menus and SQLite. No bundler or front-end framework is needed, and new projects include an agent skill. Limits: The backend has full access to the computer and by default every page in the app can call it; restrict this before loading outside websites. macOS is the main platform, and several native features are missing on Windows. Status: Version 0.83, in development since July 2026 with releases every few days, almost entirely by one maintainer. MIT. Tested: December 2026 on Windows 10: a new app with a SQLite query was built and run. It took 7.5 MB on disk.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#water-shader-lab</id>
+<title>Water Shader Lab — 3D &amp; Technical Visualization</title>
+<updated>2026-12-25T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#water-shader-lab"/>
+<summary>Interactive Three.js demo + technical reference. A realistic forest pond in the browser that explains how its water is made. A guided breakdown starts with a flat surface and adds eleven effects one at a time, including absorption, reflections, refraction, caustics, foam and spray; each can also be switched on and off by hand. Written in plain JavaScript and GLSL with no build step. Limits: A worked example to study, not a packaged library. The assets are over 100 MB. Requires: A browser with WebGL 2 and floating-point render targets. Status: Published December 2026 by a single maintainer. MIT; the scene uses Poly Haven assets. Tested: December 2026 on Windows 10 with integrated graphics: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#agent-strace</id>
@@ -321,47 +363,5 @@
 <updated>2026-12-21T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#world-taste"/>
 <summary>Skill + Three.js kit. Art direction for browser 3D worlds in Three.js, react-three-fiber or WebGPU: the agent picks one of twenty art directions with set values for sun angle and colour, fog, exposure and palette, collects free-licence reference photos from Wikimedia Commons for every planned camera, then builds one system at a time. After each one it screenshots the world from fixed cameras in a real browser, measures the frames, and compares them with the references. Includes a WebGPU kit (sky and time of day, terrain, grass, trees, water, camera director) and a valley template. Limits: Quality depends on the agent&#x27;s judgement of the screenshots; the &quot;twenty-plus shipped worlds&quot; behind its rules are the author&#x27;s own. Requires: Node.js; Playwright or an installed Chrome for the browser check. Status: Developed since November 2026. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#mote</id>
-<title>mote — 3D &amp; Technical Visualization</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#mote"/>
-<summary>WebGPU rendering engine + live demo. Research engine in TypeScript and hand-written WGSL that draws a whole planet as Gaussian splats generated on the GPU from a density field, with no capture or training: 29 levels of detail from orbit down to millimetre grit, splats that blend from parent to child without pops or cracks, brick creation, culling and drawing decided in compute shaders, a 64-bit atomic depth test instead of sorting, per-pixel sun shadows, sky light and bounce light, an atmosphere with a day cycle, temporal anti-aliasing and an upscaler derived from FSR 2. A check script compiles every shader in Chrome and compares frames pixel by pixel with ray-marched references, and a dated log records measurements and decisions. Limits: Terrain only: buildings, trees, water and characters are not built yet. A demo engine rather than a packaged library. Frame times in the documentation are the maintainer&#x27;s measurements. Requires: Desktop Chrome or Edge 157+ and a GPU with WebGPU 64-bit atomics, subgroups and 25 KB of workgroup memory; Firefox, Safari and phones cannot run it. Status: Published 19 December 2026 by one maintainer (0.1.0), with one outside contribution. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pdd-kit</id>
-<title>PDD Kit — Software Development &amp; Code Quality</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pdd-kit"/>
-<summary>Skill collection + CLI + agent plugins. Proof-driven development from Microsoft Research and GitHub Next. The agent asks plain-language questions to settle what a function should do, writes that as a formal spec next to the code, proves the code against it, and adds the proof check to CI. Backends: Lean, Verus for Rust, LemmaScript for TypeScript, and Pulse for C and C#; protocols and state machines get a TLA+ model tied to the code by tests. Mutation and differential checks test whether the spec itself is too strict or too loose. Reports mark each property as proven, tested or trusted. Limits: A proof covers only what the spec states. Languages without a backend, such as Python, Go and PHP, stay trusted code checked by tests. A TLA+ model proof does not prove the implementation. Requires: Node.js (current LTS) on macOS, Linux or Windows, x64 or arm64. Proof tools are downloaded on first use; TLA+ checks need Java, Verus on Linux needs glibc 2.38+, and the C# backend installs .NET and OCaml. Status: Research prototype; can change significantly between releases (0.0.14, 20 December 2026). MIT; downloaded tools keep their own open-source licences.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pscat</id>
-<title>pscat — Design &amp; Visual Effects</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pscat"/>
-<summary>PostScript interpreter + CLI + MCP server + skills. PostScript and EPS renderer in Rust for exact vector work and generative art: renders to PNG, SVG and PDF from the command line, a Rust library, WebAssembly in the browser, or an MCP server. Libraries cover page templates, charts, QR codes, handwriting, watercolour and oil painting, printmaking and a LaTeX chalkboard, all as seeded programs that re-render identically. Can show a program drawing stroke by stroke. Output is tested against Ghostscript. Ships agent skills and plugins for Claude Code and Codex, and has a browser playground. Limits: Programs are written in PostScript. The optional hosted MCP server receives the programs and images it renders. Requires: A release binary for macOS, Linux or Windows, or Rust via `cargo install pscat`; the WebAssembly renderer is on npm. Status: Pre-1.0 (0.8.0, 4 December 2026). MIT or Apache-2.0; embedded fonts are OFL-1.1 and LPPL-1.3c, and colour emoji CC BY 4.0, which needs attribution.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ruido</id>
-<title>ruido — Audio &amp; Sound Design</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ruido"/>
-<summary>TypeScript library. Interaction sounds for websites, synthesised live with Web Audio instead of audio files: eleven cues (tap, type, select, toggle, open, close, success, warning, error, notify, loading) in three themes (glass, wood and FM synth), each a stack of tones, FM voices, filtered noise and struck modal objects with its own envelope, filter and pan. Emphasis rearranges a cue rather than only changing its volume, a cue can be held while work runs, and elements can be bound through data attributes. Layers, effects and themes use the same open API as the built-ins, any cue renders offline to an AudioBuffer, and small adapters cover React, Vue and Svelte. Limits: Matching themes by measured loudness is the maintainer&#x27;s claim. Requires: A browser with Web Audio; no runtime dependencies. Status: Published 18 December 2026 by one maintainer (0.2.0 on npm). MIT. Tested: December 2026 on Windows 10 in Chromium: the npm release rendered all 33 cue and theme combinations offline without silence or clipping, and subtle, normal and strong emphasis came out progressively louder.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#shrink-anything</id>
-<title>shrink-anything — Software Development &amp; Code Quality</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#shrink-anything"/>
-<summary>CLI + MCP server + skill + Claude and Codex plugins. Removes dead code, unused files, unused dependencies and unreferenced images, fonts and sounds, then runs the project&#x27;s own check after every cut: a cut stays only if the check passes with at least as many tests as before, failing batches are split until the breaking cut is found and put back, and `undo` restores files byte for byte. Finds unused definitions by counting name mentions in 18 languages, unused files in Python, JavaScript and TypeScript, PHP, Ruby, Dart and Lua, and unused dependencies for npm, pnpm, yarn, bun, Cargo, pip and Go modules. Duplicate code, public APIs and anything it cannot prove unused go to an agent instead. Also weighs a build folder by file type. Limits: Without tests it can only scan. Counting names can miss dead code; names that a string could build are spared, and code reached in ways the scanner cannot see is caught only if a test fails. Assets in folders served as-is need `--aggressive`. Requires: Prebuilt binaries for Windows, macOS and Linux through npm, or Cargo with Rust 1.89+. Status: One main maintainer since November 2026 (v0.5.5, 8 December 2026). MIT. Tested: December 2026 on Windows 10 with the npm release 0.5.5, on copies of its Python and web examples: it found the planted dead code and three unused assets, put back a function that a test reached through a name the scanner could not see, and `undo` restored the project exactly.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tla-ts</id>
-<title>TLA-ts — Software Development &amp; Code Quality</title>
-<updated>2026-12-20T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tla-ts"/>
-<summary>CLI + TypeScript library + skill. Model-checks TypeScript and JavaScript state: transpiles a file into TLA+ and explores every reachable sequence of its exported actions with a TypeScript reimplementation of the TLC model checker, so no Java is needed. Exported checks act as invariants; a violation comes back with the steps that cause it. Also checks hand-written TLA+ specs, temporal properties and TLAPM proofs. Includes an agent skill. Limits: Checks bounded values only: by default a `number` ranges over −3 to 3 and arrays hold up to 3 items, so a bug outside the bounds can go unnoticed. Speed comparisons with TLC are maintainer-reported. Requires: Node.js; run with `npx tla`. Status: Pre-1.0 (0.0.22 on npm as `tla`, 18 December 2026). MIT with added conditions: using the code as AI training or evaluation data, or selling it as a hosted or paid service built mainly on TLA-ts, needs the author&#x27;s written permission. The npm metadata says plain MIT.</summary>
 </entry>
 </feed>

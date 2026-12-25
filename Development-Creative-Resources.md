@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement."
-updated: "2026-12-24"
+updated: "2026-12-25"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 24 December 2026
+**Last updated:** 25 December 2026
 
 ## Contents
 
@@ -141,6 +141,16 @@ Tested: December 2026 on Windows 10 with FFmpeg 5.0 (March 2022 build): the expo
 Tags: Python, FFmpeg, Animation, Typography, Visual Effects, Audio  
 Added: 2026-12-19  
 GitHub: <https://github.com/Leonxlnx/cinetic>
+
+**Code Animation** · `Skill + browser film examples`  
+Makes short films in which code draws every frame, with no AI image or video model. Ten style recipes cover folk art, oil paint, woodblock, light painting, claymation and others, and the agent has to look at its own frames and fix the weakest points. Four finished browser films come with full source.  
+Limits: The six Blender styles have recipes and a starter scene, but no finished source.  
+Requires: Node.js 20+, Chrome and FFmpeg; Blender and a graphics card for the Blender styles.  
+Status: Published 22 December 2026 by a single maintainer. MIT.  
+Tested: December 2026 on Windows 10: frames of the Folk Art film rendered in Chrome 159 and Firefox 162, and of the Living Oil Paint film in Chrome. No new film was made with the skill.  
+Tags: JavaScript, Python, Canvas, Three.js, WebGL, Blender, Animation, Illustration, Procedural Generation  
+Added: 2026-12-25  
+GitHub: <https://github.com/krisuuu2/code-animation-skill>
 
 **CozyClay** · `Browser application + CLI + MCP server + skills`  
 Local browser studio for previsualizing shots before AI video generation: build a set from blocks, props and lights, add rigged cube-figure actors, describe an action, then place shots, camera rails and cuts on a timeline. Motion is compiled, not generated: a spec of skills, poses and goals becomes deterministic keyframes on the rig, and a QA pass measures foot sliding, feet passing into scene geometry, balance over the support, hands leaving held objects, finger and wrist limits and ballistic phases. Exports MP4, a depth video, keyframe packs with depth and normal stills, a storyboard sheet, an OTIO cut list and an AI-video reference (a masked reference video and a per-shot prompt). An agent drives the open studio through 27 MCP tools, a JSON CLI or the built-in agent panel. Other humanoid rigs (UE5, VRM, Rigify, CC4, Daz, Unity) can be mapped onto its Mixamo-style skeleton.  
@@ -345,6 +355,16 @@ Tested: December 2026 on Windows 10 with Python 3.13: the README example (481 po
 Tags: Python, Blender, Animation, Procedural Generation  
 Added: 2026-12-19  
 GitHub: <https://github.com/AdamPallus/NaturalGaze>
+
+**Nemo Kit** · `Blender add-on`  
+Turns Blender into a layer-based motion graphics tool in the manner of After Effects, with compositions, layers, text animated by letter, word or line, effects, JavaScript expressions and 2D drawing. Everything is stored as ordinary Blender objects and curves, so files also open and render without the add-on.  
+Limits: After Effects scripts (`.jsx`) are only partly supported. Code comments are in French.  
+Requires: Blender 5.2+ on Windows or Linux (64-bit Intel or AMD), or a Mac with Apple silicon.  
+Status: Version 0.8.1, published December 2026 by a single maintainer. GPL-3.0 or later.  
+Tested: December 2026 on Windows 10 with Blender 5.3.1: a scripted text animation rendered correctly, and one of its frames was rendered again with the add-on removed. The interface was not tested by hand.  
+Tags: Blender, Animation  
+Added: 2026-12-25  
+GitHub: <https://github.com/mysteropodes/nemo-for-blender>
 
 **OpenFilm** · `Desktop application + video rendering framework + agent skills`  
 Editable HTML-based film scenes with time-dependent frame rendering, native browser graphics, timeline editing, annotations, subtitles, colour grading, and manual adjustments stored separately from generated scene code.  
@@ -1857,6 +1877,16 @@ Tags: WebGL, WebGPU, Animation, Procedural Generation
 Added: 2026-12-04  
 GitHub: <https://github.com/wieslawsoltes/VortexFX>
 
+**Water Shader Lab** · `Interactive Three.js demo + technical reference`  
+A realistic forest pond in the browser that explains how its water is made. A guided breakdown starts with a flat surface and adds eleven effects one at a time, including absorption, reflections, refraction, caustics, foam and spray; each can also be switched on and off by hand. Written in plain JavaScript and GLSL with no build step.  
+Limits: A worked example to study, not a packaged library. The assets are over 100 MB.  
+Requires: A browser with WebGL 2 and floating-point render targets.  
+Status: Published December 2026 by a single maintainer. MIT; the scene uses Poly Haven assets.  
+Tested: December 2026 on Windows 10 with integrated graphics: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162.  
+Tags: JavaScript, Three.js, WebGL, Shaders, Visual Effects, Explainers  
+Added: 2026-12-25  
+GitHub: <https://github.com/dxu/water-shader-lab>
+
 **WebGPU Inspector** · `Browser extension + MCP server + Claude Code plugin`  
 Browser extension for inspecting and debugging WebGPU on any page, whatever engine drew it: a live view of every GPU object with frame times, CPU- or GPU-bound detection, texture views and live shader editing; frame capture of every command with each pass's render targets, buffers and state, a render graph and a frame-issues report; and recording of frames to a self-contained file for playback or bug reports. A Claude Code plugin with a bundled MCP server (Node.js 18+) launches or attaches to Chrome or Edge, injects the inspector into every page while bypassing its Content Security Policy, and gives agents capture analysis, pixel history, overdraw, shader cost and pass ablation.  
 Limits: The WGSL shader debugger is an experimental CPU interpreter, so results can differ from the GPU.  
@@ -2145,6 +2175,15 @@ Status: Early-stage, single maintainer; MIT licensed.
 Tags: JavaScript, Canvas, HyperFrames, Animation, Procedural Generation, Visual Effects  
 Added: 2026-12-09  
 GitHub: <https://github.com/OpenRootdev/paper-unfold-mesh>
+
+**Peel** · `Browser application`  
+Cuts flat, repeating textures out of ordinary photos. It corrects the perspective, closes the seams, makes normal, roughness, ambient-occlusion and height maps, packs everything into an atlas and can paint the result onto a GLB, OBJ or FBX model. Photos stay on the device.  
+Limits: Strong stains or shadows in the photo remain visible when the texture repeats. The optional AI depth downloads a model from Hugging Face.  
+Status: Published December 2026 by a single maintainer. MIT.  
+Tested: December 2026 on Windows 10 with Chrome 159: a patch of the sample brick wall was cut, stitched and given a normal map. Export was not tested.  
+Tags: Image Processing  
+Added: 2026-12-25  
+GitHub: <https://github.com/cobanov/peel>
 
 **photo-kit** · `Skill + Claude plugin + Python image-processing toolkit + browser application`  
 Deterministic batch preparation of existing photographs for ads, social posts and websites: white balance, levels, automatic converging-vertical correction, detail-weighted crops to Google Ads, Business Profile and LinkedIn sizes, and optional branded cards. A web profile writes AVIF, WebP and JPEG width sets with srcset strings and flags files over a byte budget. Strips metadata and verifies exports; outputs are untagged 8-bit sRGB. JSON overrides allow per-photo reruns, and the agent views small review sheets. report.json records local source paths.  
@@ -2674,6 +2713,16 @@ Tags: PHP, Code Quality
 Added: 2026-12-08  
 GitHub: <https://github.com/carthage-software/mago>
 
+**MicroLighter** · `JavaScript library + Web Component`  
+Colours code blocks with the browser's CSS Custom Highlight API instead of wrapping every token in an element, so the markup stays clean and the code can remain editable. About 2 KB compressed, with no dependencies, around 40 languages loaded on demand (PHP and SCSS among them) and bundled themes.  
+Limits: Less accurate and with fewer languages than larger highlighters such as Shiki, as its README says. CDN addresses need `/dist/` in the path, which the README leaves out.  
+Requires: A browser with the CSS Custom Highlight API.  
+Status: Version 2.2.0, September 2026, by a single maintainer. MIT.  
+Tested: December 2026 on Windows 10 with Chrome 159 and Firefox 162: PHP, JavaScript, CSS, SCSS, HTML and TypeScript samples were coloured correctly.  
+Tags: JavaScript, CSS, Web Components  
+Added: 2026-12-25  
+GitHub: <https://github.com/davatron5000/microlighter>
+
 **Mint** · `Application + CLI + CSS analysis toolkit`  
 Audits legacy CSS, identifies modernization opportunities, checks browser compatibility, measures stylesheet complexity, and extracts and validates design tokens, with dry-run substitutions and CSS or DTCG JSON exports.  
 Limits: Complexity scores do not establish visual quality or runtime performance.  
@@ -2890,6 +2939,15 @@ Status: Pre-1.0 (0.3.1, 10 December 2026); on npm since 1 December. MIT.
 Tags: TypeScript, Testing, Debugging  
 Added: 2026-12-15  
 GitHub: <https://github.com/anomalyco/tear>
+
+**tinyjs** · `JavaScript desktop app framework + CLI + skill`  
+Builds small desktop applications from plain HTML, CSS and JavaScript, using the system's own browser engine instead of shipping one. A JavaScript backend gives access to files, windows, menus and SQLite. No bundler or front-end framework is needed, and new projects include an agent skill.  
+Limits: The backend has full access to the computer and by default every page in the app can call it; restrict this before loading outside websites. macOS is the main platform, and several native features are missing on Windows.  
+Status: Version 0.83, in development since July 2026 with releases every few days, almost entirely by one maintainer. MIT.  
+Tested: December 2026 on Windows 10: a new app with a SQLite query was built and run. It took 7.5 MB on disk.  
+Tags: JavaScript  
+Added: 2026-12-25  
+GitHub: <https://github.com/tarwin/tinyjsapp>
 
 **TLA-ts** · `CLI + TypeScript library + skill`  
 Model-checks TypeScript and JavaScript state: transpiles a file into TLA+ and explores every reachable sequence of its exported actions with a TypeScript reimplementation of the TLC model checker, so no Java is needed. Exported checks act as invariants; a violation comes back with the steps that cause it. Also checks hand-written TLA+ specs, temporal properties and TLAPM proofs. Includes an agent skill.  

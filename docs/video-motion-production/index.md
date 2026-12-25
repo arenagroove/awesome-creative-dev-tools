@@ -1,8 +1,8 @@
 # Video & Motion Production
 
-> 59 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
+> 61 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 451 resources, updated 2026-12-24. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 457 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -137,6 +137,23 @@ Motion-design skills for launch films, product updates and explainers made in co
 **Status:** Developed since September 2026 by one main maintainer; v3.0.0 released 16 December 2026. MIT.
 
 **Tested:** December 2026 on Windows 10 with FFmpeg 5.0 (March 2022 build): the export review of a three-second clip stopped with "Unrecognized option 'fps_mode'".
+
+## Code Animation
+
+- Type: Skill + browser film examples
+- GitHub: https://github.com/krisuuu2/code-animation-skill
+- Tags: JavaScript, Python, Canvas, Three.js, WebGL, Blender, Animation, Illustration, Procedural Generation
+- Added: 2026-12-25
+
+Makes short films in which code draws every frame, with no AI image or video model. Ten style recipes cover folk art, oil paint, woodblock, light painting, claymation and others, and the agent has to look at its own frames and fix the weakest points. Four finished browser films come with full source.
+
+**Limits:** The six Blender styles have recipes and a starter scene, but no finished source.
+
+**Requires:** Node.js 20+, Chrome and FFmpeg; Blender and a graphics card for the Blender styles.
+
+**Status:** Published 22 December 2026 by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10: frames of the Folk Art film rendered in Chrome 159 and Firefox 162, and of the Living Oil Paint film in Chrome. No new film was made with the skill.
 
 ## CozyClay
 
@@ -470,6 +487,23 @@ Animates the eyes and head of a 3D character from where it should look: gaze sta
 **Status:** Published 18 December 2026 as a single commit by one maintainer (v0.3.0). MIT.
 
 **Tested:** December 2026 on Windows 10 with Python 3.13: the README example (481 poses, no problems reported) and all 56 unit tests passed. The Blender integration was not run.
+
+## Nemo Kit
+
+- Type: Blender add-on
+- GitHub: https://github.com/mysteropodes/nemo-for-blender
+- Tags: Blender, Animation
+- Added: 2026-12-25
+
+Turns Blender into a layer-based motion graphics tool in the manner of After Effects, with compositions, layers, text animated by letter, word or line, effects, JavaScript expressions and 2D drawing. Everything is stored as ordinary Blender objects and curves, so files also open and render without the add-on.
+
+**Limits:** After Effects scripts (`.jsx`) are only partly supported. Code comments are in French.
+
+**Requires:** Blender 5.2+ on Windows or Linux (64-bit Intel or AMD), or a Mac with Apple silicon.
+
+**Status:** Version 0.8.1, published December 2026 by a single maintainer. GPL-3.0 or later.
+
+**Tested:** December 2026 on Windows 10 with Blender 5.3.1: a scripted text animation rendered correctly, and one of its frames was rendered again with the add-on removed. The interface was not tested by hand.
 
 ## OpenFilm
 

@@ -12,7 +12,7 @@
 <title>Catalogue updated 25 December 2026</title>
 <updated>2026-12-25T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>458 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>462 resources in 11 categories, plus 16 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#audio-audiojs</id>
@@ -22,11 +22,32 @@
 <summary>JavaScript library + CLI + MCP server + skill. Loads, edits, cleans up, analyses and plays sound in browsers and Node.js without FFmpeg. Edits are non-destructive and can be undone, and cover trimming, fades, equalisation, noise and hum removal, time stretching and pitch shifting. It also sets loudness for podcast, Spotify, broadcast or audiobook delivery and checks a file against those specifications. Limits: In version 2.20.0 the command line, and with it the MCP server and the skill, does not start on Windows: it exits without a message. The library itself works there. Key detection and `clip()` can fail unless the file has finished loading first. Requires: Node.js 18+ or a current browser. Status: On GitHub since 2016 and in active development, mainly by one maintainer. The library is MIT, but installing it also brings in GPL decoders for AAC/M4A, AC-3 and DTS, and key and chord detection need further GPL packages; check this before use in closed-source products. Tested: December 2026 on Windows 10 with version 2.20.0 and Node.js 24: podcast loudness, time stretching and pitch shifting were accurate when measured separately, and hiss was reduced by about 15 dB. Loudness, pitch and M4A decoding also worked in Chrome 159 and Firefox 162. The AI-based plugins, recording and live playback were not tested.</summary>
 </entry>
 <entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#bloub</id>
+<title>Bloub — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-25T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#bloub"/>
+<summary>JavaScript library + framework components. Animated SVG characters for chat assistants and interface states, in a flat style and a furry &quot;plush&quot; style. Fourteen shapes take any colour and an expression, follow the pointer, and change state for thinking, alerts or notifications. Works from plain HTML attributes or JavaScript, with packages for React, Vue, Solid and Svelte, and can render on the server. Limits: Version 3 is a release candidate. Plush characters use bundled image textures that have to be served with the page. Status: Published December 2026 (3.0.0-rc.2). MIT. Tested: December 2026 in Chrome 159 and Firefox 162 on Windows 10, with the plain JavaScript package on an HTML page. The framework packages were not tested.</summary>
+</entry>
+<entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#code-animation</id>
 <title>Code Animation — Video &amp; Motion Production</title>
 <updated>2026-12-25T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#code-animation"/>
 <summary>Skill + browser film examples. Makes short films in which code draws every frame, with no AI image or video model. Ten style recipes cover folk art, oil paint, woodblock, light painting, claymation and others, and the agent has to look at its own frames and fix the weakest points. Four finished browser films come with full source. Limits: The six Blender styles have recipes and a starter scene, but no finished source. Requires: Node.js 20+, Chrome and FFmpeg; Blender and a graphics card for the Blender styles. Status: Published 22 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: frames of the Folk Art film rendered in Chrome 159 and Firefox 162, and of the Living Oil Paint film in Chrome. No new film was made with the skill.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#eteru-threejs-vfx</id>
+<title>Eteru ThreeJS VFX — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-25T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#eteru-threejs-vfx"/>
+<summary>Browser editor + Three.js effects library + MCP server. Browser studio with several thousand procedural effect presets for Three.js: fire, water, magic, impacts and weather. Seeds, colours, timing and camera can be changed, and an effect exports as a live Three.js module, a GIF, WebM or sprite sheet, or a pre-rendered flipbook for Godot, Unity, Unreal or Bevy. A local MCP server lets an agent find, edit and export effects. Limits: Many presets are variations of the same effect. An exported Three.js module is about 1.2 MB. Heavier effects can be slow on integrated graphics. The game-engine exports are baked pictures, not live 3D. The hosted studio counts visits. Requires: WebGL 2; Three.js r187 for exported modules; Node.js 20+ for the MCP server. Status: Published 17 December 2026 by a single maintainer. Apache-2.0; some sounds in the bundled game come from Stable Audio models under the Stability Community License. Tested: December 2026 on Windows 10: three effects exported through the MCP server ran in Chrome 159 and Firefox 162. The game-engine exports were not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#mesh-repair-mcp</id>
+<title>Mesh Repair MCP — 3D &amp; Technical Visualization</title>
+<updated>2026-12-25T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#mesh-repair-mcp"/>
+<summary>MCP server + CLI + Python library. Checks an exported STL against the dimensions in a drawing before an agent delivers it: outer size, hole diameter, position and spacing, open edges and separate parts. Automatic mode removes duplicate faces and corrects face direction in a copy, reopens the saved file to check it, and writes a visual report; a part outside tolerance is blocked. More editing tools are available through the MCP server. Limits: Hole checks cover straight round through-holes along Z in a flat plate. Automatic mode does not fill holes or close gaps, and a wrong dimension has to be corrected in the CAD source. Requires: Python 3.10+ and NumPy; Blender only for some repairs. Status: Published November 2026 (v0.7.1), one main maintainer. MIT. Tested: December 2026 on Windows 10 with the command line and one plate carrying 12 planted faults: four were repaired correctly, seven were blocked and an oval hole was marked for review. The MCP server and Blender mode were not run.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#microlighter</id>
@@ -48,6 +69,13 @@
 <updated>2026-12-25T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#peel"/>
 <summary>Browser application. Cuts flat, repeating textures out of ordinary photos. It corrects the perspective, closes the seams, makes normal, roughness, ambient-occlusion and height maps, packs everything into an atlas and can paint the result onto a GLB, OBJ or FBX model. Photos stay on the device. Limits: Strong stains or shadows in the photo remain visible when the texture repeats. The optional AI depth downloads a model from Hugging Face. Status: Published December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 with Chrome 159: a patch of the sample brick wall was cut, stitched and given a normal map. Export was not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#presence-api</id>
+<title>Presence API — WordPress Development</title>
+<updated>2026-12-25T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#presence-api"/>
+<summary>WordPress plugin. Shows who is online in the WordPress admin and who is editing what: faces in the admin bar, an Editors column on post lists, a dashboard widget, and a notice when someone else saves the screen you have open. It keeps this in its own table with entries that expire, and moves post locks there too, so that frequent updates do not clear cached post queries. Other plugins can use its PHP functions, REST routes and WP-CLI commands. Limits: A feature plugin still in development. It does not detect AI agents: they are labelled only when another plugin marks the user as one. Its documentation does not mention ACF. Requires: WordPress 7.0+ and PHP 7.4+. Status: Developed in the WordPress organisation on GitHub since March 2026 (v0.22.0). GPL-2.0-or-later. Tested: December 2026 in the project&#x27;s WordPress Playground demo with simulated users: locks, the Editors column and the online count appeared on the classic Posts list. Not tested with several real users.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#tinyjs</id>
@@ -335,33 +363,5 @@
 <updated>2026-12-21T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#chalk-it-up"/>
 <summary>Skill + Claude Code plugin + local whiteboard. Lets a coding agent explain a technical idea or the user&#x27;s own code as a spoken lesson drawn live on a whiteboard in the browser. Handwriting and diagrams are paced to the narration using word timings from a local Kokoro voice. Clicking part of the drawing sends a question back to the agent, and the answer is drawn below. Lessons can be replayed and exported as PDF. The agent writes the lesson, so there is no API key. Limits: Run by its author only with Claude Code on Linux under WSL; other agents and native Windows and macOS are untested. Requires: uv with Python 3.12; the first run downloads the program and a voice of about 140 MB. Node.js only for the `npx skills` installer. Status: New (0.1.3, 19 December 2026). GPL-3.0-or-later; handwriting font under the SIL Open Font License.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#inspector-php</id>
-<title>inspector-php — Software Development &amp; Code Quality</title>
-<updated>2026-12-21T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#inspector-php"/>
-<summary>PHP extension + profiler + web interface. Low-overhead PHP runtime profiler meant to stay on during local development: a Zend Observer extension records call trees and PDO queries, a C++ collector stores them in SQLite, and a browser UI shows a timeline, flame graphs and before/after comparisons of a request. Normalises SQL to flag duplicate and N+1 queries and points to the application line that ran them. Handles PHP-FPM workers, Fibers and generators, and fails open if the collector stops. Limits: Linux only (x86-64 and arm64); PHP 8.4 NTS only. Requires: PHP 8.4 with development headers, a C++20 compiler, CMake and SQLite, to build from source. Status: New (created 19 December 2026). MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#is-agent-ready</id>
-<title>Is Agent Ready — Software Development &amp; Code Quality</title>
-<updated>2026-12-21T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#is-agent-ready"/>
-<summary>Skill + Rust CLI. Shows what an AI agent finds on a website: checks robots rules, sitemap, `llms.txt`, Markdown versions of pages, AI crawler rules, MCP and A2A discovery and auth metadata, and reports observations without a score, since a missing feature can be intentional. A task runner has a model navigate the site from the home page to answer a set question, to show whether information is actually reachable. Also compares audits before and after a change, and can track AI search citations of the site. The skill helps an agent fix gaps and re-check after publishing. Limits: Task runs need a model (local Ollama or an interactive agent). Citation tracking calls OpenAI and Perplexity APIs, which are paid. SEO, AEO and GEO checks, task runs and citations need the Rust source build; the npm package has the audit. Requires: Node.js 18+ for the npm package (binaries for macOS, Linux and Windows x64), or Rust. Status: New (1.0.0 on npm, 20 December 2026). MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#redhand</id>
-<title>Redhand — Software Development &amp; Code Quality</title>
-<updated>2026-12-21T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#redhand"/>
-<summary>Skill + CLI + MCP server + agent hooks. Catches coding agents weakening tests before they report success. Compares the agent&#x27;s changes with a baseline and blocks removed, skipped or loosened assertions, tests dropped from runner or CI configuration, `@ts-ignore` and `as any`, emptied `catch` blocks, unimplemented stubs, broken imports and callers left on an old API. Equivalent rewrites of an assertion pass. Runs as a Stop hook in Claude Code and Codex, a follow-up in Cursor and Antigravity, or a Git pre-commit hook; reads source text only and calls no model. Limits: Static heuristics: dynamic imports, custom matchers and complex rewrites can evade it, and intentional test changes can trigger findings. Covers JavaScript, TypeScript, Python, Go and Rust; no PHP. Its benchmark (21 shortcuts caught, 21 controls clean) is maintainer-reported. Requires: Node.js 20+ for checks and hooks; the review skill alone needs no Node.js. Status: New (1.4.1, 20 December 2026; seven releases in two days). MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#skillssh</id>
-<title>skills.sh — Discovery Sources</title>
-<updated>2026-12-21T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#skillssh"/>
-<summary>Discovery index. Vercel&#x27;s directory of agent skills installed with `npx skills add`, ranked by anonymous install counts over all time, the last 24 hours and a &quot;hot&quot; view, with security audit results from Gen Agent Trust Hub, Socket and Snyk on each skill page. Limits: Install counts can be inflated: on 21 December 2026 the 24-hour list was led by look-alike skill packs with near-identical counts. The three audits often disagree on the same skill.</summary>
 </entry>
 </feed>

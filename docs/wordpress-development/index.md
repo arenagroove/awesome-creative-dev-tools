@@ -1,8 +1,8 @@
 # WordPress Development
 
-> 30 WordPress development resources for creative developers, each checked against its source: blueprint, Plugin Check, Query Monitor, Reprint, WordPress DevKit, WordPress MCP Adapter and more.
+> 31 WordPress development resources for creative developers, each checked against its source: blueprint, Plugin Check, Presence API, Query Monitor, Reprint, WordPress DevKit and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 458 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/wordpress-development/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 462 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/wordpress-development/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -31,6 +31,23 @@ Official WordPress.org tool that runs most of the automated checks used to revie
 **Requires:** Optional AI review of likely false positives and an AI plugin-name checker need WordPress AI connectors and a model provider. WordPress 6.3+ and PHP 7.4+.
 
 **Status:** GPLv2 or later.
+
+## Presence API
+
+- Type: WordPress plugin
+- GitHub: https://github.com/WordPress/presence-api
+- Tags: PHP, WordPress
+- Added: 2026-12-25
+
+Shows who is online in the WordPress admin and who is editing what: faces in the admin bar, an Editors column on post lists, a dashboard widget, and a notice when someone else saves the screen you have open. It keeps this in its own table with entries that expire, and moves post locks there too, so that frequent updates do not clear cached post queries. Other plugins can use its PHP functions, REST routes and WP-CLI commands.
+
+**Limits:** A feature plugin still in development. It does not detect AI agents: they are labelled only when another plugin marks the user as one. Its documentation does not mention ACF.
+
+**Requires:** WordPress 7.0+ and PHP 7.4+.
+
+**Status:** Developed in the WordPress organisation on GitHub since March 2026 (v0.22.0). GPL-2.0-or-later.
+
+**Tested:** December 2026 in the project's WordPress Playground demo with simulated users: locks, the Editors column and the online count appeared on the classic Posts list. Not tested with several real users.
 
 ## Query Monitor
 

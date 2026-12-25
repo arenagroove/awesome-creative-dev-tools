@@ -1,8 +1,8 @@
 # Web Animation & Interactive Experiences
 
-> 43 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
+> 45 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 458 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 462 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -75,6 +75,21 @@ Twelve native Web Components with real-time WebGL2 shader and particle effects i
 - Added: 2026-11-26
 
 79 engine-specific and general game-development skills with a router, for Godot, Unity, Unreal, Roblox, Three.js, Phaser, and other engines, covering procedural generation, physics, collisions, asset pipelines, and performance; select relevant skills rather than installing the entire collection.
+
+## Bloub
+
+- Type: JavaScript library + framework components
+- GitHub: https://github.com/meowsora/bloub
+- Tags: JavaScript, SVG, Animation
+- Added: 2026-12-25
+
+Animated SVG characters for chat assistants and interface states, in a flat style and a furry "plush" style. Fourteen shapes take any colour and an expression, follow the pointer, and change state for thinking, alerts or notifications. Works from plain HTML attributes or JavaScript, with packages for React, Vue, Solid and Svelte, and can render on the server.
+
+**Limits:** Version 3 is a release candidate. Plush characters use bundled image textures that have to be served with the page.
+
+**Status:** Published December 2026 (3.0.0-rc.2). MIT.
+
+**Tested:** December 2026 in Chrome 159 and Firefox 162 on Windows 10, with the plain JavaScript package on an HTML page. The framework packages were not tested.
 
 ## CharAI
 
@@ -155,6 +170,23 @@ Library of interactive web motion examples with implementation code and agent-or
 - Added: 2026-11-29
 
 Focused design-engineering guidance for reviewing, improving, removing, and choreographing animations, diagnosing animation performance, and handling gestures. Select framework-independent guidance where appropriate.
+
+## Eteru ThreeJS VFX
+
+- Type: Browser editor + Three.js effects library + MCP server
+- GitHub: https://github.com/SunneV/Eteru-ThreeJS-VFX
+- Tags: JavaScript, Three.js, WebGL, Shaders, Animation, Visual Effects, Games
+- Added: 2026-12-25
+
+Browser studio with several thousand procedural effect presets for Three.js: fire, water, magic, impacts and weather. Seeds, colours, timing and camera can be changed, and an effect exports as a live Three.js module, a GIF, WebM or sprite sheet, or a pre-rendered flipbook for Godot, Unity, Unreal or Bevy. A local MCP server lets an agent find, edit and export effects.
+
+**Limits:** Many presets are variations of the same effect. An exported Three.js module is about 1.2 MB. Heavier effects can be slow on integrated graphics. The game-engine exports are baked pictures, not live 3D. The hosted studio counts visits.
+
+**Requires:** WebGL 2; Three.js r187 for exported modules; Node.js 20+ for the MCP server.
+
+**Status:** Published 17 December 2026 by a single maintainer. Apache-2.0; some sounds in the bundled game come from Stable Audio models under the Stability Community License.
+
+**Tested:** December 2026 on Windows 10: three effects exported through the MCP server ran in Chrome 159 and Firefox 162. The game-engine exports were not tested.
 
 ## Explanatory Animations
 

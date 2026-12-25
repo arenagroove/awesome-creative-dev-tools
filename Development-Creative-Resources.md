@@ -684,6 +684,15 @@ Tags: Three.js, Procedural Generation, Physics, Games, Performance
 Added: 2026-11-26  
 GitHub: <https://github.com/gamedev-skills/awesome-gamedev-agent-skills>
 
+**Bloub** · `JavaScript library + framework components`  
+Animated SVG characters for chat assistants and interface states, in a flat style and a furry "plush" style. Fourteen shapes take any colour and an expression, follow the pointer, and change state for thinking, alerts or notifications. Works from plain HTML attributes or JavaScript, with packages for React, Vue, Solid and Svelte, and can render on the server.  
+Limits: Version 3 is a release candidate. Plush characters use bundled image textures that have to be served with the page.  
+Status: Published December 2026 (3.0.0-rc.2). MIT.  
+Tested: December 2026 in Chrome 159 and Firefox 162 on Windows 10, with the plain JavaScript package on an HTML page. The framework packages were not tested.  
+Tags: JavaScript, SVG, Animation  
+Added: 2026-12-25  
+GitHub: <https://github.com/meowsora/bloub>
+
 **CharAI** · `JavaScript animation engine + Web Component + skill`  
 2D character animation engine in which a person or animal is a small data file on a skeletal rig and a `.char` script directs it: walks and runs with moods, gestures, speech with lip sync, hugs and other two-character actions, props, and hair and cloth that settle after movement. New actions are short key-pose files. Seeking is deterministic, and checkers catch script, skin and action errors. Renders in a page through the `<char-stage>` Web Component, or to MP4, transparent WebM, ProRes, PNG frames or animated SVG. On Windows, a tool makes a voice track with system speech.  
 Limits: Side view only, characters only (no scenery or 3D). The Remotion, HyperFrames and GSAP snippets are untested. Token and time savings are single runs reported by the maintainer, including one comparison it lost.  
@@ -732,6 +741,16 @@ Focused design-engineering guidance for reviewing, improving, removing, and chor
 Tags: Animation, Interface Design, Performance  
 Added: 2026-11-29  
 GitHub: <https://github.com/emilkowalski/skills>
+
+**Eteru ThreeJS VFX** · `Browser editor + Three.js effects library + MCP server`  
+Browser studio with several thousand procedural effect presets for Three.js: fire, water, magic, impacts and weather. Seeds, colours, timing and camera can be changed, and an effect exports as a live Three.js module, a GIF, WebM or sprite sheet, or a pre-rendered flipbook for Godot, Unity, Unreal or Bevy. A local MCP server lets an agent find, edit and export effects.  
+Limits: Many presets are variations of the same effect. An exported Three.js module is about 1.2 MB. Heavier effects can be slow on integrated graphics. The game-engine exports are baked pictures, not live 3D. The hosted studio counts visits.  
+Requires: WebGL 2; Three.js r187 for exported modules; Node.js 20+ for the MCP server.  
+Status: Published 17 December 2026 by a single maintainer. Apache-2.0; some sounds in the bundled game come from Stable Audio models under the Stability Community License.  
+Tested: December 2026 on Windows 10: three effects exported through the MCP server ran in Chrome 159 and Firefox 162. The game-engine exports were not tested.  
+Tags: JavaScript, Three.js, WebGL, Shaders, Animation, Visual Effects, Games  
+Added: 2026-12-25  
+GitHub: <https://github.com/SunneV/Eteru-ThreeJS-VFX>
 
 **Explanatory Animations** · `Skill + Claude plugin`  
 Creates standalone interactive HTML explainers using Anime.js and SVG, with playback and export workflows; documents 16 animation patterns, six with runnable reference implementations.  
@@ -1458,6 +1477,16 @@ Status: Version 4.0 (December 2026) changes several APIs, some silently; see the
 Tags: JavaScript, TypeScript, Python, CAD  
 Added: 2026-12-11  
 GitHub: <https://github.com/elalish/manifold>
+
+**Mesh Repair MCP** · `MCP server + CLI + Python library`  
+Checks an exported STL against the dimensions in a drawing before an agent delivers it: outer size, hole diameter, position and spacing, open edges and separate parts. Automatic mode removes duplicate faces and corrects face direction in a copy, reopens the saved file to check it, and writes a visual report; a part outside tolerance is blocked. More editing tools are available through the MCP server.  
+Limits: Hole checks cover straight round through-holes along Z in a flat plate. Automatic mode does not fill holes or close gaps, and a wrong dimension has to be corrected in the CAD source.  
+Requires: Python 3.10+ and NumPy; Blender only for some repairs.  
+Status: Published November 2026 (v0.7.1), one main maintainer. MIT.  
+Tested: December 2026 on Windows 10 with the command line and one plate carrying 12 planted faults: four were repaired correctly, seven were blocked and an oval hole was marked for review. The MCP server and Blender mode were not run.  
+Tags: Python, CAD  
+Added: 2026-12-25  
+GitHub: <https://github.com/alphadl/mesh-repair-mcp>
 
 **Molecular Animation** · `Python framework + Blender pipeline + Claude Code skill`  
 Scripted Blender pipeline for scientific protein and molecule films from PDB or AlphaFold structures. A numpy science layer handles mmCIF assemblies, atom-matched states, constrained morphs, procedural membranes and ion transits, with Brownian and hydrodynamic motion from Stokes–Einstein diffusion and elastic-network normal modes. Cycles depictions use cutaways and a separate label pass. A command line runs from scaffold to rendered, FFmpeg-encoded MP4 and WebM delivery, with motion checks and a production record separating experimental from illustrative content. Includes a pytest suite and CI.  
@@ -2618,10 +2647,10 @@ Added: 2026-12-17
 GitHub: <https://github.com/everyinfra/seo-skills>
 
 **fast-anything** · `CLI + MCP server + skills`  
-Makes a slow command faster and proves the change before it lands. It profiles the run (function-level replay for Python and Node.js JavaScript and TypeScript, profilers for about a dozen more languages, whole-program timing for anything else), tries changes in private copies of the project, either same-language edits or ports of hot functions to Rust, C++, Zig or Go, and accepts one only if the project's checks pass, the output stays identical and the timing gain clears the noise. You review the diff, then apply or undo it. An MCP server with 15 tools and four agent skills let a coding agent drive the same sessions.  
-Limits: Workloads and checks run with your own permissions, so use trusted projects and disposable data. Without an agent it tries only its built-in edits. Speedups in the documentation are the maintainer's benchmarks. Version 3 replaced the earlier Rust-port design and does not manage ports made by version 1.  
-Requires: Node.js 24.14+ and Git; prebuilt for Windows x64, Linux and macOS. Port targets need their compilers installed.  
-Status: Very active (v3.1.1, 19 December 2026); a paid version 4 is announced. MIT or Apache-2.0.  
+Makes a slow command faster and proves the change before it lands. It profiles the run (function-level replay for Python and Node.js JavaScript and TypeScript, profilers for many more languages, whole-program timing for anything else), tries changes in private copies of the project, either same-language edits or ports of hot functions to a compiled language, and accepts one only if the project's checks pass, the output stays identical and the gain clears the noise. You review the diff, then apply or undo it. Version 4 also checks for memory growth, compares build sizes and revisions, and shows results in an offline report. An MCP server with 14 tools and four agent skills let a coding agent drive the same sessions.  
+Limits: Workloads and checks run with your own permissions, so use trusted projects and disposable data. Without an agent it tries only its built-in edits. Speedups in the documentation are the maintainer's benchmarks. Version 4 does not open version 3 sessions.  
+Requires: Node.js 24.14+ and Git; prebuilt for Windows, Linux and macOS. Port targets need their compilers installed.  
+Status: Very active (v4.0.1, 24 December 2026); version 4 is free and open source. MIT or Apache-2.0.  
 Tags: Performance  
 Added: 2026-11-29  
 GitHub: <https://github.com/EL4CTEO/fast-anything>
@@ -3063,6 +3092,16 @@ Status: GPLv2 or later.
 Tags: PHP, WordPress, Performance, Security, Code Quality  
 Added: 2026-12-11  
 GitHub: <https://github.com/WordPress/plugin-check>
+
+**Presence API** · `WordPress plugin`  
+Shows who is online in the WordPress admin and who is editing what: faces in the admin bar, an Editors column on post lists, a dashboard widget, and a notice when someone else saves the screen you have open. It keeps this in its own table with entries that expire, and moves post locks there too, so that frequent updates do not clear cached post queries. Other plugins can use its PHP functions, REST routes and WP-CLI commands.  
+Limits: A feature plugin still in development. It does not detect AI agents: they are labelled only when another plugin marks the user as one. Its documentation does not mention ACF.  
+Requires: WordPress 7.0+ and PHP 7.4+.  
+Status: Developed in the WordPress organisation on GitHub since March 2026 (v0.22.0). GPL-2.0-or-later.  
+Tested: December 2026 in the project's WordPress Playground demo with simulated users: locks, the Editors column and the online count appeared on the classic Posts list. Not tested with several real users.  
+Tags: PHP, WordPress  
+Added: 2026-12-25  
+GitHub: <https://github.com/WordPress/presence-api>
 
 **Query Monitor** · `WordPress plugin`  
 Developer tools panel for WordPress and WooCommerce showing, for each request, database queries with slow, duplicate and failed-query notices and per-plugin totals, PHP errors and Doing It Wrong notices with call stacks, hooks and actions, block editor blocks, enqueued scripts and styles with dependency checks, HTTP API calls, transients, capability checks and redirects, plus REST and Ajax debugging headers, logging and assertions. Version 4 (April 2026) adds a timeline of queries, HTTP calls, errors and logs and exposes the collected data on the page as a JSON object.  
@@ -3766,7 +3805,7 @@ Website: <https://skillmd.com/>
 
 **skills.sh** · `Discovery index`  
 Vercel's directory of agent skills installed with `npx skills add`, ranked by anonymous install counts over all time, the last 24 hours and a "hot" view, with security audit results from Gen Agent Trust Hub, Socket and Snyk on each skill page.  
-Limits: Install counts can be inflated: on 21 December 2026 the 24-hour list was led by look-alike skill packs with near-identical counts. The three audits often disagree on the same skill.  
+Limits: Neither the ranking nor the audits show that a skill is safe. In December 2026 security researchers reported about 10,000 malicious skills here with inflated install counts, many copying the names of popular ones, and one reached first place on the Trending list while showing three passed audits. Check the GitHub owner and read the skill's scripts before installing.  
 Added: 2026-12-21  
 Website: <https://www.skills.sh/>
 

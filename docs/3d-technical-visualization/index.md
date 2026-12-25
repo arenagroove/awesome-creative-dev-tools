@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 96 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
+> 97 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 458 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 462 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -515,6 +515,23 @@ Geometry library for solid triangle meshes whose Boolean operations are designed
 **Requires:** Input meshes must already be manifold.
 
 **Status:** Version 4.0 (December 2026) changes several APIs, some silently; see the migration guide. Apache-2.0.
+
+## Mesh Repair MCP
+
+- Type: MCP server + CLI + Python library
+- GitHub: https://github.com/alphadl/mesh-repair-mcp
+- Tags: Python, CAD
+- Added: 2026-12-25
+
+Checks an exported STL against the dimensions in a drawing before an agent delivers it: outer size, hole diameter, position and spacing, open edges and separate parts. Automatic mode removes duplicate faces and corrects face direction in a copy, reopens the saved file to check it, and writes a visual report; a part outside tolerance is blocked. More editing tools are available through the MCP server.
+
+**Limits:** Hole checks cover straight round through-holes along Z in a flat plate. Automatic mode does not fill holes or close gaps, and a wrong dimension has to be corrected in the CAD source.
+
+**Requires:** Python 3.10+ and NumPy; Blender only for some repairs.
+
+**Status:** Published November 2026 (v0.7.1), one main maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10 with the command line and one plate carrying 12 planted faults: four were repaired correctly, seven were blocked and an oval hole was marked for review. The MCP server and Blender mode were not run.
 
 ## Molecular Animation
 

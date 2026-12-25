@@ -2,7 +2,7 @@
 
 > 69 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 458 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 462 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -182,13 +182,13 @@ SEO audit skill with 104 standard-library Python scripts: hreflang clusters, hea
 - Tags: Performance
 - Added: 2026-11-29
 
-Makes a slow command faster and proves the change before it lands. It profiles the run (function-level replay for Python and Node.js JavaScript and TypeScript, profilers for about a dozen more languages, whole-program timing for anything else), tries changes in private copies of the project, either same-language edits or ports of hot functions to Rust, C++, Zig or Go, and accepts one only if the project's checks pass, the output stays identical and the timing gain clears the noise. You review the diff, then apply or undo it. An MCP server with 15 tools and four agent skills let a coding agent drive the same sessions.
+Makes a slow command faster and proves the change before it lands. It profiles the run (function-level replay for Python and Node.js JavaScript and TypeScript, profilers for many more languages, whole-program timing for anything else), tries changes in private copies of the project, either same-language edits or ports of hot functions to a compiled language, and accepts one only if the project's checks pass, the output stays identical and the gain clears the noise. You review the diff, then apply or undo it. Version 4 also checks for memory growth, compares build sizes and revisions, and shows results in an offline report. An MCP server with 14 tools and four agent skills let a coding agent drive the same sessions.
 
-**Limits:** Workloads and checks run with your own permissions, so use trusted projects and disposable data. Without an agent it tries only its built-in edits. Speedups in the documentation are the maintainer's benchmarks. Version 3 replaced the earlier Rust-port design and does not manage ports made by version 1.
+**Limits:** Workloads and checks run with your own permissions, so use trusted projects and disposable data. Without an agent it tries only its built-in edits. Speedups in the documentation are the maintainer's benchmarks. Version 4 does not open version 3 sessions.
 
-**Requires:** Node.js 24.14+ and Git; prebuilt for Windows x64, Linux and macOS. Port targets need their compilers installed.
+**Requires:** Node.js 24.14+ and Git; prebuilt for Windows, Linux and macOS. Port targets need their compilers installed.
 
-**Status:** Very active (v3.1.1, 19 December 2026); a paid version 4 is announced. MIT or Apache-2.0.
+**Status:** Very active (v4.0.1, 24 December 2026); version 4 is free and open source. MIT or Apache-2.0.
 
 ## Footgun Guard
 

@@ -33,7 +33,7 @@
  "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
  "url": "https://arenagroove.github.io/awesome-creative-dev-tools/",
  "inLanguage": "en",
- "dateModified": "2026-12-25",
+ "dateModified": "2026-12-26",
  "keywords": "agent-skills, claude-code, codex, mcp, ai-assisted-development, creative-coding, web-development, javascript, css, php, wordpress, threejs, webgl, webgpu, svg, motion-design, procedural-audio, sound-design, web-audio, generative-graphics, technical-visualization, browser-automation, developer-productivity",
  "author": {
   "@type": "Person",
@@ -47,7 +47,7 @@
  "isBasedOn": "https://github.com/arenagroove/awesome-creative-dev-tools/blob/main/Development-Creative-Resources.md",
  "mainEntity": {
   "@type": "ItemList",
-  "numberOfItems": 478,
+  "numberOfItems": 485,
   "itemListElement": [
    {
     "@type": "ListItem",
@@ -303,9 +303,9 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "FFmpeg Skill",
-     "description": "Local, agent-operated video processing toolkit with 41 FFmpeg tools written in standard-library Python for cutting, joining, silence removal, reframing, captions, audio clean-up and loudness, multicam sync, platform exports and delivery checks. Each tool has a machine-readable JSON contract and a dry run that prints the FFmpeg command; also exposes an MCP server. Requires: FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message. Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately. Status: Very active: about 490 commits between the 20 November 2026 listing and v4.40.40 on 19 December 2026. MIT. Tested: December 2026 on Windows 10 with FFmpeg 5.0: `doctor` warned that the build is outside the tested range, and the probe refused it with upgrade commands for Windows.",
+     "description": "Local video and audio editing for agents, in one program without Python. A single `edit` command takes any number of changes (cuts, joining, reframing, titles, captions, music, loudness, size limits) and makes them in one encode, then measures the finished file. `make short` turns a talk into a vertical clip, `review` opens a browser editor, and 41 single-purpose tools remain for detailed work. Every command has a dry run and JSON output, and an MCP server offers four tools. Limits: Version 5 removed the Python scripts and refuses several options of version 4, naming the replacement. Its speed and quality benchmarks are the maintainer's own. Requires: FFmpeg 6.1+. Ready-made programs for Windows and Linux on x64, Linux on ARM and macOS; not for Windows on ARM. Captions from speech need a separate model download (250 MB). Status: Very active; version 5.1.0, 25 December 2026. Rewritten in Rust for version 5. MIT. Tested: December 2026 on Windows 10 with FFmpeg 9.1: a cut, vertical reframe, title, fades and loudness change in one command, confirmed with ffprobe. FFmpeg 5.0 was refused with upgrade instructions. Speech was not tested.",
      "url": "https://github.com/kajisho5/ffmpeg-skill",
-     "keywords": "Skill + MCP server, FFmpeg",
+     "keywords": "Skill + CLI + MCP server, FFmpeg",
      "codeRepository": "https://github.com/kajisho5/ffmpeg-skill"
     }
    },
@@ -1376,6 +1376,19 @@
    {
     "@type": "ListItem",
     "position": 103,
+    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#posy",
+    "item": {
+     "@type": "SoftwareSourceCode",
+     "name": "Posy",
+     "description": "Sends the live pose of a humanoid character over a network in very small packets: 115 bytes for an upper body with fingers and face. Every packet stands alone, so a lost one never damages the next. The example receiver smooths playback, continues the movement through short gaps and blends back in. Limits: Transport only: no motion capture, animation or retargeting. The npm package only packs and unpacks; the smoothing receiver is example code to copy. Fast movement jumps visibly on poor connections. Requires: Characters mapped to the VRM humanoid bones, and your own WebRTC or WebSocket connection. Status: Version 1.5.0, November 2026, by a single maintainer. Apache-2.0. Tested: December 2026 on Windows 10 with Node.js 24: all 73 tests passed and two motions were sent through simulated loss. Smooth at 1 % loss with 25 ms jitter; visible jumps in a run at 6 % with 90 ms.",
+     "url": "https://github.com/Ron81/posy",
+     "keywords": "TypeScript library + protocol specification, TypeScript, Animation",
+     "codeRepository": "https://github.com/Ron81/posy"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 104,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#rea-games",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1388,7 +1401,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 104,
+    "position": 105,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#reanimate",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1401,7 +1414,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 105,
+    "position": 106,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#reference-to-game",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1414,7 +1427,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 106,
+    "position": 107,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#rigby2d",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1427,7 +1440,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 107,
+    "position": 108,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#samnang-aing-agent-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1440,7 +1453,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 108,
+    "position": 109,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#scroll-craft",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1453,7 +1466,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 109,
+    "position": 110,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#scroll-views",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1466,7 +1479,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 110,
+    "position": 111,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#snow-d3",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1479,7 +1492,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 111,
+    "position": 112,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#stick-scene",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1492,7 +1505,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 112,
+    "position": 113,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#tegaki",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1505,7 +1518,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 113,
+    "position": 114,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#text-character-animations",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1518,7 +1531,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 114,
+    "position": 115,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#uxe-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1531,7 +1544,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 115,
+    "position": 116,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#vfx-js",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1544,7 +1557,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 116,
+    "position": 117,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#virtual-plotter",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1557,7 +1570,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 117,
+    "position": 118,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#a11ied",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1570,7 +1583,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 118,
+    "position": 119,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#agent-browser",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1583,7 +1596,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 119,
+    "position": 120,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#api-anything",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1596,7 +1609,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 120,
+    "position": 121,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#browser-harness",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1609,7 +1622,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 121,
+    "position": 122,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#browser-sense",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1622,7 +1635,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 122,
+    "position": 123,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#chrome-devtools-mcp",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1635,7 +1648,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 123,
+    "position": 124,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#clipy",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1648,7 +1661,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 124,
+    "position": 125,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#design-mode",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1661,7 +1674,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 125,
+    "position": 126,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#firefox-mcp",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1674,7 +1687,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 126,
+    "position": 127,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#mcp-accessibility-scanner",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1687,7 +1700,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 127,
+    "position": 128,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#playwright-cli",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1700,7 +1713,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 128,
+    "position": 129,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#playwright-mcp",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1713,7 +1726,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 129,
+    "position": 130,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pr-preview",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1726,7 +1739,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 130,
+    "position": 131,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#public-browser",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1739,7 +1752,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 131,
+    "position": 132,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#reverse-api-engineer",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1752,7 +1765,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 132,
+    "position": 133,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#tabretake",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1765,7 +1778,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 133,
+    "position": 134,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#trace-engine-cli",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1778,7 +1791,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 134,
+    "position": 135,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#tuppence",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1791,7 +1804,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 135,
+    "position": 136,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#visual-fidelity",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1804,7 +1817,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 136,
+    "position": 137,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#webdriverio-browser-agent-benchmark",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1817,7 +1830,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 137,
+    "position": 138,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#webperf-snippets",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1830,7 +1843,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 138,
+    "position": 139,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#3dviz-pro-max",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1843,7 +1856,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 139,
+    "position": 140,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#agentcad",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1856,7 +1869,20 @@
    },
    {
     "@type": "ListItem",
-    "position": 140,
+    "position": 141,
+    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#ajian-motion",
+    "item": {
+     "@type": "SoftwareSourceCode",
+     "name": "Ajian Motion",
+     "description": "Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance. Limits: 15 of the 18 catalogue motions are stored tracks. The checker does not judge whether a movement looks natural. The AC02 preview character is non-commercial and may not be modified or redistributed. Requires: Python 3.10 or 3.11, NumPy and SciPy; Node.js for pose reconstruction. Status: Version 6.3.1, published December 2026 by a single maintainer. MIT for the engine, motion data and skeleton. Tested: December 2026 on Windows 10: four new motions were exported as BVH and moved to another character. Walking and running transferred well; a composed reach looked awkward.",
+     "url": "https://github.com/Ajian-Motion/ajian-motion",
+     "keywords": "Skill + Python motion engine + browser viewer, Python, Animation, Procedural Generation",
+     "codeRepository": "https://github.com/Ajian-Motion/ajian-motion"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 142,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#anatomy",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1869,7 +1895,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 141,
+    "position": 143,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#anymachine",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1882,7 +1908,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 142,
+    "position": 144,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#arachne",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1895,7 +1921,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 143,
+    "position": 145,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#archlang",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1908,7 +1934,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 144,
+    "position": 146,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#auroraview",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1921,7 +1947,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 145,
+    "position": 147,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#babylonjs-mcp-servers",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1934,7 +1960,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 146,
+    "position": 148,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1947,7 +1973,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 147,
+    "position": 149,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-agent-skills-oh-ashen-one",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1960,7 +1986,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 148,
+    "position": 150,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-anything",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1973,7 +1999,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 149,
+    "position": 151,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-cars",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1986,7 +2012,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 150,
+    "position": 152,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-game-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -1999,7 +2025,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 151,
+    "position": 153,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-mcp",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2012,7 +2038,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 152,
+    "position": 154,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-skills-arjun",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2025,7 +2051,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 153,
+    "position": 155,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#blender-to-web",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2038,7 +2064,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 154,
+    "position": 156,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#bob",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2051,7 +2077,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 155,
+    "position": 157,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#cad-to-3d",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2064,7 +2090,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 156,
+    "position": 158,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#cadground",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2077,7 +2103,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 157,
+    "position": 159,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#character-rig-craft",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2090,7 +2116,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 158,
+    "position": 160,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#claymation",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2103,7 +2129,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 159,
+    "position": 161,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#cutaway",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2116,7 +2142,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 160,
+    "position": 162,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-mcp-core",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2129,7 +2155,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 161,
+    "position": 163,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#diorama",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2142,7 +2168,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 162,
+    "position": 164,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#factory",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2155,7 +2181,20 @@
    },
    {
     "@type": "ListItem",
-    "position": 163,
+    "position": 165,
+    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#gary-hometown-3d",
+    "item": {
+     "@type": "SoftwareSourceCode",
+     "name": "Gary Hometown 3D",
+     "description": "Complete source of a photorealistic 46-second single-take film of a village house, built with code in Blender: scenes, camera, colour grading, sound and cloud rendering. A second part shows how to rebuild a room from a video, using reference points marked by hand to recover the camera, and supplies a finished internet café as Blender and GLB files. Limits: Documentation and code comments are mostly Chinese. The launch scripts are written for macOS and Linux. The café GLB is too heavy for the web without optimisation, and its lights are a separate file. The sound recordings are downloaded separately. Requires: Blender 5.2 LTS and Python 3.10+. The full film needs 16 GB of memory and about 10 GB of video memory. Status: Published December 2026 by a single maintainer. MIT for code; CC BY 4.0 for scenes, textures and documentation. Tested: December 2026 on Windows 10 with Blender 5.2.6: the café scene opened and rendered, and the camera solver ran on its example data. The GLB crashed a Chrome 159 tab on a laptop.",
+     "url": "https://github.com/garycaogan/gary-hometown-3d",
+     "keywords": "Blender scenes + Python production scripts, Python, Blender, Procedural Generation, Reference Reconstruction",
+     "codeRepository": "https://github.com/garycaogan/gary-hometown-3d"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 166,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#geolibre",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2168,7 +2207,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 164,
+    "position": 167,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#ghibli-threejs",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2181,7 +2220,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 165,
+    "position": 168,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#globestudio",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2194,7 +2233,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 166,
+    "position": 169,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#greenware",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2207,7 +2246,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 167,
+    "position": 170,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#hd-2d-world-builder",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2220,7 +2259,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 168,
+    "position": 171,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#heightmap-level-generator",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2233,7 +2272,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 169,
+    "position": 172,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#ifclite",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2246,7 +2285,20 @@
    },
    {
     "@type": "ListItem",
-    "position": 170,
+    "position": 173,
+    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#illustrate",
+    "item": {
+     "@type": "SoftwareSourceCode",
+     "name": "Illustrate",
+     "description": "Makes interactive cutaway pages that explain how one machine or organ works. The agent describes parts and connections as data, not code; the build works out how gears, cranks, belts, cams and springs move each other, checks that parts touch and labels are readable, and writes one offline HTML file with steps, close-ups and a cutaway slider. Limits: One machine or organ per page. The source check only confirms that a quote is on the cited page, not that it supports the claim. Mirrored cables fixed to moving parts can be drawn on the wrong side. On phones the page only shrinks. Requires: Python 3 without packages; Chrome or Edge for the picture check. Written for Claude Code. Status: Published 23 December 2026 by a single maintainer; no releases yet. MIT. Tested: December 2026 on Windows 10: a new oil pumpjack was built and shown in Chrome 159 and Firefox 162. Its beam movement matched a separate calculation.",
+     "url": "https://github.com/boraiks/illustrate",
+     "keywords": "Skill + Python build scripts + Three.js runtime, HTML, Three.js, Animation, Procedural Generation, Explainers",
+     "codeRepository": "https://github.com/boraiks/illustrate"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 174,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#illustration-to-3d-scene",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2259,7 +2311,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 171,
+    "position": 175,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#img2threejs",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2272,7 +2324,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 172,
+    "position": 176,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#inkworks",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2285,7 +2337,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 173,
+    "position": 177,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#kiln",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2298,7 +2350,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 174,
+    "position": 178,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#machine-skill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2311,7 +2363,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 175,
+    "position": 179,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#manifold",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2324,7 +2376,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 176,
+    "position": 180,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#mesh-repair-mcp",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2337,7 +2389,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 177,
+    "position": 181,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#molecular-animation",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2350,7 +2402,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 178,
+    "position": 182,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#mote",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2363,7 +2415,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 179,
+    "position": 183,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion-sdk",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2376,7 +2428,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 180,
+    "position": 184,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#navara",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2389,7 +2441,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 181,
+    "position": 185,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#oidn-webgpu",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2402,7 +2454,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 182,
+    "position": 186,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#open-3d-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2415,7 +2467,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 183,
+    "position": 187,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#openpiano",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2428,7 +2480,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 184,
+    "position": 188,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#openscad-cad-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2441,7 +2493,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 185,
+    "position": 189,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#openvgal",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2454,7 +2506,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 186,
+    "position": 190,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#openvibemodel",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2467,7 +2519,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 187,
+    "position": 191,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#origami-box-pleating-bp_pipeline",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2480,7 +2532,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 188,
+    "position": 192,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pid-to-knowledge-graph",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2493,7 +2545,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 189,
+    "position": 193,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#papercraft",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2506,7 +2558,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 190,
+    "position": 194,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#phoria2",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2519,7 +2571,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 191,
+    "position": 195,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-worlds",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2532,7 +2584,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 192,
+    "position": 196,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#polystrata",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2545,7 +2597,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 193,
+    "position": 197,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#ponlai",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2558,7 +2610,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 194,
+    "position": 198,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pop-up-pro",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2571,7 +2623,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 195,
+    "position": 199,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#rallybench-trollvei-84",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2584,7 +2636,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 196,
+    "position": 200,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#runout",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2597,7 +2649,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 197,
+    "position": 201,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#s9-splines",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2610,7 +2662,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 198,
+    "position": 202,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#sand3d",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2623,7 +2675,20 @@
    },
    {
     "@type": "ListItem",
-    "position": 199,
+    "position": 203,
+    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#sculta",
+    "item": {
+     "@type": "SoftwareSourceCode",
+     "name": "Sculta",
+     "description": "3D modelling engine for coding agents. A short script builds named parts from solids, lofts, shells, bevels and Boolean cuts, and each run reports whether the parts are closed, how they touch and where a bevel or cut did not work as asked. Exports GLB with materials and other mesh formats, and draws previews, sections and dimensioned blueprints. Limits: Previews are technical rather than photorealistic. Speed and size comparisons are the maintainer's own. Status: Version 0.5.1, 25 December 2026; very active, with several contributors. GPL-3.0: this covers the program and its code, not the models made with it. Tested: December 2026 on Windows 10: a moka pot with eight parts exported as a valid GLB with closed parts, and 60 random Boolean models matched Manifold's volumes.",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "keywords": "CLI + MCP server + skill, Procedural Generation, CAD",
+     "codeRepository": "https://github.com/wrong-nebula/sculta"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 204,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#sketch-to-3d",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2636,7 +2701,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 200,
+    "position": 205,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#smartimposter-webgpu",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2649,7 +2714,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 201,
+    "position": 206,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#splat-walkthrough",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2662,7 +2727,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 202,
+    "position": 207,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#splattransform",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2675,7 +2740,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 203,
+    "position": 208,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#stack-diagram",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2688,7 +2753,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 204,
+    "position": 209,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#stepscribe-cad",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2701,7 +2766,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 205,
+    "position": 210,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#swash",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2714,7 +2779,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 206,
+    "position": 211,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#system-atlas",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2727,7 +2792,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 207,
+    "position": 212,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#taper",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2740,7 +2805,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 208,
+    "position": 213,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#teardown",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2753,7 +2818,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 209,
+    "position": 214,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-cad",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2766,7 +2831,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 210,
+    "position": 215,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#three-avbd",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2779,7 +2844,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 211,
+    "position": 216,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#three-cinematic-dof",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2792,7 +2857,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 212,
+    "position": 217,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#three-gpu-pathtracer",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2805,7 +2870,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 213,
+    "position": 218,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-architecture-effects",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2818,7 +2883,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 214,
+    "position": 219,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-cinematic-skill-for-agents",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2831,7 +2896,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 215,
+    "position": 220,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-game-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2844,7 +2909,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 216,
+    "position": 221,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-emilio-domínguez",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2857,7 +2922,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 217,
+    "position": 222,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-skills-wolffe",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2870,7 +2935,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 218,
+    "position": 223,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#threejs-devtools-mcp",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2883,7 +2948,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 219,
+    "position": 224,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#tiny-nedo",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2896,7 +2961,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 220,
+    "position": 225,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#treegen-studio-procthreetree",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2909,7 +2974,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 221,
+    "position": 226,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#tsl-textures",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2922,7 +2987,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 222,
+    "position": 227,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#typegpu-kit",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2935,7 +3000,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 223,
+    "position": 228,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#ultra-text",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2948,7 +3013,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 224,
+    "position": 229,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#unrender",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2961,7 +3026,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 225,
+    "position": 230,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#vgpu",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2974,7 +3039,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 226,
+    "position": 231,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#video-to-blender",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -2987,7 +3052,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 227,
+    "position": 232,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#visualize",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3000,7 +3065,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 228,
+    "position": 233,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#vortex-fx",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3013,20 +3078,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 229,
-    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#water-shader-lab",
-    "item": {
-     "@type": "SoftwareSourceCode",
-     "name": "Water Shader Lab",
-     "description": "A realistic forest pond in the browser that explains how its water is made. A guided breakdown starts with a flat surface and adds eleven effects one at a time, including absorption, reflections, refraction, caustics, foam and spray; each can also be switched on and off by hand. Written in plain JavaScript and GLSL with no build step. Limits: A worked example to study, not a packaged library. The assets are over 100 MB. Requires: A browser with WebGL 2 and floating-point render targets. Status: Published December 2026 by a single maintainer. MIT; the scene uses Poly Haven assets. Tested: December 2026 on Windows 10 with integrated graphics: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162.",
-     "url": "https://github.com/dxu/water-shader-lab",
-     "keywords": "Interactive Three.js demo + technical reference, JavaScript, Three.js, WebGL, Shaders, Visual Effects, Explainers",
-     "codeRepository": "https://github.com/dxu/water-shader-lab"
-    }
-   },
-   {
-    "@type": "ListItem",
-    "position": 230,
+    "position": 234,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-inspector",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3039,7 +3091,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 231,
+    "position": 235,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-storm-clouds",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3052,7 +3104,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 232,
+    "position": 236,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-threejs-tsl",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3065,7 +3117,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 233,
+    "position": 237,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-virtual-mesh",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3078,7 +3130,20 @@
    },
    {
     "@type": "ListItem",
-    "position": 234,
+    "position": 238,
+    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wobble-fx",
+    "item": {
+     "@type": "SoftwareSourceCode",
+     "name": "wobble FX",
+     "description": "Interactive breakdowns of game effects in the browser, one folder per effect. \"Realistic water\" builds a forest pond from a flat surface in eleven steps, including absorption, reflections, refraction, caustics, foam and spray. \"Stylized water\" turns the same shader into nine looks, from woodblock print and cel shading to lava and ice, by changing settings only. Written in plain JavaScript and GLSL with no build step. Limits: Worked examples to study, not a packaged library. The assets are close to 100 MB. Requires: A browser with WebGL 2 and floating-point render targets. Status: Published December 2026 by a single maintainer, first as Water Shader Lab. MIT; the scenes use Poly Haven assets. Tested: December 2026 on Windows 10 with integrated graphics. Realistic water: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162. Stylized water: four looks checked in Chrome; 16 fps in Firefox.",
+     "url": "https://github.com/dxu/wobble-fx",
+     "keywords": "Interactive Three.js demos + technical reference, JavaScript, Three.js, WebGL, Shaders, Visual Effects, Explainers",
+     "codeRepository": "https://github.com/dxu/wobble-fx"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 239,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#world-taste",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3091,7 +3156,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 235,
+    "position": 240,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#32-ui-design-styles",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3104,7 +3169,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 236,
+    "position": 241,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#anidoodle",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3117,7 +3182,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 237,
+    "position": 242,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#app-design-md",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3130,7 +3195,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 238,
+    "position": 243,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#asciify-engine",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3143,7 +3208,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 239,
+    "position": 244,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#awwwards-mcp",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3156,7 +3221,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 240,
+    "position": 245,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#burin-map",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3169,7 +3234,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 241,
+    "position": 246,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#craft",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3182,7 +3247,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 242,
+    "position": 247,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#creative-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3195,7 +3260,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 243,
+    "position": 248,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#css-doodle",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3208,7 +3273,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 244,
+    "position": 249,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#delineate",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3221,7 +3286,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 245,
+    "position": 250,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#design-extract-designlang",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3234,7 +3299,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 246,
+    "position": 251,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#drawland",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3247,7 +3312,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 247,
+    "position": 252,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#florilegium",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3260,7 +3325,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 248,
+    "position": 253,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#generate-icons",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3273,7 +3338,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 249,
+    "position": 254,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#gl-transitions",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3286,7 +3351,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 250,
+    "position": 255,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#glsl-studies",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3299,7 +3364,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 251,
+    "position": 256,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#good-rag",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3312,7 +3377,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 252,
+    "position": 257,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#google-fonts-mcp",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3325,7 +3390,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 253,
+    "position": 258,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#graphite",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3338,7 +3403,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 254,
+    "position": 259,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#hairline",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3351,7 +3416,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 255,
+    "position": 260,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#hdrify",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3364,7 +3429,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 256,
+    "position": 261,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#ibelick-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3377,7 +3442,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 257,
+    "position": 262,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#icons8-illustration-animator",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3390,7 +3455,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 258,
+    "position": 263,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#impeccable",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3403,7 +3468,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 259,
+    "position": 264,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#kubai-icons",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3416,7 +3481,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 260,
+    "position": 265,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#libvips-skill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3429,7 +3494,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 261,
+    "position": 266,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#logo-design-skill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3442,7 +3507,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 262,
+    "position": 267,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#make-font-designhow",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3455,7 +3520,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 263,
+    "position": 268,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#meng-to-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3468,7 +3533,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 264,
+    "position": 269,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#mesh-avatar-studio",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3481,7 +3546,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 265,
+    "position": 270,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#paper-shaders",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3494,7 +3559,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 266,
+    "position": 271,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#paper-unfold-mesh",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3507,7 +3572,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 267,
+    "position": 272,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#peel",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3520,7 +3585,20 @@
    },
    {
     "@type": "ListItem",
-    "position": 268,
+    "position": 273,
+    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#phenomena",
+    "item": {
+     "@type": "SoftwareSourceCode",
+     "name": "Phenomena",
+     "description": "24 visual effects written in plain JavaScript and WebGPU, among them zero-gravity water, soap bubbles, a silk rope, ferrofluid, lava, lightning and a fireball. Most run a real simulation, and each README says which parts are simulated and which are staged. Effects and the shared fluid, cloth, particle and rendering modules can be copied into other projects. Stills and video can be rendered from the command line. Limits: Heavy effects need a good graphics card, up to several gigabytes of video memory and some time to load. The sand and snow module is unfinished. Requires: A browser with WebGPU, and Node.js. Status: Published 22 December 2026 by a single maintainer, without updates since. MIT. Tested: December 2026 on Windows 10 with Chrome 159: five effects ran on a laptop, with loading times between 10 and 26 seconds for the three measured.",
+     "url": "https://github.com/pradeepxkapoor/phenomena",
+     "keywords": "WebGPU effect library, JavaScript, WebGPU, Shaders, Animation, Procedural Generation, Visual Effects, Physics",
+     "codeRepository": "https://github.com/pradeepxkapoor/phenomena"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 274,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#photo-kit",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3533,7 +3611,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 269,
+    "position": 275,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#photo-retouch",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3546,7 +3624,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 270,
+    "position": 276,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#photocraft",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3559,7 +3637,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 271,
+    "position": 277,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pivxel",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3572,7 +3650,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 272,
+    "position": 278,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-snapper",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3585,7 +3663,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 273,
+    "position": 279,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixel2motion",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3598,7 +3676,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 274,
+    "position": 280,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelbolt",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3611,7 +3689,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 275,
+    "position": 281,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelfx",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3624,7 +3702,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 276,
+    "position": 282,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#plotter",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3637,7 +3715,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 277,
+    "position": 283,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#powershot-threejs",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3650,7 +3728,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 278,
+    "position": 284,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#procedural-art",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3663,7 +3741,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 279,
+    "position": 285,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#projection-mapper",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3676,7 +3754,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 280,
+    "position": 286,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pscat",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3689,7 +3767,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 281,
+    "position": 287,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#purejsimage",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3702,7 +3780,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 282,
+    "position": 288,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#rekix",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3715,7 +3793,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 283,
+    "position": 289,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#rustorizer",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3728,7 +3806,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 284,
+    "position": 290,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#sakushi-lab",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3741,7 +3819,20 @@
    },
    {
     "@type": "ListItem",
-    "position": 285,
+    "position": 291,
+    "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#say-sans",
+    "item": {
+     "@type": "SoftwareSourceCode",
+     "name": "Say Sans",
+     "description": "A font that shows how English words are pronounced while you read. Small red hints above the letters give the sound, silent letters turn grey and the stressed part is bold. It works through ordinary font rules, without JavaScript, and a setting controls how many hints appear. Limits: General American pronunciation only. Words with two pronunciations often stay without a hint. Needs a line height of about 1.8 and an application that supports colour fonts. Status: Early version, published 25 December 2026 by a single maintainer. OFL-1.1 for the font, Apache-2.0 for the code. Tested: December 2026 on Windows 10: displayed correctly in Chrome 159 and Firefox 162.",
+     "url": "https://github.com/adammiribyan/saysans",
+     "keywords": "Colour font + Python build scripts, Typography",
+     "codeRepository": "https://github.com/adammiribyan/saysans"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 292,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#scanimation-studio",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3754,7 +3845,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 286,
+    "position": 293,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#shader-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3767,7 +3858,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 287,
+    "position": 294,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#sketch-svg-match",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3780,7 +3871,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 288,
+    "position": 295,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#spotkit",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3793,7 +3884,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 289,
+    "position": 296,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#sprite-stacking",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3806,7 +3897,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 290,
+    "position": 297,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#sprite-studio",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3819,7 +3910,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 291,
+    "position": 298,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#spritecast",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3832,7 +3923,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 292,
+    "position": 299,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#style-atlas",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3845,7 +3936,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 293,
+    "position": 300,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg-animation-studio",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3858,7 +3949,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 294,
+    "position": 301,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3871,7 +3962,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 295,
+    "position": 302,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg-techo",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3884,7 +3975,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 296,
+    "position": 303,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#svg2lottie",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3897,7 +3988,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 297,
+    "position": 304,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-lottie",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3910,7 +4001,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 298,
+    "position": 305,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#textmodejs",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3923,7 +4014,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 299,
+    "position": 306,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#texturecraft",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3936,7 +4027,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 300,
+    "position": 307,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#typography-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3949,7 +4040,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 301,
+    "position": 308,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#unslop",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3962,7 +4053,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 302,
+    "position": 309,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#vibe-motion-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3975,7 +4066,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 303,
+    "position": 310,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#vpype",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -3988,7 +4079,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 304,
+    "position": 311,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wasm-vips",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4001,7 +4092,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 305,
+    "position": 312,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#xprite-phase",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4014,7 +4105,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 306,
+    "position": 313,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#yanshi",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4027,7 +4118,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 307,
+    "position": 314,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#zigzag",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4040,7 +4131,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 308,
+    "position": 315,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#accessibility-audit-skill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4053,7 +4144,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 309,
+    "position": 316,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#actions-speedup",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4066,7 +4157,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 310,
+    "position": 317,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#addy-osmani-agent-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4079,7 +4170,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 311,
+    "position": 318,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#archify",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4092,7 +4183,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 312,
+    "position": 319,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#ast-grep",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4105,7 +4196,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 313,
+    "position": 320,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#bama",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4118,7 +4209,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 314,
+    "position": 321,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#brad-frost-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4131,7 +4222,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 315,
+    "position": 322,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#bug-echo",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4144,7 +4235,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 316,
+    "position": 323,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#buggregator",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4157,7 +4248,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 317,
+    "position": 324,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#caldo-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4170,7 +4261,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 318,
+    "position": 325,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#cloudflare-security-audit-skill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4183,7 +4274,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 319,
+    "position": 326,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#codesight",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4196,7 +4287,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 320,
+    "position": 327,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#crit",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4209,7 +4300,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 321,
+    "position": 328,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#database-deslop",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4222,7 +4313,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 322,
+    "position": 329,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#everyinfra-seo-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4235,7 +4326,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 323,
+    "position": 330,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#fast-anything",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4248,7 +4339,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 324,
+    "position": 331,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#footgun-guard",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4261,7 +4352,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 325,
+    "position": 332,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#framework-first",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4274,7 +4365,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 326,
+    "position": 333,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#freshness-protocol",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4287,7 +4378,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 327,
+    "position": 334,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#good-css",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4300,7 +4391,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 328,
+    "position": 335,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#goodcode",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4313,7 +4404,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 329,
+    "position": 336,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#graphify",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4326,7 +4417,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 330,
+    "position": 337,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#hedesign",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4339,7 +4430,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 331,
+    "position": 338,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#human-review",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4352,7 +4443,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 332,
+    "position": 339,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#infection",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4365,7 +4456,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 333,
+    "position": 340,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#inspector-php",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4378,7 +4469,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 334,
+    "position": 341,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#is-agent-ready",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4391,7 +4482,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 335,
+    "position": 342,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#leanrea",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4404,7 +4495,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 336,
+    "position": 343,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#mago",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4417,7 +4508,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 337,
+    "position": 344,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#microlighter",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4430,7 +4521,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 338,
+    "position": 345,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#mint",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4443,7 +4534,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 339,
+    "position": 346,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#mitmproxy",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4456,7 +4547,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 340,
+    "position": 347,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#modern-web-guidance",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4469,7 +4560,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 341,
+    "position": 348,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#nudeps",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4482,7 +4573,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 342,
+    "position": 349,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#openspec",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4495,7 +4586,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 343,
+    "position": 350,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pdd-kit",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4508,7 +4599,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 344,
+    "position": 351,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#peter-fox-agent-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4521,7 +4612,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 345,
+    "position": 352,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#php-modernization-skill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4534,7 +4625,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 346,
+    "position": 353,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#plannotator",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4547,7 +4638,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 347,
+    "position": 354,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#ponytail",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4560,7 +4651,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 348,
+    "position": 355,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#profiler-md",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4573,7 +4664,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 349,
+    "position": 356,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#psalm",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4586,7 +4677,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 350,
+    "position": 357,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#rea",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4599,7 +4690,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 351,
+    "position": 358,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#rector",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4612,7 +4703,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 352,
+    "position": 359,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#redbot",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4625,7 +4716,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 353,
+    "position": 360,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#redhand",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4638,7 +4729,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 354,
+    "position": 361,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#replica",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4651,7 +4742,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 355,
+    "position": 362,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#repomix",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4664,7 +4755,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 356,
+    "position": 363,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#res",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4677,7 +4768,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 357,
+    "position": 364,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#reticle",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4690,7 +4781,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 358,
+    "position": 365,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#rewrite-it-in-rust",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4703,7 +4794,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 359,
+    "position": 366,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#safe-anything",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4716,7 +4807,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 360,
+    "position": 367,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#sandbagging-audit-skill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4729,7 +4820,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 361,
+    "position": 368,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#shrink-anything",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4742,7 +4833,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 362,
+    "position": 369,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#spx",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4755,7 +4846,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 363,
+    "position": 370,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#tally",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4768,7 +4859,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 364,
+    "position": 371,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#tear",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4781,7 +4872,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 365,
+    "position": 372,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#tinyjs",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4794,7 +4885,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 366,
+    "position": 373,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#tla-ts",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4807,7 +4898,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 367,
+    "position": 374,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#tray-ui",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4820,7 +4911,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 368,
+    "position": 375,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#turbocov",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4833,7 +4924,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 369,
+    "position": 376,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#unslop-godot",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4846,7 +4937,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 370,
+    "position": 377,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#uxui-studio",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4859,7 +4950,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 371,
+    "position": 378,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#vercel-agent-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4872,7 +4963,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 372,
+    "position": 379,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#web-performance-engineer",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4885,7 +4976,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 373,
+    "position": 380,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#web-quality-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4898,7 +4989,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 374,
+    "position": 381,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#workflow-verification-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4911,7 +5002,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 375,
+    "position": 382,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#x18n",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4924,7 +5015,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 376,
+    "position": 383,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#xdebug-mcp",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4937,7 +5028,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 377,
+    "position": 384,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#blueprint",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4950,7 +5041,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 378,
+    "position": 385,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#plugin-check",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4963,7 +5054,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 379,
+    "position": 386,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#presence-api",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4976,7 +5067,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 380,
+    "position": 387,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#query-monitor",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -4989,7 +5080,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 381,
+    "position": 388,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#reprint",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5002,7 +5093,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 382,
+    "position": 389,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-devkit",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5015,7 +5106,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 383,
+    "position": 390,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-mcp-adapter",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5028,7 +5119,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 384,
+    "position": 391,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-playground-mcp",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5041,7 +5132,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 385,
+    "position": 392,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-studio",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5054,7 +5145,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 386,
+    "position": 393,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-security-audit",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5067,7 +5158,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 387,
+    "position": 394,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-api",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5080,7 +5171,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 388,
+    "position": 395,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-audit",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5093,7 +5184,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 389,
+    "position": 396,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-abilities-verify",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5106,7 +5197,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 390,
+    "position": 397,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-ability-development",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5119,7 +5210,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 391,
+    "position": 398,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-agent-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5132,7 +5223,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 392,
+    "position": 399,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-block-development",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5145,7 +5236,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 393,
+    "position": 400,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-block-themes",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5158,7 +5249,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 394,
+    "position": 401,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-browser",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5171,7 +5262,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 395,
+    "position": 402,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-env",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5184,7 +5275,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 396,
+    "position": 403,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-interactivity-api",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5197,7 +5288,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 397,
+    "position": 404,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-patterns",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5210,7 +5301,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 398,
+    "position": 405,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-performance",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5223,7 +5314,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 399,
+    "position": 406,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-phpstan",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5236,7 +5327,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 400,
+    "position": 407,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-playground",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5249,7 +5340,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 401,
+    "position": 408,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-plugin-development",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5262,7 +5353,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 402,
+    "position": 409,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-plugin-directory-guidelines",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5275,7 +5366,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 403,
+    "position": 410,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-project-triage",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5288,7 +5379,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 404,
+    "position": 411,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-rest-api",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5301,7 +5392,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 405,
+    "position": 412,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-shakedown",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5314,7 +5405,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 406,
+    "position": 413,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-static-clone",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5327,7 +5418,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 407,
+    "position": 414,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#wp-wpcli-and-ops",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5340,7 +5431,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 408,
+    "position": 415,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#agent-skills-for-context-engineering",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5353,7 +5444,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 409,
+    "position": 416,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#agent-strace",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5366,7 +5457,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 410,
+    "position": 417,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#agentlint",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5379,7 +5470,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 411,
+    "position": 418,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#agenttrace",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5392,7 +5483,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 412,
+    "position": 419,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#autorag-agent",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5405,7 +5496,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 413,
+    "position": 420,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#chisle",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5418,7 +5509,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 414,
+    "position": 421,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#claude-ready",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5431,7 +5522,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 415,
+    "position": 422,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#composer-ai-agent-skill-plugin",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5444,7 +5535,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 416,
+    "position": 423,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#dcc-cua",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5457,7 +5548,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 417,
+    "position": 424,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#nvidia-skillevaluator",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5470,7 +5561,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 418,
+    "position": 425,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#nvidia-skillspector",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5483,7 +5574,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 419,
+    "position": 426,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#openskills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5496,7 +5587,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 420,
+    "position": 427,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#ratchet",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5509,7 +5600,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 421,
+    "position": 428,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#record--replay",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5522,7 +5613,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 422,
+    "position": 429,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#ship-skill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5535,7 +5626,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 423,
+    "position": 430,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#skill-distill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5548,7 +5639,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 424,
+    "position": 431,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#skill-dgm",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5561,7 +5652,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 425,
+    "position": 432,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#skill-truce",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5574,7 +5665,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 426,
+    "position": 433,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#skillcheck",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5587,7 +5678,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 427,
+    "position": 434,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#skillland-validator",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5600,7 +5691,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 428,
+    "position": 435,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#skills-over-mcp",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5613,7 +5704,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 429,
+    "position": 436,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#tokburn",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5626,7 +5717,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 430,
+    "position": 437,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#upskill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5639,7 +5730,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 431,
+    "position": 438,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#answer-me-with-html",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5652,7 +5743,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 432,
+    "position": 439,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#chalk-it-up",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5665,7 +5756,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 433,
+    "position": 440,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#diagram-design",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5678,7 +5769,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 434,
+    "position": 441,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#diagramsmith",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5691,7 +5782,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 435,
+    "position": 442,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#drawio-design",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5704,7 +5795,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 436,
+    "position": 443,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#explain-this",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5717,7 +5808,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 437,
+    "position": 444,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#find-before-build",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5730,7 +5821,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 438,
+    "position": 445,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#founder",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5743,7 +5834,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 439,
+    "position": 446,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#glassbox",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5756,7 +5847,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 440,
+    "position": 447,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#iris",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5769,7 +5860,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 441,
+    "position": 448,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#iso-topology",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5782,7 +5873,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 442,
+    "position": 449,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#last30days",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5795,7 +5886,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 443,
+    "position": 450,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#lekhan",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5808,7 +5899,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 444,
+    "position": 451,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#openhop",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5821,7 +5912,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 445,
+    "position": 452,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#pele",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5834,7 +5925,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 446,
+    "position": 453,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#rederive",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5847,7 +5938,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 447,
+    "position": 454,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#ref-to-pptx",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5860,7 +5951,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 448,
+    "position": 455,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#research-toolkit",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5873,7 +5964,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 449,
+    "position": 456,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#seecode",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5886,7 +5977,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 450,
+    "position": 457,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#service-blueprint-brainstorm",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5899,7 +5990,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 451,
+    "position": 458,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#socratic-tutor",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5912,7 +6003,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 452,
+    "position": 459,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#standalone-document-skill",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5925,7 +6016,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 453,
+    "position": 460,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#visual-explainer",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5938,7 +6029,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 454,
+    "position": 461,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#vrd-visual-requirements-doc",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5951,7 +6042,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 455,
+    "position": 462,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#anthropic-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5964,7 +6055,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 456,
+    "position": 463,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#claude-code-playground",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5977,7 +6068,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 457,
+    "position": 464,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#garden-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -5990,7 +6081,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 458,
+    "position": 465,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#infinite",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -6003,7 +6094,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 459,
+    "position": 466,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#opencreator",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -6016,7 +6107,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 460,
+    "position": 467,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#opendesign",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -6029,7 +6120,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 461,
+    "position": 468,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#siljangnim",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -6042,7 +6133,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 462,
+    "position": 469,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#yoink-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -6055,7 +6146,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 463,
+    "position": 470,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-3d-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -6068,7 +6159,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 464,
+    "position": 471,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-agent-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -6081,7 +6172,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 465,
+    "position": 472,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-claude-video-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -6094,7 +6185,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 466,
+    "position": 473,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-fable-52",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -6107,7 +6198,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 467,
+    "position": 474,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-motion-design-agent-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -6120,7 +6211,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 468,
+    "position": 475,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#codrops-discover",
     "item": {
      "@type": "CreativeWork",
@@ -6132,7 +6223,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 469,
+    "position": 476,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#harness-hub",
     "item": {
      "@type": "CreativeWork",
@@ -6144,7 +6235,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 470,
+    "position": 477,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#hotskills",
     "item": {
      "@type": "CreativeWork",
@@ -6156,7 +6247,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 471,
+    "position": 478,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#motif",
     "item": {
      "@type": "CreativeWork",
@@ -6168,7 +6259,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 472,
+    "position": 479,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion-tools-and-skills",
     "item": {
      "@type": "SoftwareSourceCode",
@@ -6181,7 +6272,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 473,
+    "position": 480,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#skilld-trending-skills",
     "item": {
      "@type": "CreativeWork",
@@ -6193,7 +6284,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 474,
+    "position": 481,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#skillmd",
     "item": {
      "@type": "CreativeWork",
@@ -6205,7 +6296,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 475,
+    "position": 482,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#skillssh",
     "item": {
      "@type": "CreativeWork",
@@ -6217,7 +6308,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 476,
+    "position": 483,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#the-skill-leaderboard",
     "item": {
      "@type": "CreativeWork",
@@ -6229,7 +6320,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 477,
+    "position": 484,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#tierlisttech",
     "item": {
      "@type": "CreativeWork",
@@ -6241,7 +6332,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 478,
+    "position": 485,
     "url": "https://arenagroove.github.io/awesome-creative-dev-tools/#upstar",
     "item": {
      "@type": "CreativeWork",
@@ -6264,13 +6355,13 @@
 <h1 class="page-title">Development &amp; Creative Resources</h1>
 <p class="lead">A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</p>
 <dl class="stats">
-<div><dt>Resources</dt><dd>462</dd></div>
+<div><dt>Resources</dt><dd>469</dd></div>
 <div><dt>Categories</dt><dd>11</dd></div>
 <div><dt>Discovery sources</dt><dd>16</dd></div>
 </dl>
 <div class="masthead-meta">
 <p>Curated by Luis Alberto Martinez Riancho · Technical Director &amp; Creative Coder · Less Rain GmbH</p>
-<p>Updated <time datetime="2026-12-25">25 December 2026</time> · <a class="state-link" href="?sort=newest#catalogue">11 new entries</a></p>
+<p>Updated <time datetime="2026-12-26">26 December 2026</time> · <a class="state-link" href="?sort=newest#catalogue">7 new entries</a></p>
 <p><a href="#about">How resources are chosen</a></p>
 </div>
 <p class="masthead-note">Descriptions are based on each project&#x27;s published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.</p>
@@ -6280,10 +6371,10 @@
 <ol class="toc-list">
 <li><a href="#video--motion-production">Video &amp; Motion Production</a><span class="count">61</span></li>
 <li><a href="#audio--sound-design">Audio &amp; Sound Design</a><span class="count">10</span></li>
-<li><a href="#web-animation--interactive-experiences">Web Animation &amp; Interactive Experiences</a><span class="count">45</span></li>
+<li><a href="#web-animation--interactive-experiences">Web Animation &amp; Interactive Experiences</a><span class="count">46</span></li>
 <li><a href="#browser-inspection--automation">Browser Inspection &amp; Automation</a><span class="count">21</span></li>
-<li><a href="#3d--technical-visualization">3D &amp; Technical Visualization</a><span class="count">97</span></li>
-<li><a href="#design--visual-effects">Design &amp; Visual Effects</a><span class="count">73</span></li>
+<li><a href="#3d--technical-visualization">3D &amp; Technical Visualization</a><span class="count">101</span></li>
+<li><a href="#design--visual-effects">Design &amp; Visual Effects</a><span class="count">75</span></li>
 <li><a href="#software-development--code-quality">Software Development &amp; Code Quality</a><span class="count">69</span></li>
 <li><a href="#wordpress-development">WordPress Development</a><span class="count">31</span></li>
 <li><a href="#agent-systems--skill-management">Agent Systems &amp; Skill Management</a><span class="count">23</span></li>
@@ -6308,10 +6399,10 @@
 <div class="chip-list">
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="category" value="video--motion-production">Video &amp; Motion Production <span class="chip-count">61</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="category" value="audio--sound-design">Audio &amp; Sound Design <span class="chip-count">10</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="category" value="web-animation--interactive-experiences">Web Animation &amp; Interactive Experiences <span class="chip-count">45</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="category" value="web-animation--interactive-experiences">Web Animation &amp; Interactive Experiences <span class="chip-count">46</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="category" value="browser-inspection--automation">Browser Inspection &amp; Automation <span class="chip-count">21</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="category" value="3d--technical-visualization">3D &amp; Technical Visualization <span class="chip-count">97</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="category" value="design--visual-effects">Design &amp; Visual Effects <span class="chip-count">73</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="category" value="3d--technical-visualization">3D &amp; Technical Visualization <span class="chip-count">101</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="category" value="design--visual-effects">Design &amp; Visual Effects <span class="chip-count">75</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="category" value="software-development--code-quality">Software Development &amp; Code Quality <span class="chip-count">69</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="category" value="wordpress-development">WordPress Development <span class="chip-count">31</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="category" value="agent-systems--skill-management">Agent Systems &amp; Skill Management <span class="chip-count">23</span></label>
@@ -6323,15 +6414,15 @@
 <div class="filter-group" role="group" aria-labelledby="filter_type_label">
 <p class="label" id="filter_type_label">Type</p>
 <div class="chip-list">
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill">Skill <span class="chip-count">211</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill">Skill <span class="chip-count">214</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill collection">Skill collection <span class="chip-count">103</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="MCP server">MCP server <span class="chip-count">86</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="CLI">CLI <span class="chip-count">145</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="MCP server">MCP server <span class="chip-count">87</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="CLI">CLI <span class="chip-count">147</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Plugin">Plugin <span class="chip-count">55</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Application">Application <span class="chip-count">66</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Library">Library <span class="chip-count">99</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Library">Library <span class="chip-count">102</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Framework">Framework <span class="chip-count">18</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Toolkit">Toolkit <span class="chip-count">140</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Toolkit">Toolkit <span class="chip-count">144</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Reference">Reference <span class="chip-count">27</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Directory">Directory <span class="chip-count">15</span></label>
 </div>
@@ -6341,10 +6432,10 @@
 <div class="chip-list">
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Accessibility">Accessibility <span class="chip-count">15</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Agent Efficiency">Agent Efficiency <span class="chip-count">8</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Animation">Animation <span class="chip-count">139</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Animation">Animation <span class="chip-count">143</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Audio">Audio <span class="chip-count">46</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Blender">Blender <span class="chip-count">28</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="CAD">CAD <span class="chip-count">14</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Blender">Blender <span class="chip-count">29</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="CAD">CAD <span class="chip-count">15</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Canvas">Canvas <span class="chip-count">15</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Code Quality">Code Quality <span class="chip-count">36</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Context Engineering">Context Engineering <span class="chip-count">15</span></label>
@@ -6354,41 +6445,41 @@
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Design Systems">Design Systems <span class="chip-count">13</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Diagrams">Diagrams <span class="chip-count">16</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Documentation">Documentation <span class="chip-count">6</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Explainers">Explainers <span class="chip-count">24</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Explainers">Explainers <span class="chip-count">25</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="FFmpeg">FFmpeg <span class="chip-count">28</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Games">Games <span class="chip-count">26</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Generative Art">Generative Art <span class="chip-count">21</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="GSAP">GSAP <span class="chip-count">10</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="HTML">HTML <span class="chip-count">46</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="HTML">HTML <span class="chip-count">47</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="HyperFrames">HyperFrames <span class="chip-count">8</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Illustration">Illustration <span class="chip-count">34</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Image Processing">Image Processing <span class="chip-count">8</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Interface Design">Interface Design <span class="chip-count">14</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Isometric">Isometric <span class="chip-count">8</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="JavaScript">JavaScript <span class="chip-count">96</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="JavaScript">JavaScript <span class="chip-count">97</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Maps">Maps <span class="chip-count">6</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Performance">Performance <span class="chip-count">38</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="PHP">PHP <span class="chip-count">34</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Physics">Physics <span class="chip-count">13</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Physics">Physics <span class="chip-count">14</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Pixel Art">Pixel Art <span class="chip-count">9</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Procedural Generation">Procedural Generation <span class="chip-count">87</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Python">Python <span class="chip-count">52</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Procedural Generation">Procedural Generation <span class="chip-count">92</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Python">Python <span class="chip-count">54</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="React">React <span class="chip-count">13</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Reference Reconstruction">Reference Reconstruction <span class="chip-count">30</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Reference Reconstruction">Reference Reconstruction <span class="chip-count">31</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Remotion">Remotion <span class="chip-count">6</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Rust">Rust <span class="chip-count">8</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Security">Security <span class="chip-count">15</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Shaders">Shaders <span class="chip-count">38</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Shaders">Shaders <span class="chip-count">39</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Skill Evaluation">Skill Evaluation <span class="chip-count">5</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="SVG">SVG <span class="chip-count">47</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Testing">Testing <span class="chip-count">35</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Three.js">Three.js <span class="chip-count">63</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="TypeScript">TypeScript <span class="chip-count">46</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Typography">Typography <span class="chip-count">20</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Visual Effects">Visual Effects <span class="chip-count">48</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Three.js">Three.js <span class="chip-count">64</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="TypeScript">TypeScript <span class="chip-count">47</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Typography">Typography <span class="chip-count">21</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Visual Effects">Visual Effects <span class="chip-count">49</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="Web Components">Web Components <span class="chip-count">14</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="WebGL">WebGL <span class="chip-count">38</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="WebGPU">WebGPU <span class="chip-count">38</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="WebGPU">WebGPU <span class="chip-count">39</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="tag" value="WordPress">WordPress <span class="chip-count">31</span></label>
 </div>
 </div>
@@ -6707,17 +6798,18 @@
 <p class="entry-links"><a href="https://github.com/rendi-api/ffmpeg-cheatsheet"><span class="visually-hidden">GitHub: </span>github.com/rendi-api/ffmpeg-cheatsheet</a> <a class="entry-copy" href="#ffmpeg-cheatsheet-for-video-automation"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to FFmpeg Cheatsheet for Video Automation</span></a></p>
 </div>
 </li>
-<li class="entry" id="ffmpeg-skill" data-category="video--motion-production" data-facets="Skill|MCP server" data-tags="FFmpeg" data-added="2026-11-20" data-listed="2026-11-29">
+<li class="entry" id="ffmpeg-skill" data-category="video--motion-production" data-facets="Skill|MCP server|CLI" data-tags="FFmpeg" data-added="2026-11-20" data-listed="2026-11-29">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/kajisho5/ffmpeg-skill">FFmpeg Skill</a></h3>
-<p class="entry-type"><span class="visually-hidden">Type: </span>Skill + MCP server</p>
+<p class="entry-type"><span class="visually-hidden">Type: </span>Skill + CLI + MCP server</p>
 <p class="entry-added">Added <time datetime="2026-11-20">20 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Local, agent-operated video processing toolkit with 41 FFmpeg tools written in standard-library Python for cutting, joining, silence removal, reframing, captions, audio clean-up and loudness, multicam sync, platform exports and delivery checks. Each tool has a machine-readable JSON contract and a dry run that prints the FFmpeg command; also exposes an MCP server.</p>
-<p class="entry-note"><span class="entry-note-label">Requires:</span> FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message. Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately.</p>
-<p class="entry-note"><span class="entry-note-label">Status:</span> Very active: about 490 commits between the 20 November 2026 listing and v4.40.40 on 19 December 2026. MIT.</p>
-<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10 with FFmpeg 5.0: `doctor` warned that the build is outside the tested range, and the probe refused it with upgrade commands for Windows.</p>
+<p class="entry-description">Local video and audio editing for agents, in one program without Python. A single `edit` command takes any number of changes (cuts, joining, reframing, titles, captions, music, loudness, size limits) and makes them in one encode, then measures the finished file. `make short` turns a talk into a vertical clip, `review` opens a browser editor, and 41 single-purpose tools remain for detailed work. Every command has a dry run and JSON output, and an MCP server offers four tools.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Version 5 removed the Python scripts and refuses several options of version 4, naming the replacement. Its speed and quality benchmarks are the maintainer&#x27;s own.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> FFmpeg 6.1+. Ready-made programs for Windows and Linux on x64, Linux on ARM and macOS; not for Windows on ARM. Captions from speech need a separate model download (250 MB).</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Very active; version 5.1.0, 25 December 2026. Rewritten in Rust for version 5. MIT.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10 with FFmpeg 9.1: a cut, vertical reframe, title, fades and loudness change in one command, confirmed with ffprobe. FFmpeg 5.0 was refused with upgrade instructions. Speech was not tested.</p>
 <p class="entry-category">Category: Video &amp; Motion Production</p>
 <p class="entry-tags">Tags: FFmpeg</p>
 <p class="entry-links"><a href="https://github.com/kajisho5/ffmpeg-skill"><span class="visually-hidden">GitHub: </span>github.com/kajisho5/ffmpeg-skill</a> <a class="entry-copy" href="#ffmpeg-skill"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to FFmpeg Skill</span></a></p>
@@ -7500,7 +7592,7 @@
 <section class="category" id="web-animation--interactive-experiences" aria-labelledby="web-animation--interactive-experiences-title">
 <div class="category-heading">
 <h2 class="category-title" id="web-animation--interactive-experiences-title">Web Animation &amp; Interactive Experiences</h2>
-<p class="count"><span class="count-text">45 entries</span> · <a href="web-animation-interactive-experiences/" aria-label="Open the Web Animation &amp; Interactive Experiences page">Open page</a></p>
+<p class="count"><span class="count-text">46 entries</span> · <a href="web-animation-interactive-experiences/" aria-label="Open the Web Animation &amp; Interactive Experiences page">Open page</a></p>
 <p class="label" id="web-animation--interactive-experiences-topics">Topics</p>
 <ul class="topics" aria-labelledby="web-animation--interactive-experiences-topics"><li><a class="state-link" href="?category=web-animation--interactive-experiences&amp;tag=Games#web-animation--interactive-experiences">Games</a><span class="count">12</span></li><li><a class="state-link" href="?category=web-animation--interactive-experiences&amp;tag=WebGL#web-animation--interactive-experiences">WebGL</a><span class="count">11</span></li><li><a class="state-link" href="?category=web-animation--interactive-experiences&amp;tag=Three.js#web-animation--interactive-experiences">Three.js</a><span class="count">9</span></li><li><a class="state-link" href="?category=web-animation--interactive-experiences&amp;tag=Visual%20Effects#web-animation--interactive-experiences">Visual Effects</a><span class="count">9</span></li><li><a class="state-link" href="?category=web-animation--interactive-experiences&amp;tag=Web%20Components#web-animation--interactive-experiences">Web Components</a><span class="count">7</span></li><li><a class="state-link" href="?category=web-animation--interactive-experiences&amp;tag=Procedural%20Generation#web-animation--interactive-experiences">Procedural Generation</a><span class="count">6</span></li></ul>
 </div>
@@ -7966,6 +8058,23 @@
 <p class="entry-category">Category: Web Animation &amp; Interactive Experiences</p>
 <p class="entry-tags">Tags: TypeScript, Three.js, WebGL, WebGPU</p>
 <p class="entry-links"><a href="https://github.com/joyco-studio/portalgl"><span class="visually-hidden">GitHub: </span>github.com/joyco-studio/portalgl</a> <a class="entry-copy" href="#portalgl"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to PortalGL</span></a></p>
+</div>
+</li>
+<li class="entry" id="posy" data-category="web-animation--interactive-experiences" data-facets="Library" data-tags="TypeScript|Animation" data-added="2026-12-26" data-listed="2026-12-26">
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/Ron81/posy">Posy</a></h3>
+<p class="entry-type"><span class="visually-hidden">Type: </span>TypeScript library + protocol specification</p>
+<p class="entry-added">Added <time datetime="2026-12-26">26 December 2026</time></p>
+</div>
+<div class="entry-body">
+<p class="entry-description">Sends the live pose of a humanoid character over a network in very small packets: 115 bytes for an upper body with fingers and face. Every packet stands alone, so a lost one never damages the next. The example receiver smooths playback, continues the movement through short gaps and blends back in.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Transport only: no motion capture, animation or retargeting. The npm package only packs and unpacks; the smoothing receiver is example code to copy. Fast movement jumps visibly on poor connections.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Characters mapped to the VRM humanoid bones, and your own WebRTC or WebSocket connection.</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Version 1.5.0, November 2026, by a single maintainer. Apache-2.0.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10 with Node.js 24: all 73 tests passed and two motions were sent through simulated loss. Smooth at 1 % loss with 25 ms jitter; visible jumps in a run at 6 % with 90 ms.</p>
+<p class="entry-category">Category: Web Animation &amp; Interactive Experiences</p>
+<p class="entry-tags">Tags: TypeScript, Animation</p>
+<p class="entry-links"><a href="https://github.com/Ron81/posy"><span class="visually-hidden">GitHub: </span>github.com/Ron81/posy</a> <a class="entry-copy" href="#posy"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Posy</span></a></p>
 </div>
 </li>
 <li class="entry" id="rea-games" data-category="web-animation--interactive-experiences" data-facets="Skill|Toolkit" data-tags="JavaScript|Games|Reference Reconstruction|Testing" data-added="2026-11-27" data-listed="2026-11-29">
@@ -8502,9 +8611,9 @@
 <section class="category" id="3d--technical-visualization" aria-labelledby="3d--technical-visualization-title">
 <div class="category-heading">
 <h2 class="category-title" id="3d--technical-visualization-title">3D &amp; Technical Visualization</h2>
-<p class="count"><span class="count-text">97 entries</span> · <a href="3d-technical-visualization/" aria-label="Open the 3D &amp; Technical Visualization page">Open page</a></p>
+<p class="count"><span class="count-text">101 entries</span> · <a href="3d-technical-visualization/" aria-label="Open the 3D &amp; Technical Visualization page">Open page</a></p>
 <p class="label" id="3d--technical-visualization-topics">Topics</p>
-<ul class="topics" aria-labelledby="3d--technical-visualization-topics"><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Procedural%20Generation#3d--technical-visualization">Procedural Generation</a><span class="count">46</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Three.js#3d--technical-visualization">Three.js</a><span class="count">42</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=WebGPU#3d--technical-visualization">WebGPU</a><span class="count">26</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Animation#3d--technical-visualization">Animation</a><span class="count">24</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Blender#3d--technical-visualization">Blender</a><span class="count">20</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Shaders#3d--technical-visualization">Shaders</a><span class="count">20</span></li></ul>
+<ul class="topics" aria-labelledby="3d--technical-visualization-topics"><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Procedural%20Generation#3d--technical-visualization">Procedural Generation</a><span class="count">50</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Three.js#3d--technical-visualization">Three.js</a><span class="count">43</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Animation#3d--technical-visualization">Animation</a><span class="count">26</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=WebGPU#3d--technical-visualization">WebGPU</a><span class="count">26</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Blender#3d--technical-visualization">Blender</a><span class="count">21</span></li><li><a class="state-link" href="?category=3d--technical-visualization&amp;tag=Shaders#3d--technical-visualization">Shaders</a><span class="count">20</span></li></ul>
 </div>
 <ol class="entries">
 <li class="entry" id="3dviz-pro-max" data-category="3d--technical-visualization" data-facets="Skill|Toolkit" data-tags="Three.js|Blender" data-added="2026-11-21" data-listed="2026-11-29">
@@ -8533,6 +8642,23 @@
 <p class="entry-category">Category: 3D &amp; Technical Visualization</p>
 <p class="entry-tags">Tags: Python, Procedural Generation, CAD</p>
 <p class="entry-links"><a href="https://github.com/jdilla1277/agentcad"><span class="visually-hidden">GitHub: </span>github.com/jdilla1277/agentcad</a> <a class="entry-copy" href="#agentcad"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to agentcad</span></a></p>
+</div>
+</li>
+<li class="entry" id="ajian-motion" data-category="3d--technical-visualization" data-facets="Skill|Toolkit" data-tags="Python|Animation|Procedural Generation" data-added="2026-12-26" data-listed="2026-12-26">
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/Ajian-Motion/ajian-motion">Ajian Motion</a></h3>
+<p class="entry-type"><span class="visually-hidden">Type: </span>Skill + Python motion engine + browser viewer</p>
+<p class="entry-added">Added <time datetime="2026-12-26">26 December 2026</time></p>
+</div>
+<div class="entry-body">
+<p class="entry-description">Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> 15 of the 18 catalogue motions are stored tracks. The checker does not judge whether a movement looks natural. The AC02 preview character is non-commercial and may not be modified or redistributed.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Python 3.10 or 3.11, NumPy and SciPy; Node.js for pose reconstruction.</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Version 6.3.1, published December 2026 by a single maintainer. MIT for the engine, motion data and skeleton.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10: four new motions were exported as BVH and moved to another character. Walking and running transferred well; a composed reach looked awkward.</p>
+<p class="entry-category">Category: 3D &amp; Technical Visualization</p>
+<p class="entry-tags">Tags: Python, Animation, Procedural Generation</p>
+<p class="entry-links"><a href="https://github.com/Ajian-Motion/ajian-motion"><span class="visually-hidden">GitHub: </span>github.com/Ajian-Motion/ajian-motion</a> <a class="entry-copy" href="#ajian-motion"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Ajian Motion</span></a></p>
 </div>
 </li>
 <li class="entry" id="anatomy" data-category="3d--technical-visualization" data-facets="Skill" data-tags="SVG|Illustration|Isometric|Explainers" data-added="2026-11-20" data-listed="2026-11-29">
@@ -8756,8 +8882,8 @@
 <p class="entry-added">Added <time datetime="2026-12-22">22 December 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">3D modelling, lighting and rendering engine made for coding agents, in one dependency-free binary of about 1.1 MB. The agent writes a short script in a constructive-solid-geometry language based on Sculta&#x27;s (primitives, extrusions, bevels, cuts and joins), and every part comes back with checks it can read: whether it is a closed solid, how many pieces and holes it has, its volume and bounding box, and warnings for cuts that miss and parts that almost touch. A CPU path tracer renders stills, orbits and video with HDRI or physical skies, metals, glass and subsurface scattering. Models export as GLB, STL or OBJ, and a Blender add-on brings in materials, camera and lights. Batch runs and parameter sweeps build many variants in one call. Written in Anthropic&#x27;s Rattle language, with compiler-proved contracts for the closed-solid check and the GLB writer.</p>
-<p class="entry-note"><span class="entry-note-label">Limits:</span> The release is a Linux x86-64 binary; macOS and Windows run it through Docker or WSL. Experimental GPU renderers for Apple Silicon and NVIDIA cover only some scenes. One material per part; no GLB, 3MF or STEP import, and no NURBS, UV unwrapping, remeshing or decimation. Its speed comparisons with Sculta and Blender are maintainer-reported, on its own small test parts.</p>
+<p class="entry-description">3D modelling, lighting and rendering engine made for coding agents, in one dependency-free binary of about 1.1 MB. The agent writes a short script in a constructive-solid-geometry language based on <a class="entry-ref" href="#sculta">Sculta</a>&#x27;s (primitives, extrusions, bevels, cuts and joins), and every part comes back with checks it can read: whether it is a closed solid, how many pieces and holes it has, its volume and bounding box, and warnings for cuts that miss and parts that almost touch. A CPU path tracer renders stills, orbits and video with HDRI or physical skies, metals, glass and subsurface scattering. Models export as GLB, STL or OBJ, and a Blender add-on brings in materials, camera and lights. Batch runs and parameter sweeps build many variants in one call. Written in Anthropic&#x27;s Rattle language, with compiler-proved contracts for the closed-solid check and the GLB writer.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> The release is a Linux x86-64 binary; macOS and Windows run it through Docker or WSL. Experimental GPU renderers for Apple Silicon and NVIDIA cover only some scenes. One material per part; no GLB, 3MF or STEP import, and no NURBS, UV unwrapping, remeshing or decimation. Its speed comparisons with <a class="entry-ref" href="#sculta">Sculta</a> and Blender are maintainer-reported, on its own small test parts.</p>
 <p class="entry-note"><span class="entry-note-label">Requires:</span> Linux x86-64, or Docker or WSL; Python 3.8+ for the MCP server. Building from source needs a Rattle checkout and Bazel.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> New: created 18 December 2026, 607 commits and 14 releases in four days (1.0.3, 21 December), many co-authored by Claude. MIT.</p>
 <p class="entry-category">Category: 3D &amp; Technical Visualization</p>
@@ -8890,6 +9016,23 @@
 <p class="entry-links"><a href="https://github.com/AirsupHQ/factory-skill"><span class="visually-hidden">GitHub: </span>github.com/AirsupHQ/factory-skill</a> <a class="entry-copy" href="#factory"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Factory</span></a></p>
 </div>
 </li>
+<li class="entry" id="gary-hometown-3d" data-category="3d--technical-visualization" data-facets="Toolkit" data-tags="Python|Blender|Procedural Generation|Reference Reconstruction" data-added="2026-12-26" data-listed="2026-12-26">
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/garycaogan/gary-hometown-3d">Gary Hometown 3D</a></h3>
+<p class="entry-type"><span class="visually-hidden">Type: </span>Blender scenes + Python production scripts</p>
+<p class="entry-added">Added <time datetime="2026-12-26">26 December 2026</time></p>
+</div>
+<div class="entry-body">
+<p class="entry-description">Complete source of a photorealistic 46-second single-take film of a village house, built with code in Blender: scenes, camera, colour grading, sound and cloud rendering. A second part shows how to rebuild a room from a video, using reference points marked by hand to recover the camera, and supplies a finished internet café as Blender and GLB files.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Documentation and code comments are mostly Chinese. The launch scripts are written for macOS and Linux. The café GLB is too heavy for the web without optimisation, and its lights are a separate file. The sound recordings are downloaded separately.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Blender 5.2 LTS and Python 3.10+. The full film needs 16 GB of memory and about 10 GB of video memory.</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Published December 2026 by a single maintainer. MIT for code; CC BY 4.0 for scenes, textures and documentation.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10 with Blender 5.2.6: the café scene opened and rendered, and the camera solver ran on its example data. The GLB crashed a Chrome 159 tab on a laptop.</p>
+<p class="entry-category">Category: 3D &amp; Technical Visualization</p>
+<p class="entry-tags">Tags: Python, Blender, Procedural Generation, Reference Reconstruction</p>
+<p class="entry-links"><a href="https://github.com/garycaogan/gary-hometown-3d"><span class="visually-hidden">GitHub: </span>github.com/garycaogan/gary-hometown-3d</a> <a class="entry-copy" href="#gary-hometown-3d"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Gary Hometown 3D</span></a></p>
+</div>
+</li>
 <li class="entry" id="geolibre" data-category="3d--technical-visualization" data-facets="Skill collection|MCP server|CLI|Application|Library" data-tags="Python|Data Visualization|Maps" data-added="2026-12-08" data-listed="2026-12-08">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/opengeos/GeoLibre">GeoLibre</a></h3>
@@ -8996,6 +9139,23 @@
 <p class="entry-category">Category: 3D &amp; Technical Visualization</p>
 <p class="entry-tags">Tags: TypeScript, WebGPU, CAD</p>
 <p class="entry-links"><a href="https://github.com/LTplus-AG/ifc-lite"><span class="visually-hidden">GitHub: </span>github.com/LTplus-AG/ifc-lite</a> <a class="entry-copy" href="#ifclite"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to IFClite</span></a></p>
+</div>
+</li>
+<li class="entry" id="illustrate" data-category="3d--technical-visualization" data-facets="Skill|Library|Toolkit" data-tags="HTML|Three.js|Animation|Procedural Generation|Explainers" data-added="2026-12-26" data-listed="2026-12-26">
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/boraiks/illustrate">Illustrate</a></h3>
+<p class="entry-type"><span class="visually-hidden">Type: </span>Skill + Python build scripts + Three.js runtime</p>
+<p class="entry-added">Added <time datetime="2026-12-26">26 December 2026</time></p>
+</div>
+<div class="entry-body">
+<p class="entry-description">Makes interactive cutaway pages that explain how one machine or organ works. The agent describes parts and connections as data, not code; the build works out how gears, cranks, belts, cams and springs move each other, checks that parts touch and labels are readable, and writes one offline HTML file with steps, close-ups and a cutaway slider.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> One machine or organ per page. The source check only confirms that a quote is on the cited page, not that it supports the claim. Mirrored cables fixed to moving parts can be drawn on the wrong side. On phones the page only shrinks.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Python 3 without packages; Chrome or Edge for the picture check. Written for Claude Code.</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Published 23 December 2026 by a single maintainer; no releases yet. MIT.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10: a new oil pumpjack was built and shown in Chrome 159 and Firefox 162. Its beam movement matched a separate calculation.</p>
+<p class="entry-category">Category: 3D &amp; Technical Visualization</p>
+<p class="entry-tags">Tags: HTML, Three.js, Animation, Procedural Generation, Explainers</p>
+<p class="entry-links"><a href="https://github.com/boraiks/illustrate"><span class="visually-hidden">GitHub: </span>github.com/boraiks/illustrate</a> <a class="entry-copy" href="#illustrate"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Illustrate</span></a></p>
 </div>
 </li>
 <li class="entry" id="illustration-to-3d-scene" data-category="3d--technical-visualization" data-facets="Skill|Toolkit" data-tags="Python|Three.js|React|Animation|Procedural Generation|Isometric|Reference Reconstruction" data-added="2026-12-04" data-listed="2026-12-04">
@@ -9435,6 +9595,22 @@
 <p class="entry-category">Category: 3D &amp; Technical Visualization</p>
 <p class="entry-tags">Tags: Python, Blender, Procedural Generation, CAD</p>
 <p class="entry-links"><a href="https://github.com/Sandflow-ai/sand3d"><span class="visually-hidden">GitHub: </span>github.com/Sandflow-ai/sand3d</a> <a class="entry-copy" href="#sand3d"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Sand3D</span></a></p>
+</div>
+</li>
+<li class="entry" id="sculta" data-category="3d--technical-visualization" data-facets="Skill|MCP server|CLI" data-tags="Procedural Generation|CAD" data-added="2026-12-26" data-listed="2026-12-26">
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/wrong-nebula/sculta">Sculta</a></h3>
+<p class="entry-type"><span class="visually-hidden">Type: </span>CLI + MCP server + skill</p>
+<p class="entry-added">Added <time datetime="2026-12-26">26 December 2026</time></p>
+</div>
+<div class="entry-body">
+<p class="entry-description">3D modelling engine for coding agents. A short script builds named parts from solids, lofts, shells, bevels and Boolean cuts, and each run reports whether the parts are closed, how they touch and where a bevel or cut did not work as asked. Exports GLB with materials and other mesh formats, and draws previews, sections and dimensioned blueprints.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Previews are technical rather than photorealistic. Speed and size comparisons are the maintainer&#x27;s own.</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Version 0.5.1, 25 December 2026; very active, with several contributors. GPL-3.0: this covers the program and its code, not the models made with it.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10: a moka pot with eight parts exported as a valid GLB with closed parts, and 60 random Boolean models matched <a class="entry-ref" href="#manifold">Manifold</a>&#x27;s volumes.</p>
+<p class="entry-category">Category: 3D &amp; Technical Visualization</p>
+<p class="entry-tags">Tags: Procedural Generation, CAD</p>
+<p class="entry-links"><a href="https://github.com/wrong-nebula/sculta"><span class="visually-hidden">GitHub: </span>github.com/wrong-nebula/sculta</a> <a class="entry-copy" href="#sculta"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Sculta</span></a></p>
 </div>
 </li>
 <li class="entry" id="sketch-to-3d" data-category="3d--technical-visualization" data-facets="Skill|Toolkit" data-tags="JavaScript|Three.js|FFmpeg|Animation|Illustration" data-added="2026-12-07" data-listed="2026-12-07">
@@ -9893,23 +10069,6 @@
 <p class="entry-links"><a href="https://github.com/wieslawsoltes/VortexFX"><span class="visually-hidden">GitHub: </span>github.com/wieslawsoltes/VortexFX</a> <a class="entry-copy" href="#vortex-fx"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Vortex FX</span></a></p>
 </div>
 </li>
-<li class="entry" id="water-shader-lab" data-category="3d--technical-visualization" data-facets="Reference" data-tags="JavaScript|Three.js|WebGL|Shaders|Visual Effects|Explainers" data-added="2026-12-25" data-listed="2026-12-25">
-<div class="entry-heading">
-<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/dxu/water-shader-lab">Water Shader Lab</a></h3>
-<p class="entry-type"><span class="visually-hidden">Type: </span>Interactive Three.js demo + technical reference</p>
-<p class="entry-added">Added <time datetime="2026-12-25">25 December 2026</time></p>
-</div>
-<div class="entry-body">
-<p class="entry-description">A realistic forest pond in the browser that explains how its water is made. A guided breakdown starts with a flat surface and adds eleven effects one at a time, including absorption, reflections, refraction, caustics, foam and spray; each can also be switched on and off by hand. Written in plain JavaScript and GLSL with no build step.</p>
-<p class="entry-note"><span class="entry-note-label">Limits:</span> A worked example to study, not a packaged library. The assets are over 100 MB.</p>
-<p class="entry-note"><span class="entry-note-label">Requires:</span> A browser with WebGL 2 and floating-point render targets.</p>
-<p class="entry-note"><span class="entry-note-label">Status:</span> Published December 2026 by a single maintainer. MIT; the scene uses Poly Haven assets.</p>
-<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10 with integrated graphics: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162.</p>
-<p class="entry-category">Category: 3D &amp; Technical Visualization</p>
-<p class="entry-tags">Tags: JavaScript, Three.js, WebGL, Shaders, Visual Effects, Explainers</p>
-<p class="entry-links"><a href="https://github.com/dxu/water-shader-lab"><span class="visually-hidden">GitHub: </span>github.com/dxu/water-shader-lab</a> <a class="entry-copy" href="#water-shader-lab"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Water Shader Lab</span></a></p>
-</div>
-</li>
 <li class="entry" id="webgpu-inspector" data-category="3d--technical-visualization" data-facets="MCP server|Plugin" data-tags="WebGPU|Performance|Debugging" data-added="2026-12-12" data-listed="2026-12-12">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/brendan-duncan/webgpu_inspector">WebGPU Inspector</a></h3>
@@ -9972,6 +10131,23 @@
 <p class="entry-links"><a href="https://github.com/ericflo/webgpu-virtual-mesh"><span class="visually-hidden">GitHub: </span>github.com/ericflo/webgpu-virtual-mesh</a> <a class="entry-copy" href="#webgpu-virtual-mesh"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to webgpu-virtual-mesh</span></a></p>
 </div>
 </li>
+<li class="entry" id="wobble-fx" data-category="3d--technical-visualization" data-facets="Reference" data-tags="JavaScript|Three.js|WebGL|Shaders|Visual Effects|Explainers" data-added="2026-12-25" data-listed="2026-12-26">
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/dxu/wobble-fx">wobble FX</a></h3>
+<p class="entry-type"><span class="visually-hidden">Type: </span>Interactive Three.js demos + technical reference</p>
+<p class="entry-added">Added <time datetime="2026-12-25">25 December 2026</time></p>
+</div>
+<div class="entry-body">
+<p class="entry-description">Interactive breakdowns of game effects in the browser, one folder per effect. &quot;Realistic water&quot; builds a forest pond from a flat surface in eleven steps, including absorption, reflections, refraction, caustics, foam and spray. &quot;Stylized water&quot; turns the same shader into nine looks, from woodblock print and cel shading to lava and ice, by changing settings only. Written in plain JavaScript and GLSL with no build step.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Worked examples to study, not a packaged library. The assets are close to 100 MB.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> A browser with WebGL 2 and floating-point render targets.</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Published December 2026 by a single maintainer, first as Water Shader Lab. MIT; the scenes use Poly Haven assets.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10 with integrated graphics. Realistic water: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162. Stylized water: four looks checked in Chrome; 16 fps in Firefox.</p>
+<p class="entry-category">Category: 3D &amp; Technical Visualization</p>
+<p class="entry-tags">Tags: JavaScript, Three.js, WebGL, Shaders, Visual Effects, Explainers</p>
+<p class="entry-links"><a href="https://github.com/dxu/wobble-fx"><span class="visually-hidden">GitHub: </span>github.com/dxu/wobble-fx</a> <a class="entry-copy" href="#wobble-fx"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to wobble FX</span></a></p>
+</div>
+</li>
 <li class="entry" id="world-taste" data-category="3d--technical-visualization" data-facets="Skill" data-tags="JavaScript|Three.js|WebGPU|Procedural Generation" data-added="2026-12-21" data-listed="2026-12-21">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/StarKnightt/world-taste">world-taste</a></h3>
@@ -9993,9 +10169,9 @@
 <section class="category" id="design--visual-effects" aria-labelledby="design--visual-effects-title">
 <div class="category-heading">
 <h2 class="category-title" id="design--visual-effects-title">Design &amp; Visual Effects</h2>
-<p class="count"><span class="count-text">73 entries</span> · <a href="design-visual-effects/" aria-label="Open the Design &amp; Visual Effects page">Open page</a></p>
+<p class="count"><span class="count-text">75 entries</span> · <a href="design-visual-effects/" aria-label="Open the Design &amp; Visual Effects page">Open page</a></p>
 <p class="label" id="design--visual-effects-topics">Topics</p>
-<ul class="topics" aria-labelledby="design--visual-effects-topics"><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Animation#design--visual-effects">Animation</a><span class="count">25</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=SVG#design--visual-effects">SVG</a><span class="count">25</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Illustration#design--visual-effects">Illustration</a><span class="count">19</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Visual%20Effects#design--visual-effects">Visual Effects</a><span class="count">17</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Generative%20Art#design--visual-effects">Generative Art</a><span class="count">16</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Procedural%20Generation#design--visual-effects">Procedural Generation</a><span class="count">14</span></li></ul>
+<ul class="topics" aria-labelledby="design--visual-effects-topics"><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Animation#design--visual-effects">Animation</a><span class="count">26</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=SVG#design--visual-effects">SVG</a><span class="count">25</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Illustration#design--visual-effects">Illustration</a><span class="count">19</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Visual%20Effects#design--visual-effects">Visual Effects</a><span class="count">18</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Generative%20Art#design--visual-effects">Generative Art</a><span class="count">16</span></li><li><a class="state-link" href="?category=design--visual-effects&amp;tag=Procedural%20Generation#design--visual-effects">Procedural Generation</a><span class="count">15</span></li></ul>
 </div>
 <ol class="entries">
 <li class="entry" id="32-ui-design-styles" data-category="design--visual-effects" data-facets="Skill|CLI" data-tags="CSS|HTML|Interface Design|Design Systems" data-added="2026-11-27" data-listed="2026-11-29">
@@ -10482,6 +10658,23 @@
 <p class="entry-links"><a href="https://github.com/cobanov/peel"><span class="visually-hidden">GitHub: </span>github.com/cobanov/peel</a> <a class="entry-copy" href="#peel"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Peel</span></a></p>
 </div>
 </li>
+<li class="entry" id="phenomena" data-category="design--visual-effects" data-facets="Library" data-tags="JavaScript|WebGPU|Shaders|Animation|Procedural Generation|Visual Effects|Physics" data-added="2026-12-26" data-listed="2026-12-26">
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/pradeepxkapoor/phenomena">Phenomena</a></h3>
+<p class="entry-type"><span class="visually-hidden">Type: </span>WebGPU effect library</p>
+<p class="entry-added">Added <time datetime="2026-12-26">26 December 2026</time></p>
+</div>
+<div class="entry-body">
+<p class="entry-description">24 visual effects written in plain JavaScript and WebGPU, among them zero-gravity water, soap bubbles, a silk rope, ferrofluid, lava, lightning and a fireball. Most run a real simulation, and each README says which parts are simulated and which are staged. Effects and the shared fluid, cloth, particle and rendering modules can be copied into other projects. Stills and video can be rendered from the command line.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Heavy effects need a good graphics card, up to several gigabytes of video memory and some time to load. The sand and snow module is unfinished.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> A browser with WebGPU, and Node.js.</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Published 22 December 2026 by a single maintainer, without updates since. MIT.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10 with Chrome 159: five effects ran on a laptop, with loading times between 10 and 26 seconds for the three measured.</p>
+<p class="entry-category">Category: Design &amp; Visual Effects</p>
+<p class="entry-tags">Tags: JavaScript, WebGPU, Shaders, Animation, Procedural Generation, Visual Effects, Physics</p>
+<p class="entry-links"><a href="https://github.com/pradeepxkapoor/phenomena"><span class="visually-hidden">GitHub: </span>github.com/pradeepxkapoor/phenomena</a> <a class="entry-copy" href="#phenomena"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Phenomena</span></a></p>
+</div>
+</li>
 <li class="entry" id="photo-kit" data-category="design--visual-effects" data-facets="Skill|Plugin|Application|Toolkit" data-tags="Python|Image Processing|Performance" data-added="2026-12-09" data-listed="2026-12-09">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/R3app3r/photo-kit">photo-kit</a></h3>
@@ -10737,6 +10930,22 @@
 <p class="entry-category">Category: Design &amp; Visual Effects</p>
 <p class="entry-tags">Tags: Generative Art</p>
 <p class="entry-links"><a href="https://github.com/piccoripico/sakushi-lab"><span class="visually-hidden">GitHub: </span>github.com/piccoripico/sakushi-lab</a> <a class="entry-copy" href="#sakushi-lab"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Sakushi Lab</span></a></p>
+</div>
+</li>
+<li class="entry" id="say-sans" data-category="design--visual-effects" data-facets="Toolkit" data-tags="Typography" data-added="2026-12-26" data-listed="2026-12-26">
+<div class="entry-heading">
+<h3 class="entry-title"><a class="entry-title-link" href="https://github.com/adammiribyan/saysans">Say Sans</a></h3>
+<p class="entry-type"><span class="visually-hidden">Type: </span>Colour font + Python build scripts</p>
+<p class="entry-added">Added <time datetime="2026-12-26">26 December 2026</time></p>
+</div>
+<div class="entry-body">
+<p class="entry-description">A font that shows how English words are pronounced while you read. Small red hints above the letters give the sound, silent letters turn grey and the stressed part is bold. It works through ordinary font rules, without JavaScript, and a setting controls how many hints appear.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> General American pronunciation only. Words with two pronunciations often stay without a hint. Needs a line height of about 1.8 and an application that supports colour fonts.</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Early version, published 25 December 2026 by a single maintainer. OFL-1.1 for the font, Apache-2.0 for the code.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10: displayed correctly in Chrome 159 and Firefox 162.</p>
+<p class="entry-category">Category: Design &amp; Visual Effects</p>
+<p class="entry-tags">Tags: Typography</p>
+<p class="entry-links"><a href="https://github.com/adammiribyan/saysans"><span class="visually-hidden">GitHub: </span>github.com/adammiribyan/saysans</a> <a class="entry-copy" href="#say-sans"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to Say Sans</span></a></p>
 </div>
 </li>
 <li class="entry" id="scanimation-studio" data-category="design--visual-effects" data-facets="Application" data-tags="Animation" data-added="2026-11-21" data-listed="2026-11-29">
@@ -13070,7 +13279,7 @@
 <div class="entry-body">
 <p class="entry-description">Creates and edits 2.5D isometric and top-down SVG architecture diagrams from D2, YAML or JSON, with a local browser editor, layout diagnostics and conservative repair. Saved projects keep layout state beside the source, so later agent or manual revisions can reuse earlier positions.</p>
 <p class="entry-note"><span class="entry-note-label">Limits:</span> A lock holds a node&#x27;s position within its parent, not on screen, and coordinates written in the source override it. Unlocked nodes can move when a change needs room. Crowded insertions and connector routes can still need review.</p>
-<p class="entry-note"><span class="entry-note-label">Requires:</span> Native builds for Windows, macOS and Linux; PNG export needs an external rasterizer. The optional node-appearance generator downloads the GPL-3.0 Sculta (formerly Forma) WebAssembly program.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> Native builds for Windows, macOS and Linux; PNG export needs an external rasterizer. The optional node-appearance generator downloads the GPL-3.0 <a class="entry-ref" href="#sculta">Sculta</a> (formerly Forma) WebAssembly program.</p>
 <p class="entry-note"><span class="entry-note-label">Status:</span> Most commits are co-authored by Claude. Apache-2.0.</p>
 <p class="entry-category">Category: Research, Learning &amp; Communication</p>
 <p class="entry-tags">Tags: SVG, Isometric, Diagrams</p>

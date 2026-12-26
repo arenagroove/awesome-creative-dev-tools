@@ -2,7 +2,7 @@
 
 > 61 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 462 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 469 resources, updated 2026-12-26. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -265,18 +265,20 @@ Categorized FFmpeg command examples and explanations for media processing and au
 
 ## FFmpeg Skill
 
-- Type: Skill + MCP server
+- Type: Skill + CLI + MCP server
 - GitHub: https://github.com/kajisho5/ffmpeg-skill
 - Tags: FFmpeg
 - Added: 2026-11-20
 
-Local, agent-operated video processing toolkit with 41 FFmpeg tools written in standard-library Python for cutting, joining, silence removal, reframing, captions, audio clean-up and loudness, multicam sync, platform exports and delivery checks. Each tool has a machine-readable JSON contract and a dry run that prints the FFmpeg command; also exposes an MCP server.
+Local video and audio editing for agents, in one program without Python. A single `edit` command takes any number of changes (cuts, joining, reframing, titles, captions, music, loudness, size limits) and makes them in one encode, then measures the finished file. `make short` turns a talk into a vertical clip, `review` opens a browser editor, and 41 single-purpose tools remain for detailed work. Every command has a dry run and JSON output, and an MCP server offers four tools.
 
-**Requires:** FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message. Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately.
+**Limits:** Version 5 removed the Python scripts and refuses several options of version 4, naming the replacement. Its speed and quality benchmarks are the maintainer's own.
 
-**Status:** Very active: about 490 commits between the 20 November 2026 listing and v4.40.40 on 19 December 2026. MIT.
+**Requires:** FFmpeg 6.1+. Ready-made programs for Windows and Linux on x64, Linux on ARM and macOS; not for Windows on ARM. Captions from speech need a separate model download (250 MB).
 
-**Tested:** December 2026 on Windows 10 with FFmpeg 5.0: `doctor` warned that the build is outside the tested range, and the probe refused it with upgrade commands for Windows.
+**Status:** Very active; version 5.1.0, 25 December 2026. Rewritten in Rust for version 5. MIT.
+
+**Tested:** December 2026 on Windows 10 with FFmpeg 9.1: a cut, vertical reframe, title, fades and loudness change in one command, confirmed with ffprobe. FFmpeg 5.0 was refused with upgrade instructions. Speech was not tested.
 
 ## Film Director
 

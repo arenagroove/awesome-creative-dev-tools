@@ -2,6 +2,11 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 26 December 2026
+
+- 7 new resources, now 469 in 11 categories: Ajian Motion, Gary Hometown 3D, Illustrate, Phenomena, Posy, Say Sans and Sculta. 449 resources carry tags (1,506 in all, from 51).
+- FFmpeg Skill is updated for version 5, which replaces its Python scripts with one program and no longer needs Python. Water Shader Lab is now wobble FX, after its project was renamed and gained a second lab, Stylized water.
+
 ## 25 December 2026
 
 - 6 new resources, now 457 in 11 categories: Code Animation, MicroLighter, Nemo Kit, Peel, tinyjs and Water Shader Lab. 437 resources carry tags (1,466 in all, from 51).

@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 462,
+    "resources": 469,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -47,7 +47,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 45
+      "count": 46
     },
     {
       "id": "browser-inspection--automation",
@@ -57,12 +57,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 97
+      "count": 101
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 73
+      "count": 75
     },
     {
       "id": "software-development--code-quality",
@@ -654,20 +654,21 @@
       "kind": "resource",
       "category": "Video & Motion Production",
       "category_id": "video--motion-production",
-      "type": "Skill + MCP server",
+      "type": "Skill + CLI + MCP server",
       "facets": [
         "Skill",
-        "MCP server"
+        "MCP server",
+        "CLI"
       ],
       "tags": [
         "FFmpeg"
       ],
-      "description": "Local, agent-operated video processing toolkit with 41 FFmpeg tools written in standard-library Python for cutting, joining, silence removal, reframing, captions, audio clean-up and loudness, multicam sync, platform exports and delivery checks. Each tool has a machine-readable JSON contract and a dry run that prints the FFmpeg command; also exposes an MCP server.",
+      "description": "Local video and audio editing for agents, in one program without Python. A single `edit` command takes any number of changes (cuts, joining, reframing, titles, captions, music, loudness, size limits) and makes them in one encode, then measures the finished file. `make short` turns a talk into a vertical clip, `review` opens a browser editor, and 41 single-purpose tools remain for detailed work. Every command has a dry run and JSON output, and an MCP server offers four tools.",
       "warning": null,
-      "limits": null,
-      "requires": "FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message. Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately.",
-      "status": "Very active: about 490 commits between the 20 November 2026 listing and v4.40.40 on 19 December 2026. MIT.",
-      "tested": "December 2026 on Windows 10 with FFmpeg 5.0: `doctor` warned that the build is outside the tested range, and the probe refused it with upgrade commands for Windows.",
+      "limits": "Version 5 removed the Python scripts and refuses several options of version 4, naming the replacement. Its speed and quality benchmarks are the maintainer's own.",
+      "requires": "FFmpeg 6.1+. Ready-made programs for Windows and Linux on x64, Linux on ARM and macOS; not for Windows on ARM. Captions from speech need a separate model download (250 MB).",
+      "status": "Very active; version 5.1.0, 25 December 2026. Rewritten in Rust for version 5. MIT.",
+      "tested": "December 2026 on Windows 10 with FFmpeg 9.1: a cut, vertical reframe, title, fades and loudness change in one command, confirmed with ffprobe. FFmpeg 5.0 was refused with upgrade instructions. Speech was not tested.",
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ffmpeg-skill"
@@ -2987,6 +2988,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#portalgl"
     },
     {
+      "id": "posy",
+      "name": "Posy",
+      "url": "https://github.com/Ron81/posy",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "TypeScript library + protocol specification",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Animation"
+      ],
+      "description": "Sends the live pose of a humanoid character over a network in very small packets: 115 bytes for an upper body with fingers and face. Every packet stands alone, so a lost one never damages the next. The example receiver smooths playback, continues the movement through short gaps and blends back in.",
+      "warning": null,
+      "limits": "Transport only: no motion capture, animation or retargeting. The npm package only packs and unpacks; the smoothing receiver is example code to copy. Fast movement jumps visibly on poor connections.",
+      "requires": "Characters mapped to the VRM humanoid bones, and your own WebRTC or WebSocket connection.",
+      "status": "Version 1.5.0, November 2026, by a single maintainer. Apache-2.0.",
+      "tested": "December 2026 on Windows 10 with Node.js 24: all 73 tests passed and two motions were sent through simulated loss. Smooth at 1 % loss with 25 ms jitter; visible jumps in a run at 6 % with 90 ms.",
+      "added": "2026-12-26",
+      "listed": "2026-12-26",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#posy"
+    },
+    {
       "id": "rea-games",
       "name": "REA Games",
       "url": "https://github.com/erkamyaman/rea-games",
@@ -3984,6 +4010,33 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#agentcad"
     },
     {
+      "id": "ajian-motion",
+      "name": "Ajian Motion",
+      "url": "https://github.com/Ajian-Motion/ajian-motion",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Python motion engine + browser viewer",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Animation",
+        "Procedural Generation"
+      ],
+      "description": "Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance.",
+      "warning": null,
+      "limits": "15 of the 18 catalogue motions are stored tracks. The checker does not judge whether a movement looks natural. The AC02 preview character is non-commercial and may not be modified or redistributed.",
+      "requires": "Python 3.10 or 3.11, NumPy and SciPy; Node.js for pose reconstruction.",
+      "status": "Version 6.3.1, published December 2026 by a single maintainer. MIT for the engine, motion data and skeleton.",
+      "tested": "December 2026 on Windows 10: four new motions were exported as BVH and moved to another character. Walking and running transferred well; a composed reach looked awkward.",
+      "added": "2026-12-26",
+      "listed": "2026-12-26",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ajian-motion"
+    },
+    {
       "id": "anatomy",
       "name": "Anatomy",
       "url": "https://github.com/wheresryan22/anatomy",
@@ -4612,6 +4665,33 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#factory"
     },
     {
+      "id": "gary-hometown-3d",
+      "name": "Gary Hometown 3D",
+      "url": "https://github.com/garycaogan/gary-hometown-3d",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Blender scenes + Python production scripts",
+      "facets": [
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Blender",
+        "Procedural Generation",
+        "Reference Reconstruction"
+      ],
+      "description": "Complete source of a photorealistic 46-second single-take film of a village house, built with code in Blender: scenes, camera, colour grading, sound and cloud rendering. A second part shows how to rebuild a room from a video, using reference points marked by hand to recover the camera, and supplies a finished internet café as Blender and GLB files.",
+      "warning": null,
+      "limits": "Documentation and code comments are mostly Chinese. The launch scripts are written for macOS and Linux. The café GLB is too heavy for the web without optimisation, and its lights are a separate file. The sound recordings are downloaded separately.",
+      "requires": "Blender 5.2 LTS and Python 3.10+. The full film needs 16 GB of memory and about 10 GB of video memory.",
+      "status": "Published December 2026 by a single maintainer. MIT for code; CC BY 4.0 for scenes, textures and documentation.",
+      "tested": "December 2026 on Windows 10 with Blender 5.2.6: the café scene opened and rendered, and the camera solver ran on its example data. The GLB crashed a Chrome 159 tab on a laptop.",
+      "added": "2026-12-26",
+      "listed": "2026-12-26",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#gary-hometown-3d"
+    },
+    {
       "id": "geolibre",
       "name": "GeoLibre",
       "url": "https://github.com/opengeos/GeoLibre",
@@ -4815,6 +4895,36 @@
       "added": "2026-12-10",
       "listed": "2026-12-10",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ifclite"
+    },
+    {
+      "id": "illustrate",
+      "name": "Illustrate",
+      "url": "https://github.com/boraiks/illustrate",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Python build scripts + Three.js runtime",
+      "facets": [
+        "Skill",
+        "Library",
+        "Toolkit"
+      ],
+      "tags": [
+        "HTML",
+        "Three.js",
+        "Animation",
+        "Procedural Generation",
+        "Explainers"
+      ],
+      "description": "Makes interactive cutaway pages that explain how one machine or organ works. The agent describes parts and connections as data, not code; the build works out how gears, cranks, belts, cams and springs move each other, checks that parts touch and labels are readable, and writes one offline HTML file with steps, close-ups and a cutaway slider.",
+      "warning": null,
+      "limits": "One machine or organ per page. The source check only confirms that a quote is on the cited page, not that it supports the claim. Mirrored cables fixed to moving parts can be drawn on the wrong side. On phones the page only shrinks.",
+      "requires": "Python 3 without packages; Chrome or Edge for the picture check. Written for Claude Code.",
+      "status": "Published 23 December 2026 by a single maintainer; no releases yet. MIT.",
+      "tested": "December 2026 on Windows 10: a new oil pumpjack was built and shown in Chrome 159 and Firefox 162. Its beam movement matched a separate calculation.",
+      "added": "2026-12-26",
+      "listed": "2026-12-26",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#illustrate"
     },
     {
       "id": "illustration-to-3d-scene",
@@ -5626,6 +5736,33 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sand3d"
+    },
+    {
+      "id": "sculta",
+      "name": "Sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "CLI + MCP server + skill",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI"
+      ],
+      "tags": [
+        "Procedural Generation",
+        "CAD"
+      ],
+      "description": "3D modelling engine for coding agents. A short script builds named parts from solids, lofts, shells, bevels and Boolean cuts, and each run reports whether the parts are closed, how they touch and where a bevel or cut did not work as asked. Exports GLB with materials and other mesh formats, and draws previews, sections and dimensioned blueprints.",
+      "warning": null,
+      "limits": "Previews are technical rather than photorealistic. Speed and size comparisons are the maintainer's own.",
+      "requires": null,
+      "status": "Version 0.5.1, 25 December 2026; very active, with several contributors. GPL-3.0: this covers the program and its code, not the models made with it.",
+      "tested": "December 2026 on Windows 10: a moka pot with eight parts exported as a valid GLB with closed parts, and 60 random Boolean models matched Manifold's volumes.",
+      "added": "2026-12-26",
+      "listed": "2026-12-26",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sculta"
     },
     {
       "id": "sketch-to-3d",
@@ -6469,35 +6606,6 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vortex-fx"
     },
     {
-      "id": "water-shader-lab",
-      "name": "Water Shader Lab",
-      "url": "https://github.com/dxu/water-shader-lab",
-      "kind": "resource",
-      "category": "3D & Technical Visualization",
-      "category_id": "3d--technical-visualization",
-      "type": "Interactive Three.js demo + technical reference",
-      "facets": [
-        "Reference"
-      ],
-      "tags": [
-        "JavaScript",
-        "Three.js",
-        "WebGL",
-        "Shaders",
-        "Visual Effects",
-        "Explainers"
-      ],
-      "description": "A realistic forest pond in the browser that explains how its water is made. A guided breakdown starts with a flat surface and adds eleven effects one at a time, including absorption, reflections, refraction, caustics, foam and spray; each can also be switched on and off by hand. Written in plain JavaScript and GLSL with no build step.",
-      "warning": null,
-      "limits": "A worked example to study, not a packaged library. The assets are over 100 MB.",
-      "requires": "A browser with WebGL 2 and floating-point render targets.",
-      "status": "Published December 2026 by a single maintainer. MIT; the scene uses Poly Haven assets.",
-      "tested": "December 2026 on Windows 10 with integrated graphics: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162.",
-      "added": "2026-12-25",
-      "listed": "2026-12-25",
-      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#water-shader-lab"
-    },
-    {
       "id": "webgpu-inspector",
       "name": "WebGPU Inspector",
       "url": "https://github.com/brendan-duncan/webgpu_inspector",
@@ -6604,6 +6712,35 @@
       "added": "2026-12-08",
       "listed": "2026-12-08",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#webgpu-virtual-mesh"
+    },
+    {
+      "id": "wobble-fx",
+      "name": "wobble FX",
+      "url": "https://github.com/dxu/wobble-fx",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Interactive Three.js demos + technical reference",
+      "facets": [
+        "Reference"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGL",
+        "Shaders",
+        "Visual Effects",
+        "Explainers"
+      ],
+      "description": "Interactive breakdowns of game effects in the browser, one folder per effect. \"Realistic water\" builds a forest pond from a flat surface in eleven steps, including absorption, reflections, refraction, caustics, foam and spray. \"Stylized water\" turns the same shader into nine looks, from woodblock print and cel shading to lava and ice, by changing settings only. Written in plain JavaScript and GLSL with no build step.",
+      "warning": null,
+      "limits": "Worked examples to study, not a packaged library. The assets are close to 100 MB.",
+      "requires": "A browser with WebGL 2 and floating-point render targets.",
+      "status": "Published December 2026 by a single maintainer, first as Water Shader Lab. MIT; the scenes use Poly Haven assets.",
+      "tested": "December 2026 on Windows 10 with integrated graphics. Realistic water: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162. Stylized water: four looks checked in Chrome; 16 fps in Firefox.",
+      "added": "2026-12-25",
+      "listed": "2026-12-26",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wobble-fx"
     },
     {
       "id": "world-taste",
@@ -7550,6 +7687,36 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#peel"
     },
     {
+      "id": "phenomena",
+      "name": "Phenomena",
+      "url": "https://github.com/pradeepxkapoor/phenomena",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "WebGPU effect library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "WebGPU",
+        "Shaders",
+        "Animation",
+        "Procedural Generation",
+        "Visual Effects",
+        "Physics"
+      ],
+      "description": "24 visual effects written in plain JavaScript and WebGPU, among them zero-gravity water, soap bubbles, a silk rope, ferrofluid, lava, lightning and a fireball. Most run a real simulation, and each README says which parts are simulated and which are staged. Effects and the shared fluid, cloth, particle and rendering modules can be copied into other projects. Stills and video can be rendered from the command line.",
+      "warning": null,
+      "limits": "Heavy effects need a good graphics card, up to several gigabytes of video memory and some time to load. The sand and snow module is unfinished.",
+      "requires": "A browser with WebGPU, and Node.js.",
+      "status": "Published 22 December 2026 by a single maintainer, without updates since. MIT.",
+      "tested": "December 2026 on Windows 10 with Chrome 159: five effects ran on a laptop, with loading times between 10 and 26 seconds for the three measured.",
+      "added": "2026-12-26",
+      "listed": "2026-12-26",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#phenomena"
+    },
+    {
       "id": "photo-kit",
       "name": "photo-kit",
       "url": "https://github.com/R3app3r/photo-kit",
@@ -8016,6 +8183,30 @@
       "added": "2026-11-21",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sakushi-lab"
+    },
+    {
+      "id": "say-sans",
+      "name": "Say Sans",
+      "url": "https://github.com/adammiribyan/saysans",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Colour font + Python build scripts",
+      "facets": [
+        "Toolkit"
+      ],
+      "tags": [
+        "Typography"
+      ],
+      "description": "A font that shows how English words are pronounced while you read. Small red hints above the letters give the sound, silent letters turn grey and the stressed part is bold. It works through ordinary font rules, without JavaScript, and a setting controls how many hints appear.",
+      "warning": null,
+      "limits": "General American pronunciation only. Words with two pronunciations often stay without a hint. Needs a line height of about 1.8 and an application that supports colour fonts.",
+      "requires": null,
+      "status": "Early version, published 25 December 2026 by a single maintainer. OFL-1.1 for the font, Apache-2.0 for the code.",
+      "tested": "December 2026 on Windows 10: displayed correctly in Chrome 159 and Firefox 162.",
+      "added": "2026-12-26",
+      "listed": "2026-12-26",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#say-sans"
     },
     {
       "id": "scanimation-studio",

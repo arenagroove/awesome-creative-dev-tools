@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 97 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Anatomy, AnyMachine, Arachne, ArchLang and more.
+> 101 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 462 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 469 resources, updated 2026-12-26. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -27,6 +27,23 @@ Local parametric CAD workflow using Python and build123d, with editable modeling
 **Limits:** Geometric validation does not establish structural strength or manufacturability. Published effectiveness results are limited to specific model and release configurations.
 
 **Requires:** Python 3.12 recommended.
+
+## Ajian Motion
+
+- Type: Skill + Python motion engine + browser viewer
+- GitHub: https://github.com/Ajian-Motion/ajian-motion
+- Tags: Python, Animation, Procedural Generation
+- Added: 2026-12-26
+
+Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance.
+
+**Limits:** 15 of the 18 catalogue motions are stored tracks. The checker does not judge whether a movement looks natural. The AC02 preview character is non-commercial and may not be modified or redistributed.
+
+**Requires:** Python 3.10 or 3.11, NumPy and SciPy; Node.js for pose reconstruction.
+
+**Status:** Version 6.3.1, published December 2026 by a single maintainer. MIT for the engine, motion data and skeleton.
+
+**Tested:** December 2026 on Windows 10: four new motions were exported as BVH and moved to another character. Walking and running transferred well; a composed reach looked awkward.
 
 ## Anatomy
 
@@ -347,6 +364,23 @@ Turns a short description of a production line into one offline HTML page: a til
 
 **Tested:** December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: three lines with known answers came within 1% of the expected output, and the same seed gave identical results. Across 30 seeds one example ranged from 1,915 to 2,097 units a day.
 
+## Gary Hometown 3D
+
+- Type: Blender scenes + Python production scripts
+- GitHub: https://github.com/garycaogan/gary-hometown-3d
+- Tags: Python, Blender, Procedural Generation, Reference Reconstruction
+- Added: 2026-12-26
+
+Complete source of a photorealistic 46-second single-take film of a village house, built with code in Blender: scenes, camera, colour grading, sound and cloud rendering. A second part shows how to rebuild a room from a video, using reference points marked by hand to recover the camera, and supplies a finished internet café as Blender and GLB files.
+
+**Limits:** Documentation and code comments are mostly Chinese. The launch scripts are written for macOS and Linux. The café GLB is too heavy for the web without optimisation, and its lights are a separate file. The sound recordings are downloaded separately.
+
+**Requires:** Blender 5.2 LTS and Python 3.10+. The full film needs 16 GB of memory and about 10 GB of video memory.
+
+**Status:** Published December 2026 by a single maintainer. MIT for code; CC BY 4.0 for scenes, textures and documentation.
+
+**Tested:** December 2026 on Windows 10 with Blender 5.2.6: the café scene opened and rendered, and the camera solver ran on its example data. The GLB crashed a Chrome 159 tab on a laptop.
+
 ## GeoLibre
 
 - Type: Application + Python library + CLI + MCP server + skills
@@ -443,6 +477,23 @@ Toolkit and browser viewer for IFC building models (IFC2X3, IFC4, IFC4X3 and IFC
 **Requires:** The CLI and MCP server run the same functions in Node.js 20+. The built-in viewer requires WebGPU with no WebGL fallback; Three.js and Babylon.js examples render the extracted meshes instead. Processing runs locally without an account; cloud-storage connectors and the optional AI assistant need vendor accounts or API keys.
 
 **Status:** Fast-moving, with frequent breaking major releases. MPL-2.0.
+
+## Illustrate
+
+- Type: Skill + Python build scripts + Three.js runtime
+- GitHub: https://github.com/boraiks/illustrate
+- Tags: HTML, Three.js, Animation, Procedural Generation, Explainers
+- Added: 2026-12-26
+
+Makes interactive cutaway pages that explain how one machine or organ works. The agent describes parts and connections as data, not code; the build works out how gears, cranks, belts, cams and springs move each other, checks that parts touch and labels are readable, and writes one offline HTML file with steps, close-ups and a cutaway slider.
+
+**Limits:** One machine or organ per page. The source check only confirms that a quote is on the cited page, not that it supports the claim. Mirrored cables fixed to moving parts can be drawn on the wrong side. On phones the page only shrinks.
+
+**Requires:** Python 3 without packages; Chrome or Edge for the picture check. Written for Claude Code.
+
+**Status:** Published 23 December 2026 by a single maintainer; no releases yet. MIT.
+
+**Tested:** December 2026 on Windows 10: a new oil pumpjack was built and shown in Chrome 159 and Firefox 162. Its beam movement matched a separate calculation.
 
 ## Illustration to 3D Scene
 
@@ -829,6 +880,21 @@ Blender-based parametric modeling library for geometry, materials, articulated a
 **Limits:** Articulation does not establish physical accuracy.
 
 **Requires:** Python 3.13 with bpy 5.2 LTS or Python 3.11 with bpy 4.5 LTS (bpy has no Python 3.12 wheel).
+
+## Sculta
+
+- Type: CLI + MCP server + skill
+- GitHub: https://github.com/wrong-nebula/sculta
+- Tags: Procedural Generation, CAD
+- Added: 2026-12-26
+
+3D modelling engine for coding agents. A short script builds named parts from solids, lofts, shells, bevels and Boolean cuts, and each run reports whether the parts are closed, how they touch and where a bevel or cut did not work as asked. Exports GLB with materials and other mesh formats, and draws previews, sections and dimensioned blueprints.
+
+**Limits:** Previews are technical rather than photorealistic. Speed and size comparisons are the maintainer's own.
+
+**Status:** Version 0.5.1, 25 December 2026; very active, with several contributors. GPL-3.0: this covers the program and its code, not the models made with it.
+
+**Tested:** December 2026 on Windows 10: a moka pot with eight parts exported as a valid GLB with closed parts, and 60 random Boolean models matched Manifold's volumes.
 
 ## Sketch-to-3D
 
@@ -1232,23 +1298,6 @@ Houdini-inspired procedural modelling editor implemented in native HTML, CSS, an
 
 **Status:** The repository has no licence file.
 
-## Water Shader Lab
-
-- Type: Interactive Three.js demo + technical reference
-- GitHub: https://github.com/dxu/water-shader-lab
-- Tags: JavaScript, Three.js, WebGL, Shaders, Visual Effects, Explainers
-- Added: 2026-12-25
-
-A realistic forest pond in the browser that explains how its water is made. A guided breakdown starts with a flat surface and adds eleven effects one at a time, including absorption, reflections, refraction, caustics, foam and spray; each can also be switched on and off by hand. Written in plain JavaScript and GLSL with no build step.
-
-**Limits:** A worked example to study, not a packaged library. The assets are over 100 MB.
-
-**Requires:** A browser with WebGL 2 and floating-point render targets.
-
-**Status:** Published December 2026 by a single maintainer. MIT; the scene uses Poly Haven assets.
-
-**Tested:** December 2026 on Windows 10 with integrated graphics: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162.
-
 ## WebGPU Inspector
 
 - Type: Browser extension + MCP server + Claude Code plugin
@@ -1304,6 +1353,23 @@ Experimental WebGPU engine that streams very detailed meshes from static hosting
 **Requires:** Preprocessing needs g++ with C++20 and OpenMP, Node.js 20+ and Python 3 with Pillow AVIF support; build scripts assume a POSIX shell, custom meshes are imported as OBJ, and the host must support Range requests.
 
 **Status:** First published December 2026 by a single maintainer.
+
+## wobble FX
+
+- Type: Interactive Three.js demos + technical reference
+- GitHub: https://github.com/dxu/wobble-fx
+- Tags: JavaScript, Three.js, WebGL, Shaders, Visual Effects, Explainers
+- Added: 2026-12-25
+
+Interactive breakdowns of game effects in the browser, one folder per effect. "Realistic water" builds a forest pond from a flat surface in eleven steps, including absorption, reflections, refraction, caustics, foam and spray. "Stylized water" turns the same shader into nine looks, from woodblock print and cel shading to lava and ice, by changing settings only. Written in plain JavaScript and GLSL with no build step.
+
+**Limits:** Worked examples to study, not a packaged library. The assets are close to 100 MB.
+
+**Requires:** A browser with WebGL 2 and floating-point render targets.
+
+**Status:** Published December 2026 by a single maintainer, first as Water Shader Lab. MIT; the scenes use Poly Haven assets.
+
+**Tested:** December 2026 on Windows 10 with integrated graphics. Realistic water: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162. Stylized water: four looks checked in Chrome; 16 fps in Firefox.
 
 ## world-taste
 

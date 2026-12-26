@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 73 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 75 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 462 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 469 resources, updated 2026-12-26. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -414,6 +414,23 @@ Cuts flat, repeating textures out of ordinary photos. It corrects the perspectiv
 
 **Tested:** December 2026 on Windows 10 with Chrome 159: a patch of the sample brick wall was cut, stitched and given a normal map. Export was not tested.
 
+## Phenomena
+
+- Type: WebGPU effect library
+- GitHub: https://github.com/pradeepxkapoor/phenomena
+- Tags: JavaScript, WebGPU, Shaders, Animation, Procedural Generation, Visual Effects, Physics
+- Added: 2026-12-26
+
+24 visual effects written in plain JavaScript and WebGPU, among them zero-gravity water, soap bubbles, a silk rope, ferrofluid, lava, lightning and a fireball. Most run a real simulation, and each README says which parts are simulated and which are staged. Effects and the shared fluid, cloth, particle and rendering modules can be copied into other projects. Stills and video can be rendered from the command line.
+
+**Limits:** Heavy effects need a good graphics card, up to several gigabytes of video memory and some time to load. The sand and snow module is unfinished.
+
+**Requires:** A browser with WebGPU, and Node.js.
+
+**Status:** Published 22 December 2026 by a single maintainer, without updates since. MIT.
+
+**Tested:** December 2026 on Windows 10 with Chrome 159: five effects ran on a laptop, with loading times between 10 and 26 seconds for the three measured.
+
 ## photo-kit
 
 - Type: Skill + Claude plugin + Python image-processing toolkit + browser application
@@ -639,6 +656,21 @@ Deterministic raster-to-vector conversion of PNG, JPEG, WebP, BMP, and GIF image
 - Added: 2026-11-21
 
 Interactive optical-illusion playground with adjustable parameters and PNG, SVG, WebM, and shareable-URL exports.
+
+## Say Sans
+
+- Type: Colour font + Python build scripts
+- GitHub: https://github.com/adammiribyan/saysans
+- Tags: Typography
+- Added: 2026-12-26
+
+A font that shows how English words are pronounced while you read. Small red hints above the letters give the sound, silent letters turn grey and the stressed part is bold. It works through ordinary font rules, without JavaScript, and a setting controls how many hints appear.
+
+**Limits:** General American pronunciation only. Words with two pronunciations often stay without a hint. Needs a line height of about 1.8 and an application that supports colour fonts.
+
+**Status:** Early version, published 25 December 2026 by a single maintainer. OFL-1.1 for the font, Apache-2.0 for the code.
+
+**Tested:** December 2026 on Windows 10: displayed correctly in Chrome 159 and Firefox 162.
 
 ## Scanimation Studio
 

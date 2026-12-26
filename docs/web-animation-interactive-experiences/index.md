@@ -1,8 +1,8 @@
 # Web Animation & Interactive Experiences
 
-> 45 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
+> 46 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 462 resources, updated 2026-12-25. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 469 resources, updated 2026-12-26. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -404,6 +404,23 @@ Keeps Three.js content aligned with elements in an ordinary HTML layout as the p
 **Requires:** Three.js r184+ as a peer for the Three.js integration.
 
 **Status:** Six npm releases since 30 September 2026 (0.2.1, 7 December), from JOYCO Studio. ISC; it bundles JOYCO's Metri measurement library (ISC).
+
+## Posy
+
+- Type: TypeScript library + protocol specification
+- GitHub: https://github.com/Ron81/posy
+- Tags: TypeScript, Animation
+- Added: 2026-12-26
+
+Sends the live pose of a humanoid character over a network in very small packets: 115 bytes for an upper body with fingers and face. Every packet stands alone, so a lost one never damages the next. The example receiver smooths playback, continues the movement through short gaps and blends back in.
+
+**Limits:** Transport only: no motion capture, animation or retargeting. The npm package only packs and unpacks; the smoothing receiver is example code to copy. Fast movement jumps visibly on poor connections.
+
+**Requires:** Characters mapped to the VRM humanoid bones, and your own WebRTC or WebSocket connection.
+
+**Status:** Version 1.5.0, November 2026, by a single maintainer. Apache-2.0.
+
+**Tested:** December 2026 on Windows 10 with Node.js 24: all 73 tests passed and two motions were sent through simulated loss. Smooth at 1 % loss with 25 ms jitter; visible jumps in a run at 6 % with 90 ms.
 
 ## REA Games
 

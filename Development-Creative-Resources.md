@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement."
-updated: "2026-12-25"
+updated: "2026-12-26"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 25 December 2026
+**Last updated:** 26 December 2026
 
 ## Contents
 
@@ -218,11 +218,12 @@ Tags: FFmpeg
 Added: 2026-12-04  
 GitHub: <https://github.com/rendi-api/ffmpeg-cheatsheet>
 
-**FFmpeg Skill** · `Skill + MCP server`  
-Local, agent-operated video processing toolkit with 41 FFmpeg tools written in standard-library Python for cutting, joining, silence removal, reframing, captions, audio clean-up and loudness, multicam sync, platform exports and delivery checks. Each tool has a machine-readable JSON contract and a dry run that prints the FFmpeg command; also exposes an MCP server.  
-Requires: FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message. Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately.  
-Status: Very active: about 490 commits between the 20 November 2026 listing and v4.40.40 on 19 December 2026. MIT.  
-Tested: December 2026 on Windows 10 with FFmpeg 5.0: `doctor` warned that the build is outside the tested range, and the probe refused it with upgrade commands for Windows.  
+**FFmpeg Skill** · `Skill + CLI + MCP server`  
+Local video and audio editing for agents, in one program without Python. A single `edit` command takes any number of changes (cuts, joining, reframing, titles, captions, music, loudness, size limits) and makes them in one encode, then measures the finished file. `make short` turns a talk into a vertical clip, `review` opens a browser editor, and 41 single-purpose tools remain for detailed work. Every command has a dry run and JSON output, and an MCP server offers four tools.  
+Limits: Version 5 removed the Python scripts and refuses several options of version 4, naming the replacement. Its speed and quality benchmarks are the maintainer's own.  
+Requires: FFmpeg 6.1+. Ready-made programs for Windows and Linux on x64, Linux on ARM and macOS; not for Windows on ARM. Captions from speech need a separate model download (250 MB).  
+Status: Very active; version 5.1.0, 25 December 2026. Rewritten in Rust for version 5. MIT.  
+Tested: December 2026 on Windows 10 with FFmpeg 9.1: a cut, vertical reframe, title, fades and loudness change in one command, confirmed with ffprobe. FFmpeg 5.0 was refused with upgrade instructions. Speech was not tested.  
 Tags: FFmpeg  
 Added: 2026-11-20  
 GitHub: <https://github.com/kajisho5/ffmpeg-skill>
@@ -886,6 +887,16 @@ Tags: TypeScript, Three.js, WebGL, WebGPU
 Added: 2026-12-15  
 GitHub: <https://github.com/joyco-studio/portalgl>
 
+**Posy** · `TypeScript library + protocol specification`  
+Sends the live pose of a humanoid character over a network in very small packets: 115 bytes for an upper body with fingers and face. Every packet stands alone, so a lost one never damages the next. The example receiver smooths playback, continues the movement through short gaps and blends back in.  
+Limits: Transport only: no motion capture, animation or retargeting. The npm package only packs and unpacks; the smoothing receiver is example code to copy. Fast movement jumps visibly on poor connections.  
+Requires: Characters mapped to the VRM humanoid bones, and your own WebRTC or WebSocket connection.  
+Status: Version 1.5.0, November 2026, by a single maintainer. Apache-2.0.  
+Tested: December 2026 on Windows 10 with Node.js 24: all 73 tests passed and two motions were sent through simulated loss. Smooth at 1 % loss with 25 ms jitter; visible jumps in a run at 6 % with 90 ms.  
+Tags: TypeScript, Animation  
+Added: 2026-12-26  
+GitHub: <https://github.com/Ron81/posy>
+
 **REA Games** · `Skill + behavioral verification toolkit`  
 Reverse-engineers game rules and recorded behavior into specifications and reimplementations in JavaScript, Rust, or Godot, then compares internal state to identify mismatches.  
 Limits: Demonstrated on relatively simple games.  
@@ -1180,6 +1191,16 @@ Tags: Python, Procedural Generation, CAD
 Added: 2026-12-01  
 GitHub: <https://github.com/jdilla1277/agentcad>
 
+**Ajian Motion** · `Skill + Python motion engine + browser viewer`  
+Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance.  
+Limits: 15 of the 18 catalogue motions are stored tracks. The checker does not judge whether a movement looks natural. The AC02 preview character is non-commercial and may not be modified or redistributed.  
+Requires: Python 3.10 or 3.11, NumPy and SciPy; Node.js for pose reconstruction.  
+Status: Version 6.3.1, published December 2026 by a single maintainer. MIT for the engine, motion data and skeleton.  
+Tested: December 2026 on Windows 10: four new motions were exported as BVH and moved to another character. Walking and running transferred well; a composed reach looked awkward.  
+Tags: Python, Animation, Procedural Generation  
+Added: 2026-12-26  
+GitHub: <https://github.com/Ajian-Motion/ajian-motion>
+
 **Anatomy** · `Skill`  
 Interactive isometric illustrations of machines and systems, with SVG, optional WebGL effects, and a beta 3D mode.  
 Tags: SVG, Illustration, Isometric, Explainers  
@@ -1374,6 +1395,16 @@ Tags: JavaScript, HTML, Three.js, Procedural Generation, Explainers
 Added: 2026-12-23  
 GitHub: <https://github.com/AirsupHQ/factory-skill>
 
+**Gary Hometown 3D** · `Blender scenes + Python production scripts`  
+Complete source of a photorealistic 46-second single-take film of a village house, built with code in Blender: scenes, camera, colour grading, sound and cloud rendering. A second part shows how to rebuild a room from a video, using reference points marked by hand to recover the camera, and supplies a finished internet café as Blender and GLB files.  
+Limits: Documentation and code comments are mostly Chinese. The launch scripts are written for macOS and Linux. The café GLB is too heavy for the web without optimisation, and its lights are a separate file. The sound recordings are downloaded separately.  
+Requires: Blender 5.2 LTS and Python 3.10+. The full film needs 16 GB of memory and about 10 GB of video memory.  
+Status: Published December 2026 by a single maintainer. MIT for code; CC BY 4.0 for scenes, textures and documentation.  
+Tested: December 2026 on Windows 10 with Blender 5.2.6: the café scene opened and rendered, and the camera solver ran on its example data. The GLB crashed a Chrome 159 tab on a laptop.  
+Tags: Python, Blender, Procedural Generation, Reference Reconstruction  
+Added: 2026-12-26  
+GitHub: <https://github.com/garycaogan/gary-hometown-3d>
+
 **GeoLibre** · `Application + Python library + CLI + MCP server + skills`  
 Open-source GIS that runs in the browser, as a Windows, macOS and Linux desktop app, on Android and iOS, and in Jupyter, with MapLibre, Cesium, Mapbox or ArcGIS rendering, over 1,000 in-browser geoprocessing tools, CityJSON city models, 3D Tiles and I3S scene layers, story maps, print layouts, and editable JSON projects with reactive parameter controls. A Python library, an MCP server and two agent skills author projects; a headless CLI renders a project's inline GeoJSON layers (no basemap or rasters) to PNG, SVG, GeoPDF or an atlas, and diffs projects structurally or pixel by pixel.  
 Requires: HTML export embeds the hosted or a self-hosted GeoLibre viewer in an iframe, so it needs network access. The default basemap needs no key; the Mapbox renderer needs a Mapbox token and Google 3D Tiles a Google Maps key, and the optional AI assistant needs your own provider key.  
@@ -1432,6 +1463,16 @@ Status: Fast-moving, with frequent breaking major releases. MPL-2.0.
 Tags: TypeScript, WebGPU, CAD  
 Added: 2026-12-10  
 GitHub: <https://github.com/LTplus-AG/ifc-lite>
+
+**Illustrate** · `Skill + Python build scripts + Three.js runtime`  
+Makes interactive cutaway pages that explain how one machine or organ works. The agent describes parts and connections as data, not code; the build works out how gears, cranks, belts, cams and springs move each other, checks that parts touch and labels are readable, and writes one offline HTML file with steps, close-ups and a cutaway slider.  
+Limits: One machine or organ per page. The source check only confirms that a quote is on the cited page, not that it supports the claim. Mirrored cables fixed to moving parts can be drawn on the wrong side. On phones the page only shrinks.  
+Requires: Python 3 without packages; Chrome or Edge for the picture check. Written for Claude Code.  
+Status: Published 23 December 2026 by a single maintainer; no releases yet. MIT.  
+Tested: December 2026 on Windows 10: a new oil pumpjack was built and shown in Chrome 159 and Firefox 162. Its beam movement matched a separate calculation.  
+Tags: HTML, Three.js, Animation, Procedural Generation, Explainers  
+Added: 2026-12-26  
+GitHub: <https://github.com/boraiks/illustrate>
 
 **Illustration to 3D Scene** · `Skill + procedural modelling toolkit + visual verification tools`  
 Reconstructs isometric illustrations as animated 3D environments through reference-point camera calibration, ground and path extraction, procedural geometry, coordinated motion, and rendered reference comparisons. Example uses React Three Fiber; methodology is transferable.  
@@ -1668,6 +1709,15 @@ Requires: Python 3.13 with bpy 5.2 LTS or Python 3.11 with bpy 4.5 LTS (bpy has 
 Tags: Python, Blender, Procedural Generation, CAD  
 Added: 2026-11-29  
 GitHub: <https://github.com/Sandflow-ai/sand3d>
+
+**Sculta** · `CLI + MCP server + skill`  
+3D modelling engine for coding agents. A short script builds named parts from solids, lofts, shells, bevels and Boolean cuts, and each run reports whether the parts are closed, how they touch and where a bevel or cut did not work as asked. Exports GLB with materials and other mesh formats, and draws previews, sections and dimensioned blueprints.  
+Limits: Previews are technical rather than photorealistic. Speed and size comparisons are the maintainer's own.  
+Status: Version 0.5.1, 25 December 2026; very active, with several contributors. GPL-3.0: this covers the program and its code, not the models made with it.  
+Tested: December 2026 on Windows 10: a moka pot with eight parts exported as a valid GLB with closed parts, and 60 random Boolean models matched Manifold's volumes.  
+Tags: Procedural Generation, CAD  
+Added: 2026-12-26  
+GitHub: <https://github.com/wrong-nebula/sculta>
 
 **Sketch-to-3D** · `Skill + Three.js rendering toolkit`  
 Turns 3D model files (GLB, glTF, OBJ, FBX, STL, PLY, USDZ, 3MF, DAE) or objects built in Three.js code into a marker sketch that draws itself on (circle guides, construction box, outlines, pencil and ink passes, hatched marker shading and colour), then wipes to the rendered model. Outputs MP4 with an optional transparent MOV, stage stills, a ten-frame review sheet and a self-check report, or an embeddable web player with scroll, pinned, hover or click playback and drag rotation.  
@@ -1916,16 +1966,6 @@ Tags: WebGL, WebGPU, Animation, Procedural Generation
 Added: 2026-12-04  
 GitHub: <https://github.com/wieslawsoltes/VortexFX>
 
-**Water Shader Lab** · `Interactive Three.js demo + technical reference`  
-A realistic forest pond in the browser that explains how its water is made. A guided breakdown starts with a flat surface and adds eleven effects one at a time, including absorption, reflections, refraction, caustics, foam and spray; each can also be switched on and off by hand. Written in plain JavaScript and GLSL with no build step.  
-Limits: A worked example to study, not a packaged library. The assets are over 100 MB.  
-Requires: A browser with WebGL 2 and floating-point render targets.  
-Status: Published December 2026 by a single maintainer. MIT; the scene uses Poly Haven assets.  
-Tested: December 2026 on Windows 10 with integrated graphics: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162.  
-Tags: JavaScript, Three.js, WebGL, Shaders, Visual Effects, Explainers  
-Added: 2026-12-25  
-GitHub: <https://github.com/dxu/water-shader-lab>
-
 **WebGPU Inspector** · `Browser extension + MCP server + Claude Code plugin`  
 Browser extension for inspecting and debugging WebGPU on any page, whatever engine drew it: a live view of every GPU object with frame times, CPU- or GPU-bound detection, texture views and live shader editing; frame capture of every command with each pass's render targets, buffers and state, a render graph and a frame-issues report; and recording of frames to a self-contained file for playback or bug reports. A Claude Code plugin with a bundled MCP server (Node.js 18+) launches or attaches to Chrome or Edge, injects the inspector into every page while bypassing its Content Security Policy, and gives agents capture analysis, pixel history, overdraw, shader cost and pass ablation.  
 Limits: The WGSL shader debugger is an experimental CPU interpreter, so results can differ from the GPU.  
@@ -1959,6 +1999,16 @@ Status: First published December 2026 by a single maintainer.
 Tags: TypeScript, WebGPU, Shaders, Performance  
 Added: 2026-12-08  
 GitHub: <https://github.com/ericflo/webgpu-virtual-mesh>
+
+**wobble FX** · `Interactive Three.js demos + technical reference`  
+Interactive breakdowns of game effects in the browser, one folder per effect. "Realistic water" builds a forest pond from a flat surface in eleven steps, including absorption, reflections, refraction, caustics, foam and spray. "Stylized water" turns the same shader into nine looks, from woodblock print and cel shading to lava and ice, by changing settings only. Written in plain JavaScript and GLSL with no build step.  
+Limits: Worked examples to study, not a packaged library. The assets are close to 100 MB.  
+Requires: A browser with WebGL 2 and floating-point render targets.  
+Status: Published December 2026 by a single maintainer, first as Water Shader Lab. MIT; the scenes use Poly Haven assets.  
+Tested: December 2026 on Windows 10 with integrated graphics. Realistic water: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162. Stylized water: four looks checked in Chrome; 16 fps in Firefox.  
+Tags: JavaScript, Three.js, WebGL, Shaders, Visual Effects, Explainers  
+Added: 2026-12-25  
+GitHub: <https://github.com/dxu/wobble-fx>
 
 **world-taste** · `Skill + Three.js kit`  
 Art direction for browser 3D worlds in Three.js, react-three-fiber or WebGPU: the agent picks one of twenty art directions with set values for sun angle and colour, fog, exposure and palette, collects free-licence reference photos from Wikimedia Commons for every planned camera, then builds one system at a time. After each one it screenshots the world from fixed cameras in a real browser, measures the frames, and compares them with the references. Includes a WebGPU kit (sky and time of day, terrain, grass, trees, water, camera director) and a valley template.  
@@ -2224,6 +2274,16 @@ Tags: Image Processing
 Added: 2026-12-25  
 GitHub: <https://github.com/cobanov/peel>
 
+**Phenomena** · `WebGPU effect library`  
+24 visual effects written in plain JavaScript and WebGPU, among them zero-gravity water, soap bubbles, a silk rope, ferrofluid, lava, lightning and a fireball. Most run a real simulation, and each README says which parts are simulated and which are staged. Effects and the shared fluid, cloth, particle and rendering modules can be copied into other projects. Stills and video can be rendered from the command line.  
+Limits: Heavy effects need a good graphics card, up to several gigabytes of video memory and some time to load. The sand and snow module is unfinished.  
+Requires: A browser with WebGPU, and Node.js.  
+Status: Published 22 December 2026 by a single maintainer, without updates since. MIT.  
+Tested: December 2026 on Windows 10 with Chrome 159: five effects ran on a laptop, with loading times between 10 and 26 seconds for the three measured.  
+Tags: JavaScript, WebGPU, Shaders, Animation, Procedural Generation, Visual Effects, Physics  
+Added: 2026-12-26  
+GitHub: <https://github.com/pradeepxkapoor/phenomena>
+
 **photo-kit** · `Skill + Claude plugin + Python image-processing toolkit + browser application`  
 Deterministic batch preparation of existing photographs for ads, social posts and websites: white balance, levels, automatic converging-vertical correction, detail-weighted crops to Google Ads, Business Profile and LinkedIn sizes, and optional branded cards. A web profile writes AVIF, WebP and JPEG width sets with srcset strings and flags files over a byte budget. Strips metadata and verifies exports; outputs are untagged 8-bit sRGB. JSON overrides allow per-photo reruns, and the agent views small review sheets. report.json records local source paths.  
 Requires: Python 3.10+, OpenCV and Pillow; HEIC needs the optional pillow-heif. The browser version runs locally on Pyodide loaded from a CDN, without AVIF.  
@@ -2361,6 +2421,15 @@ Interactive optical-illusion playground with adjustable parameters and PNG, SVG,
 Tags: Generative Art  
 Added: 2026-11-21  
 GitHub: <https://github.com/piccoripico/sakushi-lab>
+
+**Say Sans** · `Colour font + Python build scripts`  
+A font that shows how English words are pronounced while you read. Small red hints above the letters give the sound, silent letters turn grey and the stressed part is bold. It works through ordinary font rules, without JavaScript, and a setting controls how many hints appear.  
+Limits: General American pronunciation only. Words with two pronunciations often stay without a hint. Needs a line height of about 1.8 and an application that supports colour fonts.  
+Status: Early version, published 25 December 2026 by a single maintainer. OFL-1.1 for the font, Apache-2.0 for the code.  
+Tested: December 2026 on Windows 10: displayed correctly in Chrome 159 and Firefox 162.  
+Tags: Typography  
+Added: 2026-12-26  
+GitHub: <https://github.com/adammiribyan/saysans>
 
 **Scanimation Studio** · `Application`  
 Creates barrier-grid animations from images, GIFs, or text, with live previews and print-sized PNG or paired A4 PDF exports.  

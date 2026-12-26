@@ -33,7 +33,7 @@
  "description": "61 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.",
  "url": "https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/",
  "inLanguage": "en",
- "dateModified": "2026-12-25",
+ "dateModified": "2026-12-26",
  "keywords": "agent-skills, claude-code, codex, mcp, ai-assisted-development, creative-coding, web-development, javascript, css, php, wordpress, threejs, webgl, webgpu, svg, motion-design, procedural-audio, sound-design, web-audio, generative-graphics, technical-visualization, browser-automation, developer-productivity",
  "author": {
   "@type": "Person",
@@ -303,9 +303,9 @@
     "item": {
      "@type": "SoftwareSourceCode",
      "name": "FFmpeg Skill",
-     "description": "Local, agent-operated video processing toolkit with 41 FFmpeg tools written in standard-library Python for cutting, joining, silence removal, reframing, captions, audio clean-up and loudness, multicam sync, platform exports and delivery checks. Each tool has a machine-readable JSON contract and a dry run that prints the FFmpeg command; also exposes an MCP server. Requires: FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message. Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately. Status: Very active: about 490 commits between the 20 November 2026 listing and v4.40.40 on 19 December 2026. MIT. Tested: December 2026 on Windows 10 with FFmpeg 5.0: `doctor` warned that the build is outside the tested range, and the probe refused it with upgrade commands for Windows.",
+     "description": "Local video and audio editing for agents, in one program without Python. A single `edit` command takes any number of changes (cuts, joining, reframing, titles, captions, music, loudness, size limits) and makes them in one encode, then measures the finished file. `make short` turns a talk into a vertical clip, `review` opens a browser editor, and 41 single-purpose tools remain for detailed work. Every command has a dry run and JSON output, and an MCP server offers four tools. Limits: Version 5 removed the Python scripts and refuses several options of version 4, naming the replacement. Its speed and quality benchmarks are the maintainer's own. Requires: FFmpeg 6.1+. Ready-made programs for Windows and Linux on x64, Linux on ARM and macOS; not for Windows on ARM. Captions from speech need a separate model download (250 MB). Status: Very active; version 5.1.0, 25 December 2026. Rewritten in Rust for version 5. MIT. Tested: December 2026 on Windows 10 with FFmpeg 9.1: a cut, vertical reframe, title, fades and loudness change in one command, confirmed with ffprobe. FFmpeg 5.0 was refused with upgrade instructions. Speech was not tested.",
      "url": "https://github.com/kajisho5/ffmpeg-skill",
-     "keywords": "Skill + MCP server, FFmpeg",
+     "keywords": "Skill + CLI + MCP server, FFmpeg",
      "codeRepository": "https://github.com/kajisho5/ffmpeg-skill"
     }
    },
@@ -857,12 +857,12 @@
 <a class="skip-link" href="#catalogue">Skip to the catalogue</a>
 <div class="page">
 <header class="masthead">
-<p class="masthead-back"><a href="../">Development &amp; Creative Resources</a> · 462 resources in 11 categories</p>
+<p class="masthead-back"><a href="../">Development &amp; Creative Resources</a> · 469 resources in 11 categories</p>
 <h1 class="page-title">Video &amp; Motion Production</h1>
 <p class="lead">61 video &amp; motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.</p>
 <div class="masthead-meta">
 <p>Curated by Luis Alberto Martinez Riancho · Technical Director &amp; Creative Coder · Less Rain GmbH</p>
-<p>Updated <time datetime="2026-12-25">25 December 2026</time> · <a class="state-link" href="?sort=newest#catalogue">2 new entries</a></p>
+<p>Updated <time datetime="2026-12-26">26 December 2026</time> · <a class="state-link" href="?sort=newest#catalogue">2 new entries on 25 December 2026</a></p>
 <p><a href="../#about">How resources are chosen</a></p>
 </div>
 <p class="masthead-note">Descriptions are based on each project&#x27;s published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.</p>
@@ -884,7 +884,7 @@
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill">Skill <span class="chip-count">33</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Skill collection">Skill collection <span class="chip-count">15</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="MCP server">MCP server <span class="chip-count">13</span></label>
-<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="CLI">CLI <span class="chip-count">20</span></label>
+<label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="CLI">CLI <span class="chip-count">21</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Plugin">Plugin <span class="chip-count">7</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Application">Application <span class="chip-count">15</span></label>
 <label class="chip filter-chip"><input class="visually-hidden" type="checkbox" name="type" value="Library">Library <span class="chip-count">7</span></label>
@@ -1224,17 +1224,18 @@
 <p class="entry-links"><a href="https://github.com/rendi-api/ffmpeg-cheatsheet"><span class="visually-hidden">GitHub: </span>github.com/rendi-api/ffmpeg-cheatsheet</a> <a class="entry-copy" href="#ffmpeg-cheatsheet-for-video-automation"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to FFmpeg Cheatsheet for Video Automation</span></a></p>
 </div>
 </li>
-<li class="entry" id="ffmpeg-skill" data-category="video--motion-production" data-facets="Skill|MCP server" data-tags="FFmpeg" data-added="2026-11-20" data-listed="2026-11-29">
+<li class="entry" id="ffmpeg-skill" data-category="video--motion-production" data-facets="Skill|MCP server|CLI" data-tags="FFmpeg" data-added="2026-11-20" data-listed="2026-11-29">
 <div class="entry-heading">
 <h3 class="entry-title"><a class="entry-title-link" href="https://github.com/kajisho5/ffmpeg-skill">FFmpeg Skill</a></h3>
-<p class="entry-type"><span class="visually-hidden">Type: </span>Skill + MCP server</p>
+<p class="entry-type"><span class="visually-hidden">Type: </span>Skill + CLI + MCP server</p>
 <p class="entry-added">Added <time datetime="2026-11-20">20 November 2026</time></p>
 </div>
 <div class="entry-body">
-<p class="entry-description">Local, agent-operated video processing toolkit with 41 FFmpeg tools written in standard-library Python for cutting, joining, silence removal, reframing, captions, audio clean-up and loudness, multicam sync, platform exports and delivery checks. Each tool has a machine-readable JSON contract and a dry run that prints the FFmpeg command; also exposes an MCP server.</p>
-<p class="entry-note"><span class="entry-note-label">Requires:</span> FFmpeg 6.1+ and Python 3.10+; older FFmpeg builds are refused with an upgrade message. Its CI runs on Linux, macOS and Windows. Captions from speech need a local speech engine installed separately.</p>
-<p class="entry-note"><span class="entry-note-label">Status:</span> Very active: about 490 commits between the 20 November 2026 listing and v4.40.40 on 19 December 2026. MIT.</p>
-<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10 with FFmpeg 5.0: `doctor` warned that the build is outside the tested range, and the probe refused it with upgrade commands for Windows.</p>
+<p class="entry-description">Local video and audio editing for agents, in one program without Python. A single `edit` command takes any number of changes (cuts, joining, reframing, titles, captions, music, loudness, size limits) and makes them in one encode, then measures the finished file. `make short` turns a talk into a vertical clip, `review` opens a browser editor, and 41 single-purpose tools remain for detailed work. Every command has a dry run and JSON output, and an MCP server offers four tools.</p>
+<p class="entry-note"><span class="entry-note-label">Limits:</span> Version 5 removed the Python scripts and refuses several options of version 4, naming the replacement. Its speed and quality benchmarks are the maintainer&#x27;s own.</p>
+<p class="entry-note"><span class="entry-note-label">Requires:</span> FFmpeg 6.1+. Ready-made programs for Windows and Linux on x64, Linux on ARM and macOS; not for Windows on ARM. Captions from speech need a separate model download (250 MB).</p>
+<p class="entry-note"><span class="entry-note-label">Status:</span> Very active; version 5.1.0, 25 December 2026. Rewritten in Rust for version 5. MIT.</p>
+<p class="entry-note"><span class="entry-note-label">Tested:</span> December 2026 on Windows 10 with FFmpeg 9.1: a cut, vertical reframe, title, fades and loudness change in one command, confirmed with ffprobe. FFmpeg 5.0 was refused with upgrade instructions. Speech was not tested.</p>
 <p class="entry-tags">Tags: FFmpeg</p>
 <p class="entry-links"><a href="https://github.com/kajisho5/ffmpeg-skill"><span class="visually-hidden">GitHub: </span>github.com/kajisho5/ffmpeg-skill</a> <a class="entry-copy" href="#ffmpeg-skill"><span class="entry-copy-text">Copy permalink</span><span class="visually-hidden"> to FFmpeg Skill</span></a></p>
 </div>
@@ -1817,7 +1818,7 @@
 </section>
 <div class="empty-state" id="empty_state" hidden>
 <p>No entries match in Video &amp; Motion Production.</p>
-<p><a class="search-all" href="../#catalogue">Search all 462 resources</a></p>
+<p><a class="search-all" href="../#catalogue">Search all 469 resources</a></p>
 <button class="button" type="button" id="filter_reset">Clear search and filters</button>
 </div>
 </main>
@@ -1825,10 +1826,10 @@
 <h2 class="label" id="toc_title">Other categories</h2>
 <ol class="toc-list">
 <li><a href="../audio-sound-design/">Audio &amp; Sound Design</a><span class="count">10</span></li>
-<li><a href="../web-animation-interactive-experiences/">Web Animation &amp; Interactive Experiences</a><span class="count">45</span></li>
+<li><a href="../web-animation-interactive-experiences/">Web Animation &amp; Interactive Experiences</a><span class="count">46</span></li>
 <li><a href="../browser-inspection-automation/">Browser Inspection &amp; Automation</a><span class="count">21</span></li>
-<li><a href="../3d-technical-visualization/">3D &amp; Technical Visualization</a><span class="count">97</span></li>
-<li><a href="../design-visual-effects/">Design &amp; Visual Effects</a><span class="count">73</span></li>
+<li><a href="../3d-technical-visualization/">3D &amp; Technical Visualization</a><span class="count">101</span></li>
+<li><a href="../design-visual-effects/">Design &amp; Visual Effects</a><span class="count">75</span></li>
 <li><a href="../software-development-code-quality/">Software Development &amp; Code Quality</a><span class="count">69</span></li>
 <li><a href="../wordpress-development/">WordPress Development</a><span class="count">31</span></li>
 <li><a href="../agent-systems-skill-management/">Agent Systems &amp; Skill Management</a><span class="count">23</span></li>

@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 469,
+    "resources": 478,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -47,22 +47,22 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 46
+      "count": 48
     },
     {
       "id": "browser-inspection--automation",
       "name": "Browser Inspection & Automation",
-      "count": 21
+      "count": 22
     },
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 101
+      "count": 106
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 75
+      "count": 76
     },
     {
       "id": "software-development--code-quality",
@@ -2534,6 +2534,36 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#explanatory-animations"
     },
     {
+      "id": "fibril-motion",
+      "name": "Fibril Motion",
+      "url": "https://github.com/pradeepxkapoor/fibril-motion",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "TypeScript library + browser studio + skill",
+      "facets": [
+        "Skill",
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "SVG",
+        "WebGL",
+        "Animation",
+        "Visual Effects"
+      ],
+      "description": "Draws glowing threads that move like liquid: waves, ribbons and sculptures, or any SVG path as a logo, loader or progress ring. Eighteen presets can be tuned in the browser studio and copied as code, and the threads react to the pointer or to a value such as progress or sound level.",
+      "warning": null,
+      "limits": "Made for dark backgrounds; threads look pale on light ones. The Canvas 2D fallback lacks some lighting.",
+      "requires": "A browser with WebGL 2 for the full effect.",
+      "status": "Version 0.1.0, published 20 December 2026 by a single maintainer, without updates since. MIT, no runtime dependencies.",
+      "tested": "December 2026 on Windows 10: a custom monogram, a progress ring and a wave ran together at 60 fps in Chrome 159 and Firefox 162.",
+      "added": "2026-12-27",
+      "listed": "2026-12-27",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#fibril-motion"
+    },
+    {
       "id": "gamefactory-3a",
       "name": "GameFactory-3A",
       "url": "https://github.com/OpenDCAI/GameFactory-3A",
@@ -3123,6 +3153,36 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#rigby2d"
     },
     {
+      "id": "sakuga-vfx",
+      "name": "Sakuga VFX",
+      "url": "https://github.com/finktheartist/sakuga-vfx",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Web Components library + skill",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Canvas",
+        "Web Components",
+        "Animation",
+        "Visual Effects",
+        "Interface Design"
+      ],
+      "description": "Thirty-one interface controls that look plain at rest and react like hand-drawn anime when used, with squash and stretch, smoke, impact bursts, flying debris and Japanese sound-effect lettering. Includes buttons, toggles, sliders, tabs, dialogs, selects and sortable lists. Each control is one plain script without dependencies or a build step, coloured through CSS variables; the skill explains how to make new ones.",
+      "warning": null,
+      "limits": "Each file is roughly 150 KB before compression. Effects are drawn above the whole page, and reduced-motion settings turn them off.",
+      "requires": null,
+      "status": "Published November 2026 and expanded to version 2 in December 2026. MIT.",
+      "tested": "December 2026 on Windows 10: button, toggle, checkbox and dial in a custom form, at 60 fps in Chrome 159 and Firefox 162, with correct form values.",
+      "added": "2026-12-27",
+      "listed": "2026-12-27",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#sakuga-vfx"
+    },
+    {
       "id": "samnang-aing-agent-skills",
       "name": "Samnang Aing Agent Skills",
       "url": "https://github.com/Sam1983Aing/agent-skills",
@@ -3487,6 +3547,33 @@
       "added": "2026-12-11",
       "listed": "2026-12-11",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#api-anything"
+    },
+    {
+      "id": "bonker",
+      "name": "Bonker",
+      "url": "https://github.com/andreaskruszakin/Bonker",
+      "kind": "resource",
+      "category": "Browser Inspection & Automation",
+      "category_id": "browser-inspection--automation",
+      "type": "CLI + MCP server + test runner",
+      "facets": [
+        "MCP server",
+        "CLI"
+      ],
+      "tags": [
+        "Animation",
+        "Testing",
+        "Debugging"
+      ],
+      "description": "Browser driver for agents and tests that runs existing Playwright test files unchanged and adds hints when an element is not found. It also measures motion: `track` recovers the easing curve or spring behind an animation, and `film` records it frame by frame at a fixed rate.",
+      "warning": null,
+      "limits": "Covers most but not all Playwright functions and has no visual test interface. Speed comparisons in the README are the maintainer's own.",
+      "requires": "Node.js 22.15+ and Playwright's browsers; FFmpeg for films.",
+      "status": "Published 26 December 2026 by a single maintainer; version 0.4.1 on npm. Apache-2.0.",
+      "tested": "December 2026 on Windows 10 with Chromium: four Playwright tests gave the same results in 5 seconds instead of 41, and a known curve and spring were recovered exactly. Firefox and WebKit were not tested.",
+      "added": "2026-12-27",
+      "listed": "2026-12-27",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bonker"
     },
     {
       "id": "browser-harness",
@@ -4555,6 +4642,60 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#claymation"
     },
     {
+      "id": "cloud-atlas",
+      "name": "Cloud Atlas",
+      "url": "https://github.com/Michalogene/cloud-atlas",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Browser application + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "TypeScript",
+        "WebGL",
+        "Shaders",
+        "Procedural Generation"
+      ],
+      "description": "Creates skies, clouds and ocean from a seed, with a physical atmosphere and ray-marched clouds, and exports them as linear 360° `.hdr` files for lighting scenes in Three.js, Blender, Unity or Unreal. Fourteen single clouds from fluid simulations can be orbited and relit. The command line turns a short description into a recipe and a file.",
+      "warning": null,
+      "limits": "The live sky needs a good graphics card. Descriptions are matched against a fixed list of English and French keywords. The `.hdr` is not calibrated in physical units.",
+      "requires": "A browser with WebGL 2; Node.js 22+ and Chrome or Edge for the command line.",
+      "status": "Version 2.0.0, December 2026, by a single maintainer. MIT; exported skies are CC0.",
+      "tested": "December 2026 on Windows 10: an exported sky lit a Three.js scene correctly. The live sky ran at 8 fps on integrated graphics in Chrome 159.",
+      "added": "2026-12-27",
+      "listed": "2026-12-27",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cloud-atlas"
+    },
+    {
+      "id": "crater",
+      "name": "Crater",
+      "url": "https://github.com/UverseLabs/crater",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Rust geometry library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "Rust",
+        "CAD"
+      ],
+      "description": "Joins, cuts and intersects solid triangle meshes on the processor or the graphics card, keeping texture coordinates, colours, material numbers and the origin of every face. Works directly on the surfaces; an approximate field method is available on request. Also documents mesh repair, remeshing and simplification.",
+      "warning": null,
+      "limits": "No JavaScript or Python package. The graphics card is only faster when the result stays there; reading it back is slower than using the processor.",
+      "requires": "Rust.",
+      "status": "Version 1.0.0, 23 December 2026, by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10: 180 Boolean operations on 60 pairs of shapes all gave closed meshes with Manifold's volumes. Cutting 1.3 million triangles took about 37 ms on the processor. Repair, remeshing and simplification were not tested.",
+      "added": "2026-12-27",
+      "listed": "2026-12-27",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#crater"
+    },
+    {
       "id": "cutaway",
       "name": "Cutaway",
       "url": "https://github.com/Nyxera0x/cutaway",
@@ -4812,6 +4953,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#greenware"
     },
     {
+      "id": "handcraft",
+      "name": "Handcraft",
+      "url": "https://github.com/kevintngo/handcraft",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Hand animation library + browser viewer + retargeting tool",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "Three.js",
+        "Blender",
+        "Animation"
+      ],
+      "description": "64 hand actions at 60 fps for the left and right hand, among them gripping, drawing, catching a rope and lifting together. Finger and wrist movement are separate layers, so they can be added to an existing arm animation. Supplied as glTF, Blender files and an Unreal plugin, with a tool that fits the clips to another character.",
+      "warning": null,
+      "limits": "Objects follow stored movements, not physics. Contact is exact only on the supplied hands and has to be checked again on others.",
+      "requires": "Blender 5.2 or Unreal Engine 5.9 for the project files; the glTF clips work in Three.js.",
+      "status": "Published 16 December 2026 by a single maintainer; no releases yet. MIT for code and animations.",
+      "tested": "December 2026 on Windows 10: the viewer ran at 60 fps in Chrome 159 and Firefox 162, and three clips were moved to a Mixamo-type character and played in Three.js. The Blender and Unreal files were not opened.",
+      "added": "2026-12-27",
+      "listed": "2026-12-27",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#handcraft"
+    },
+    {
       "id": "hd-2d-world-builder",
       "name": "HD-2D World Builder",
       "url": "https://github.com/Return7-T/hd2d-world-builder",
@@ -4866,6 +5033,35 @@
       "added": "2026-12-14",
       "listed": "2026-12-14",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#heightmap-level-generator"
+    },
+    {
+      "id": "hyper-realistic-3d-game-engine",
+      "name": "Hyper-Realistic 3D Game Engine",
+      "url": "https://github.com/palych65/hyper-realistic-3d-game-engine",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "WebGPU rendering engine + game template",
+      "facets": [
+        "Toolkit"
+      ],
+      "tags": [
+        "TypeScript",
+        "Three.js",
+        "WebGPU",
+        "Shaders",
+        "Visual Effects",
+        "Games"
+      ],
+      "description": "Draws a normal Three.js scene with its own renderer, adding sea, sky, weather, time of day, reflections and a film look. Includes procedural materials such as car paint, wood, metal and wet asphalt, a small hovercraft game as a starting point, and tools for screenshots and films. Built on the graphics core and film look of RallyBench.",
+      "warning": null,
+      "limits": "Water, weather and materials work only inside this renderer. Three.js sun and ambient lights and custom shaders have no effect, lamps cast no shadows, and there is no physics engine. Edges look rough on weak graphics chips.",
+      "requires": "A browser with WebGPU and Node.js 22.18+.",
+      "status": "Version 0.1.0, published 26 December 2026 by a single maintainer. MIT; the film look data is CC BY 4.0.",
+      "tested": "December 2026 on Windows 10 with integrated graphics: the four demos ran at 24 to 34 fps at 1280×720 in Chrome 159, and a separate Three.js scene with a GLB character was drawn correctly. Firefox 162 showed no picture.",
+      "added": "2026-12-27",
+      "listed": "2026-12-27",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hyper-realistic-3d-game-engine"
     },
     {
       "id": "ifclite",
@@ -5271,6 +5467,35 @@
       "added": "2026-12-10",
       "listed": "2026-12-10",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#oidn-webgpu"
+    },
+    {
+      "id": "onyro-tools",
+      "name": "Onyro Tools",
+      "url": "https://github.com/Onyro/onyro-tools",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Browser application + Three.js procedural library",
+      "facets": [
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGPU",
+        "Shaders",
+        "Procedural Generation"
+      ],
+      "description": "27 playgrounds that grow corals, anemones, invented sea plants and trees from a seed and a set of controls. One command copies a single plant with only the files it needs into another project, where it becomes an ordinary Three.js mesh with its own material. Written in plain JavaScript.",
+      "warning": null,
+      "limits": "Many plants have 50,000 to 200,000 triangles, so they suit single showpieces rather than crowds.",
+      "requires": "A browser with WebGPU and Node.js 20+; the materials need Three.js's WebGPU version.",
+      "status": "Published 24 December 2026 by a single maintainer. MIT; the front page uses GSAP under its own licence.",
+      "tested": "December 2026 on Windows 10: three variants of one plant ran at 60 fps in a separate Three.js scene in Chrome 159. In Firefox 162 a coral displayed correctly at 11 fps.",
+      "added": "2026-12-27",
+      "listed": "2026-12-27",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#onyro-tools"
     },
     {
       "id": "open-3d-skills",
@@ -8262,6 +8487,32 @@
       "added": "2026-12-02",
       "listed": "2026-12-02",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#shader-skills"
+    },
+    {
+      "id": "shift",
+      "name": "Shift",
+      "url": "https://github.com/shift-editor/shift",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Desktop font editor + CLI + MCP server",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "Typography"
+      ],
+      "description": "Font editor for drawing glyphs and building variable fonts, with a command line that lets agents create glyphs, set kerning, check character coverage, render proofs and compile a TTF. The MCP server is meant for looking at an open font: it reads data, takes pictures and controls the view.",
+      "warning": null,
+      "limits": "An alpha. Some documented commands, such as import and WOFF2 output, are not in version 0.2.0. Windows builds are unsigned and updated by hand. The MCP server is off by default.",
+      "requires": null,
+      "status": "Version 0.2.0, 10 November 2026, mainly by one maintainer. MIT or Apache-2.0.",
+      "tested": "December 2026 on Windows 10: a new two-weight variable font with kerning was built from the command line and confirmed in HarfBuzz, and the app opened it. The MCP server and drawing by hand were not tested.",
+      "added": "2026-12-27",
+      "listed": "2026-12-27",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#shift"
     },
     {
       "id": "sketch-svg-match",

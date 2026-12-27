@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 27 December 2026
+
+- 9 new resources, now 478 in 11 categories: Bonker, Cloud Atlas, Crater, Fibril Motion, Handcraft, Hyper-Realistic 3D Game Engine, Onyro Tools, Sakuga VFX and Shift. 458 resources carry tags (1,541 in all, from 51).
+
 ## 26 December 2026
 
 - 7 new resources, now 469 in 11 categories: Ajian Motion, Gary Hometown 3D, Illustrate, Phenomena, Posy, Say Sans and Sculta. 449 resources carry tags (1,506 in all, from 51).

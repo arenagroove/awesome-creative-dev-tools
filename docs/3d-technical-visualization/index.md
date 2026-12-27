@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 101 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
+> 106 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 469 resources, updated 2026-12-26. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 478 resources, updated 2026-12-27. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -312,6 +312,40 @@ Builds stop-motion clay scenes in code, without 3D models or image generation: s
 
 **Tested:** December 2026 on Windows 10 with Chrome and Firefox: two example scenes loaded without errors. Rendering without a browser and model export were not run.
 
+## Cloud Atlas
+
+- Type: Browser application + CLI + MCP server
+- GitHub: https://github.com/Michalogene/cloud-atlas
+- Tags: TypeScript, WebGL, Shaders, Procedural Generation
+- Added: 2026-12-27
+
+Creates skies, clouds and ocean from a seed, with a physical atmosphere and ray-marched clouds, and exports them as linear 360° `.hdr` files for lighting scenes in Three.js, Blender, Unity or Unreal. Fourteen single clouds from fluid simulations can be orbited and relit. The command line turns a short description into a recipe and a file.
+
+**Limits:** The live sky needs a good graphics card. Descriptions are matched against a fixed list of English and French keywords. The `.hdr` is not calibrated in physical units.
+
+**Requires:** A browser with WebGL 2; Node.js 22+ and Chrome or Edge for the command line.
+
+**Status:** Version 2.0.0, December 2026, by a single maintainer. MIT; exported skies are CC0.
+
+**Tested:** December 2026 on Windows 10: an exported sky lit a Three.js scene correctly. The live sky ran at 8 fps on integrated graphics in Chrome 159.
+
+## Crater
+
+- Type: Rust geometry library
+- GitHub: https://github.com/UverseLabs/crater
+- Tags: Rust, CAD
+- Added: 2026-12-27
+
+Joins, cuts and intersects solid triangle meshes on the processor or the graphics card, keeping texture coordinates, colours, material numbers and the origin of every face. Works directly on the surfaces; an approximate field method is available on request. Also documents mesh repair, remeshing and simplification.
+
+**Limits:** No JavaScript or Python package. The graphics card is only faster when the result stays there; reading it back is slower than using the processor.
+
+**Requires:** Rust.
+
+**Status:** Version 1.0.0, 23 December 2026, by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10: 180 Boolean operations on 60 pairs of shapes all gave closed meshes with Manifold's volumes. Cutting 1.3 million triangles took about 37 ms on the processor. Repair, remeshing and simplification were not tested.
+
 ## Cutaway
 
 - Type: Skill + Three.js toolkit
@@ -431,6 +465,23 @@ Builds 3D game assets from Python programs kept in Git. A program declares parts
 
 **Status:** On GitHub and PyPI since 15 December 2026 (0.1.3, 16 December). Apache-2.0; the Blender add-on is GPL-3.0-or-later; the showcase art is CC0, except fan art of third-party characters.
 
+## Handcraft
+
+- Type: Hand animation library + browser viewer + retargeting tool
+- GitHub: https://github.com/kevintngo/handcraft
+- Tags: Three.js, Blender, Animation
+- Added: 2026-12-27
+
+64 hand actions at 60 fps for the left and right hand, among them gripping, drawing, catching a rope and lifting together. Finger and wrist movement are separate layers, so they can be added to an existing arm animation. Supplied as glTF, Blender files and an Unreal plugin, with a tool that fits the clips to another character.
+
+**Limits:** Objects follow stored movements, not physics. Contact is exact only on the supplied hands and has to be checked again on others.
+
+**Requires:** Blender 5.2 or Unreal Engine 5.9 for the project files; the glTF clips work in Three.js.
+
+**Status:** Published 16 December 2026 by a single maintainer; no releases yet. MIT for code and animations.
+
+**Tested:** December 2026 on Windows 10: the viewer ran at 60 fps in Chrome 159 and Firefox 162, and three clips were moved to a Mixamo-type character and played in Three.js. The Blender and Unreal files were not opened.
+
 ## HD-2D World Builder
 
 - Type: Skill + Three.js toolkit + verification scripts
@@ -462,6 +513,23 @@ Generates synthetic terrain in the browser from a seed and parameters with WebGP
 **Requires:** A browser with WebGPU, with no WebGL fallback. Running it locally needs Node.js.
 
 **Status:** Single maintainer since September 2026, no releases, developed with AI coding agents. MIT; the bundled textures are CC0 from Poly Haven and ambientCG.
+
+## Hyper-Realistic 3D Game Engine
+
+- Type: WebGPU rendering engine + game template
+- GitHub: https://github.com/palych65/hyper-realistic-3d-game-engine
+- Tags: TypeScript, Three.js, WebGPU, Shaders, Visual Effects, Games
+- Added: 2026-12-27
+
+Draws a normal Three.js scene with its own renderer, adding sea, sky, weather, time of day, reflections and a film look. Includes procedural materials such as car paint, wood, metal and wet asphalt, a small hovercraft game as a starting point, and tools for screenshots and films. Built on the graphics core and film look of RallyBench.
+
+**Limits:** Water, weather and materials work only inside this renderer. Three.js sun and ambient lights and custom shaders have no effect, lamps cast no shadows, and there is no physics engine. Edges look rough on weak graphics chips.
+
+**Requires:** A browser with WebGPU and Node.js 22.18+.
+
+**Status:** Version 0.1.0, published 26 December 2026 by a single maintainer. MIT; the film look data is CC BY 4.0.
+
+**Tested:** December 2026 on Windows 10 with integrated graphics: the four demos ran at 24 to 34 fps at 1280×720 in Chrome 159, and a separate Three.js scene with a GLB character was drawn correctly. Firefox 162 showed no picture.
 
 ## IFClite
 
@@ -654,6 +722,23 @@ WebGPU port of Intel Open Image Denoise that runs OIDN's U-Net networks in WGSL 
 **Requires:** FP16 and the faster kernels depend on optional WebGPU features, and browser checks run in Chrome only.
 
 **Status:** MIT code with Apache 2.0 weights; pre-1.0, formerly oidn-web.
+
+## Onyro Tools
+
+- Type: Browser application + Three.js procedural library
+- GitHub: https://github.com/Onyro/onyro-tools
+- Tags: JavaScript, Three.js, WebGPU, Shaders, Procedural Generation
+- Added: 2026-12-27
+
+27 playgrounds that grow corals, anemones, invented sea plants and trees from a seed and a set of controls. One command copies a single plant with only the files it needs into another project, where it becomes an ordinary Three.js mesh with its own material. Written in plain JavaScript.
+
+**Limits:** Many plants have 50,000 to 200,000 triangles, so they suit single showpieces rather than crowds.
+
+**Requires:** A browser with WebGPU and Node.js 20+; the materials need Three.js's WebGPU version.
+
+**Status:** Published 24 December 2026 by a single maintainer. MIT; the front page uses GSAP under its own licence.
+
+**Tested:** December 2026 on Windows 10: three variants of one plant ran at 60 fps in a separate Three.js scene in Chrome 159. In Firefox 162 a coral displayed correctly at 11 fps.
 
 ## Open 3D Skills
 

@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 75 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 76 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 469 resources, updated 2026-12-26. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 478 resources, updated 2026-12-27. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -691,6 +691,21 @@ Creates barrier-grid animations from images, GIFs, or text, with live previews a
 Reusable GLSL functions, interactive WebGL2 studies, WebGPU environments, shader bundling and compilation checks, and GPU-based mathematical verification for procedural terrain, oceans, clouds, optical materials, and other visual effects.
 
 **Limits:** Published performance measurements are hardware-specific; analytical ocean waves do not constitute a full hydrodynamic simulation.
+
+## Shift
+
+- Type: Desktop font editor + CLI + MCP server
+- GitHub: https://github.com/shift-editor/shift
+- Tags: Typography
+- Added: 2026-12-27
+
+Font editor for drawing glyphs and building variable fonts, with a command line that lets agents create glyphs, set kerning, check character coverage, render proofs and compile a TTF. The MCP server is meant for looking at an open font: it reads data, takes pictures and controls the view.
+
+**Limits:** An alpha. Some documented commands, such as import and WOFF2 output, are not in version 0.2.0. Windows builds are unsigned and updated by hand. The MCP server is off by default.
+
+**Status:** Version 0.2.0, 10 November 2026, mainly by one maintainer. MIT or Apache-2.0.
+
+**Tested:** December 2026 on Windows 10: a new two-weight variable font with kerning was built from the command line and confirmed in HarfBuzz, and the app opened it. The MCP server and drawing by hand were not tested.
 
 ## sketch-svg-match
 

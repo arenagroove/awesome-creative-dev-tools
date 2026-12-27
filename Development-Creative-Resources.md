@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement."
-updated: "2026-12-26"
+updated: "2026-12-27"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 26 December 2026
+**Last updated:** 27 December 2026
 
 ## Contents
 
@@ -759,6 +759,16 @@ Tags: HTML, SVG, Animation, Explainers
 Added: 2026-11-21  
 GitHub: <https://github.com/NightZpy/explanatory-animations-skill>
 
+**Fibril Motion** · `TypeScript library + browser studio + skill`  
+Draws glowing threads that move like liquid: waves, ribbons and sculptures, or any SVG path as a logo, loader or progress ring. Eighteen presets can be tuned in the browser studio and copied as code, and the threads react to the pointer or to a value such as progress or sound level.  
+Limits: Made for dark backgrounds; threads look pale on light ones. The Canvas 2D fallback lacks some lighting.  
+Requires: A browser with WebGL 2 for the full effect.  
+Status: Version 0.1.0, published 20 December 2026 by a single maintainer, without updates since. MIT, no runtime dependencies.  
+Tested: December 2026 on Windows 10: a custom monogram, a progress ring and a wave ran together at 60 fps in Chrome 159 and Firefox 162.  
+Tags: TypeScript, SVG, WebGL, Animation, Visual Effects  
+Added: 2026-12-27  
+GitHub: <https://github.com/pradeepxkapoor/fibril-motion>
+
 **GameFactory-3A** · `Skill collection + asset-generation framework + engine adapters`  
 Research-oriented game production framework covering asset generation, rigging, animation, audio, cinematics, mechanics, and quality assessment, with guidance for Unity, Unreal, Godot, and Three.js.  
 Limits: Best evaluated as a reference for individual production techniques.  
@@ -927,6 +937,15 @@ Tags: JavaScript, Animation, Illustration, Games
 Added: 2026-12-19  
 GitHub: <https://github.com/jaisurya-dev-art/rigby2d>
 
+**Sakuga VFX** · `Web Components library + skill`  
+Thirty-one interface controls that look plain at rest and react like hand-drawn anime when used, with squash and stretch, smoke, impact bursts, flying debris and Japanese sound-effect lettering. Includes buttons, toggles, sliders, tabs, dialogs, selects and sortable lists. Each control is one plain script without dependencies or a build step, coloured through CSS variables; the skill explains how to make new ones.  
+Limits: Each file is roughly 150 KB before compression. Effects are drawn above the whole page, and reduced-motion settings turn them off.  
+Status: Published November 2026 and expanded to version 2 in December 2026. MIT.  
+Tested: December 2026 on Windows 10: button, toggle, checkbox and dial in a custom form, at 60 fps in Chrome 159 and Firefox 162, with correct form values.  
+Tags: JavaScript, Canvas, Web Components, Animation, Visual Effects, Interface Design  
+Added: 2026-12-27  
+GitHub: <https://github.com/finktheartist/sakuga-vfx>
+
 **Samnang Aing Agent Skills** · `Skill collection + working demos`  
 26 skills for Claude Code and Codex, each extracted from one technique of the author's own landing pages and grouped by the part of the page it changes: kinetic headlines, 3D product scenes, scroll pacing, small interface details, a Web Audio scroll soundtrack and loaders. Examples include a luxury watch built entirely in Three.js code with no model file, a scroll-driven flight through an exploded view, a page-turning 3D book, held scroll rests between chapters and a loader that hands over to the 3D hero. Every skill has a single-file demo styled like its source page, minimal, recreate and remix prompts, and a check script that measures the mechanism in headless Chrome. Layout follows Meng To Skills.  
 Limits: A source file records how each was built and judged, including the author's blind-review scores below his own target. Most source pages are not yet published.  
@@ -1028,6 +1047,16 @@ Status: MIT; one main maintainer since September 2026.
 Tags: TypeScript, Agent Efficiency  
 Added: 2026-12-11  
 GitHub: <https://github.com/goodnight000/api-anything>
+
+**Bonker** · `CLI + MCP server + test runner`  
+Browser driver for agents and tests that runs existing Playwright test files unchanged and adds hints when an element is not found. It also measures motion: `track` recovers the easing curve or spring behind an animation, and `film` records it frame by frame at a fixed rate.  
+Limits: Covers most but not all Playwright functions and has no visual test interface. Speed comparisons in the README are the maintainer's own.  
+Requires: Node.js 22.15+ and Playwright's browsers; FFmpeg for films.  
+Status: Published 26 December 2026 by a single maintainer; version 0.4.1 on npm. Apache-2.0.  
+Tested: December 2026 on Windows 10 with Chromium: four Playwright tests gave the same results in 5 seconds instead of 41, and a known curve and spring were recovered exactly. Firefox and WebKit were not tested.  
+Tags: Animation, Testing, Debugging  
+Added: 2026-12-27  
+GitHub: <https://github.com/andreaskruszakin/Bonker>
 
 **Browser Harness** · `CLI + skill + browser automation engine`  
 Chrome DevTools Protocol automation with reusable Python interaction helpers and domain-specific skills. Use an isolated browser profile rather than unrestricted production-session access.  
@@ -1363,6 +1392,26 @@ Tags: JavaScript, Three.js, Animation, Procedural Generation
 Added: 2026-12-23  
 GitHub: <https://github.com/fournarin/claymation>
 
+**Cloud Atlas** · `Browser application + CLI + MCP server`  
+Creates skies, clouds and ocean from a seed, with a physical atmosphere and ray-marched clouds, and exports them as linear 360° `.hdr` files for lighting scenes in Three.js, Blender, Unity or Unreal. Fourteen single clouds from fluid simulations can be orbited and relit. The command line turns a short description into a recipe and a file.  
+Limits: The live sky needs a good graphics card. Descriptions are matched against a fixed list of English and French keywords. The `.hdr` is not calibrated in physical units.  
+Requires: A browser with WebGL 2; Node.js 22+ and Chrome or Edge for the command line.  
+Status: Version 2.0.0, December 2026, by a single maintainer. MIT; exported skies are CC0.  
+Tested: December 2026 on Windows 10: an exported sky lit a Three.js scene correctly. The live sky ran at 8 fps on integrated graphics in Chrome 159.  
+Tags: TypeScript, WebGL, Shaders, Procedural Generation  
+Added: 2026-12-27  
+GitHub: <https://github.com/Michalogene/cloud-atlas>
+
+**Crater** · `Rust geometry library`  
+Joins, cuts and intersects solid triangle meshes on the processor or the graphics card, keeping texture coordinates, colours, material numbers and the origin of every face. Works directly on the surfaces; an approximate field method is available on request. Also documents mesh repair, remeshing and simplification.  
+Limits: No JavaScript or Python package. The graphics card is only faster when the result stays there; reading it back is slower than using the processor.  
+Requires: Rust.  
+Status: Version 1.0.0, 23 December 2026, by a single maintainer. MIT.  
+Tested: December 2026 on Windows 10: 180 Boolean operations on 60 pairs of shapes all gave closed meshes with Manifold's volumes. Cutting 1.3 million triangles took about 37 ms on the processor. Repair, remeshing and simplification were not tested.  
+Tags: Rust, CAD  
+Added: 2026-12-27  
+GitHub: <https://github.com/UverseLabs/crater>
+
 **Cutaway** · `Skill + Three.js toolkit`  
 Agent-guided reconstruction of mechanical reference images as procedural Three.js geometry, with animated disassembly, still-image approval, reference comparisons, and video export.  
 Limits: Does not guarantee accurate image-to-3D conversion.  
@@ -1436,6 +1485,16 @@ Tags: Python, Procedural Generation, Games
 Added: 2026-12-16  
 GitHub: <https://github.com/instruktlabs/greenware>
 
+**Handcraft** · `Hand animation library + browser viewer + retargeting tool`  
+64 hand actions at 60 fps for the left and right hand, among them gripping, drawing, catching a rope and lifting together. Finger and wrist movement are separate layers, so they can be added to an existing arm animation. Supplied as glTF, Blender files and an Unreal plugin, with a tool that fits the clips to another character.  
+Limits: Objects follow stored movements, not physics. Contact is exact only on the supplied hands and has to be checked again on others.  
+Requires: Blender 5.2 or Unreal Engine 5.9 for the project files; the glTF clips work in Three.js.  
+Status: Published 16 December 2026 by a single maintainer; no releases yet. MIT for code and animations.  
+Tested: December 2026 on Windows 10: the viewer ran at 60 fps in Chrome 159 and Firefox 162, and three clips were moved to a Mixamo-type character and played in Three.js. The Blender and Unreal files were not opened.  
+Tags: Three.js, Blender, Animation  
+Added: 2026-12-27  
+GitHub: <https://github.com/kevintngo/handcraft>
+
 **HD-2D World Builder** · `Skill + Three.js toolkit + verification scripts`  
 Plans small HD-2D game maps (pixel characters in a 3D world) and turns a JSON description of floors, stairs, bridges and walls into a walkable blockout: an offline Three.js page, a GLB and a Godot project. A checker walks each supplied route and reports blocked passages, low headroom, gaps and steps that are too high. Later stages guide the agent through modelling, textures and engine setup.  
 Limits: Only the supplied routes are checked, so an unreachable area passes with a warning if no route leads to it. Floors are axis-aligned rectangles and ramps are straight. The scripts make the blockout; detailed models and pixel art are left to the agent.  
@@ -1454,6 +1513,16 @@ Status: Single maintainer since September 2026, no releases, developed with AI c
 Tags: Three.js, WebGPU, Shaders, Procedural Generation  
 Added: 2026-12-14  
 GitHub: <https://github.com/m-w-marker/heightmap-level-generator>
+
+**Hyper-Realistic 3D Game Engine** · `WebGPU rendering engine + game template`  
+Draws a normal Three.js scene with its own renderer, adding sea, sky, weather, time of day, reflections and a film look. Includes procedural materials such as car paint, wood, metal and wet asphalt, a small hovercraft game as a starting point, and tools for screenshots and films. Built on the graphics core and film look of RallyBench.  
+Limits: Water, weather and materials work only inside this renderer. Three.js sun and ambient lights and custom shaders have no effect, lamps cast no shadows, and there is no physics engine. Edges look rough on weak graphics chips.  
+Requires: A browser with WebGPU and Node.js 22.18+.  
+Status: Version 0.1.0, published 26 December 2026 by a single maintainer. MIT; the film look data is CC BY 4.0.  
+Tested: December 2026 on Windows 10 with integrated graphics: the four demos ran at 24 to 34 fps at 1280×720 in Chrome 159, and a separate Three.js scene with a GLB character was drawn correctly. Firefox 162 showed no picture.  
+Tags: TypeScript, Three.js, WebGPU, Shaders, Visual Effects, Games  
+Added: 2026-12-27  
+GitHub: <https://github.com/palych65/hyper-realistic-3d-game-engine>
 
 **IFClite** · `Application + TypeScript library + CLI + MCP server`  
 Toolkit and browser viewer for IFC building models (IFC2X3, IFC4, IFC4X3 and IFC5/IFCX), with a Rust parser and geometry kernel compiled to WebAssembly. Queries and edits properties, quantities and spatial structure, validates against IDS, detects clashes, compares model revisions, generates SVG plans and sections, and exports IFC, GLB, CSV, Parquet and IFCX.  
@@ -1571,6 +1640,16 @@ Status: MIT code with Apache 2.0 weights; pre-1.0, formerly oidn-web.
 Tags: TypeScript, WebGPU  
 Added: 2026-12-10  
 GitHub: <https://github.com/pissang/oidn-webgpu>
+
+**Onyro Tools** · `Browser application + Three.js procedural library`  
+27 playgrounds that grow corals, anemones, invented sea plants and trees from a seed and a set of controls. One command copies a single plant with only the files it needs into another project, where it becomes an ordinary Three.js mesh with its own material. Written in plain JavaScript.  
+Limits: Many plants have 50,000 to 200,000 triangles, so they suit single showpieces rather than crowds.  
+Requires: A browser with WebGPU and Node.js 20+; the materials need Three.js's WebGPU version.  
+Status: Published 24 December 2026 by a single maintainer. MIT; the front page uses GSAP under its own licence.  
+Tested: December 2026 on Windows 10: three variants of one plant ran at 60 fps in a separate Three.js scene in Chrome 159. In Firefox 162 a coral displayed correctly at 11 fps.  
+Tags: JavaScript, Three.js, WebGPU, Shaders, Procedural Generation  
+Added: 2026-12-27  
+GitHub: <https://github.com/Onyro/onyro-tools>
 
 **Open 3D Skills** · `Skill collection + JavaScript toolkit`  
 Eight workflows for procedural Three.js scenes, scroll-controlled films, transparent video, cursor-reactive rigs, exploded views, motion assets, browser verification, and frame capture. Includes reusable implementation code and validation tools.  
@@ -2443,6 +2522,15 @@ Limits: Published performance measurements are hardware-specific; analytical oce
 Tags: WebGL, WebGPU, Shaders, Procedural Generation, Generative Art, Visual Effects  
 Added: 2026-12-02  
 GitHub: <https://github.com/gokayfem/shader-skills>
+
+**Shift** · `Desktop font editor + CLI + MCP server`  
+Font editor for drawing glyphs and building variable fonts, with a command line that lets agents create glyphs, set kerning, check character coverage, render proofs and compile a TTF. The MCP server is meant for looking at an open font: it reads data, takes pictures and controls the view.  
+Limits: An alpha. Some documented commands, such as import and WOFF2 output, are not in version 0.2.0. Windows builds are unsigned and updated by hand. The MCP server is off by default.  
+Status: Version 0.2.0, 10 November 2026, mainly by one maintainer. MIT or Apache-2.0.  
+Tested: December 2026 on Windows 10: a new two-weight variable font with kerning was built from the command line and confirmed in HarfBuzz, and the app opened it. The MCP server and drawing by hand were not tested.  
+Tags: Typography  
+Added: 2026-12-27  
+GitHub: <https://github.com/shift-editor/shift>
 
 **sketch-svg-match** · `TypeScript library`  
 Searches SVG icon collections by freehand sketch, by another SVG or by an already-indexed icon, using classical image descriptors rather than machine learning. A built-in TypeScript rasterizer renders a subset of SVG (paths with arcs, basic shapes, group transforms, fill rules, opacity and luminance masks; not `<use>`, clip paths or stylesheets) to 32×32 bitmaps, extracts outlines so filled and stroked icons compare alike, and scores them with HOG, distance-field, hybrid or dHash descriptors. Indexes build from SVG strings or Iconify JSON and save to a compact binary format; optional matching of horizontal mirrors and 90-degree rotations multiplies query time, and a Web Worker helper builds indexes off the main thread. Extracted from and used by the Icônes icon explorer.  

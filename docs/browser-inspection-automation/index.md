@@ -1,8 +1,8 @@
 # Browser Inspection & Automation
 
-> 21 browser inspection & automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Browser Harness, Browser Sense, Chrome DevTools MCP and more.
+> 22 browser inspection & automation resources for creative developers, each checked against its source: a11ied, Agent Browser, API Anything, Bonker, Browser Harness, Browser Sense and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 469 resources, updated 2026-12-26. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 478 resources, updated 2026-12-27. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -44,6 +44,23 @@ Learns reusable read operations from a website's own data requests, captured in 
 **Requires:** Searches go to the maintainer's shared catalogue unless local-only mode is on. Node.js 22.13+; CI runs on Linux only.
 
 **Status:** MIT; one main maintainer since September 2026.
+
+## Bonker
+
+- Type: CLI + MCP server + test runner
+- GitHub: https://github.com/andreaskruszakin/Bonker
+- Tags: Animation, Testing, Debugging
+- Added: 2026-12-27
+
+Browser driver for agents and tests that runs existing Playwright test files unchanged and adds hints when an element is not found. It also measures motion: `track` recovers the easing curve or spring behind an animation, and `film` records it frame by frame at a fixed rate.
+
+**Limits:** Covers most but not all Playwright functions and has no visual test interface. Speed comparisons in the README are the maintainer's own.
+
+**Requires:** Node.js 22.15+ and Playwright's browsers; FFmpeg for films.
+
+**Status:** Published 26 December 2026 by a single maintainer; version 0.4.1 on npm. Apache-2.0.
+
+**Tested:** December 2026 on Windows 10 with Chromium: four Playwright tests gave the same results in 5 seconds instead of 41, and a known curve and spring were recovered exactly. Firefox and WebKit were not tested.
 
 ## Browser Harness
 

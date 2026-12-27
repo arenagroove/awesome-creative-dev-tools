@@ -1,8 +1,8 @@
 # Web Animation & Interactive Experiences
 
-> 46 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
+> 48 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 469 resources, updated 2026-12-26. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 478 resources, updated 2026-12-27. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -196,6 +196,23 @@ Browser studio with several thousand procedural effect presets for Three.js: fir
 - Added: 2026-11-21
 
 Creates standalone interactive HTML explainers using Anime.js and SVG, with playback and export workflows; documents 16 animation patterns, six with runnable reference implementations.
+
+## Fibril Motion
+
+- Type: TypeScript library + browser studio + skill
+- GitHub: https://github.com/pradeepxkapoor/fibril-motion
+- Tags: TypeScript, SVG, WebGL, Animation, Visual Effects
+- Added: 2026-12-27
+
+Draws glowing threads that move like liquid: waves, ribbons and sculptures, or any SVG path as a logo, loader or progress ring. Eighteen presets can be tuned in the browser studio and copied as code, and the threads react to the pointer or to a value such as progress or sound level.
+
+**Limits:** Made for dark backgrounds; threads look pale on light ones. The Canvas 2D fallback lacks some lighting.
+
+**Requires:** A browser with WebGL 2 for the full effect.
+
+**Status:** Version 0.1.0, published 20 December 2026 by a single maintainer, without updates since. MIT, no runtime dependencies.
+
+**Tested:** December 2026 on Windows 10: a custom monogram, a progress ring and a wave ran together at 60 fps in Chrome 159 and Firefox 162.
 
 ## GameFactory-3A
 
@@ -469,6 +486,21 @@ Open-source 2D skeletal animation editor for games and film, in the browser or a
 **Status:** Developed since October 2026 by one main maintainer (v0.6.2, 30 November 2026). MIT or Apache-2.0; the name, logos, interface icons and mascot are trademarks, and contributions need a contributor licence agreement.
 
 **Tested:** December 2026 on Windows 10 with Node.js 24: 657 of 668 tests in its own suite passed; the other 11 needed npm packages that were not installed.
+
+## Sakuga VFX
+
+- Type: Web Components library + skill
+- GitHub: https://github.com/finktheartist/sakuga-vfx
+- Tags: JavaScript, Canvas, Web Components, Animation, Visual Effects, Interface Design
+- Added: 2026-12-27
+
+Thirty-one interface controls that look plain at rest and react like hand-drawn anime when used, with squash and stretch, smoke, impact bursts, flying debris and Japanese sound-effect lettering. Includes buttons, toggles, sliders, tabs, dialogs, selects and sortable lists. Each control is one plain script without dependencies or a build step, coloured through CSS variables; the skill explains how to make new ones.
+
+**Limits:** Each file is roughly 150 KB before compression. Effects are drawn above the whole page, and reduced-motion settings turn them off.
+
+**Status:** Published November 2026 and expanded to version 2 in December 2026. MIT.
+
+**Tested:** December 2026 on Windows 10: button, toggle, checkbox and dial in a custom form, at 60 fps in Chrome 159 and Firefox 162, with correct form values.
 
 ## Samnang Aing Agent Skills
 

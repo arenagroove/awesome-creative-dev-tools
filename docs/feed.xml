@@ -3,16 +3,79 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-26T00:00:00Z</updated>
+<updated>2026-12-27T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-26</id>
-<title>Catalogue updated 26 December 2026</title>
-<updated>2026-12-26T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-27</id>
+<title>Catalogue updated 27 December 2026</title>
+<updated>2026-12-27T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>469 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>478 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#bonker</id>
+<title>Bonker — Browser Inspection &amp; Automation</title>
+<updated>2026-12-27T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#bonker"/>
+<summary>CLI + MCP server + test runner. Browser driver for agents and tests that runs existing Playwright test files unchanged and adds hints when an element is not found. It also measures motion: `track` recovers the easing curve or spring behind an animation, and `film` records it frame by frame at a fixed rate. Limits: Covers most but not all Playwright functions and has no visual test interface. Speed comparisons in the README are the maintainer&#x27;s own. Requires: Node.js 22.15+ and Playwright&#x27;s browsers; FFmpeg for films. Status: Published 26 December 2026 by a single maintainer; version 0.4.1 on npm. Apache-2.0. Tested: December 2026 on Windows 10 with Chromium: four Playwright tests gave the same results in 5 seconds instead of 41, and a known curve and spring were recovered exactly. Firefox and WebKit were not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cloud-atlas</id>
+<title>Cloud Atlas — 3D &amp; Technical Visualization</title>
+<updated>2026-12-27T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cloud-atlas"/>
+<summary>Browser application + CLI + MCP server. Creates skies, clouds and ocean from a seed, with a physical atmosphere and ray-marched clouds, and exports them as linear 360° `.hdr` files for lighting scenes in Three.js, Blender, Unity or Unreal. Fourteen single clouds from fluid simulations can be orbited and relit. The command line turns a short description into a recipe and a file. Limits: The live sky needs a good graphics card. Descriptions are matched against a fixed list of English and French keywords. The `.hdr` is not calibrated in physical units. Requires: A browser with WebGL 2; Node.js 22+ and Chrome or Edge for the command line. Status: Version 2.0.0, December 2026, by a single maintainer. MIT; exported skies are CC0. Tested: December 2026 on Windows 10: an exported sky lit a Three.js scene correctly. The live sky ran at 8 fps on integrated graphics in Chrome 159.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#crater</id>
+<title>Crater — 3D &amp; Technical Visualization</title>
+<updated>2026-12-27T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#crater"/>
+<summary>Rust geometry library. Joins, cuts and intersects solid triangle meshes on the processor or the graphics card, keeping texture coordinates, colours, material numbers and the origin of every face. Works directly on the surfaces; an approximate field method is available on request. Also documents mesh repair, remeshing and simplification. Limits: No JavaScript or Python package. The graphics card is only faster when the result stays there; reading it back is slower than using the processor. Requires: Rust. Status: Version 1.0.0, 23 December 2026, by a single maintainer. MIT. Tested: December 2026 on Windows 10: 180 Boolean operations on 60 pairs of shapes all gave closed meshes with Manifold&#x27;s volumes. Cutting 1.3 million triangles took about 37 ms on the processor. Repair, remeshing and simplification were not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#fibril-motion</id>
+<title>Fibril Motion — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-27T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#fibril-motion"/>
+<summary>TypeScript library + browser studio + skill. Draws glowing threads that move like liquid: waves, ribbons and sculptures, or any SVG path as a logo, loader or progress ring. Eighteen presets can be tuned in the browser studio and copied as code, and the threads react to the pointer or to a value such as progress or sound level. Limits: Made for dark backgrounds; threads look pale on light ones. The Canvas 2D fallback lacks some lighting. Requires: A browser with WebGL 2 for the full effect. Status: Version 0.1.0, published 20 December 2026 by a single maintainer, without updates since. MIT, no runtime dependencies. Tested: December 2026 on Windows 10: a custom monogram, a progress ring and a wave ran together at 60 fps in Chrome 159 and Firefox 162.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#handcraft</id>
+<title>Handcraft — 3D &amp; Technical Visualization</title>
+<updated>2026-12-27T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#handcraft"/>
+<summary>Hand animation library + browser viewer + retargeting tool. 64 hand actions at 60 fps for the left and right hand, among them gripping, drawing, catching a rope and lifting together. Finger and wrist movement are separate layers, so they can be added to an existing arm animation. Supplied as glTF, Blender files and an Unreal plugin, with a tool that fits the clips to another character. Limits: Objects follow stored movements, not physics. Contact is exact only on the supplied hands and has to be checked again on others. Requires: Blender 5.2 or Unreal Engine 5.9 for the project files; the glTF clips work in Three.js. Status: Published 16 December 2026 by a single maintainer; no releases yet. MIT for code and animations. Tested: December 2026 on Windows 10: the viewer ran at 60 fps in Chrome 159 and Firefox 162, and three clips were moved to a Mixamo-type character and played in Three.js. The Blender and Unreal files were not opened.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#hyper-realistic-3d-game-engine</id>
+<title>Hyper-Realistic 3D Game Engine — 3D &amp; Technical Visualization</title>
+<updated>2026-12-27T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#hyper-realistic-3d-game-engine"/>
+<summary>WebGPU rendering engine + game template. Draws a normal Three.js scene with its own renderer, adding sea, sky, weather, time of day, reflections and a film look. Includes procedural materials such as car paint, wood, metal and wet asphalt, a small hovercraft game as a starting point, and tools for screenshots and films. Built on the graphics core and film look of RallyBench. Limits: Water, weather and materials work only inside this renderer. Three.js sun and ambient lights and custom shaders have no effect, lamps cast no shadows, and there is no physics engine. Edges look rough on weak graphics chips. Requires: A browser with WebGPU and Node.js 22.18+. Status: Version 0.1.0, published 26 December 2026 by a single maintainer. MIT; the film look data is CC BY 4.0. Tested: December 2026 on Windows 10 with integrated graphics: the four demos ran at 24 to 34 fps at 1280×720 in Chrome 159, and a separate Three.js scene with a GLB character was drawn correctly. Firefox 162 showed no picture.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#onyro-tools</id>
+<title>Onyro Tools — 3D &amp; Technical Visualization</title>
+<updated>2026-12-27T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#onyro-tools"/>
+<summary>Browser application + Three.js procedural library. 27 playgrounds that grow corals, anemones, invented sea plants and trees from a seed and a set of controls. One command copies a single plant with only the files it needs into another project, where it becomes an ordinary Three.js mesh with its own material. Written in plain JavaScript. Limits: Many plants have 50,000 to 200,000 triangles, so they suit single showpieces rather than crowds. Requires: A browser with WebGPU and Node.js 20+; the materials need Three.js&#x27;s WebGPU version. Status: Published 24 December 2026 by a single maintainer. MIT; the front page uses GSAP under its own licence. Tested: December 2026 on Windows 10: three variants of one plant ran at 60 fps in a separate Three.js scene in Chrome 159. In Firefox 162 a coral displayed correctly at 11 fps.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#sakuga-vfx</id>
+<title>Sakuga VFX — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-27T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#sakuga-vfx"/>
+<summary>Web Components library + skill. Thirty-one interface controls that look plain at rest and react like hand-drawn anime when used, with squash and stretch, smoke, impact bursts, flying debris and Japanese sound-effect lettering. Includes buttons, toggles, sliders, tabs, dialogs, selects and sortable lists. Each control is one plain script without dependencies or a build step, coloured through CSS variables; the skill explains how to make new ones. Limits: Each file is roughly 150 KB before compression. Effects are drawn above the whole page, and reduced-motion settings turn them off. Status: Published November 2026 and expanded to version 2 in December 2026. MIT. Tested: December 2026 on Windows 10: button, toggle, checkbox and dial in a custom form, at 60 fps in Chrome 159 and Firefox 162, with correct form values.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#shift</id>
+<title>Shift — Design &amp; Visual Effects</title>
+<updated>2026-12-27T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#shift"/>
+<summary>Desktop font editor + CLI + MCP server. Font editor for drawing glyphs and building variable fonts, with a command line that lets agents create glyphs, set kerning, check character coverage, render proofs and compile a TTF. The MCP server is meant for looking at an open font: it reads data, takes pictures and controls the view. Limits: An alpha. Some documented commands, such as import and WOFF2 output, are not in version 0.2.0. Windows builds are unsigned and updated by hand. The MCP server is off by default. Status: Version 0.2.0, 10 November 2026, mainly by one maintainer. MIT or Apache-2.0. Tested: December 2026 on Windows 10: a new two-weight variable font with kerning was built from the command line and confirmed in HarfBuzz, and the app opened it. The MCP server and drawing by hand were not tested.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#ajian-motion</id>
@@ -300,68 +363,5 @@
 <updated>2026-12-23T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#rallybench-trollvei-84"/>
 <summary>WebGPU game + technical reference. One rally stage in the browser with its own renderer and vehicle physics and no game engine, written in TypeScript and WGSL. The car is a single rigid body on four wheels simulated 480 times a second in plain TypeScript, and a run can be replayed exactly from the recorded input. Separate documents explain light, vegetation, rain, road, sound and handling, and each part has its own test page. Limits: A finished game rather than a library; reuse means extracting modules. Desktop only, and the first visit loads about 220 MB. Requires: WebGPU (Chrome or Edge 113+, Safari 26, Firefox 141+ on Windows). Building needs Node.js 22.18+. Status: Published 22 December 2026; made with Claude and directed by one person. Code MIT; assets CC BY 4.0 and CC0. Tested: December 2026 on Windows 10 with Node 24: all 141 physics checks and the track and adaptive-resolution tests passed. The game was not run in a browser.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#rea</id>
-<title>REA — Software Development &amp; Code Quality</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#rea"/>
-<summary>MCP server + CLI + skill. Reverse-engineering toolkit that lets an agent inspect native binaries, JavaScript and Electron applications, websites, .NET assemblies, Android apps, firmware and saved network captures. Results come with their evidence and the limits of what was examined. Published case studies show recovered behaviour rebuilt and checked against the original. Limits: For software you own or are authorised to examine. Ghidra support on Windows is experimental and read-only. Requires: Node.js 22.23+, 24.22+ or 26.12+. Decompiling native code needs Ghidra (free), Hopper, IDA or Kuna, and Android analysis needs JADX and a JDK.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#repomix</id>
-<title>Repomix — Software Development &amp; Code Quality</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#repomix"/>
-<summary>CLI + MCP server + browser extension. Packs a local or remote repository into one XML, Markdown, JSON or plain-text file for a language model, with include and ignore patterns, token counts per file and output splitting. Optional Tree-sitter compression keeps signatures and drops function bodies. Files matching known credential formats are left out. Limits: Unless started with `--sandbox`, the MCP server can read any path the user can and runs the config file of the folder it packs. Compression is experimental. Requires: Node.js 22+.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#res</id>
-<title>RES — Software Development &amp; Code Quality</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#res"/>
-<summary>Skill + Claude plugin + Node.js scripts. Studies a web product through the browser and writes a knowledge base for rebuilding it: screens and states, business rules, data model, API shapes, design tokens and obstacles to launch, plus an HTML report and a brief for a coding agent. Statements are marked as observed, captured, documented or inferred. Four safety levels limit what the agent may change, and every change is logged. Limits: Web products only. Many services restrict reverse engineering in their terms, so check them first. Requires: Node.js 22+ and an agent that can drive a browser, through Claude in Chrome, Playwright MCP or Chrome DevTools MCP. A separate trial account is recommended. Status: Version 0.4.0, October 2026; single maintainer, with two published example studies.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#seecode</id>
-<title>SeeCode — Research, Learning &amp; Communication</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#seecode"/>
-<summary>Skill + CLI tool + diagram renderer. Turns a validated JSON specification into diagrams, charts and isometric drawings as standalone HTML, using its own layout and connector routing. It covers 45 diagram types and imports Mermaid, Graphviz DOT, PlantUML, D2, draw.io, Excalidraw, SQL, CSV and OpenAPI. Specifications with overlapping nodes, missing targets, unknown fields or labels that are too long are rejected with a suggested fix. Also exports SVG, GIF and MP4. Limits: A connector label with no clear space is left out of the drawing with only a warning. Brand colours are changed where contrast is too low, and the change is reported. Pages load Google Fonts unless system fonts are set, and carry a watermark that can be turned off. Requires: Node.js 20+; Chrome or Edge for GIF and MP4 export from the command line. Status: v0.6.5, November 2026. MIT. Tested: December 2026 on Windows 10 with Node.js 24: its own tests passed (233, one skipped), and faulty specifications with a shared cell, a missing target, an unknown field and a long label were rejected. SVG, GIF and MP4 export were not run.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#bob</id>
-<title>Bob — 3D &amp; Technical Visualization</title>
-<updated>2026-12-22T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#bob"/>
-<summary>CLI + MCP server + skill. 3D modelling, lighting and rendering engine made for coding agents, in one dependency-free binary of about 1.1 MB. The agent writes a short script in a constructive-solid-geometry language based on Sculta&#x27;s (primitives, extrusions, bevels, cuts and joins), and every part comes back with checks it can read: whether it is a closed solid, how many pieces and holes it has, its volume and bounding box, and warnings for cuts that miss and parts that almost touch. A CPU path tracer renders stills, orbits and video with HDRI or physical skies, metals, glass and subsurface scattering. Models export as GLB, STL or OBJ, and a Blender add-on brings in materials, camera and lights. Batch runs and parameter sweeps build many variants in one call. Written in Anthropic&#x27;s Rattle language, with compiler-proved contracts for the closed-solid check and the GLB writer. Limits: The release is a Linux x86-64 binary; macOS and Windows run it through Docker or WSL. Experimental GPU renderers for Apple Silicon and NVIDIA cover only some scenes. One material per part; no GLB, 3MF or STEP import, and no NURBS, UV unwrapping, remeshing or decimation. Its speed comparisons with Sculta and Blender are maintainer-reported, on its own small test parts. Requires: Linux x86-64, or Docker or WSL; Python 3.8+ for the MCP server. Building from source needs a Rattle checkout and Bazel. Status: New: created 18 December 2026, 607 commits and 14 releases in four days (1.0.3, 21 December), many co-authored by Claude. MIT.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#iris</id>
-<title>Iris — Research, Learning &amp; Communication</title>
-<updated>2026-12-22T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#iris"/>
-<summary>Skill collection + Python and R figure toolkit. Seventeen skills for scientific figures in Claude Code, Codex and OpenCode: a main plotting skill and specialists for reviewing, stress-testing and verifying figures, composing panels and series, journal preparation, colour-blind-safe palettes, scientific illustration, infographics and graphical abstracts. The main skill includes Python and R renderers, templates and 22 editable example projects, among them three redrawn published studies. For its templates, verifiers read the exported SVG or PDF back (tick positions, point and bar positions, record IDs and counts) and compare them with the source table without using the drawing code. Limits: Verifiers exist only for the bundled templates; for other figures the verification skill is instructions and the agent writes the check. The joint-plot verifier does not check counts stated in the caption and alt text. On Windows, Git&#x27;s line-ending conversion makes the included exports fail their checksum check. Requires: Python 3.12+ with matplotlib, pandas, seaborn and PyMuPDF (AGPL-3.0 or commercial); R for the R renderer. Status: New (v2.1.0, 19 December 2026), one maintainer. MIT; the datasets keep their own CC0 and CC BY 4.0 terms. Tested: December 2026 on Windows 10 with Python 3.13: the joint-plot template and its verifier with four tampered exports. It caught a moved point, a taller bar and a changed tick label, but not a wrong record count in the caption and alt text.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#navara</id>
-<title>Navara — 3D &amp; Technical Visualization</title>
-<updated>2026-12-22T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#navara"/>
-<summary>TypeScript library + Rust/WebAssembly core + skill. 3D globe map engine for the browser, now developed under the MapLibre organisation. A Rust/WebAssembly core parses terrain, raster imagery, vector tiles, GeoJSON, 3D Tiles and MapLibre styles in workers, and Three.js draws them. It works at four levels: declarative sources and layers; plugins for a photoreal sky and atmosphere, first-person walking, DOM overlays, CZML playback and forests of glTF models over vector tiles; an API for per-feature styling with animated transitions, picking, terrain sampling and geodetic maths; and custom mesh, effect and light shaders in its render pipeline. Version 0.4.0 adds GPU-driven moving objects, flood and tsunami simulation playback and underwater fog. The npm package includes a usage skill with reference files for coding agents. Limits: Pre-1.0: version 0.4.0 has five breaking changes, and plugin APIs may change between minor versions. Renders with WebGL; WebGPU is not used. The skill&#x27;s photoreal recipe uses EOX&#x27;s Sentinel-2 cloudless 2020 imagery, which is licensed for non-commercial use only; its terrain service is free and keyless but has no SLA. Requires: three r187 or later and postprocessing as peer dependencies. Building from source needs Rust, Node.js and pnpm. Status: Developed since November 2023 (1,254 commits); npm 0.4.0, 21 December 2026. MIT or Apache-2.0; map data keeps its providers&#x27; terms.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#playwright-cli</id>
-<title>Playwright CLI — Browser Inspection &amp; Automation</title>
-<updated>2026-12-22T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#playwright-cli"/>
-<summary>CLI + skill. Microsoft&#x27;s command-line interface to Playwright for coding agents. It opens a browser, saves the page as an accessibility snapshot with element references, clicks, types and fills by reference, evaluates JavaScript, resizes the viewport, takes screenshots, and records Playwright code. Snapshots, screenshots and console logs are written to files rather than returned into the agent&#x27;s context, and the CLI installs its own skill for Claude Code and other agents. Limits: Version 0.1, built on alpha Playwright releases. Local files are blocked by default and need to be served over HTTP. Requires: Node.js 20+ and a Playwright browser or an installed Chrome or Edge. Status: Maintained by Microsoft; version 0.1.27 (December 2026). Apache-2.0. Tested: December 2026 on Windows 10 with Node.js 24 and Microsoft Edge: open, snapshot, evaluate, resize and screenshot on a locally served page.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#plotter</id>
-<title>Plotter — Design &amp; Visual Effects</title>
-<updated>2026-12-22T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#plotter"/>
-<summary>Skill + SVG illustration catalogue + Python tools. Draws flat monochrome blueprint illustrations as editable SVG for interfaces, agent systems, empty states and feature concepts. Each drawing explains one construction relationship on a fixed canvas, with one stroke weight in currentColor and opacity and dash patterns with set meanings. Includes 110 reference drawings, a visual grammar, an animation workflow, a standard-library checker for the drafting rules (stroke width, label size, weight and ink, gradients, skew, canvas size) and a browser renderer for visual review. Limits: The checker tests the drafting rules, not whether a drawing explains its idea. Requires: Python 3; Chrome or Edge for rendering. Status: Single maintainer; extracted from the coss repository in autumn 2026. MIT; the bundled Cal Sans font is under the SIL Open Font License.</summary>
 </entry>
 </feed>

@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 484,
+    "resources": 485,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -37,7 +37,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 62
+      "count": 63
     },
     {
       "id": "audio--sound-design",
@@ -234,6 +234,37 @@
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animation-styles"
+    },
+    {
+      "id": "awesome-video-skills",
+      "name": "Awesome Video Skills",
+      "url": "https://github.com/awesome-video-skills/awesome-video-skills",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + Claude plugin + HTML rendering toolkit",
+      "facets": [
+        "Skill",
+        "Plugin",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "FFmpeg",
+        "Animation",
+        "Audio",
+        "Explainers"
+      ],
+      "description": "Makes finished films with sound from HTML pages. The agent plans the story, draws the scenes, animates them on a dependency-free JavaScript timeline and renders each frame with a Chromium browser and FFmpeg. Music and effects are synthesised from marks on the timeline, and narration is optional. A checker flags small or overlapping text, low contrast, short reading time, frozen moments and wrong loudness. It can also cut, reframe and grade existing footage, and comes with the full source of six films.",
+      "warning": null,
+      "limits": "Text drawn on a canvas is invisible to the checker, and word times for captions are estimated. The maintainer reports about six minutes to render a 32-second film at 60 fps with motion blur.",
+      "requires": "Node.js 20+, FFmpeg and Chrome, Edge, Brave or Chromium. Narration needs uv and downloads a voice model of about 340 MB once.",
+      "status": "First published 26 December 2026 by a single maintainer, who tested it on macOS and Linux but not on Windows. Built for Claude Code; use in Codex and Cursor is documented. MIT; the bundled fonts use the SIL Open Font License.",
+      "tested": null,
+      "added": "2026-12-28",
+      "listed": "2026-12-28",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-video-skills"
     },
     {
       "id": "bang-motion",

@@ -12,7 +12,14 @@
 <title>Catalogue updated 28 December 2026</title>
 <updated>2026-12-28T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>484 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>485 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-video-skills</id>
+<title>Awesome Video Skills — Video &amp; Motion Production</title>
+<updated>2026-12-28T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-video-skills"/>
+<summary>Skill + Claude plugin + HTML rendering toolkit. Makes finished films with sound from HTML pages. The agent plans the story, draws the scenes, animates them on a dependency-free JavaScript timeline and renders each frame with a Chromium browser and FFmpeg. Music and effects are synthesised from marks on the timeline, and narration is optional. A checker flags small or overlapping text, low contrast, short reading time, frozen moments and wrong loudness. It can also cut, reframe and grade existing footage, and comes with the full source of six films. Limits: Text drawn on a canvas is invisible to the checker, and word times for captions are estimated. The maintainer reports about six minutes to render a 32-second film at 60 fps with motion blur. Requires: Node.js 20+, FFmpeg and Chrome, Edge, Brave or Chromium. Narration needs uv and downloads a voice model of about 340 MB once. Status: First published 26 December 2026 by a single maintainer, who tested it on macOS and Linux but not on Windows. Built for Claude Code; use in Codex and Cursor is documented. MIT; the bundled fonts use the SIL Open Font License.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#excalictl</id>
@@ -356,12 +363,5 @@
 <updated>2026-12-23T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#filmcraft"/>
 <summary>Application + CLI + MCP server. Open-source non-linear video editor in Rust with multitrack editing, colour grading, keyframed effects, audio mixing, titles and captions, using its own codecs instead of FFmpeg. Exchanges timelines as FCP 7 XML, FCPXML, OpenTimelineIO, EDL and AAF. The interface, CLI and MCP server share one set of commands, so an agent can edit, grade and export. Limits: Premiere Pro project files cannot be opened, and there is no VST, Audio Units or OpenFX support. The headless MCP server is not confined to folders: it can read and write wherever the user can. Requires: Installers for Windows, macOS and Linux, plus a WebAssembly build. Windows and Linux are tested far less than macOS. Status: Alpha. MIT or Apache-2.0.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#good-rag</id>
-<title>Good Rag — Design &amp; Visual Effects</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#good-rag"/>
-<summary>JavaScript library + browser panel + CLI. Sets left-aligned web paragraphs with even line ends. It chooses the breaks for the whole paragraph, avoids one-word last lines, and adjusts letter and word spacing slightly on each line. Runs from one script tag or as an ES module, without a framework; a local proxy adds a tuning panel to any development site, including WordPress. Limits: Rebuilds the paragraph&#x27;s nodes, so listeners attached directly to links or buttons inside it are lost, copied text contains line breaks, and `textContent` joins words at the breaks. Hyphenates English only and replaces the browser&#x27;s own hyphenation, which gives evener German. Runs on the main thread again at each width change, so it suits selected text more than long pages. Status: On npm since 17 December 2026; early 0.x with frequent releases. MIT. Tested: December 2026 on Windows 10 in Chrome 159 and Firefox 162, with 15 English, German and Spanish paragraphs at six widths: line ends were evener than with the default, `text-wrap: pretty` or `balance`, wording was unchanged, and `restore` returned the original HTML. About 8 to 12 ms per paragraph.</summary>
 </entry>
 </feed>

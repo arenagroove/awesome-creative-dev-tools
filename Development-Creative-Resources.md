@@ -98,6 +98,15 @@ Tags: SVG, Canvas, Remotion, React, Animation, Procedural Generation
 Added: 2026-11-29  
 GitHub: <https://github.com/deenukhan/animation-styles>
 
+**Awesome Video Skills** · `Skill + Claude plugin + HTML rendering toolkit`  
+Makes finished films with sound from HTML pages. The agent plans the story, draws the scenes, animates them on a dependency-free JavaScript timeline and renders each frame with a Chromium browser and FFmpeg. Music and effects are synthesised from marks on the timeline, and narration is optional. A checker flags small or overlapping text, low contrast, short reading time, frozen moments and wrong loudness. It can also cut, reframe and grade existing footage, and comes with the full source of six films.  
+Limits: Text drawn on a canvas is invisible to the checker, and word times for captions are estimated. The maintainer reports about six minutes to render a 32-second film at 60 fps with motion blur.  
+Requires: Node.js 20+, FFmpeg and Chrome, Edge, Brave or Chromium. Narration needs uv and downloads a voice model of about 340 MB once.  
+Status: First published 26 December 2026 by a single maintainer, who tested it on macOS and Linux but not on Windows. Built for Claude Code; use in Codex and Cursor is documented. MIT; the bundled fonts use the SIL Open Font License.  
+Tags: JavaScript, HTML, FFmpeg, Animation, Audio, Explainers  
+Added: 2026-12-28  
+GitHub: <https://github.com/awesome-video-skills/awesome-video-skills>
+
 **Bang Motion** · `Skill + Claude plugin + HTML rendering toolkit`  
 Browser-based motion graphics workflow with 19 opening concepts, six explainer styles, editable HTML output, and frame-by-frame MP4 rendering. Emphasizes art direction, composition, narrative, rhythm, and brand-specific motion.  
 Limits: Creative quality depends on the agent and source material.  

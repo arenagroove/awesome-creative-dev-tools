@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 28 December 2026
 
 - 6 new resources, now 484 in 11 categories: excalictl, Intertidal, Kinmotion, PixilUI Icons, textglide and Vitrine. 464 resources carry tags (1,566 in all, from 51).
+- 1 new resource, now 485 in 11 categories: Awesome Video Skills, suggested in a public issue. 465 resources carry tags (1,572 in all, from 51).
 
 ## 27 December 2026
 

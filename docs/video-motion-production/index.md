@@ -1,8 +1,8 @@
 # Video & Motion Production
 
-> 62 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
+> 63 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Awesome Video Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 484 resources, updated 2026-12-28. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 485 resources, updated 2026-12-28. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -64,6 +64,21 @@ Comparative library of 39 procedural animation styles with editable SVG and Canv
 **Limits:** Demonstrated examples are short and silent; complex storytelling remains unverified.
 
 **Status:** Remotion requires a paid company licence for for-profit organisations with more than three employees.
+
+## Awesome Video Skills
+
+- Type: Skill + Claude plugin + HTML rendering toolkit
+- GitHub: https://github.com/awesome-video-skills/awesome-video-skills
+- Tags: JavaScript, HTML, FFmpeg, Animation, Audio, Explainers
+- Added: 2026-12-28
+
+Makes finished films with sound from HTML pages. The agent plans the story, draws the scenes, animates them on a dependency-free JavaScript timeline and renders each frame with a Chromium browser and FFmpeg. Music and effects are synthesised from marks on the timeline, and narration is optional. A checker flags small or overlapping text, low contrast, short reading time, frozen moments and wrong loudness. It can also cut, reframe and grade existing footage, and comes with the full source of six films.
+
+**Limits:** Text drawn on a canvas is invisible to the checker, and word times for captions are estimated. The maintainer reports about six minutes to render a 32-second film at 60 fps with motion blur.
+
+**Requires:** Node.js 20+, FFmpeg and Chrome, Edge, Brave or Chromium. Narration needs uv and downloads a voice model of about 340 MB once.
+
+**Status:** First published 26 December 2026 by a single maintainer, who tested it on macOS and Linux but not on Windows. Built for Claude Code; use in Codex and Cursor is documented. MIT; the bundled fonts use the SIL Open Font License.
 
 ## Bang Motion
 

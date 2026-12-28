@@ -1,8 +1,8 @@
 # Video & Motion Production
 
-> 61 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
+> 62 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Bang Motion and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 478 resources, updated 2026-12-27. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 484 resources, updated 2026-12-28. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -355,6 +355,23 @@ Panel for Premiere Pro (UXP), DaVinci Resolve Studio (Workflow Integration) and 
 **Requires:** Premiere Pro 26.2+, DaVinci Resolve Studio 21.1+ (the free Resolve does not load plugins) or FilmCraft 0.14.0+, a GPU, and Windows 10/11 or an Apple-silicon Mac. Scenes are written by Claude Code, Codex or Grok Build on your own plan, by an API key, or by a local vision model in LM Studio or Ollama. The installer adds a tray app that starts at login and updates itself; the Windows installer is not code-signed.
 
 **Status:** Version 0.7.1 (23 November 2026), one maintainer, most commits co-authored with Claude. Apache-2.0, with bundled FFmpeg under GPL and GSAP under its no-charge licence.
+
+## Kinmotion
+
+- Type: Skill + Canvas film renderer + CLI
+- GitHub: https://github.com/chriskinmadelab/kinmotion
+- Tags: JavaScript, Canvas, FFmpeg, Animation
+- Added: 2026-12-28
+
+Renders short films from a plain JavaScript function that draws each frame on a 2D canvas, on the local computer. Previews any interval, makes contact sheets and checks the finished MP4. A comparison page plays two versions side by side, steps through them frame by frame and loops the part that changed.
+
+**Limits:** 2D Canvas only, whole-number frame rates and one mixed soundtrack per language.
+
+**Requires:** Node.js 22.18+. FFmpeg is installed through npm on Windows x64 and separately elsewhere.
+
+**Status:** Version 0.1.0, published 26 December 2026 by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10: after a change to one interval of a five-second film, sampled frames outside it were identical, and the comparison page worked in Chrome 159 and Firefox 162. A custom soundtrack was not tested.
 
 ## Lemo-Opuscar
 

@@ -1,8 +1,8 @@
 # Research, Learning & Communication
 
-> 24 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Chalk it up, Diagram Design, Diagramsmith, drawio-design, Explain This and more.
+> 25 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Chalk it up, Diagram Design, Diagramsmith, drawio-design, excalictl and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 478 resources, updated 2026-12-27. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 484 resources, updated 2026-12-28. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -62,6 +62,23 @@ Local technical diagram rendering and standalone interactive HTML exploration wi
 Port of Diagram Design for native editable draw.io documents, with reusable brand profiles, diagram examples, connector routing, structural validation, and preview rendering.
 
 **Requires:** Python 3.10+; PNG, SVG, and PDF exports additionally require draw.io Desktop and relevant fonts.
+
+## excalictl
+
+- Type: CLI + Node.js library + skill
+- GitHub: https://github.com/mizchi/excalictl
+- Tags: TypeScript, SVG, Diagrams
+- Added: 2026-12-28
+
+Turns SVG diagrams into editable Excalidraw drawings and brings later changes back into the SVG source. A diagram can be written as labels and arrows; boxes are added automatically. Also compares, patches and merges drawings, and stops without writing a file when a change cannot be carried back.
+
+**Limits:** Error messages and the skill's instructions are in Japanese; the README and guides are also in English.
+
+**Requires:** Node.js 24.11+ and Playwright's Chromium.
+
+**Status:** Version 0.1.5, December 2026, by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10 with installed Chrome: a renamed and a moved box, changed through its own commands, were each carried back to the SVG source. Editing in the Excalidraw app was not tested.
 
 ## Explain This
 

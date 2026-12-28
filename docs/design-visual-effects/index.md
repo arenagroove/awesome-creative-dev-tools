@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 76 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 77 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 478 resources, updated 2026-12-27. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 484 resources, updated 2026-12-28. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -537,6 +537,21 @@ Procedural pixel-art production from editable JSON recipes, with material simula
 - Added: 2026-11-20
 
 244 code-driven pixel-art effects and a skill for creating custom effects and exporting sprite sheets.
+
+## PixilUI Icons
+
+- Type: Animated SVG icon library + framework components
+- GitHub: https://github.com/pixilui/pixilui-icons
+- Tags: CSS, SVG, React, Animation
+- Added: 2026-12-28
+
+1,490 line icons that move when their button is hovered or focused; 84 of them also show states such as working, done or failed. The movement is CSS inside each SVG, so no animation library is needed. Supplied as plain SVG and as React, Vue and Svelte components, each also in a still version.
+
+**Limits:** Reduced-motion settings keep the icons still. The `brand-` files are company logos, which the MIT licence does not cover.
+
+**Status:** Version 1.0.0, December 2026. MIT.
+
+**Tested:** December 2026 on Windows 10: 45 icons in a plain HTML page moved correctly in Chrome 159 and Firefox 162. The framework components were not tested.
 
 ## Plotter
 

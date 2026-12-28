@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement."
-updated: "2026-12-27"
+updated: "2026-12-28"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 27 December 2026
+**Last updated:** 28 December 2026
 
 ## Contents
 
@@ -274,6 +274,16 @@ Status: Version 0.7.1 (23 November 2026), one maintainer, most commits co-author
 Tags: CSS, HTML, GSAP, HyperFrames, Animation, Audio  
 Added: 2026-12-14  
 GitHub: <https://github.com/erhanmeydan/kilnframe>
+
+**Kinmotion** · `Skill + Canvas film renderer + CLI`  
+Renders short films from a plain JavaScript function that draws each frame on a 2D canvas, on the local computer. Previews any interval, makes contact sheets and checks the finished MP4. A comparison page plays two versions side by side, steps through them frame by frame and loops the part that changed.  
+Limits: 2D Canvas only, whole-number frame rates and one mixed soundtrack per language.  
+Requires: Node.js 22.18+. FFmpeg is installed through npm on Windows x64 and separately elsewhere.  
+Status: Version 0.1.0, published 26 December 2026 by a single maintainer. MIT.  
+Tested: December 2026 on Windows 10: after a change to one interval of a five-second film, sampled frames outside it were identical, and the comparison page worked in Chrome 159 and Firefox 162. A custom soundtrack was not tested.  
+Tags: JavaScript, Canvas, FFmpeg, Animation  
+Added: 2026-12-28  
+GitHub: <https://github.com/chriskinmadelab/kinmotion>
 
 **Lemo-Opuscar** · `Skill + procedural filmmaking toolkit`  
 Library of 99 code-driven film styles across 15 categories, with demonstration films and style-specific instructions for procedural animation, Three.js, Canvas, WebGL, and Blender.  
@@ -995,6 +1005,16 @@ Tags: JavaScript, CSS, WebGL, GSAP, Animation, Typography
 Added: 2026-12-14  
 GitHub: <https://github.com/codrops/TextCharacterAnimations>
 
+**textglide** · `TypeScript library for PDF.js`  
+Replaces text selection in PDF.js with one clean outline that stays in its column and survives zooming. Copied text comes as whole paragraphs, without the line breaks and hyphens of the printed page. Works with the standard PDF.js viewer or with custom page components.  
+Limits: Fractions can copy in the wrong order and some real hyphens at line ends are lost. Landscape pages with two columns are a known gap, and touch has not been tested on devices.  
+Requires: PDF.js; the project advises version 6.2.108 or newer for security.  
+Status: Version 0.1.1, 23 December 2026, by a single maintainer. MIT, no dependencies.  
+Tested: December 2026 on Windows 10 with PDF.js 6.5.438: selection, copied text and zoom were correct on a two-column PDF in Chrome 159 and Firefox 162.  
+Tags: TypeScript, Interface Design  
+Added: 2026-12-28  
+GitHub: <https://github.com/exezbcz/textglide>
+
 **UXE Skills** · `Claude plugins + skill collection + snippet library + Node.js checkers`  
 Eight plugins for how an interface feels: motion, loading and empty states, forms, interaction accessibility, optimistic UI, microcopy, haptics and sound, and an audit across them. The motion plugin has 113 framework-free CSS and HTML snippets, 48 with JavaScript. It adds a dependency-free linter, run as an edit hook, that flags layout-triggering animation, `transition: all`, long transitions and missing reduced-motion handling. A measurement script loads a page in headless Chrome with and without motion and reports the difference in layout shift, hidden content, paint timing, dropped frames and layout work.  
 Limits: The linter reads CSS and `element.animate()` only, so layout animated with requestAnimationFrame or GSAP is not flagged. The measurement disables only CSS and Web Animations, so script-driven motion runs in both passes and is not reported. A single run measures the first page load cold and can misreport paint timing; several runs give a median. The README says every snippet shipped in a real product; 84 of 113 credit this repository and the rest name other projects without links.  
@@ -1565,6 +1585,16 @@ Tags: JavaScript, Three.js, Animation, Illustration, Procedural Generation, Expl
 Added: 2026-11-27  
 GitHub: <https://github.com/Moh4696/inkworks-skill>
 
+**Intertidal** · `Browser application + technical tutorial`  
+Waves breaking into a rocky inlet, simulated live as particles, including spray, foam and bubbles; the High setting uses about three million for the water alone. Offers two kinds of fluid solver to compare, and a long README explains the method step by step. Useful as a reference for water, foam and particle rendering.  
+Limits: A finished scene, not a library, and it does not use Three.js. Made for looks, not engineering accuracy. Needs a strong graphics card for full quality.  
+Requires: A browser with WebGPU; Chrome, Edge or Safari according to the project.  
+Status: Published 26 December 2026 by a single maintainer. MIT.  
+Tested: December 2026 on Windows 10 with integrated graphics: 14 fps at 1280×720 with default settings in Chrome 159. Firefox 162 did not get past loading. The offline Rust renderer was not tested.  
+Tags: TypeScript, WebGPU, Shaders, Visual Effects, Physics  
+Added: 2026-12-28  
+GitHub: <https://github.com/jeantimex/Intertidal>
+
 **Kiln** · `Skill + CLI + MCP server + JavaScript/TypeScript SDK`  
 Procedural 3D asset production with editable geometry and material source, preview rendering, structural checks, and GLB export.  
 Requires: Runs locally; requires Node.js 22 or 24.  
@@ -2037,6 +2067,16 @@ Tags: JavaScript, HTML, Three.js, WebGL, Procedural Generation, Explainers
 Added: 2026-12-05  
 GitHub: <https://github.com/Aaryan1524/Visualize>
 
+**Vitrine** · `Skill collection + scene gallery + verification scripts`  
+Five skills for directing, building and checking real-time 3D scenes: art direction, Blender, Three.js with WebGPU, sound, and visual checks. Eight finished scenes, among them a lighthouse lamp room and living paintings, show the techniques in full source code. The scene code is plain Three.js, so parts such as water and surface relief can be used without React.  
+Limits: The scenes are heavy; some need a strong graphics card. The gallery's page around them is built with React.  
+Requires: A browser with WebGPU for the scenes; Python for some checking scripts and Blender for the Blender skill.  
+Status: Published 7 December 2026 by a single maintainer. MIT.  
+Tested: December 2026 on Windows 10 with integrated graphics: two scenes ran in Chrome 159, at 29 fps and under 10 fps, and the water and relief code worked in a separate page without React. The Blender and sound skills were not tested.  
+Tags: TypeScript, Three.js, WebGPU, Shaders, Blender, Visual Effects, Audio  
+Added: 2026-12-28  
+GitHub: <https://github.com/felixpy/vitrine>
+
 **Vortex FX** · `Browser application + procedural 3D engine`  
 Houdini-inspired procedural modelling editor implemented in native HTML, CSS, and JavaScript with WebGPU and WebGL2 fallback. Includes 25 operator types, node graphs, geometry generation and deformation, keyframes, particles, editable JSON projects, and OBJ and GLB exports. Self-contained HTML distribution.  
 Limits: Not a full Houdini replacement, and rendering and geometry-processing performance require testing.  
@@ -2427,6 +2467,15 @@ GitHub: <https://github.com/skulitom/Pixelbolt>
 Tags: JavaScript, Pixel Art, Visual Effects, Games  
 Added: 2026-11-20  
 GitHub: <https://github.com/patch-gg/pixelfx>
+
+**PixilUI Icons** · `Animated SVG icon library + framework components`  
+1,490 line icons that move when their button is hovered or focused; 84 of them also show states such as working, done or failed. The movement is CSS inside each SVG, so no animation library is needed. Supplied as plain SVG and as React, Vue and Svelte components, each also in a still version.  
+Limits: Reduced-motion settings keep the icons still. The `brand-` files are company logos, which the MIT licence does not cover.  
+Status: Version 1.0.0, December 2026. MIT.  
+Tested: December 2026 on Windows 10: 45 icons in a plain HTML page moved correctly in Chrome 159 and Firefox 162. The framework components were not tested.  
+Tags: CSS, SVG, React, Animation  
+Added: 2026-12-28  
+GitHub: <https://github.com/pixilui/pixilui-icons>
 
 **Plotter** · `Skill + SVG illustration catalogue + Python tools`  
 Draws flat monochrome blueprint illustrations as editable SVG for interfaces, agent systems, empty states and feature concepts. Each drawing explains one construction relationship on a fixed canvas, with one stroke weight in currentColor and opacity and dash patterns with set meanings. Includes 110 reference drawings, a visual grammar, an animation workflow, a standard-library checker for the drafting rules (stroke width, label size, weight and ink, gradients, skew, canvas size) and a browser renderer for visual review.  
@@ -3681,6 +3730,16 @@ Requires: Python 3.10+; PNG, SVG, and PDF exports additionally require draw.io D
 Tags: Diagrams  
 Added: 2026-12-03  
 GitHub: <https://github.com/MitchStares/drawio-design>
+
+**excalictl** · `CLI + Node.js library + skill`  
+Turns SVG diagrams into editable Excalidraw drawings and brings later changes back into the SVG source. A diagram can be written as labels and arrows; boxes are added automatically. Also compares, patches and merges drawings, and stops without writing a file when a change cannot be carried back.  
+Limits: Error messages and the skill's instructions are in Japanese; the README and guides are also in English.  
+Requires: Node.js 24.11+ and Playwright's Chromium.  
+Status: Version 0.1.5, December 2026, by a single maintainer. MIT.  
+Tested: December 2026 on Windows 10 with installed Chrome: a renamed and a moved box, changed through its own commands, were each carried back to the SVG source. Editing in the Excalidraw app was not tested.  
+Tags: TypeScript, SVG, Diagrams  
+Added: 2026-12-28  
+GitHub: <https://github.com/mizchi/excalictl>
 
 **Explain This** · `Claude plugin + skill collection`  
 Three skills for generating standalone interactive HTML explainers from topics, documents, or codebases, including source checking and fact-verification workflows.  

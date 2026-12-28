@@ -3,16 +3,58 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-27T00:00:00Z</updated>
+<updated>2026-12-28T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-27</id>
-<title>Catalogue updated 27 December 2026</title>
-<updated>2026-12-27T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-28</id>
+<title>Catalogue updated 28 December 2026</title>
+<updated>2026-12-28T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>478 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>484 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#excalictl</id>
+<title>excalictl — Research, Learning &amp; Communication</title>
+<updated>2026-12-28T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#excalictl"/>
+<summary>CLI + Node.js library + skill. Turns SVG diagrams into editable Excalidraw drawings and brings later changes back into the SVG source. A diagram can be written as labels and arrows; boxes are added automatically. Also compares, patches and merges drawings, and stops without writing a file when a change cannot be carried back. Limits: Error messages and the skill&#x27;s instructions are in Japanese; the README and guides are also in English. Requires: Node.js 24.11+ and Playwright&#x27;s Chromium. Status: Version 0.1.5, December 2026, by a single maintainer. MIT. Tested: December 2026 on Windows 10 with installed Chrome: a renamed and a moved box, changed through its own commands, were each carried back to the SVG source. Editing in the Excalidraw app was not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#intertidal</id>
+<title>Intertidal — 3D &amp; Technical Visualization</title>
+<updated>2026-12-28T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#intertidal"/>
+<summary>Browser application + technical tutorial. Waves breaking into a rocky inlet, simulated live as particles, including spray, foam and bubbles; the High setting uses about three million for the water alone. Offers two kinds of fluid solver to compare, and a long README explains the method step by step. Useful as a reference for water, foam and particle rendering. Limits: A finished scene, not a library, and it does not use Three.js. Made for looks, not engineering accuracy. Needs a strong graphics card for full quality. Requires: A browser with WebGPU; Chrome, Edge or Safari according to the project. Status: Published 26 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 with integrated graphics: 14 fps at 1280×720 with default settings in Chrome 159. Firefox 162 did not get past loading. The offline Rust renderer was not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#kinmotion</id>
+<title>Kinmotion — Video &amp; Motion Production</title>
+<updated>2026-12-28T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#kinmotion"/>
+<summary>Skill + Canvas film renderer + CLI. Renders short films from a plain JavaScript function that draws each frame on a 2D canvas, on the local computer. Previews any interval, makes contact sheets and checks the finished MP4. A comparison page plays two versions side by side, steps through them frame by frame and loops the part that changed. Limits: 2D Canvas only, whole-number frame rates and one mixed soundtrack per language. Requires: Node.js 22.18+. FFmpeg is installed through npm on Windows x64 and separately elsewhere. Status: Version 0.1.0, published 26 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: after a change to one interval of a five-second film, sampled frames outside it were identical, and the comparison page worked in Chrome 159 and Firefox 162. A custom soundtrack was not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixilui-icons</id>
+<title>PixilUI Icons — Design &amp; Visual Effects</title>
+<updated>2026-12-28T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixilui-icons"/>
+<summary>Animated SVG icon library + framework components. 1,490 line icons that move when their button is hovered or focused; 84 of them also show states such as working, done or failed. The movement is CSS inside each SVG, so no animation library is needed. Supplied as plain SVG and as React, Vue and Svelte components, each also in a still version. Limits: Reduced-motion settings keep the icons still. The `brand-` files are company logos, which the MIT licence does not cover. Status: Version 1.0.0, December 2026. MIT. Tested: December 2026 on Windows 10: 45 icons in a plain HTML page moved correctly in Chrome 159 and Firefox 162. The framework components were not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#textglide</id>
+<title>textglide — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-28T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#textglide"/>
+<summary>TypeScript library for PDF.js. Replaces text selection in PDF.js with one clean outline that stays in its column and survives zooming. Copied text comes as whole paragraphs, without the line breaks and hyphens of the printed page. Works with the standard PDF.js viewer or with custom page components. Limits: Fractions can copy in the wrong order and some real hyphens at line ends are lost. Landscape pages with two columns are a known gap, and touch has not been tested on devices. Requires: PDF.js; the project advises version 6.2.108 or newer for security. Status: Version 0.1.1, 23 December 2026, by a single maintainer. MIT, no dependencies. Tested: December 2026 on Windows 10 with PDF.js 6.5.438: selection, copied text and zoom were correct on a two-column PDF in Chrome 159 and Firefox 162.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#vitrine</id>
+<title>Vitrine — 3D &amp; Technical Visualization</title>
+<updated>2026-12-28T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#vitrine"/>
+<summary>Skill collection + scene gallery + verification scripts. Five skills for directing, building and checking real-time 3D scenes: art direction, Blender, Three.js with WebGPU, sound, and visual checks. Eight finished scenes, among them a lighthouse lamp room and living paintings, show the techniques in full source code. The scene code is plain Three.js, so parts such as water and surface relief can be used without React. Limits: The scenes are heavy; some need a strong graphics card. The gallery&#x27;s page around them is built with React. Requires: A browser with WebGPU for the scenes; Python for some checking scripts and Blender for the Blender skill. Status: Published 7 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 with integrated graphics: two scenes ran in Chrome 159, at 29 fps and under 10 fps, and the water and relief code worked in a separate page without React. The Blender and sound skills were not tested.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#bonker</id>
@@ -321,47 +363,5 @@
 <updated>2026-12-23T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#good-rag"/>
 <summary>JavaScript library + browser panel + CLI. Sets left-aligned web paragraphs with even line ends. It chooses the breaks for the whole paragraph, avoids one-word last lines, and adjusts letter and word spacing slightly on each line. Runs from one script tag or as an ES module, without a framework; a local proxy adds a tuning panel to any development site, including WordPress. Limits: Rebuilds the paragraph&#x27;s nodes, so listeners attached directly to links or buttons inside it are lost, copied text contains line breaks, and `textContent` joins words at the breaks. Hyphenates English only and replaces the browser&#x27;s own hyphenation, which gives evener German. Runs on the main thread again at each width change, so it suits selected text more than long pages. Status: On npm since 17 December 2026; early 0.x with frequent releases. MIT. Tested: December 2026 on Windows 10 in Chrome 159 and Firefox 162, with 15 English, German and Spanish paragraphs at six widths: line ends were evener than with the default, `text-wrap: pretty` or `balance`, wording was unchanged, and `restore` returned the original HTML. About 8 to 12 ms per paragraph.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#hd-2d-world-builder</id>
-<title>HD-2D World Builder — 3D &amp; Technical Visualization</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#hd-2d-world-builder"/>
-<summary>Skill + Three.js toolkit + verification scripts. Plans small HD-2D game maps (pixel characters in a 3D world) and turns a JSON description of floors, stairs, bridges and walls into a walkable blockout: an offline Three.js page, a GLB and a Godot project. A checker walks each supplied route and reports blocked passages, low headroom, gaps and steps that are too high. Later stages guide the agent through modelling, textures and engine setup. Limits: Only the supplied routes are checked, so an unreachable area passes with a warning if no route leads to it. Floors are axis-aligned rectangles and ramps are straight. The scripts make the blockout; detailed models and pixel art are left to the agent. Requires: Node.js 18+; Blender for the finished-model clearance check. The skill and viewer are in Chinese; the README is also in English and Japanese. Status: First released December 2026, v0.3.0. MIT. Tested: December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: both example maps and 17 route cases. Narrow gaps, low beams and bridges, high steps, a 0.4 m hole and walls were blocked at the stated limits; a 1 mm gap in the floor passed. The Godot and Blender steps were not run.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#microinteractionsdev</id>
-<title>microinteractions.dev — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#microinteractionsdev"/>
-<summary>Interactive reference + component registry + skill. Fourteen studies of small interface interactions, among them hold to confirm, tab indicator, edge-aware tooltip, drag to reorder and resize handle. Each has a live demo with an inspector, its timing, an article, and a written specification of behaviour, accessibility and what to avoid. The source comes as plain CSS and JavaScript custom elements, as a Tailwind version, and as a React component installed through the shadcn CLI. The skill helps an agent copy, adapt or only consult a study. Limits: The plain version is copied from each study&#x27;s page; only the React version has an installer. The skill reads the studies from the website. Requires: React, Tailwind CSS 4 and shadcn for the installer; nothing for the plain version. Status: First published in October 2026; one maintainer, last commit 12 December 2026. MIT. Tested: December 2026 on Windows 10 in Chrome 159 and Firefox 162: hold to confirm on the live site fired once after a full hold by mouse or Space, and not after an early release or sliding off. The other studies were not tested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#motiscope</id>
-<title>motiscope — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#motiscope"/>
-<summary>Skill collection + Claude plugin + Python CLI. Measures the timing of an animation in a screen recording and hands it to an agent to rebuild in GSAP, CSS, Framer Motion or Lottie. FFmpeg and standard-library Python turn the change between frames into a motion curve, from which it reads holds, move lengths, easing, stagger and loops, and picks the frames worth looking at. The agent identifies what moves; the script supplies when and how fast. Limits: Easing is the nearest of seven standard curves, plus spring and back, so custom curves are approximated. Strong ease-outs read shorter than they are, and very brief jumps are not reported. On Windows the FFmpeg pass for scene cuts and freezes fails without a message. Requires: Python 3 and FFmpeg. A Gemini key is optional, for generated images. Status: Published in July 2026; no commits since 28 July. One maintainer. MIT. Tested: December 2026 on Windows 10 with eight generated clips: linear, ease-out and ease-in-out were identified exactly, custom curves approximately, and move lengths came out 2 to 21 % short. Rebuilding code was not tested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#openspec</id>
-<title>OpenSpec — Software Development &amp; Code Quality</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#openspec"/>
-<summary>CLI + skill collection. Specification workflow for coding agents: each change gets a folder of Markdown with the proposal, requirements and scenarios, technical design and task list, agreed before code is written. Finished changes are archived and merged into the project&#x27;s specs. Works on existing projects and installs skills for Claude Code, Codex and other agents. Limits: Sharing plans across repositories is in beta. Requires: Node.js 22.20+ for the npm install. Anonymous usage statistics are sent unless switched off.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#photocraft</id>
-<title>PhotoCraft — Design &amp; Visual Effects</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#photocraft"/>
-<summary>Application + CLI + MCP server. Open-source image editor in Rust with layers, masks, adjustment layers, smart objects, type, vector shapes and a brush engine, in RGB, CMYK, Lab and grayscale up to 32 bits per channel. Opens and saves layered PSD and PSB files, carrying over data it does not model. The interface, CLI and MCP server share one set of commands, so an agent can edit files or drive the open application. Limits: No generative features or Photoshop plug-in support. The maintainers say it is not yet a replacement for daily professional work. Requires: Installers for Windows, macOS, Linux and FreeBSD, plus a WebAssembly build. The headless MCP server must be given its read and write folders. Status: Early alpha. MIT or Apache-2.0; the bundled German spelling list is CC BY-SA 4.0.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#rallybench-trollvei-84</id>
-<title>RallyBench: Trollvei 84 — 3D &amp; Technical Visualization</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#rallybench-trollvei-84"/>
-<summary>WebGPU game + technical reference. One rally stage in the browser with its own renderer and vehicle physics and no game engine, written in TypeScript and WGSL. The car is a single rigid body on four wheels simulated 480 times a second in plain TypeScript, and a run can be replayed exactly from the recorded input. Separate documents explain light, vegetation, rain, road, sound and handling, and each part has its own test page. Limits: A finished game rather than a library; reuse means extracting modules. Desktop only, and the first visit loads about 220 MB. Requires: WebGPU (Chrome or Edge 113+, Safari 26, Firefox 141+ on Windows). Building needs Node.js 22.18+. Status: Published 22 December 2026; made with Claude and directed by one person. Code MIT; assets CC BY 4.0 and CC0. Tested: December 2026 on Windows 10 with Node 24: all 141 physics checks and the track and adaptive-resolution tests passed. The game was not run in a browser.</summary>
 </entry>
 </feed>

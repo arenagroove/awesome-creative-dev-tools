@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 478,
+    "resources": 484,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -37,7 +37,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 61
+      "count": 62
     },
     {
       "id": "audio--sound-design",
@@ -47,7 +47,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 48
+      "count": 49
     },
     {
       "id": "browser-inspection--automation",
@@ -57,12 +57,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 106
+      "count": 108
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 76
+      "count": 77
     },
     {
       "id": "software-development--code-quality",
@@ -82,7 +82,7 @@
     {
       "id": "research-learning--communication",
       "name": "Research, Learning & Communication",
-      "count": 24
+      "count": 25
     },
     {
       "id": "skill-collections--creative-workspaces",
@@ -845,6 +845,35 @@
       "added": "2026-12-14",
       "listed": "2026-12-14",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#kilnframe"
+    },
+    {
+      "id": "kinmotion",
+      "name": "Kinmotion",
+      "url": "https://github.com/chriskinmadelab/kinmotion",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + Canvas film renderer + CLI",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Canvas",
+        "FFmpeg",
+        "Animation"
+      ],
+      "description": "Renders short films from a plain JavaScript function that draws each frame on a 2D canvas, on the local computer. Previews any interval, makes contact sheets and checks the finished MP4. A comparison page plays two versions side by side, steps through them frame by frame and loops the part that changed.",
+      "warning": null,
+      "limits": "2D Canvas only, whole-number frame rates and one mixed soundtrack per language.",
+      "requires": "Node.js 22.18+. FFmpeg is installed through npm on Windows x64 and separately elsewhere.",
+      "status": "Version 0.1.0, published 26 December 2026 by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10: after a change to one interval of a five-second film, sampled frames outside it were identical, and the comparison page worked in Chrome 159 and Firefox 162. A custom soundtrack was not tested.",
+      "added": "2026-12-28",
+      "listed": "2026-12-28",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#kinmotion"
     },
     {
       "id": "lemo-opuscar",
@@ -3377,6 +3406,31 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#text-character-animations"
     },
     {
+      "id": "textglide",
+      "name": "textglide",
+      "url": "https://github.com/exezbcz/textglide",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "TypeScript library for PDF.js",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Interface Design"
+      ],
+      "description": "Replaces text selection in PDF.js with one clean outline that stays in its column and survives zooming. Copied text comes as whole paragraphs, without the line breaks and hyphens of the printed page. Works with the standard PDF.js viewer or with custom page components.",
+      "warning": null,
+      "limits": "Fractions can copy in the wrong order and some real hyphens at line ends are lost. Landscape pages with two columns are a known gap, and touch has not been tested on devices.",
+      "requires": "PDF.js; the project advises version 6.2.108 or newer for security.",
+      "status": "Version 0.1.1, 23 December 2026, by a single maintainer. MIT, no dependencies.",
+      "tested": "December 2026 on Windows 10 with PDF.js 6.5.438: selection, copied text and zoom were correct on a two-column PDF in Chrome 159 and Firefox 162.",
+      "added": "2026-12-28",
+      "listed": "2026-12-28",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#textglide"
+    },
+    {
       "id": "uxe-skills",
       "name": "UXE Skills",
       "url": "https://github.com/sidhanshumonga/uxe-skills",
@@ -5213,6 +5267,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#inkworks"
     },
     {
+      "id": "intertidal",
+      "name": "Intertidal",
+      "url": "https://github.com/jeantimex/Intertidal",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Browser application + technical tutorial",
+      "facets": [
+        "Application"
+      ],
+      "tags": [
+        "TypeScript",
+        "WebGPU",
+        "Shaders",
+        "Visual Effects",
+        "Physics"
+      ],
+      "description": "Waves breaking into a rocky inlet, simulated live as particles, including spray, foam and bubbles; the High setting uses about three million for the water alone. Offers two kinds of fluid solver to compare, and a long README explains the method step by step. Useful as a reference for water, foam and particle rendering.",
+      "warning": null,
+      "limits": "A finished scene, not a library, and it does not use Three.js. Made for looks, not engineering accuracy. Needs a strong graphics card for full quality.",
+      "requires": "A browser with WebGPU; Chrome, Edge or Safari according to the project.",
+      "status": "Published 26 December 2026 by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10 with integrated graphics: 14 fps at 1280×720 with default settings in Chrome 159. Firefox 162 did not get past loading. The offline Rust renderer was not tested.",
+      "added": "2026-12-28",
+      "listed": "2026-12-28",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#intertidal"
+    },
+    {
       "id": "kiln",
       "name": "Kiln",
       "url": "https://github.com/instruktlabs/kiln",
@@ -6803,6 +6885,37 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#visualize"
     },
     {
+      "id": "vitrine",
+      "name": "Vitrine",
+      "url": "https://github.com/felixpy/vitrine",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill collection + scene gallery + verification scripts",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "tags": [
+        "TypeScript",
+        "Three.js",
+        "WebGPU",
+        "Shaders",
+        "Blender",
+        "Visual Effects",
+        "Audio"
+      ],
+      "description": "Five skills for directing, building and checking real-time 3D scenes: art direction, Blender, Three.js with WebGPU, sound, and visual checks. Eight finished scenes, among them a lighthouse lamp room and living paintings, show the techniques in full source code. The scene code is plain Three.js, so parts such as water and surface relief can be used without React.",
+      "warning": null,
+      "limits": "The scenes are heavy; some need a strong graphics card. The gallery's page around them is built with React.",
+      "requires": "A browser with WebGPU for the scenes; Python for some checking scripts and Blender for the Blender skill.",
+      "status": "Published 7 December 2026 by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10 with integrated graphics: two scenes ran in Chrome 159, at 29 fps and under 10 fps, and the water and relief code worked in a separate page without React. The Blender and sound skills were not tested.",
+      "added": "2026-12-28",
+      "listed": "2026-12-28",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vitrine"
+    },
+    {
       "id": "vortex-fx",
       "name": "Vortex FX",
       "url": "https://github.com/wieslawsoltes/VortexFX",
@@ -8163,6 +8276,34 @@
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixelfx"
+    },
+    {
+      "id": "pixilui-icons",
+      "name": "PixilUI Icons",
+      "url": "https://github.com/pixilui/pixilui-icons",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Animated SVG icon library + framework components",
+      "facets": [
+        "Library",
+        "Framework"
+      ],
+      "tags": [
+        "CSS",
+        "SVG",
+        "React",
+        "Animation"
+      ],
+      "description": "1,490 line icons that move when their button is hovered or focused; 84 of them also show states such as working, done or failed. The movement is CSS inside each SVG, so no animation library is needed. Supplied as plain SVG and as React, Vue and Svelte components, each also in a still version.",
+      "warning": null,
+      "limits": "Reduced-motion settings keep the icons still. The `brand-` files are company logos, which the MIT licence does not cover.",
+      "requires": null,
+      "status": "Version 1.0.0, December 2026. MIT.",
+      "tested": "December 2026 on Windows 10: 45 icons in a plain HTML page moved correctly in Chrome 159 and Firefox 162. The framework components were not tested.",
+      "added": "2026-12-28",
+      "listed": "2026-12-28",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixilui-icons"
     },
     {
       "id": "plotter",
@@ -12408,6 +12549,34 @@
       "added": "2026-12-03",
       "listed": "2026-12-03",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#drawio-design"
+    },
+    {
+      "id": "excalictl",
+      "name": "excalictl",
+      "url": "https://github.com/mizchi/excalictl",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "CLI + Node.js library + skill",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "SVG",
+        "Diagrams"
+      ],
+      "description": "Turns SVG diagrams into editable Excalidraw drawings and brings later changes back into the SVG source. A diagram can be written as labels and arrows; boxes are added automatically. Also compares, patches and merges drawings, and stops without writing a file when a change cannot be carried back.",
+      "warning": null,
+      "limits": "Error messages and the skill's instructions are in Japanese; the README and guides are also in English.",
+      "requires": "Node.js 24.11+ and Playwright's Chromium.",
+      "status": "Version 0.1.5, December 2026, by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10 with installed Chrome: a renamed and a moved box, changed through its own commands, were each carried back to the SVG source. Editing in the Excalidraw app was not tested.",
+      "added": "2026-12-28",
+      "listed": "2026-12-28",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#excalictl"
     },
     {
       "id": "explain-this",

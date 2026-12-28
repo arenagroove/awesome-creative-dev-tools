@@ -1,8 +1,8 @@
 # Web Animation & Interactive Experiences
 
-> 48 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
+> 49 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 478 resources, updated 2026-12-27. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 484 resources, updated 2026-12-28. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -578,6 +578,23 @@ Codrops demo of nineteen character-by-character text reveals, most modelled on w
 **Requires:** GSAP 3.15 with SplitText, plus Flip for one effect, loaded as globals.
 
 **Status:** Published in November 2026 as two commits, with no releases. MIT; the bundled GSAP files are under GSAP's no-charge Standard License, which allows commercial use but not in no-code visual animation builders that compete with Webflow; bundled fonts under SIL OFL 1.1.
+
+## textglide
+
+- Type: TypeScript library for PDF.js
+- GitHub: https://github.com/exezbcz/textglide
+- Tags: TypeScript, Interface Design
+- Added: 2026-12-28
+
+Replaces text selection in PDF.js with one clean outline that stays in its column and survives zooming. Copied text comes as whole paragraphs, without the line breaks and hyphens of the printed page. Works with the standard PDF.js viewer or with custom page components.
+
+**Limits:** Fractions can copy in the wrong order and some real hyphens at line ends are lost. Landscape pages with two columns are a known gap, and touch has not been tested on devices.
+
+**Requires:** PDF.js; the project advises version 6.2.108 or newer for security.
+
+**Status:** Version 0.1.1, 23 December 2026, by a single maintainer. MIT, no dependencies.
+
+**Tested:** December 2026 on Windows 10 with PDF.js 6.5.438: selection, copied text and zoom were correct on a two-column PDF in Chrome 159 and Firefox 162.
 
 ## UXE Skills
 

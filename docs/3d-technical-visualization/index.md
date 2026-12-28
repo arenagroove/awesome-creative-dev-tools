@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 106 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
+> 108 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 478 resources, updated 2026-12-27. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 484 resources, updated 2026-12-28. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -597,6 +597,23 @@ Agent-guided reconstruction of reference images into procedural Three.js geometr
 Creates interactive mechanical engineering illustrations with procedural geometry, ink outlines, cross-sections, particle flows, gauges, mathematically driven motion, and browser validation. Includes working engine and bicycle-pump examples.
 
 **Limits:** Not a general-purpose physics simulator.
+
+## Intertidal
+
+- Type: Browser application + technical tutorial
+- GitHub: https://github.com/jeantimex/Intertidal
+- Tags: TypeScript, WebGPU, Shaders, Visual Effects, Physics
+- Added: 2026-12-28
+
+Waves breaking into a rocky inlet, simulated live as particles, including spray, foam and bubbles; the High setting uses about three million for the water alone. Offers two kinds of fluid solver to compare, and a long README explains the method step by step. Useful as a reference for water, foam and particle rendering.
+
+**Limits:** A finished scene, not a library, and it does not use Three.js. Made for looks, not engineering accuracy. Needs a strong graphics card for full quality.
+
+**Requires:** A browser with WebGPU; Chrome, Edge or Safari according to the project.
+
+**Status:** Published 26 December 2026 by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10 with integrated graphics: 14 fps at 1280×720 with default settings in Chrome 159. Firefox 162 did not get past loading. The offline Rust renderer was not tested.
 
 ## Kiln
 
@@ -1369,6 +1386,23 @@ Creates interactive narrated technical explainers as standalone offline HTML, wi
 **Limits:** Automated checks and agent reviews do not establish scientific accuracy.
 
 **Requires:** The multi-agent review workflow may be resource-intensive.
+
+## Vitrine
+
+- Type: Skill collection + scene gallery + verification scripts
+- GitHub: https://github.com/felixpy/vitrine
+- Tags: TypeScript, Three.js, WebGPU, Shaders, Blender, Visual Effects, Audio
+- Added: 2026-12-28
+
+Five skills for directing, building and checking real-time 3D scenes: art direction, Blender, Three.js with WebGPU, sound, and visual checks. Eight finished scenes, among them a lighthouse lamp room and living paintings, show the techniques in full source code. The scene code is plain Three.js, so parts such as water and surface relief can be used without React.
+
+**Limits:** The scenes are heavy; some need a strong graphics card. The gallery's page around them is built with React.
+
+**Requires:** A browser with WebGPU for the scenes; Python for some checking scripts and Blender for the Blender skill.
+
+**Status:** Published 7 December 2026 by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10 with integrated graphics: two scenes ran in Chrome 159, at 29 fps and under 10 fps, and the water and relief code worked in a separate page without React. The Blender and sound skills were not tested.
 
 ## Vortex FX
 

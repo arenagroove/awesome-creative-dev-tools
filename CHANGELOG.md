@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 28 December 2026
+
+- 6 new resources, now 484 in 11 categories: excalictl, Intertidal, Kinmotion, PixilUI Icons, textglide and Vitrine. 464 resources carry tags (1,566 in all, from 51).
+
 ## 27 December 2026
 
 - 9 new resources, now 478 in 11 categories: Bonker, Cloud Atlas, Crater, Fibril Motion, Handcraft, Hyper-Realistic 3D Game Engine, Onyro Tools, Sakuga VFX and Shift. 458 resources carry tags (1,541 in all, from 51).

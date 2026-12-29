@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 77 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 79 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 485 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 492 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -319,6 +319,21 @@ Seventeen agent tools over local libvips: probing, thumbnails, conversion with a
 
 **Status:** First released December 2026 (0.1.2); single maintainer. MIT; libvips is LGPL 2.1.
 
+## Linjal
+
+- Type: Browser application + pattern generator
+- GitHub: https://github.com/leonlarsson/linjal
+- Tags: SVG, Animation, Illustration
+- Added: 2026-12-29
+
+Draws and animates vector art in the browser: pen and shape tools, layers, masks, gradients, lights and keyframes on almost every setting. Opens SVG and PDF files, and exports SVG, self-playing animated SVG, PNG, GIF, video, sprite sheets and print PDF. A separate page makes 55 kinds of pattern. Documents stay in the browser unless shared by link.
+
+**Limits:** Images cannot be imported, and text in an imported SVG is skipped.
+
+**Status:** First published December 2026, single maintainer. Free to use, commercial work included; the source code is PolyForm Noncommercial.
+
+**Tested:** December 2026 in Chrome 159 on Windows 10: an SVG import and an animated SVG export, which plays in an ordinary image tag.
+
 ## Logo Design Skill
 
 - Type: Skill + Python toolkit + Claude plugin
@@ -487,6 +502,23 @@ A Rust and wgpu pixel-art editor in which a coding agent and the artist work on 
 **Requires:** The prebuilt installer and zip are for Windows x64 only; other systems build from source with Rust. The MCP server listens on 127.0.0.1 with a per-session token, and agents attach to the open window through a stdio bridge.
 
 **Status:** Six tagged releases from 3 to 15 December 2026 (v0.7.0), two contributors. MIT.
+
+## Pixel Brawl
+
+- Type: Skill + CLI sprite generator
+- GitHub: https://github.com/lasombraz/pixel-brawl
+- Tags: Animation, Pixel Art, Games
+- Added: 2026-12-29
+
+Makes side-view pixel-art fighters from a small JSON file: ten moves, four weapons and effects on separate matching sheets, so a weapon can be swapped without redrawing the body. Characters are drawn by code, or painted by an image model over fixed pose cards and then cleaned to one grid and palette. Writes PNG sheets with timing, hit-frame and hand data, plus files for Phaser 3 and Godot 4.
+
+**Limits:** Side view only, with one body build. The author has not opened the Godot files in Godot, and tried painting with one character.
+
+**Requires:** Node.js 18+. Painting needs an image model, usually paid; drawing by code is free.
+
+**Status:** First released December 2026, v0.1. MIT; example pictures are CC0.
+
+**Tested:** December 2026 on Windows 10 with Node.js 24: six code-drawn characters were built, and three played in Phaser 3.90. Painting and Godot were not tested.
 
 ## Pixel Snapper
 

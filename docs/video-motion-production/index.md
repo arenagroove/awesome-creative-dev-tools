@@ -1,8 +1,8 @@
 # Video & Motion Production
 
-> 63 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Awesome Video Skills and more.
+> 65 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Awesome Video Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 485 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 492 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -254,6 +254,23 @@ Open-source Rust motion-graphics and compositing application with editable JSON 
 
 **Status:** Experimental.
 
+## FableCut
+
+- Type: Browser video editor + MCP server + REST API
+- GitHub: https://github.com/ronak-create/FableCut
+- Tags: FFmpeg, Animation, Visual Effects, Audio
+- Added: 2026-12-29
+
+Local multitrack video editor whose whole timeline is one readable JSON file, so a person in the browser and an agent through MCP, REST or the file itself can edit the same film at once. Includes keyframes, transitions, titles, colour, audio mixing, captions, silence removal and reframing, with saved versions and separate undo for agent changes.
+
+**Limits:** As of v1.25.0, export fails with FFmpeg 9.1, which no longer accepts one of the options it uses; an older FFmpeg is needed.
+
+**Requires:** Node.js 22+, a Chromium browser, and FFmpeg for export. Transcription downloads a Whisper model once.
+
+**Status:** v1.25.0, actively developed since July 2026. MIT.
+
+**Tested:** December 2026 on Windows 10: two clips were imported, cut, titled and exported through the MCP server. Export worked with a 2022 FFmpeg build and failed with 9.1.
+
 ## FFmate
 
 - Type: Media processing server + REST API + MCP server + web UI
@@ -456,6 +473,23 @@ Creates music-synchronized 3D marble-drop animations with procedural objects, ed
 **Limits:** Vocal timing is approximate. Documentation is predominantly Chinese.
 
 **Requires:** Windows setup is documented.
+
+## MatchCut Studio
+
+- Type: Skill + HTML video studio + CLI renderer
+- GitHub: https://github.com/vedantdhande04/matchcut-studio
+- Tags: HTML, Canvas, Animation, Typography
+- Added: 2026-12-29
+
+Makes short vertical collage films with cut-out objects, large headlines and timed transitions, delivered as one offline HTML file that holds both the film and its editing desk. The desk shows layers, motion curves, script, audio mixer and timeline, and exports MP4 in the browser or from the command line.
+
+**Limits:** Vertical 1080 × 1920 only, up to 90 seconds. Headlines, new scenes and scene timing are changed in the JSON project, followed by a rebuild. With a two-line headline, the small line above it can touch it.
+
+**Requires:** Python 3.9+ to build. MP4 export needs desktop Chrome or Edge with H.264 and AAC, and Node.js 20+ from the command line.
+
+**Status:** First released December 2026, v1.0.1. MIT; bundled fonts are OFL.
+
+**Tested:** December 2026 on Windows 10 with Chrome 159: both samples and a small project of our own were built, and the 12-second sample exported with sound.
 
 ## Motion Director
 

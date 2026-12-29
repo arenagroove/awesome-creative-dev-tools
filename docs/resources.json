@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 485,
+    "resources": 492,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -37,7 +37,7 @@
     {
       "id": "video--motion-production",
       "name": "Video & Motion Production",
-      "count": 63
+      "count": 65
     },
     {
       "id": "audio--sound-design",
@@ -57,17 +57,17 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 108
+      "count": 109
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 77
+      "count": 79
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 69
+      "count": 71
     },
     {
       "id": "wordpress-development",
@@ -630,6 +630,35 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#effectcraft"
     },
     {
+      "id": "fablecut",
+      "name": "FableCut",
+      "url": "https://github.com/ronak-create/FableCut",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Browser video editor + MCP server + REST API",
+      "facets": [
+        "MCP server",
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Animation",
+        "Visual Effects",
+        "Audio"
+      ],
+      "description": "Local multitrack video editor whose whole timeline is one readable JSON file, so a person in the browser and an agent through MCP, REST or the file itself can edit the same film at once. Includes keyframes, transitions, titles, colour, audio mixing, captions, silence removal and reframing, with saved versions and separate undo for agent changes.",
+      "warning": null,
+      "limits": "As of v1.25.0, export fails with FFmpeg 9.1, which no longer accepts one of the options it uses; an older FFmpeg is needed.",
+      "requires": "Node.js 22+, a Chromium browser, and FFmpeg for export. Transcription downloads a Whisper model once.",
+      "status": "v1.25.0, actively developed since July 2026. MIT.",
+      "tested": "December 2026 on Windows 10: two clips were imported, cut, titled and exported through the MCP server. Export worked with a 2022 FFmpeg build and failed with 9.1.",
+      "added": "2026-12-29",
+      "listed": "2026-12-29",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#fablecut"
+    },
+    {
       "id": "ffmate",
       "name": "FFmate",
       "url": "https://github.com/welovemedia/ffmate",
@@ -1043,6 +1072,35 @@
       "added": "2026-12-04",
       "listed": "2026-12-04",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#marble-drop-mv"
+    },
+    {
+      "id": "matchcut-studio",
+      "name": "MatchCut Studio",
+      "url": "https://github.com/vedantdhande04/matchcut-studio",
+      "kind": "resource",
+      "category": "Video & Motion Production",
+      "category_id": "video--motion-production",
+      "type": "Skill + HTML video studio + CLI renderer",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "HTML",
+        "Canvas",
+        "Animation",
+        "Typography"
+      ],
+      "description": "Makes short vertical collage films with cut-out objects, large headlines and timed transitions, delivered as one offline HTML file that holds both the film and its editing desk. The desk shows layers, motion curves, script, audio mixer and timeline, and exports MP4 in the browser or from the command line.",
+      "warning": null,
+      "limits": "Vertical 1080 × 1920 only, up to 90 seconds. Headlines, new scenes and scene timing are changed in the JSON project, followed by a rebuild. With a two-line headline, the small line above it can touch it.",
+      "requires": "Python 3.9+ to build. MP4 export needs desktop Chrome or Edge with H.264 and AAC, and Node.js 20+ from the command line.",
+      "status": "First released December 2026, v1.0.1. MIT; bundled fonts are OFL.",
+      "tested": "December 2026 on Windows 10 with Chrome 159: both samples and a small project of our own were built, and the 12-second sample exported with sound.",
+      "added": "2026-12-29",
+      "listed": "2026-12-29",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#matchcut-studio"
     },
     {
       "id": "motion-director",
@@ -5528,6 +5586,33 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#motion-sdk"
     },
     {
+      "id": "nalujs",
+      "name": "Nalu.js",
+      "url": "https://github.com/kylemcdonald/nalu.js",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "JavaScript library + interactive demo",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "WebGL",
+        "Shaders",
+        "Procedural Generation"
+      ],
+      "description": "Renders an open ocean and sky on a web page in WebGL 2, with day, sunset and cloudy scenes, sun and stars placed by location and time, and two boats that leave foam and wakes. The demo includes an illustrated guide to the shaders.",
+      "warning": null,
+      "limits": "Heavy. On Intel Iris Xe at 1280 × 720 the demo took 33 seconds to start, then ran at 52 fps cloudy, 20 fps at sunset and 3 fps with boats.",
+      "requires": "A browser with WebGL 2 and floating-point render targets. No dependencies or build step.",
+      "status": "First released December 2026, single maintainer. MIT; the Milky Way image is CC BY 4.0 and needs a credit.",
+      "tested": "December 2026 on Windows 10 with Chrome 159: the online demo, three scenes, without errors.",
+      "added": "2026-12-29",
+      "listed": "2026-12-29",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#nalujs"
+    },
+    {
       "id": "navara",
       "name": "Navara",
       "url": "https://github.com/maplibre/navara",
@@ -7864,6 +7949,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#libvips-skill"
     },
     {
+      "id": "linjal",
+      "name": "Linjal",
+      "url": "https://github.com/leonlarsson/linjal",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Browser application + pattern generator",
+      "facets": [
+        "Application"
+      ],
+      "tags": [
+        "SVG",
+        "Animation",
+        "Illustration"
+      ],
+      "description": "Draws and animates vector art in the browser: pen and shape tools, layers, masks, gradients, lights and keyframes on almost every setting. Opens SVG and PDF files, and exports SVG, self-playing animated SVG, PNG, GIF, video, sprite sheets and print PDF. A separate page makes 55 kinds of pattern. Documents stay in the browser unless shared by link.",
+      "warning": null,
+      "limits": "Images cannot be imported, and text in an imported SVG is skipped.",
+      "requires": null,
+      "status": "First published December 2026, single maintainer. Free to use, commercial work included; the source code is PolyForm Noncommercial.",
+      "tested": "December 2026 in Chrome 159 on Windows 10: an SVG import and an animated SVG export, which plays in an ordinary image tag.",
+      "added": "2026-12-29",
+      "listed": "2026-12-29",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#linjal"
+    },
+    {
       "id": "logo-design-skill",
       "name": "Logo Design Skill",
       "url": "https://github.com/kaankiziltug/logo-design-skill",
@@ -8191,6 +8302,33 @@
       "added": "2026-12-15",
       "listed": "2026-12-15",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pivxel"
+    },
+    {
+      "id": "pixel-brawl",
+      "name": "Pixel Brawl",
+      "url": "https://github.com/lasombraz/pixel-brawl",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + CLI sprite generator",
+      "facets": [
+        "Skill",
+        "CLI"
+      ],
+      "tags": [
+        "Animation",
+        "Pixel Art",
+        "Games"
+      ],
+      "description": "Makes side-view pixel-art fighters from a small JSON file: ten moves, four weapons and effects on separate matching sheets, so a weapon can be swapped without redrawing the body. Characters are drawn by code, or painted by an image model over fixed pose cards and then cleaned to one grid and palette. Writes PNG sheets with timing, hit-frame and hand data, plus files for Phaser 3 and Godot 4.",
+      "warning": null,
+      "limits": "Side view only, with one body build. The author has not opened the Godot files in Godot, and tried painting with one character.",
+      "requires": "Node.js 18+. Painting needs an image model, usually paid; drawing by code is free.",
+      "status": "First released December 2026, v0.1. MIT; example pictures are CC0.",
+      "tested": "December 2026 on Windows 10 with Node.js 24: six code-drawn characters were built, and three played in Phaser 3.90. Painting and Godot were not tested.",
+      "added": "2026-12-29",
+      "listed": "2026-12-29",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-brawl"
     },
     {
       "id": "pixel-snapper",
@@ -9649,6 +9787,35 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#everyinfra-seo-skills"
     },
     {
+      "id": "fallow",
+      "name": "Fallow",
+      "url": "https://github.com/fallow-rs/fallow",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "CLI + MCP server + editor extension",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "JavaScript",
+        "TypeScript",
+        "CSS",
+        "Code Quality"
+      ],
+      "description": "Maps a whole JavaScript or TypeScript project and reports unused files, exports and packages, missing packages, import cycles, copied code and overly complex functions, with fixes that can be previewed first. Can check only the changes in a pull request, and gives agents a way to trace who uses something before deleting it.",
+      "warning": null,
+      "limits": "Files loaded in unusual ways can be reported as unused, so check before deleting.",
+      "requires": "Runs through npx on Windows, macOS and Linux. Production usage data comes from Fallow Cloud, a separate hosted service.",
+      "status": "v4.1.0, actively developed since March 2026. MIT.",
+      "tested": "December 2026 on Windows 10 with Node.js 24: found every fault planted in a small project, with no false alarm there. On a larger project it listed some files that were in use. Pull request checks, MCP and the editor extension were not tested.",
+      "added": "2026-12-29",
+      "listed": "2026-12-29",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#fallow"
+    },
+    {
       "id": "fast-anything",
       "name": "fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
@@ -10195,6 +10362,31 @@
       "added": "2026-12-20",
       "listed": "2026-12-20",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pdd-kit"
+    },
+    {
+      "id": "peast",
+      "name": "Peast",
+      "url": "https://github.com/mck89/peast",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "PHP library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "PHP"
+      ],
+      "description": "Reads JavaScript in plain PHP and turns it into a standard ESTree syntax tree that can be searched with CSS-like selectors, changed and written back as formatted or compact code. Useful in WordPress and other PHP projects for checking scripts or finding translatable strings without Node.js.",
+      "warning": null,
+      "limits": "No TypeScript. Some invalid code is accepted, such as declaring the same variable twice.",
+      "requires": "PHP 5.4+ with mbstring.",
+      "status": "Maintained since 2016 by a single maintainer; v2.0.0 (December 2026) has breaking changes. BSD-3-Clause.",
+      "tested": "December 2026 on Windows 10 with PHP 7.4: modern syntax and JSX were read, and jQuery and Lodash were rewritten into code that Node.js accepts.",
+      "added": "2026-12-29",
+      "listed": "2026-12-29",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#peast"
     },
     {
       "id": "peter-fox-agent-skills",

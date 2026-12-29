@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 108 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
+> 109 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 485 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 492 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -709,6 +709,23 @@ Rust/wgpu 3D engine driven by typed TypeScript scene descriptions instead of ren
 **Requires:** Seeded MP4, GIF and PNG export needs the native CLI built from source (Rust, C++ compiler), with output identical on one machine but not across GPUs. The AI-texture skill needs a paid model provider. CI runs on Linux only.
 
 **Status:** One maintainer, first release December 2026, part of the history agent-authored. MIT or Apache-2.0; built-in MP4 encoding may need an H.264 patent licence, and one showcase model is CC BY 4.0.
+
+## Nalu.js
+
+- Type: JavaScript library + interactive demo
+- GitHub: https://github.com/kylemcdonald/nalu.js
+- Tags: JavaScript, WebGL, Shaders, Procedural Generation
+- Added: 2026-12-29
+
+Renders an open ocean and sky on a web page in WebGL 2, with day, sunset and cloudy scenes, sun and stars placed by location and time, and two boats that leave foam and wakes. The demo includes an illustrated guide to the shaders.
+
+**Limits:** Heavy. On Intel Iris Xe at 1280 × 720 the demo took 33 seconds to start, then ran at 52 fps cloudy, 20 fps at sunset and 3 fps with boats.
+
+**Requires:** A browser with WebGL 2 and floating-point render targets. No dependencies or build step.
+
+**Status:** First released December 2026, single maintainer. MIT; the Milky Way image is CC BY 4.0 and needs a credit.
+
+**Tested:** December 2026 on Windows 10 with Chrome 159: the online demo, three scenes, without errors.
 
 ## Navara
 

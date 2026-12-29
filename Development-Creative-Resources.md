@@ -212,6 +212,16 @@ Tags: Animation, Visual Effects
 Added: 2026-11-26  
 GitHub: <https://github.com/storytold/effectcraft>
 
+**FableCut** · `Browser video editor + MCP server + REST API`  
+Local multitrack video editor whose whole timeline is one readable JSON file, so a person in the browser and an agent through MCP, REST or the file itself can edit the same film at once. Includes keyframes, transitions, titles, colour, audio mixing, captions, silence removal and reframing, with saved versions and separate undo for agent changes.  
+Limits: As of v1.25.0, export fails with FFmpeg 9.1, which no longer accepts one of the options it uses; an older FFmpeg is needed.  
+Requires: Node.js 22+, a Chromium browser, and FFmpeg for export. Transcription downloads a Whisper model once.  
+Status: v1.25.0, actively developed since July 2026. MIT.  
+Tested: December 2026 on Windows 10: two clips were imported, cut, titled and exported through the MCP server. Export worked with a 2022 FFmpeg build and failed with 9.1.  
+Tags: FFmpeg, Animation, Visual Effects, Audio  
+Added: 2026-12-29  
+GitHub: <https://github.com/ronak-create/FableCut>
+
 **FFmate** · `Media processing server + REST API + MCP server + web UI`  
 Automation layer on FFmpeg. A REST API, web UI and MCP server queue transcoding tasks by priority with retries, presets, wildcards in paths and commands, watchfolders, webhooks and pre- and post-processing commands. Tasks persist in SQLite. Several instances can share PostgreSQL as a cluster, with labels deciding which machine takes which task.  
 Limits: The server listens on all interfaces without authentication unless basic auth or API keys are set up, and pre- and post-processing run arbitrary commands, so it should not be reachable from untrusted networks. Anonymous telemetry is on by default (`--send-telemetry=false` turns it off).  
@@ -335,6 +345,16 @@ Requires: Windows setup is documented.
 Tags: FFmpeg, Animation, Procedural Generation, Audio  
 Added: 2026-12-04  
 GitHub: <https://github.com/GordenSun/marble-drop-mv>
+
+**MatchCut Studio** · `Skill + HTML video studio + CLI renderer`  
+Makes short vertical collage films with cut-out objects, large headlines and timed transitions, delivered as one offline HTML file that holds both the film and its editing desk. The desk shows layers, motion curves, script, audio mixer and timeline, and exports MP4 in the browser or from the command line.  
+Limits: Vertical 1080 × 1920 only, up to 90 seconds. Headlines, new scenes and scene timing are changed in the JSON project, followed by a rebuild. With a two-line headline, the small line above it can touch it.  
+Requires: Python 3.9+ to build. MP4 export needs desktop Chrome or Edge with H.264 and AAC, and Node.js 20+ from the command line.  
+Status: First released December 2026, v1.0.1. MIT; bundled fonts are OFL.  
+Tested: December 2026 on Windows 10 with Chrome 159: both samples and a small project of our own were built, and the 12-second sample exported with sound.  
+Tags: HTML, Canvas, Animation, Typography  
+Added: 2026-12-29  
+GitHub: <https://github.com/vedantdhande04/matchcut-studio>
 
 **Motion Director** · `Skill + rendering engine`  
 Generates 10–20-second animated videos with music from your own material, written as one HTML page with CSS and GSAP and rendered locally to MP4 without Remotion or a video-generation API.  
@@ -1663,6 +1683,16 @@ Tags: TypeScript, WebGL, WebGPU, Animation, Procedural Generation, Visual Effect
 Added: 2026-12-13  
 GitHub: <https://github.com/brainfish-ai/motion>
 
+**Nalu.js** · `JavaScript library + interactive demo`  
+Renders an open ocean and sky on a web page in WebGL 2, with day, sunset and cloudy scenes, sun and stars placed by location and time, and two boats that leave foam and wakes. The demo includes an illustrated guide to the shaders.  
+Limits: Heavy. On Intel Iris Xe at 1280 × 720 the demo took 33 seconds to start, then ran at 52 fps cloudy, 20 fps at sunset and 3 fps with boats.  
+Requires: A browser with WebGL 2 and floating-point render targets. No dependencies or build step.  
+Status: First released December 2026, single maintainer. MIT; the Milky Way image is CC BY 4.0 and needs a credit.  
+Tested: December 2026 on Windows 10 with Chrome 159: the online demo, three scenes, without errors.  
+Tags: JavaScript, WebGL, Shaders, Procedural Generation  
+Added: 2026-12-29  
+GitHub: <https://github.com/kylemcdonald/nalu.js>
+
 **Navara** · `TypeScript library + Rust/WebAssembly core + skill`  
 3D globe map engine for the browser, now developed under the MapLibre organisation. A Rust/WebAssembly core parses terrain, raster imagery, vector tiles, GeoJSON, 3D Tiles and MapLibre styles in workers, and Three.js draws them. It works at four levels: declarative sources and layers; plugins for a photoreal sky and atmosphere, first-person walking, DOM overlays, CZML playback and forests of glTF models over vector tiles; an API for per-feature styling with animated transitions, picking, terrain sampling and geodetic maths; and custom mesh, effect and light shaders in its render pipeline. Version 0.4.0 adds GPU-driven moving objects, flood and tsunami simulation playback and underwater fog. The npm package includes a usage skill with reference files for coding agents.  
 Limits: Pre-1.0: version 0.4.0 has five breaking changes, and plugin APIs may change between minor versions. Renders with WebGL; WebGPU is not used. The skill's photoreal recipe uses EOX's Sentinel-2 cloudless 2020 imagery, which is licensed for non-commercial use only; its terrain service is free and keyless but has no SLA.  
@@ -2345,6 +2375,15 @@ Tags: Python, Image Processing, Performance
 Added: 2026-12-14  
 GitHub: <https://github.com/nejdetkadir/libvips-skill>
 
+**Linjal** · `Browser application + pattern generator`  
+Draws and animates vector art in the browser: pen and shape tools, layers, masks, gradients, lights and keyframes on almost every setting. Opens SVG and PDF files, and exports SVG, self-playing animated SVG, PNG, GIF, video, sprite sheets and print PDF. A separate page makes 55 kinds of pattern. Documents stay in the browser unless shared by link.  
+Limits: Images cannot be imported, and text in an imported SVG is skipped.  
+Status: First published December 2026, single maintainer. Free to use, commercial work included; the source code is PolyForm Noncommercial.  
+Tested: December 2026 in Chrome 159 on Windows 10: an SVG import and an animated SVG export, which plays in an ordinary image tag.  
+Tags: SVG, Animation, Illustration  
+Added: 2026-12-29  
+GitHub: <https://github.com/leonlarsson/linjal>
+
 **Logo Design Skill** · `Skill + Python toolkit + Claude plugin`  
 Logo design guidance and SVG production utilities covering geometry, optical corrections, typography, small-size and monochrome checks, presentation sheets, and favicon and app-icon exports. Bundles 1,432 third-party SVG logos as study references.  
 Limits: Automated checks do not establish originality, artistic quality, or trademark availability.  
@@ -2446,6 +2485,16 @@ Status: Six tagged releases from 3 to 15 December 2026 (v0.7.0), two contributor
 Tags: Animation, Pixel Art, Games  
 Added: 2026-12-15  
 GitHub: <https://github.com/Pivxel/Pivxel>
+
+**Pixel Brawl** · `Skill + CLI sprite generator`  
+Makes side-view pixel-art fighters from a small JSON file: ten moves, four weapons and effects on separate matching sheets, so a weapon can be swapped without redrawing the body. Characters are drawn by code, or painted by an image model over fixed pose cards and then cleaned to one grid and palette. Writes PNG sheets with timing, hit-frame and hand data, plus files for Phaser 3 and Godot 4.  
+Limits: Side view only, with one body build. The author has not opened the Godot files in Godot, and tried painting with one character.  
+Requires: Node.js 18+. Painting needs an image model, usually paid; drawing by code is free.  
+Status: First released December 2026, v0.1. MIT; example pictures are CC0.  
+Tested: December 2026 on Windows 10 with Node.js 24: six code-drawn characters were built, and three played in Phaser 3.90. Painting and Godot were not tested.  
+Tags: Animation, Pixel Art, Games  
+Added: 2026-12-29  
+GitHub: <https://github.com/lasombraz/pixel-brawl>
 
 **Pixel Snapper** · `CLI + WebAssembly library`  
 Repairs pixel art made by image models, whose pixels vary in size and drift off the grid. It first reduces the image to a palette with seeded k-means, then finds the hidden pixel size from peaks in the horizontal and vertical gradient profiles, places the grid lines on both axes, and redraws each cell in its most common colour, optionally mapped to a fixed hex palette. A Rust command-line tool that also processes whole folders, with a WebAssembly build for the browser.  
@@ -2862,6 +2911,16 @@ Tags: Python
 Added: 2026-12-17  
 GitHub: <https://github.com/everyinfra/seo-skills>
 
+**Fallow** · `CLI + MCP server + editor extension`  
+Maps a whole JavaScript or TypeScript project and reports unused files, exports and packages, missing packages, import cycles, copied code and overly complex functions, with fixes that can be previewed first. Can check only the changes in a pull request, and gives agents a way to trace who uses something before deleting it.  
+Limits: Files loaded in unusual ways can be reported as unused, so check before deleting.  
+Requires: Runs through npx on Windows, macOS and Linux. Production usage data comes from Fallow Cloud, a separate hosted service.  
+Status: v4.1.0, actively developed since March 2026. MIT.  
+Tested: December 2026 on Windows 10 with Node.js 24: found every fault planted in a small project, with no false alarm there. On a larger project it listed some files that were in use. Pull request checks, MCP and the editor extension were not tested.  
+Tags: JavaScript, TypeScript, CSS, Code Quality  
+Added: 2026-12-29  
+GitHub: <https://github.com/fallow-rs/fallow>
+
 **fast-anything** · `CLI + MCP server + skills`  
 Makes a slow command faster and proves the change before it lands. It profiles the run (function-level replay for Python and Node.js JavaScript and TypeScript, profilers for many more languages, whole-program timing for anything else), tries changes in private copies of the project, either same-language edits or ports of hot functions to a compiled language, and accepts one only if the project's checks pass, the output stays identical and the gain clears the noise. You review the diff, then apply or undo it. Version 4 also checks for memory growth, compares build sizes and revisions, and shows results in an offline report. An MCP server with 14 tools and four agent skills let a coding agent drive the same sessions.  
 Limits: Workloads and checks run with your own permissions, so use trusted projects and disposable data. Without an agent it tries only its built-in edits. Speedups in the documentation are the maintainer's benchmarks. Version 4 does not open version 3 sessions.  
@@ -3024,6 +3083,16 @@ Status: Research prototype; can change significantly between releases (0.0.14, 2
 Tags: TypeScript, Rust, Testing, Code Quality  
 Added: 2026-12-20  
 GitHub: <https://github.com/githubnext/pdd-kit>
+
+**Peast** · `PHP library`  
+Reads JavaScript in plain PHP and turns it into a standard ESTree syntax tree that can be searched with CSS-like selectors, changed and written back as formatted or compact code. Useful in WordPress and other PHP projects for checking scripts or finding translatable strings without Node.js.  
+Limits: No TypeScript. Some invalid code is accepted, such as declaring the same variable twice.  
+Requires: PHP 5.4+ with mbstring.  
+Status: Maintained since 2016 by a single maintainer; v2.0.0 (December 2026) has breaking changes. BSD-3-Clause.  
+Tested: December 2026 on Windows 10 with PHP 7.4: modern syntax and JSX were read, and jQuery and Lodash were rewritten into code that Node.js accepts.  
+Tags: JavaScript, PHP  
+Added: 2026-12-29  
+GitHub: <https://github.com/mck89/peast>
 
 **Peter Fox Agent Skills** · `Skill collection`  
 Specialized PHP engineering skills for custom Rector rules, PHPStan extensions, Composer dependency upgrades, type safety, and GritQL structural transformations. Select individual skills.  

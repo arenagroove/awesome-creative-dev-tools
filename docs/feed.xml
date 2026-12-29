@@ -12,7 +12,56 @@
 <title>Catalogue updated 29 December 2026</title>
 <updated>2026-12-29T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>485 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>492 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#fablecut</id>
+<title>FableCut — Video &amp; Motion Production</title>
+<updated>2026-12-29T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#fablecut"/>
+<summary>Browser video editor + MCP server + REST API. Local multitrack video editor whose whole timeline is one readable JSON file, so a person in the browser and an agent through MCP, REST or the file itself can edit the same film at once. Includes keyframes, transitions, titles, colour, audio mixing, captions, silence removal and reframing, with saved versions and separate undo for agent changes. Limits: As of v1.25.0, export fails with FFmpeg 9.1, which no longer accepts one of the options it uses; an older FFmpeg is needed. Requires: Node.js 22+, a Chromium browser, and FFmpeg for export. Transcription downloads a Whisper model once. Status: v1.25.0, actively developed since July 2026. MIT. Tested: December 2026 on Windows 10: two clips were imported, cut, titled and exported through the MCP server. Export worked with a 2022 FFmpeg build and failed with 9.1.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#fallow</id>
+<title>Fallow — Software Development &amp; Code Quality</title>
+<updated>2026-12-29T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#fallow"/>
+<summary>CLI + MCP server + editor extension. Maps a whole JavaScript or TypeScript project and reports unused files, exports and packages, missing packages, import cycles, copied code and overly complex functions, with fixes that can be previewed first. Can check only the changes in a pull request, and gives agents a way to trace who uses something before deleting it. Limits: Files loaded in unusual ways can be reported as unused, so check before deleting. Requires: Runs through npx on Windows, macOS and Linux. Production usage data comes from Fallow Cloud, a separate hosted service. Status: v4.1.0, actively developed since March 2026. MIT. Tested: December 2026 on Windows 10 with Node.js 24: found every fault planted in a small project, with no false alarm there. On a larger project it listed some files that were in use. Pull request checks, MCP and the editor extension were not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#linjal</id>
+<title>Linjal — Design &amp; Visual Effects</title>
+<updated>2026-12-29T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#linjal"/>
+<summary>Browser application + pattern generator. Draws and animates vector art in the browser: pen and shape tools, layers, masks, gradients, lights and keyframes on almost every setting. Opens SVG and PDF files, and exports SVG, self-playing animated SVG, PNG, GIF, video, sprite sheets and print PDF. A separate page makes 55 kinds of pattern. Documents stay in the browser unless shared by link. Limits: Images cannot be imported, and text in an imported SVG is skipped. Status: First published December 2026, single maintainer. Free to use, commercial work included; the source code is PolyForm Noncommercial. Tested: December 2026 in Chrome 159 on Windows 10: an SVG import and an animated SVG export, which plays in an ordinary image tag.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#matchcut-studio</id>
+<title>MatchCut Studio — Video &amp; Motion Production</title>
+<updated>2026-12-29T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#matchcut-studio"/>
+<summary>Skill + HTML video studio + CLI renderer. Makes short vertical collage films with cut-out objects, large headlines and timed transitions, delivered as one offline HTML file that holds both the film and its editing desk. The desk shows layers, motion curves, script, audio mixer and timeline, and exports MP4 in the browser or from the command line. Limits: Vertical 1080 × 1920 only, up to 90 seconds. Headlines, new scenes and scene timing are changed in the JSON project, followed by a rebuild. With a two-line headline, the small line above it can touch it. Requires: Python 3.9+ to build. MP4 export needs desktop Chrome or Edge with H.264 and AAC, and Node.js 20+ from the command line. Status: First released December 2026, v1.0.1. MIT; bundled fonts are OFL. Tested: December 2026 on Windows 10 with Chrome 159: both samples and a small project of our own were built, and the 12-second sample exported with sound.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#nalujs</id>
+<title>Nalu.js — 3D &amp; Technical Visualization</title>
+<updated>2026-12-29T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#nalujs"/>
+<summary>JavaScript library + interactive demo. Renders an open ocean and sky on a web page in WebGL 2, with day, sunset and cloudy scenes, sun and stars placed by location and time, and two boats that leave foam and wakes. The demo includes an illustrated guide to the shaders. Limits: Heavy. On Intel Iris Xe at 1280 × 720 the demo took 33 seconds to start, then ran at 52 fps cloudy, 20 fps at sunset and 3 fps with boats. Requires: A browser with WebGL 2 and floating-point render targets. No dependencies or build step. Status: First released December 2026, single maintainer. MIT; the Milky Way image is CC BY 4.0 and needs a credit. Tested: December 2026 on Windows 10 with Chrome 159: the online demo, three scenes, without errors.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#peast</id>
+<title>Peast — Software Development &amp; Code Quality</title>
+<updated>2026-12-29T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#peast"/>
+<summary>PHP library. Reads JavaScript in plain PHP and turns it into a standard ESTree syntax tree that can be searched with CSS-like selectors, changed and written back as formatted or compact code. Useful in WordPress and other PHP projects for checking scripts or finding translatable strings without Node.js. Limits: No TypeScript. Some invalid code is accepted, such as declaring the same variable twice. Requires: PHP 5.4+ with mbstring. Status: Maintained since 2016 by a single maintainer; v2.0.0 (December 2026) has breaking changes. BSD-3-Clause. Tested: December 2026 on Windows 10 with PHP 7.4: modern syntax and JSX were read, and jQuery and Lodash were rewritten into code that Node.js accepts.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-brawl</id>
+<title>Pixel Brawl — Design &amp; Visual Effects</title>
+<updated>2026-12-29T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-brawl"/>
+<summary>Skill + CLI sprite generator. Makes side-view pixel-art fighters from a small JSON file: ten moves, four weapons and effects on separate matching sheets, so a weapon can be swapped without redrawing the body. Characters are drawn by code, or painted by an image model over fixed pose cards and then cleaned to one grid and palette. Writes PNG sheets with timing, hit-frame and hand data, plus files for Phaser 3 and Godot 4. Limits: Side view only, with one body build. The author has not opened the Godot files in Godot, and tried painting with one character. Requires: Node.js 18+. Painting needs an image model, usually paid; drawing by code is free. Status: First released December 2026, v0.1. MIT; example pictures are CC0. Tested: December 2026 on Windows 10 with Node.js 24: six code-drawn characters were built, and three played in Phaser 3.90. Painting and Godot were not tested.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#awesome-video-skills</id>
@@ -314,54 +363,5 @@
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#three-cinematic-dof"/>
 <summary>Three.js library. Depth of field for Three.js with photographic controls: focus distance, focal length, aperture, blade count and curvature, and anamorphic squeeze. Highlights take the shape of the aperture, and focus can be pulled without rebuilding the pipeline. A separate module lowers the resolution to hold a target frame rate. Limits: Needs opaque colour and depth, so transparent layers are composited separately. Small bright sources can shimmer. Requires: Three.js r187, a perspective camera and `WebGPURenderer` (WebGPU or its WebGL 2 fallback). Status: Version 0.1, published 18 December 2026 by a single maintainer. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: in a new scene at 720p it gave cleaner edges and truer highlights than Three.js&#x27;s own depth of field, at 24 fps in full resolution and 60 in half.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wp-agent-skills</id>
-<title>wp-agent-skills — WordPress Development</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wp-agent-skills"/>
-<summary>Skill collection. 253 skills for WordPress plugin and theme development in 24 groups. Beyond core topics such as security, blocks, REST and classic themes, it covers extending or staying compatible with ACF, Polylang, WPML, WooCommerce, Elementor, WP Rocket, Rank Math, LearnDash and Fluent plugins. Skills state the versions they were checked against, up to WordPress 7.2. Install only the groups a project uses. Limits: Documentation for an agent, with no test runner. Some core topics overlap with the official WordPress skills, and several groups cover the author&#x27;s own or Hungarian plugins. The repository is MIT, but some skills declare GPL in their headers. Status: Developed since April 2026 by one main maintainer. Tested: December 2026: function names in the PHP examples of the core, scaffolding, theme and Polylang groups were compared with WordPress and Polylang source, and nearly all were found. The advice itself was not run.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#animaxxing-skills</id>
-<title>Animaxxing Skills — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#animaxxing-skills"/>
-<summary>Skill collection. GSAP skills for the parts of page animation that tend to break: the state before first paint, exits and page transitions, back and forward navigation, a script that fails to load, reduced motion and cleanup. There are versions for plain HTML sites, Next.js, Astro, SvelteKit, Nuxt, React Router and TanStack Router, alongside framework-free TypeScript recipes for text, scroll, layout and hover effects, and WebGL image effects built on OGL. Limits: Meant to sit on top of the official GSAP Skills, which cover the GSAP API. The style skill carries the author&#x27;s own art direction. Status: Single maintainer; last updated October 2026. MIT. Browser tests are kept in a separate repository.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#claymation</id>
-<title>Claymation — 3D &amp; Technical Visualization</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#claymation"/>
-<summary>Skill + Three.js toolkit + CLI renderer. Builds stop-motion clay scenes in code, without 3D models or image generation: signed-distance shapes are sculpted into meshes with lumps, thumb marks and baked shadow, then posed 12 times a second under a miniature-set light and lens. One scene file can play live on a web page, become a small game, render to stills, MP4, WebP or GIF without a browser, or export as GLB or OBJ. Limits: One visual style. In the author&#x27;s first evaluation of ten prompts, three results were rated good, five ok and two weak, after several rounds each. Pinned to three.js 0.162, which the example pages load from a CDN. Requires: Node.js 22+ for rendering without a browser, and FFmpeg for video. Status: Single maintainer; first released December 2026, v1.3.0. MIT. Tested: December 2026 on Windows 10 with Chrome and Firefox: two example scenes loaded without errors. Rendering without a browser and model export were not run.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#clipy</id>
-<title>Clipy — Browser Inspection &amp; Automation</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#clipy"/>
-<summary>Screen recorder + CLI + Claude plugins + open recording format. Turns a screen recording or an existing video into a folder an agent can read: a Markdown file in the open AREC format with the timestamped transcript, plus still images. In its own recordings, clicks, pointer rests, pen marks and highlights decide which stills are kept. The `/watch` plugin does the same for YouTube, Loom and X links and for local files. Recording, transcription and import can run entirely on the computer. Limits: The agent sees stills, not motion, so easing, stutter and brief glitches between them are lost. Imported local files get evenly spaced stills, and choosing moments from speech needs a language model. The CLI&#x27;s source is in a separate repository. Requires: Node.js 18.17+ and FFmpeg for the CLI. On-device transcription downloads about 140 MB once. The hosted service is optional and paid after a trial. Status: Repository public since November 2026; frequent releases. Apache-2.0. Tested: December 2026 on Windows 10 with CLI 0.24.0: a 14-second file with supplied captions was imported without an account and gave a valid AREC file, but its three stills missed a 0.2-second fault that the captions pointed out. Recording and transcription were not tested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#css-doodle</id>
-<title>css-doodle — Design &amp; Visual Effects</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#css-doodle"/>
-<summary>Web Component + CSS pattern language. Web component for generative patterns, backgrounds and decorations written as CSS: one set of rules is evaluated for every cell of a grid, with random values, maths, shapes, inline SVG and shader-based painting. A `seed` attribute repeats a pattern exactly. Works from a single script file, without a build step. Status: Developed since 2017 and actively released. MPL-2.0: commercial use is allowed, and changes to its own files must stay under the same licence. Tested: December 2026 on Windows 10 with Chrome and Firefox: grid and inline SVG patterns drew without network requests, and equal seeds gave equal patterns. Shader painting was not tested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#factory</id>
-<title>Factory — 3D &amp; Technical Visualization</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#factory"/>
-<summary>Skill + Three.js toolkit + simulation engine. Turns a short description of a production line into one offline HTML page: a tilt-shift 3D miniature driven by a seeded discrete event simulation of stations, cycle times, batches, finite buffers, shifts, breakdowns and scrap. Throughput, the named bottleneck and the capacity controls all come from that simulation, which also runs from the command line without the renderer. Limits: Lines are trees that end in one output: no rework loops, splits, changeovers or shared labour, and conveyors do not limit capacity. A single forecast is one random run, so compare several seeds before trusting a small difference or the named bottleneck. A batch larger than the buffer before it stops the line without a warning. Requires: Node.js. Status: Published in October 2026, without tagged releases. MIT. Tested: December 2026 on Windows 10 with Node.js 24, Chrome and Firefox: three lines with known answers came within 1% of the expected output, and the same seed gave identical results. Across 30 seeds one example ranged from 1,915 to 2,097 units a day.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#filmcraft</id>
-<title>FilmCraft — Video &amp; Motion Production</title>
-<updated>2026-12-23T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#filmcraft"/>
-<summary>Application + CLI + MCP server. Open-source non-linear video editor in Rust with multitrack editing, colour grading, keyframed effects, audio mixing, titles and captions, using its own codecs instead of FFmpeg. Exchanges timelines as FCP 7 XML, FCPXML, OpenTimelineIO, EDL and AAF. The interface, CLI and MCP server share one set of commands, so an agent can edit, grade and export. Limits: Premiere Pro project files cannot be opened, and there is no VST, Audio Units or OpenFX support. The headless MCP server is not confined to folders: it can read and write wherever the user can. Requires: Installers for Windows, macOS and Linux, plus a WebAssembly build. Windows and Linux are tested far less than macOS. Status: Alpha. MIT or Apache-2.0.</summary>
 </entry>
 </feed>

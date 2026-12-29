@@ -1,8 +1,8 @@
 # Software Development & Code Quality
 
-> 69 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
+> 71 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 485 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 492 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -174,6 +174,23 @@ SEO audit skill with 104 standard-library Python scripts: hreflang clusters, hea
 **Requires:** Python 3; the one-line installer is a bash script.
 
 **Status:** Developed since September 2026 (0.48.5, 14 December 2026); many commits are automated. Apache-2.0.
+
+## Fallow
+
+- Type: CLI + MCP server + editor extension
+- GitHub: https://github.com/fallow-rs/fallow
+- Tags: JavaScript, TypeScript, CSS, Code Quality
+- Added: 2026-12-29
+
+Maps a whole JavaScript or TypeScript project and reports unused files, exports and packages, missing packages, import cycles, copied code and overly complex functions, with fixes that can be previewed first. Can check only the changes in a pull request, and gives agents a way to trace who uses something before deleting it.
+
+**Limits:** Files loaded in unusual ways can be reported as unused, so check before deleting.
+
+**Requires:** Runs through npx on Windows, macOS and Linux. Production usage data comes from Fallow Cloud, a separate hosted service.
+
+**Status:** v4.1.0, actively developed since March 2026. MIT.
+
+**Tested:** December 2026 on Windows 10 with Node.js 24: found every fault planted in a small project, with no false alarm there. On a larger project it listed some files that were in use. Pull request checks, MCP and the editor extension were not tested.
 
 ## fast-anything
 
@@ -437,6 +454,23 @@ Proof-driven development from Microsoft Research and GitHub Next. The agent asks
 **Requires:** Node.js (current LTS) on macOS, Linux or Windows, x64 or arm64. Proof tools are downloaded on first use; TLA+ checks need Java, Verus on Linux needs glibc 2.38+, and the C# backend installs .NET and OCaml.
 
 **Status:** Research prototype; can change significantly between releases (0.0.14, 20 December 2026). MIT; downloaded tools keep their own open-source licences.
+
+## Peast
+
+- Type: PHP library
+- GitHub: https://github.com/mck89/peast
+- Tags: JavaScript, PHP
+- Added: 2026-12-29
+
+Reads JavaScript in plain PHP and turns it into a standard ESTree syntax tree that can be searched with CSS-like selectors, changed and written back as formatted or compact code. Useful in WordPress and other PHP projects for checking scripts or finding translatable strings without Node.js.
+
+**Limits:** No TypeScript. Some invalid code is accepted, such as declaring the same variable twice.
+
+**Requires:** PHP 5.4+ with mbstring.
+
+**Status:** Maintained since 2016 by a single maintainer; v2.0.0 (December 2026) has breaking changes. BSD-3-Clause.
+
+**Tested:** December 2026 on Windows 10 with PHP 7.4: modern syntax and JSX were read, and jQuery and Lodash were rewritten into code that Node.js accepts.
 
 ## Peter Fox Agent Skills
 

@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 29 December 2026
 
 - Awesome Video Skills now has a test result on Windows and says that it needs a current FFmpeg.
+- 7 new resources, now 492 in 11 categories: Fallow, FableCut, Linjal, MatchCut Studio, Nalu.js, Peast and Pixel Brawl. 472 resources carry tags (1,596 in all, from 51).
 
 ## 28 December 2026
 

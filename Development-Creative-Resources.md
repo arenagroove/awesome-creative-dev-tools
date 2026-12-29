@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement."
-updated: "2026-12-28"
+updated: "2026-12-29"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 28 December 2026
+**Last updated:** 29 December 2026
 
 ## Contents
 
@@ -101,8 +101,9 @@ GitHub: <https://github.com/deenukhan/animation-styles>
 **Awesome Video Skills** · `Skill + Claude plugin + HTML rendering toolkit`  
 Makes finished films with sound from HTML pages. The agent plans the story, draws the scenes, animates them on a dependency-free JavaScript timeline and renders each frame with a Chromium browser and FFmpeg. Music and effects are synthesised from marks on the timeline, and narration is optional. A checker flags small or overlapping text, low contrast, short reading time, frozen moments and wrong loudness. It can also cut, reframe and grade existing footage, and comes with the full source of six films.  
 Limits: Text drawn on a canvas is invisible to the checker, and word times for captions are estimated. The maintainer reports about six minutes to render a 32-second film at 60 fps with motion blur.  
-Requires: Node.js 20+, FFmpeg and Chrome, Edge, Brave or Chromium. Narration needs uv and downloads a voice model of about 340 MB once.  
+Requires: Node.js 20+, a current FFmpeg (with a March 2022 build the sound step failed and colours faded) and Chrome, Edge, Brave or Chromium. Narration needs uv and downloads a voice model of about 340 MB once.  
 Status: First published 26 December 2026 by a single maintainer, who tested it on macOS and Linux but not on Windows. Built for Claude Code; use in Codex and Cursor is documented. MIT; the bundled fonts use the SIL Open Font License.  
+Tested: December 2026 on Windows 10 with Node.js 24 and FFmpeg 9.1: version 1.2.0 made a new 11-second film with music and effects, rendered as a half-size draft, and the checker caught six faults planted in a test page. Narration, footage editing and the final render with motion blur were not tested.  
 Tags: JavaScript, HTML, FFmpeg, Animation, Audio, Explainers  
 Added: 2026-12-28  
 GitHub: <https://github.com/awesome-video-skills/awesome-video-skills>

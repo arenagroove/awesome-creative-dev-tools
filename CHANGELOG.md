@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 29 December 2026
+
+- Awesome Video Skills now has a test result on Windows and says that it needs a current FFmpeg.
+
 ## 28 December 2026
 
 - 6 new resources, now 484 in 11 categories: excalictl, Intertidal, Kinmotion, PixilUI Icons, textglide and Vitrine. 464 resources carry tags (1,566 in all, from 51).

@@ -2,7 +2,7 @@
 
 > 63 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Awesome Video Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 485 resources, updated 2026-12-28. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 485 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -76,9 +76,11 @@ Makes finished films with sound from HTML pages. The agent plans the story, draw
 
 **Limits:** Text drawn on a canvas is invisible to the checker, and word times for captions are estimated. The maintainer reports about six minutes to render a 32-second film at 60 fps with motion blur.
 
-**Requires:** Node.js 20+, FFmpeg and Chrome, Edge, Brave or Chromium. Narration needs uv and downloads a voice model of about 340 MB once.
+**Requires:** Node.js 20+, a current FFmpeg (with a March 2022 build the sound step failed and colours faded) and Chrome, Edge, Brave or Chromium. Narration needs uv and downloads a voice model of about 340 MB once.
 
 **Status:** First published 26 December 2026 by a single maintainer, who tested it on macOS and Linux but not on Windows. Built for Claude Code; use in Codex and Cursor is documented. MIT; the bundled fonts use the SIL Open Font License.
+
+**Tested:** December 2026 on Windows 10 with Node.js 24 and FFmpeg 9.1: version 1.2.0 made a new 11-second film with music and effects, rendered as a half-size draft, and the checker caught six faults planted in a test page. Narration, footage editing and the final render with motion blur were not tested.
 
 ## Bang Motion
 

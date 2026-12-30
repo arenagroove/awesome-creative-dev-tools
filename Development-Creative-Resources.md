@@ -1034,6 +1034,16 @@ Tags: JavaScript, HTML, Data Visualization
 Added: 2026-11-21  
 GitHub: <https://github.com/jiannanya/snow-d3>
 
+**Solid Bits** · `Component library`  
+Official SolidJS version of React Bits: 217 animated components to copy into a project and change. Covers text animations, cursor and hover effects, menus, galleries, small controls such as toggles and sliders, and 64 shader or canvas backgrounds.  
+Limits: For SolidJS 2 only; React, Vue and Svelte have their own versions. Some components load example pictures from other sites until you set your own.  
+Requires: SolidJS 2. Installed with the shadcn or jsrepo CLI, or copied by hand. Some components need GSAP, Motion, OGL or Three.js.  
+Status: First released November 2026. MIT with Commons Clause: free in commercial projects, but the components may not be sold or redistributed.  
+Tested: December 2026 on Windows 10 with Chrome 159: a page with eight components ran at 60 fps on Intel Iris Xe. All 217 were built and mounted; 214 gave no errors, and the other three needed data that the test did not supply.  
+Tags: TypeScript, WebGL, Shaders, Animation, Visual Effects, Interface Design  
+Added: 2026-12-30  
+GitHub: <https://github.com/DavidHDev/solid-bits>
+
 **Stick Scene** · `Skill + JavaScript runtime`  
 Creates animated stick-figure illustrations for explaining processes and product features, using a lightweight Canvas and Web Components runtime with visibility-triggered playback and reduced-motion support.  
 Tags: JavaScript, Canvas, Web Components, Animation, Illustration, Explainers  

@@ -1,8 +1,8 @@
 # Web Animation & Interactive Experiences
 
-> 50 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
+> 51 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 498 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 499 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -562,6 +562,23 @@ Converts video or image sequences into scroll-controlled web presentations with 
 D3.js visualization skill with 30 standalone HTML examples for interactive charts, force graphs, Sankey diagrams, Voronoi, and transitions.
 
 **Status:** Early-stage repository.
+
+## Solid Bits
+
+- Type: Component library
+- GitHub: https://github.com/DavidHDev/solid-bits
+- Tags: TypeScript, WebGL, Shaders, Animation, Visual Effects, Interface Design
+- Added: 2026-12-30
+
+Official SolidJS version of React Bits: 217 animated components to copy into a project and change. Covers text animations, cursor and hover effects, menus, galleries, small controls such as toggles and sliders, and 64 shader or canvas backgrounds.
+
+**Limits:** For SolidJS 2 only; React, Vue and Svelte have their own versions. Some components load example pictures from other sites until you set your own.
+
+**Requires:** SolidJS 2. Installed with the shadcn or jsrepo CLI, or copied by hand. Some components need GSAP, Motion, OGL or Three.js.
+
+**Status:** First released November 2026. MIT with Commons Clause: free in commercial projects, but the components may not be sold or redistributed.
+
+**Tested:** December 2026 on Windows 10 with Chrome 159: a page with eight components ran at 60 fps on Intel Iris Xe. All 217 were built and mounted; 214 gave no errors, and the other three needed data that the test did not supply.
 
 ## Stick Scene
 

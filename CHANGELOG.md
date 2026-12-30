@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 30 December 2026
 
 - 6 new resources, now 498 in 11 categories: Canvas UI, Firing Order, jz, Physika, SolidCraft and Three Waterworks. 478 resources carry tags (1,625 in all, from 51).
+- 1 new resource, now 499 in 11 categories: Solid Bits. 479 resources carry tags (1,631 in all, from 51).
 - img2threejs is updated for its new optional effects library.
 
 ## 29 December 2026

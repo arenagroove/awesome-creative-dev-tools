@@ -5,7 +5,7 @@
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
 Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder · Less Rain GmbH.  
-**498 resources · 11 categories · 16 discovery sources · updated 30 December 2026**
+**499 resources · 11 categories · 16 discovery sources · updated 30 December 2026**
 
 [Searchable catalogue](https://arenagroove.github.io/awesome-creative-dev-tools/) · [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json) · [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml) · [Canonical source](Development-Creative-Resources.md) · [How resources are chosen](ABOUT.md)
 
@@ -15,7 +15,7 @@ Descriptions are based on each project's published documentation and source. The
 
 - [Video & Motion Production](#video--motion-production) (65)
 - [Audio & Sound Design](#audio--sound-design) (11)
-- [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (50)
+- [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (51)
 - [Browser Inspection & Automation](#browser-inspection--automation) (22)
 - [3D & Technical Visualization](#3d--technical-visualization) (112)
 - [Design & Visual Effects](#design--visual-effects) (79)
@@ -154,6 +154,7 @@ Descriptions are based on each project's published documentation and source. The
 - [Scroll Craft](https://github.com/nateherkai/scroll-craft) `Skill + Claude plugin` — Creates scroll-driven web experiences with reusable vanilla JS/CSS techniques for pinned scenes, transitions, video scrubbing, and browser-based visual checks.
 - [Scroll Views](https://github.com/0x0pharaoh/scroll-view-skill) `Skill + Claude plugin` — Converts video or image sequences into scroll-controlled web presentations with FFmpeg frame preparation, frame-count checks, and a vanilla JavaScript scrub engine.
 - [Snow D3](https://github.com/jiannanya/snow-d3) `Skill` — D3.js visualization skill with 30 standalone HTML examples for interactive charts, force graphs, Sankey diagrams, Voronoi, and transitions. Status: Early-stage repository.
+- [Solid Bits](https://github.com/DavidHDev/solid-bits) `Component library` — Official SolidJS version of React Bits: 217 animated components to copy into a project and change. Covers text animations, cursor and hover effects, menus, galleries, small controls such as toggles and sliders, and 64 shader or canvas backgrounds. Limits: For SolidJS 2 only; React, Vue and Svelte have their own versions. Some components load example pictures from other sites until you set your own. Requires: SolidJS 2. Installed with the shadcn or jsrepo CLI, or copied by hand. Some components need GSAP, Motion, OGL or Three.js. Status: First released November 2026. MIT with Commons Clause: free in commercial projects, but the components may not be sold or redistributed. Tested: December 2026 on Windows 10 with Chrome 159: a page with eight components ran at 60 fps on Intel Iris Xe. All 217 were built and mounted; 214 gave no errors, and the other three needed data that the test did not supply.
 - [Stick Scene](https://github.com/nilbuild/stick-scene) `Skill + JavaScript runtime` — Creates animated stick-figure illustrations for explaining processes and product features, using a lightweight Canvas and Web Components runtime with visibility-triggered playback and reduced-motion support.
 - [Tegaki](https://github.com/gkurt/tegaki) `JavaScript library` — Animates typography as handwritten strokes while retaining selectable text; supports custom fonts, Web Components, and a framework-independent JavaScript core.
 - [Text Character Animations](https://github.com/codrops/TextCharacterAnimations) `Interactive reference collection + reusable source code` — Codrops demo of nineteen character-by-character text reveals, most modelled on writing and reading interfaces (typing with corrections, autocomplete, swipe and T9 keyboards, multiple cursors, live captions, voice-note transcription, speed reading, a screen-reader focus box), and four drawn by WebGL2 shaders (filament glow, photocopy, sensor noise, caustics) that hand back to the real page text when they end. Each effect is one JavaScript class and one scoped CSS file with play, reset, show and refresh methods and commented timings, and an AGENTS.md explains how to take one out. Limits: Effects leave the text split into spans and have no destroy method. Reduced motion and the screen-reader copy of the text are handled by the demo page, so extracted effects need the same handling added. The WebGL effects show plain text without WebGL2. Browser support is not documented. Requires: GSAP 3.15 with SplitText, plus Flip for one effect, loaded as globals. Status: Published in November 2026 as two commits, with no releases. MIT; the bundled GSAP files are under GSAP's no-charge Standard License, which allows commercial use but not in no-code visual animation builders that compete with Webflow; bundled fonts under SIL OFL 1.1.

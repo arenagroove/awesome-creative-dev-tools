@@ -12,7 +12,7 @@
 <title>Catalogue updated 30 December 2026</title>
 <updated>2026-12-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>498 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>499 resources in 11 categories, plus 16 discovery sources.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#canvas-ui</id>
@@ -41,6 +41,13 @@
 <updated>2026-12-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#physika"/>
 <summary>Python library + Blender extension + CLI + skill. Calculates physics for animation: rigid bodies, joints, breaking objects, cloth, soft bodies, particles, smoke, fire and liquids. Works from Blender or from plain Python without it, and saves the motion as Alembic, USD, glTF or animation textures that a web page or game engine can play back. Limits: Cloth, soft bodies and hair need a recent NVIDIA card or an Apple chip; plain Python falls back to the much slower processor. glTF export covers rigid objects only. Hair is a preview. Requires: Python 3.10+, or Blender 4.5+ for the extension. Smoke, fire and liquids need Vulkan or Metal. Status: First released December 2026, v0.5.0. Engine and Python package are MIT or Apache-2.0; the Blender extension is GPL-3.0-or-later. Tested: December 2026 on Windows 10 in plain Python: a breaking wall and a cloth were calculated, exported and played back in Three.js, and the wall&#x27;s motion matched the simulation. Blender was not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#solid-bits</id>
+<title>Solid Bits — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#solid-bits"/>
+<summary>Component library. Official SolidJS version of React Bits: 217 animated components to copy into a project and change. Covers text animations, cursor and hover effects, menus, galleries, small controls such as toggles and sliders, and 64 shader or canvas backgrounds. Limits: For SolidJS 2 only; React, Vue and Svelte have their own versions. Some components load example pictures from other sites until you set your own. Requires: SolidJS 2. Installed with the shadcn or jsrepo CLI, or copied by hand. Some components need GSAP, Motion, OGL or Three.js. Status: First released November 2026. MIT with Commons Clause: free in commercial projects, but the components may not be sold or redistributed. Tested: December 2026 on Windows 10 with Chrome 159: a page with eight components ran at 60 fps on Intel Iris Xe. All 217 were built and mounted; 214 gave no errors, and the other three needed data that the test did not supply.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#solidcraft</id>
@@ -356,12 +363,5 @@
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#browser-sense"/>
 <summary>Skill + Python CLI. Lets a coding agent wait for something to happen in the browser instead of polling or being told. It sleeps until a watched part of the page changes, then receives the new text, so a person can sign in or decide something and the agent carries on. A small chat in the page lets the person interrupt, and the agent reads it before its next click. Also makes contact sheets of what happened over time. Built on Playwright CLI. Limits: Pairing it with your own Chrome uses Microsoft&#x27;s Playwright Extension, and the agent then acts with your logins. Requires: Google Chrome, Node.js 20+ and Python 3.9+. Checks GitHub once a day for a new version. Status: Published 22 December 2026, with several contributors. Apache-2.0. Tested: December 2026 on Windows 10 in headless Chrome: it ignored unrelated page changes, woke about a second after the watched list changed, and timed out correctly. Pairing and the in-page chat were not run.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#character-rig-craft</id>
-<title>Character Rig Craft — 3D &amp; Technical Visualization</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#character-rig-craft"/>
-<summary>Skill + Blender diagnostic scripts. Finds rigging and skinning faults in a Blender character before a person does. Read-only scripts bend the joints and report stretching, thinning, pits, stray weight islands and left-right differences with their positions, and a reference of 728 entries covers rigging, corrective shapes and animation. Complements Anatomy Guard, which checks joint limits in browser animation rather than skin. Limits: Written in Chinese, including the script output. Compares poses with the rest pose, so a fault already present in the rest shape is missed. Tuned on one character. Requires: Blender and Python 3. Status: Published 22 December 2026 as a single commit. MIT. Tested: December 2026 on Windows 10 with Blender 5.3 and four small rigs: it caught stray weights and an unblended elbow, listed only ordinary folding on the clean rig, and missed a dent in the rest shape.</summary>
 </entry>
 </feed>

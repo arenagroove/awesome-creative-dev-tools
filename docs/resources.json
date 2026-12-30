@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 498,
+    "resources": 499,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -47,7 +47,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 50
+      "count": 51
     },
     {
       "id": "browser-inspection--automation",
@@ -3464,6 +3464,35 @@
       "added": "2026-11-21",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#snow-d3"
+    },
+    {
+      "id": "solid-bits",
+      "name": "Solid Bits",
+      "url": "https://github.com/DavidHDev/solid-bits",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Component library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "WebGL",
+        "Shaders",
+        "Animation",
+        "Visual Effects",
+        "Interface Design"
+      ],
+      "description": "Official SolidJS version of React Bits: 217 animated components to copy into a project and change. Covers text animations, cursor and hover effects, menus, galleries, small controls such as toggles and sliders, and 64 shader or canvas backgrounds.",
+      "warning": null,
+      "limits": "For SolidJS 2 only; React, Vue and Svelte have their own versions. Some components load example pictures from other sites until you set your own.",
+      "requires": "SolidJS 2. Installed with the shadcn or jsrepo CLI, or copied by hand. Some components need GSAP, Motion, OGL or Three.js.",
+      "status": "First released November 2026. MIT with Commons Clause: free in commercial projects, but the components may not be sold or redistributed.",
+      "tested": "December 2026 on Windows 10 with Chrome 159: a page with eight components ran at 60 fps on Intel Iris Xe. All 217 were built and mounted; 214 gave no errors, and the other three needed data that the test did not supply.",
+      "added": "2026-12-30",
+      "listed": "2026-12-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#solid-bits"
     },
     {
       "id": "stick-scene",

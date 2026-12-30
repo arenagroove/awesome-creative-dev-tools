@@ -3,16 +3,58 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-29T00:00:00Z</updated>
+<updated>2026-12-30T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-29</id>
-<title>Catalogue updated 29 December 2026</title>
-<updated>2026-12-29T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-30</id>
+<title>Catalogue updated 30 December 2026</title>
+<updated>2026-12-30T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>492 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>498 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#canvas-ui</id>
+<title>Canvas UI — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#canvas-ui"/>
+<summary>Component collection + MCP server. About 40 visual effects for websites, such as rain, liquid, cloth, glass and chrome objects. Many run over live HTML, so text and links under the effect keep working. Each comes as source code for React, Vue, Svelte, Solid, Preact or plain JavaScript, in WebGL and WebGPU versions. Limits: Effects over live HTML need HTML-in-canvas, on by default from Chrome 157. Other browsers show a simpler overlay or plain HTML. Requires: Installed with the shadcn CLI or copied by hand. Object effects need Three.js. Status: Developed since July 2026. MIT with Commons Clause: free in commercial projects, but the components may not be sold or redistributed. Tested: December 2026 on Windows 10: the plain JavaScript rain and liquid effects ran over a test page in Chrome 159. In an older Chromium the rain was only flat grey shapes.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#firing-order</id>
+<title>Firing Order — Audio &amp; Sound Design</title>
+<updated>2026-12-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#firing-order"/>
+<summary>C++ sound simulator + CLI. Simulates the sound of 34 combustion engines, from a V8 to a radial aircraft engine, by calculating cylinder pressure, valves, crankshaft and pressure waves in the exhaust. Drive the engines live in the terminal, render them to WAV from outside, the engine bay or the cabin, or include the single source file in a C++ program. New engines are defined with numbers such as firing order and pipe length. Limits: Simplified physics that aims for believable sound, not engineering accuracy. No browser version. Requires: Windows, macOS or Linux; ready-made programs are provided. Status: First released December 2026, v1.5.0, single maintainer; written with Claude. MIT. Tested: December 2026 on Windows 10: all 34 engines passed the built-in test, and four were rendered to WAV with clearly different spectra. The sound was measured, not judged by ear.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#jz</id>
+<title>jz — Software Development &amp; Code Quality</title>
+<updated>2026-12-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#jz"/>
+<summary>JavaScript to WebAssembly compiler + CLI. Compiles ordinary JavaScript to small, fast WebAssembly modules, without type annotations or a second language. Meant for heavy calculation such as audio, image processing, simulation and parsers. Limits: Not for interface code or network work. No `eval`, `Proxy` or `Intl`, and some behaviour differs from JavaScript, as listed in the README. Status: Developed since November 2024, v1.0.5. MIT. Tested: December 2026 on Windows 10 with Node.js 24: a fractal and an audio filter gave the same results as JavaScript and ran almost twice as fast.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#physika</id>
+<title>Physika — 3D &amp; Technical Visualization</title>
+<updated>2026-12-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#physika"/>
+<summary>Python library + Blender extension + CLI + skill. Calculates physics for animation: rigid bodies, joints, breaking objects, cloth, soft bodies, particles, smoke, fire and liquids. Works from Blender or from plain Python without it, and saves the motion as Alembic, USD, glTF or animation textures that a web page or game engine can play back. Limits: Cloth, soft bodies and hair need a recent NVIDIA card or an Apple chip; plain Python falls back to the much slower processor. glTF export covers rigid objects only. Hair is a preview. Requires: Python 3.10+, or Blender 4.5+ for the extension. Smoke, fire and liquids need Vulkan or Metal. Status: First released December 2026, v0.5.0. Engine and Python package are MIT or Apache-2.0; the Blender extension is GPL-3.0-or-later. Tested: December 2026 on Windows 10 in plain Python: a breaking wall and a cloth were calculated, exported and played back in Three.js, and the wall&#x27;s motion matched the simulation. Blender was not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#solidcraft</id>
+<title>SolidCraft — 3D &amp; Technical Visualization</title>
+<updated>2026-12-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#solidcraft"/>
+<summary>CAD application + CLI + MCP server + Python library. Parametric CAD program for the desktop and browser: constrained sketches, an editable timeline, surfaces, sheet metal, assemblies with joints and gears, and dimensioned drawings. Agents use the same commands through MCP, so a person can later change a dimension and the part rebuilds. Reads and writes STEP, IGES, STL, 3MF, glTF and OpenUSD. Limits: Young and changing fast; before 0.77.0 some tangent sketches were off by up to 0.77 mm while shown as solved, so check critical dimensions. In 0.77.0, screenshots through MCP failed on Windows. Requires: Windows, macOS or Linux, or a browser. Status: Developed since October 2026, v0.77.0. MIT or Apache-2.0; name and logo are licensed separately. The app asks before sending anonymous usage statistics. Tested: December 2026 on Windows 10 with the command-line version: a plate with holes was built through MCP and changed by parameter, and its volume and exported sizes were correct. The desktop app was not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#three-waterworks</id>
+<title>Three Waterworks — 3D &amp; Technical Visualization</title>
+<updated>2026-12-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#three-waterworks"/>
+<summary>TypeScript library + skill. Real-time water for Three.js: a coast with breaking waves and wet sand, open ocean, rivers and floods, pools, loose water particles and a scripted surf barrel. The coast takes your own terrain as a mesh or height function, and your code can ask for water height, depth and speed, for example to float a boat. Works in plain Three.js or React Three Fiber. Limits: The hollow wave is only visual; collisions follow the simpler simulated surface. The authors have not tested Firefox, desktop Safari or Android. Requires: Three.js r188 and WebGPU. A simpler ocean is available for WebGL 2. Status: First released December 2026, v0.4.1. MIT or Apache-2.0. Tested: December 2026 on Windows 10 in a Chromium-based browser: a coast on our own terrain ran without errors. On Intel Iris Xe at 1280 × 720 a frame took 11 ms on low, 27 ms on medium and 41 ms on high.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#fablecut</id>
@@ -321,47 +363,5 @@
 <updated>2026-12-24T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#character-rig-craft"/>
 <summary>Skill + Blender diagnostic scripts. Finds rigging and skinning faults in a Blender character before a person does. Read-only scripts bend the joints and report stretching, thinning, pits, stray weight islands and left-right differences with their positions, and a reference of 728 entries covers rigging, corrective shapes and animation. Complements Anatomy Guard, which checks joint limits in browser animation rather than skin. Limits: Written in Chinese, including the script output. Compares poses with the rest pose, so a fault already present in the rest shape is missed. Tuned on one character. Requires: Blender and Python 3. Status: Published 22 December 2026 as a single commit. MIT. Tested: December 2026 on Windows 10 with Blender 5.3 and four small rigs: it caught stray weights and an unblended elbow, listed only ordinary folding on the clean rig, and missed a dent in the rest shape.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#dolly</id>
-<title>Dolly — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#dolly"/>
-<summary>CSS library. Scroll animations in plain CSS, without JavaScript: 34 camera-style moves and 13 exits, each set with one `data-dolly` attribute and tuned with custom properties. Runs on native scroll and view timelines. Content is hidden only inside keyframes, so a browser without scroll timelines, or a visitor who prefers reduced motion, sees the whole page. Requires: By its documentation, Chrome or Edge 115+, Safari 26+ or Firefox 159+ for the motion. Status: Version 0.4.1; last updated in October 2026. MIT. Tested: December 2026 in Chrome 159: the moves page ran on native view and scroll timelines. Firefox and Safari were not tested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#glassbox</id>
-<title>Glassbox — Research, Learning &amp; Communication</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#glassbox"/>
-<summary>Skill + JavaScript figure kit. Explains algorithms, machine learning and computer architecture with step-through figures in which every number comes from running the real computation. The agent writes a model, a view and a check that compares the model with an independent reference. A second checker opens the page in Chrome and looks for overlapping or tiny text, low contrast and numbers that disagree with the model, in light and dark themes and at phone width. Output is one standalone HTML file; eleven examples are included. Limits: Correctness depends on the reference check the agent writes for each figure. Requires: Node.js 20.10+; Chrome or Chromium for the page check. Status: Version 0.1, published 21 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: all eleven examples passed their model checks, and a new figure of Bresenham&#x27;s line algorithm passed both checkers.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-worlds</id>
-<title>Pixel Worlds — 3D &amp; Technical Visualization</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#pixel-worlds"/>
-<summary>Skill + Three.js WebGPU kit. Builds small floating worlds in Three.js on WebGPU, cel-shaded or in pixel art. The skill supplies the engine code, a project script, two finished worlds (a lighthouse and a garden) and tools that check composition, flicker and timed events. Limits: One format: a cube-shaped island with a scene on top and something set into each of its four sides. Requires: Node.js 20.12+ and Chrome or Edge with WebGPU; the optional desktop app needs Rust. Status: Published 22 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 with integrated graphics: a new windmill world was built and ran at 86 fps at 1080p; the two example worlds ran at 63 to 161 fps.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#reverse-api-engineer</id>
-<title>Reverse API Engineer — Browser Inspection &amp; Automation</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#reverse-api-engineer"/>
-<summary>CLI + browser capture + client generator. Records a website&#x27;s network traffic to a HAR file, by hand or with a browser agent, and has a coding agent write a typed client for the calls it finds, in Python, JavaScript, TypeScript and other languages, optionally with a CLI and an MCP server. A scan stops the run when generated code contains hardcoded credentials. An isolated mode reduces the capture to its structure and uses only a local Ollama model. Compared with API Anything, a model writes the client, and it covers writes as well as reads. Limits: Outside isolated mode, the capture keeps real cookies and tokens, and the model reads them. Coding agents run with permission prompts off. Manual capture includes scripts that hide automation from bot detection. Many sites&#x27; terms restrict automated access. Requires: Python 3.11+ and a supported coding agent, provider key or local model. Status: Developed since December 2025, with many contributors and frequent releases. MIT. Tested: December 2026 on Windows 10 with made-up credentials: the scan caught a hardcoded token and a JWT, and the isolated reduction removed every credential but kept a username in a URL path. Capture and client generation were not run.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#shaderera</id>
-<title>Shaderera — Video &amp; Motion Production</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#shaderera"/>
-<summary>TypeScript video toolkit + CLI + MCP server. Makes video from code in which a film is a function from time to a frame, drawn with Canvas 2D, Three.js, raw WebGPU, a DOM page or footage. Before rendering it draws the same moments in two orders and compares pixels, naming the time at which a film depends on earlier frames or on chance. Renders H.264 or ProRes through FFmpeg, produces stills and contact sheets for an agent to inspect, reviews text fit, blank frames and safe areas, and prepares delivery versions per placement. Limits: Large install, about 700 MB of packages. The local studio page sends usage counts unless telemetry is turned off. Sharing uses the maintainers&#x27; hosted service and is optional. Requires: Node.js 24+ and FFmpeg; Chrome for DOM pages and in-page WebGPU. Status: Developed since October 2026, version 0.6. MIT; the name and logo are trademarks. Tested: December 2026 on Windows 10 with a Canvas 2D film: the check passed a deterministic version and failed two broken ones, and two renders were byte-identical. Three.js, DOM and delivery were not run.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#three-cinematic-dof</id>
-<title>three-cinematic-dof — 3D &amp; Technical Visualization</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#three-cinematic-dof"/>
-<summary>Three.js library. Depth of field for Three.js with photographic controls: focus distance, focal length, aperture, blade count and curvature, and anamorphic squeeze. Highlights take the shape of the aperture, and focus can be pulled without rebuilding the pipeline. A separate module lowers the resolution to hold a target frame rate. Limits: Needs opaque colour and depth, so transparent layers are composited separately. Small bright sources can shimmer. Requires: Three.js r187, a perspective camera and `WebGPURenderer` (WebGPU or its WebGL 2 fallback). Status: Version 0.1, published 18 December 2026 by a single maintainer. MIT. Tested: December 2026 in Chrome on Windows 10 with integrated graphics: in a new scene at 720p it gave cleaner edges and truer highlights than Three.js&#x27;s own depth of field, at 24 fps in full resolution and 60 in half.</summary>
 </entry>
 </feed>

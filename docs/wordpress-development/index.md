@@ -2,7 +2,7 @@
 
 > 31 WordPress development resources for creative developers, each checked against its source: blueprint, Plugin Check, Presence API, Query Monitor, Reprint, WordPress DevKit and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 492 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/wordpress-development/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 498 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/wordpress-development/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 

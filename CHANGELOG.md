@@ -2,6 +2,11 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 30 December 2026
+
+- 6 new resources, now 498 in 11 categories: Canvas UI, Firing Order, jz, Physika, SolidCraft and Three Waterworks. 478 resources carry tags (1,625 in all, from 51).
+- img2threejs is updated for its new optional effects library.
+
 ## 29 December 2026
 
 - Awesome Video Skills now has a test result on Windows and says that it needs a current FFmpeg.

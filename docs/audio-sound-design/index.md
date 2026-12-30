@@ -1,8 +1,8 @@
 # Audio & Sound Design
 
-> 10 audio & sound design resources for creative developers, each checked against its source: audio (audiojs), Audio as Code, Audio Creator Skill, Earshot, music-skill, plinkfx and more.
+> 11 audio & sound design resources for creative developers, each checked against its source: audio (audiojs), Audio as Code, Audio Creator Skill, Earshot, Firing Order, music-skill and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 492 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 498 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -59,6 +59,23 @@ Produces instrumental music from structured JSON scores and editable synthesizer
 Local sound-design and audio-analysis toolkit combining procedural synthesis with sound designs derived from public-domain recordings, including acoustic measurements, classification, texture synthesis, soundtrack assembly, and mastering.
 
 **Limits:** Finite sound catalogue; does not generate speech, singing, or complete melodies. Complex mixes and subjective quality require listening tests.
+
+## Firing Order
+
+- Type: C++ sound simulator + CLI
+- GitHub: https://github.com/Meenic/firing-order
+- Tags: Procedural Generation, Physics, Audio
+- Added: 2026-12-30
+
+Simulates the sound of 34 combustion engines, from a V8 to a radial aircraft engine, by calculating cylinder pressure, valves, crankshaft and pressure waves in the exhaust. Drive the engines live in the terminal, render them to WAV from outside, the engine bay or the cabin, or include the single source file in a C++ program. New engines are defined with numbers such as firing order and pipe length.
+
+**Limits:** Simplified physics that aims for believable sound, not engineering accuracy. No browser version.
+
+**Requires:** Windows, macOS or Linux; ready-made programs are provided.
+
+**Status:** First released December 2026, v1.5.0, single maintainer; written with Claude. MIT.
+
+**Tested:** December 2026 on Windows 10: all 34 engines passed the built-in test, and four were rendered to WAV with clearly different spectra. The sound was measured, not judged by ear.
 
 ## music-skill
 

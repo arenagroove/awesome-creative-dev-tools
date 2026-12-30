@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 109 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
+> 112 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 492 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 498 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -578,10 +578,10 @@ Reconstructs isometric illustrations as animated 3D environments through referen
 
 - Type: Skill + procedural Three.js reconstruction toolkit
 - GitHub: https://github.com/img2threejs/img2threejs
-- Tags: TypeScript, Three.js, Shaders, Procedural Generation, Reference Reconstruction
+- Tags: TypeScript, Three.js, Shaders, Procedural Generation, Visual Effects, Reference Reconstruction
 - Added: 2026-11-30
 
-Agent-guided reconstruction of reference images into procedural Three.js geometry, materials, shaders, and animation hierarchies, with multi-view silhouette analysis, render comparisons, and confidence reporting. Generates TypeScript factories.
+Agent-guided reconstruction of reference images into procedural Three.js geometry, materials, shaders, and animation hierarchies, with multi-view silhouette analysis, render comparisons, and confidence reporting. An optional effects library adds lightning, fire, smoke, debris, wind and synchronised sound to an existing Three.js model, with seven ready-made weapon actions (Three.js r160 or later). Generates TypeScript factories.
 
 **Limits:** Not automatic photogrammetry, and hidden geometry cannot be reliably inferred from a single image.
 
@@ -889,6 +889,23 @@ Small 3D library for business visuals such as charts, labelled scenes, diagrams,
 
 **Status:** Started October 2026 as a successor to Phoria, with frequent releases. MIT.
 
+## Physika
+
+- Type: Python library + Blender extension + CLI + skill
+- GitHub: https://github.com/voyager-so/physika
+- Tags: Python, Blender, Animation, Visual Effects, Physics
+- Added: 2026-12-30
+
+Calculates physics for animation: rigid bodies, joints, breaking objects, cloth, soft bodies, particles, smoke, fire and liquids. Works from Blender or from plain Python without it, and saves the motion as Alembic, USD, glTF or animation textures that a web page or game engine can play back.
+
+**Limits:** Cloth, soft bodies and hair need a recent NVIDIA card or an Apple chip; plain Python falls back to the much slower processor. glTF export covers rigid objects only. Hair is a preview.
+
+**Requires:** Python 3.10+, or Blender 4.5+ for the extension. Smoke, fire and liquids need Vulkan or Metal.
+
+**Status:** First released December 2026, v0.5.0. Engine and Python package are MIT or Apache-2.0; the Blender extension is GPL-3.0-or-later.
+
+**Tested:** December 2026 on Windows 10 in plain Python: a breaking wall and a cloth were calculated, exported and played back in Three.js, and the wall's motion matched the simulation. Blender was not tested.
+
 ## Pixel Worlds
 
 - Type: Skill + Three.js WebGPU kit
@@ -1041,6 +1058,23 @@ Large-scale forest rendering in WebGPU using Rust and WebAssembly, combining geo
 
 **Limits:** Not a drop-in Three.js library; demo downloads are substantial, and published benchmarks are hardware-specific.
 
+## SolidCraft
+
+- Type: CAD application + CLI + MCP server + Python library
+- GitHub: https://github.com/tangency-labs/solidcraft
+- Tags: Python, Rust, CAD
+- Added: 2026-12-30
+
+Parametric CAD program for the desktop and browser: constrained sketches, an editable timeline, surfaces, sheet metal, assemblies with joints and gears, and dimensioned drawings. Agents use the same commands through MCP, so a person can later change a dimension and the part rebuilds. Reads and writes STEP, IGES, STL, 3MF, glTF and OpenUSD.
+
+**Limits:** Young and changing fast; before 0.77.0 some tangent sketches were off by up to 0.77 mm while shown as solved, so check critical dimensions. In 0.77.0, screenshots through MCP failed on Windows.
+
+**Requires:** Windows, macOS or Linux, or a browser.
+
+**Status:** Developed since October 2026, v0.77.0. MIT or Apache-2.0; name and logo are licensed separately. The app asks before sending anonymous usage statistics.
+
+**Tested:** December 2026 on Windows 10 with the command-line version: a plate with holes was built through MCP and changed by parameter, and its volume and exported sizes were correct. The desktop app was not tested.
+
 ## Splat Walkthrough
 
 - Type: Skill + cinematic rendering and verification toolkit
@@ -1157,6 +1191,23 @@ Nine agent skills around a local cad command and live browser viewer: parametric
 **Requires:** uv and Python 3.11+. The installer adds cad to the PATH and turns on automatic updates; the mesher, solver and Blender's Python module download on first use. Usage statistics and crash reports are sent by default, without files, paths or prompts according to the maintainer; cad telemetry off or DO_NOT_TRACK=1 turns them off.
 
 **Status:** Developed since April 2026 by Thompson Labs, mostly co-authored with Claude; cad 0.11.25 on PyPI (December 2026); its terms of service govern use. MIT; fetched tools such as KiCad and CalculiX keep their own licences.
+
+## Three Waterworks
+
+- Type: TypeScript library + skill
+- GitHub: https://github.com/voyager-so/three-waterworks
+- Tags: TypeScript, Three.js, WebGPU, Shaders, Physics
+- Added: 2026-12-30
+
+Real-time water for Three.js: a coast with breaking waves and wet sand, open ocean, rivers and floods, pools, loose water particles and a scripted surf barrel. The coast takes your own terrain as a mesh or height function, and your code can ask for water height, depth and speed, for example to float a boat. Works in plain Three.js or React Three Fiber.
+
+**Limits:** The hollow wave is only visual; collisions follow the simpler simulated surface. The authors have not tested Firefox, desktop Safari or Android.
+
+**Requires:** Three.js r188 and WebGPU. A simpler ocean is available for WebGL 2.
+
+**Status:** First released December 2026, v0.4.1. MIT or Apache-2.0.
+
+**Tested:** December 2026 on Windows 10 in a Chromium-based browser: a coast on our own terrain ran without errors. On Intel Iris Xe at 1280 × 720 a frame took 11 ms on low, 27 ms on medium and 41 ms on high.
 
 ## three-avbd
 

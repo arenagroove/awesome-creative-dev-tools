@@ -1,8 +1,8 @@
 # Web Animation & Interactive Experiences
 
-> 49 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
+> 50 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 492 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 498 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -90,6 +90,23 @@ Animated SVG characters for chat assistants and interface states, in a flat styl
 **Status:** Published December 2026 (3.0.0-rc.2). MIT.
 
 **Tested:** December 2026 in Chrome 159 and Firefox 162 on Windows 10, with the plain JavaScript package on an HTML page. The framework packages were not tested.
+
+## Canvas UI
+
+- Type: Component collection + MCP server
+- GitHub: https://github.com/DavidHDev/canvas-ui
+- Tags: JavaScript, TypeScript, Three.js, WebGL, WebGPU, Shaders, React, Animation, Visual Effects
+- Added: 2026-12-30
+
+About 40 visual effects for websites, such as rain, liquid, cloth, glass and chrome objects. Many run over live HTML, so text and links under the effect keep working. Each comes as source code for React, Vue, Svelte, Solid, Preact or plain JavaScript, in WebGL and WebGPU versions.
+
+**Limits:** Effects over live HTML need HTML-in-canvas, on by default from Chrome 157. Other browsers show a simpler overlay or plain HTML.
+
+**Requires:** Installed with the shadcn CLI or copied by hand. Object effects need Three.js.
+
+**Status:** Developed since July 2026. MIT with Commons Clause: free in commercial projects, but the components may not be sold or redistributed.
+
+**Tested:** December 2026 on Windows 10: the plain JavaScript rain and liquid effects ran over a test page in Chrome 159. In an older Chromium the rain was only flat grey shapes.
 
 ## CharAI
 

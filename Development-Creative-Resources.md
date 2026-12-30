@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement."
-updated: "2026-12-29"
+updated: "2026-12-30"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 29 December 2026
+**Last updated:** 30 December 2026
 
 ## Contents
 
@@ -629,6 +629,16 @@ Tags: Procedural Generation, Audio
 Added: 2026-12-01  
 GitHub: <https://github.com/Leonxlnx/earshot>
 
+**Firing Order** · `C++ sound simulator + CLI`  
+Simulates the sound of 34 combustion engines, from a V8 to a radial aircraft engine, by calculating cylinder pressure, valves, crankshaft and pressure waves in the exhaust. Drive the engines live in the terminal, render them to WAV from outside, the engine bay or the cabin, or include the single source file in a C++ program. New engines are defined with numbers such as firing order and pipe length.  
+Limits: Simplified physics that aims for believable sound, not engineering accuracy. No browser version.  
+Requires: Windows, macOS or Linux; ready-made programs are provided.  
+Status: First released December 2026, v1.5.0, single maintainer; written with Claude. MIT.  
+Tested: December 2026 on Windows 10: all 34 engines passed the built-in test, and four were rendered to WAV with clearly different spectra. The sound was measured, not judged by ear.  
+Tags: Procedural Generation, Physics, Audio  
+Added: 2026-12-30  
+GitHub: <https://github.com/Meenic/firing-order>
+
 **music-skill** · `Skill + Python music-production toolkit + CLI + agent plugins`  
 Agent skill and Python toolkit in which the agent writes every note of an instrumental piece as an editable JSON project, often from a Python composition script, and renders it locally with no generation model or paid API. Parts play from 31 optional SoundFont banks through FluidSynth, built-in NumPy synthesizers and Surge XT; since 0.14, also SFZ instruments via sfizz and your own VST3 plugins hosted with pedalboard. Mixing runs through FFmpeg buses, generated reverbs and a true-peak limiter to a loudness target, with MIDI, stems, game loops with loop points, per-part re-rendering, score review, audio measurements, version comparison and sound auditioning.  
 Limits: Measurements do not replace listening.  
@@ -733,6 +743,16 @@ Tested: December 2026 in Chrome 159 and Firefox 162 on Windows 10, with the plai
 Tags: JavaScript, SVG, Animation  
 Added: 2026-12-25  
 GitHub: <https://github.com/meowsora/bloub>
+
+**Canvas UI** · `Component collection + MCP server`  
+About 40 visual effects for websites, such as rain, liquid, cloth, glass and chrome objects. Many run over live HTML, so text and links under the effect keep working. Each comes as source code for React, Vue, Svelte, Solid, Preact or plain JavaScript, in WebGL and WebGPU versions.  
+Limits: Effects over live HTML need HTML-in-canvas, on by default from Chrome 157. Other browsers show a simpler overlay or plain HTML.  
+Requires: Installed with the shadcn CLI or copied by hand. Object effects need Three.js.  
+Status: Developed since July 2026. MIT with Commons Clause: free in commercial projects, but the components may not be sold or redistributed.  
+Tested: December 2026 on Windows 10: the plain JavaScript rain and liquid effects ran over a test page in Chrome 159. In an older Chromium the rain was only flat grey shapes.  
+Tags: JavaScript, TypeScript, Three.js, WebGL, WebGPU, Shaders, React, Animation, Visual Effects  
+Added: 2026-12-30  
+GitHub: <https://github.com/DavidHDev/canvas-ui>
 
 **CharAI** · `JavaScript animation engine + Web Component + skill`  
 2D character animation engine in which a person or animal is a small data file on a skeletal rig and a `.char` script directs it: walks and runs with moods, gestures, speech with lip sync, hugs and other two-character actions, props, and hair and cloth that settle after movement. New actions are short key-pose files. Seeking is deterministic, and checkers catch script, skin and action errors. Renders in a page through the `<char-stage>` Web Component, or to MP4, transparent WebM, ProRes, PNG frames or animated SVG. On Windows, a tool makes a voice track with system speech.  
@@ -1601,10 +1621,10 @@ Added: 2026-12-04
 GitHub: <https://github.com/patrikherak/illustration-to-3d-scene>
 
 **img2threejs** · `Skill + procedural Three.js reconstruction toolkit`  
-Agent-guided reconstruction of reference images into procedural Three.js geometry, materials, shaders, and animation hierarchies, with multi-view silhouette analysis, render comparisons, and confidence reporting. Generates TypeScript factories.  
+Agent-guided reconstruction of reference images into procedural Three.js geometry, materials, shaders, and animation hierarchies, with multi-view silhouette analysis, render comparisons, and confidence reporting. An optional effects library adds lightning, fire, smoke, debris, wind and synchronised sound to an existing Three.js model, with seven ready-made weapon actions (Three.js r160 or later). Generates TypeScript factories.  
 Limits: Not automatic photogrammetry, and hidden geometry cannot be reliably inferred from a single image.  
 Requires: Complex models may require substantial agent usage.  
-Tags: TypeScript, Three.js, Shaders, Procedural Generation, Reference Reconstruction  
+Tags: TypeScript, Three.js, Shaders, Procedural Generation, Visual Effects, Reference Reconstruction  
 Added: 2026-11-30  
 GitHub: <https://github.com/img2threejs/img2threejs>
 
@@ -1792,6 +1812,16 @@ Tags: JavaScript, Web Components, WebGL, Data Visualization
 Added: 2026-12-18  
 GitHub: <https://github.com/kevinroast/phoria2>
 
+**Physika** · `Python library + Blender extension + CLI + skill`  
+Calculates physics for animation: rigid bodies, joints, breaking objects, cloth, soft bodies, particles, smoke, fire and liquids. Works from Blender or from plain Python without it, and saves the motion as Alembic, USD, glTF or animation textures that a web page or game engine can play back.  
+Limits: Cloth, soft bodies and hair need a recent NVIDIA card or an Apple chip; plain Python falls back to the much slower processor. glTF export covers rigid objects only. Hair is a preview.  
+Requires: Python 3.10+, or Blender 4.5+ for the extension. Smoke, fire and liquids need Vulkan or Metal.  
+Status: First released December 2026, v0.5.0. Engine and Python package are MIT or Apache-2.0; the Blender extension is GPL-3.0-or-later.  
+Tested: December 2026 on Windows 10 in plain Python: a breaking wall and a cloth were calculated, exported and played back in Three.js, and the wall's motion matched the simulation. Blender was not tested.  
+Tags: Python, Blender, Animation, Visual Effects, Physics  
+Added: 2026-12-30  
+GitHub: <https://github.com/voyager-so/physika>
+
 **Pixel Worlds** · `Skill + Three.js WebGPU kit`  
 Builds small floating worlds in Three.js on WebGPU, cel-shaded or in pixel art. The skill supplies the engine code, a project script, two finished worlds (a lighthouse and a garden) and tools that check composition, flicker and timed events.  
 Limits: One format: a cube-shaped island with a scene on top and something set into each of its four sides.  
@@ -1884,6 +1914,16 @@ Tags: WebGPU, Shaders, Performance
 Added: 2026-12-04  
 GitHub: <https://github.com/SamG-Coder/SmartImposter-WebGPU>
 
+**SolidCraft** · `CAD application + CLI + MCP server + Python library`  
+Parametric CAD program for the desktop and browser: constrained sketches, an editable timeline, surfaces, sheet metal, assemblies with joints and gears, and dimensioned drawings. Agents use the same commands through MCP, so a person can later change a dimension and the part rebuilds. Reads and writes STEP, IGES, STL, 3MF, glTF and OpenUSD.  
+Limits: Young and changing fast; before 0.77.0 some tangent sketches were off by up to 0.77 mm while shown as solved, so check critical dimensions. In 0.77.0, screenshots through MCP failed on Windows.  
+Requires: Windows, macOS or Linux, or a browser.  
+Status: Developed since October 2026, v0.77.0. MIT or Apache-2.0; name and logo are licensed separately. The app asks before sending anonymous usage statistics.  
+Tested: December 2026 on Windows 10 with the command-line version: a plate with holes was built through MCP and changed by parameter, and its volume and exported sizes were correct. The desktop app was not tested.  
+Tags: Python, Rust, CAD  
+Added: 2026-12-30  
+GitHub: <https://github.com/tangency-labs/solidcraft>
+
 **Splat Walkthrough** · `Skill + cinematic rendering and verification toolkit`  
 Creates cinematic walkthrough videos from existing 3D Gaussian splat scans using Remotion, HyperFrames, or PlayCanvas, with camera choreography, focus, exposure, spatial graphics, and scan-quality inspection.  
 Limits: Does not generate the scans themselves.  
@@ -1956,6 +1996,16 @@ Status: Developed since April 2026 by Thompson Labs, mostly co-authored with Cla
 Tags: Python, Blender, Procedural Generation, CAD  
 Added: 2026-12-14  
 GitHub: <https://github.com/earthtojake/text-to-cad>
+
+**Three Waterworks** · `TypeScript library + skill`  
+Real-time water for Three.js: a coast with breaking waves and wet sand, open ocean, rivers and floods, pools, loose water particles and a scripted surf barrel. The coast takes your own terrain as a mesh or height function, and your code can ask for water height, depth and speed, for example to float a boat. Works in plain Three.js or React Three Fiber.  
+Limits: The hollow wave is only visual; collisions follow the simpler simulated surface. The authors have not tested Firefox, desktop Safari or Android.  
+Requires: Three.js r188 and WebGPU. A simpler ocean is available for WebGL 2.  
+Status: First released December 2026, v0.4.1. MIT or Apache-2.0.  
+Tested: December 2026 on Windows 10 in a Chromium-based browser: a coast on our own terrain ran without errors. On Intel Iris Xe at 1280 × 720 a frame took 11 ms on low, 27 ms on medium and 41 ms on high.  
+Tags: TypeScript, Three.js, WebGPU, Shaders, Physics  
+Added: 2026-12-30  
+GitHub: <https://github.com/voyager-so/three-waterworks>
 
 **three-avbd** · `TypeScript library + demo gallery`  
 GPU physics for Three.js written in TypeScript and WebGPU compute, using Augmented Vertex Block Descent; the solvers port Chris Giles's reference C++ demos and are tested against them. Supports boxes, spheres, capsules, convex hulls, compounds, static meshes and heightfields, with friction, joints, hinges and breakable structures, plus particles and cloth. Tetrahedral soft bodies are on the main branch, and non-convex SDF collisions are experimental. Includes a demo gallery with side-by-side Rapier comparisons, scene files, sensors, save and restore, CPU and GPU test suites and dated measurement records.  
@@ -3011,6 +3061,15 @@ Status: New (1.0.0 on npm, 20 December 2026). MIT.
 Tags: Testing  
 Added: 2026-12-21  
 GitHub: <https://github.com/erkamyaman/is-agent-ready>
+
+**jz** · `JavaScript to WebAssembly compiler + CLI`  
+Compiles ordinary JavaScript to small, fast WebAssembly modules, without type annotations or a second language. Meant for heavy calculation such as audio, image processing, simulation and parsers.  
+Limits: Not for interface code or network work. No `eval`, `Proxy` or `Intl`, and some behaviour differs from JavaScript, as listed in the README.  
+Status: Developed since November 2024, v1.0.5. MIT.  
+Tested: December 2026 on Windows 10 with Node.js 24: a fractal and an audio filter gave the same results as JavaScript and ran almost twice as fast.  
+Tags: JavaScript, Audio, Performance  
+Added: 2026-12-30  
+GitHub: <https://github.com/dy/jz>
 
 **leanrea** · `Skill + comparative benchmarks`  
 Evidence-based reverse-engineering workflow using existing command-line tools for minified JavaScript, source maps, Electron applications, WebAssembly, native binaries, SQLite, and browser runtime inspection. Distinguishes observed evidence from inference and recommends working on copies.  

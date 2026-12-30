@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 492,
+    "resources": 498,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -42,12 +42,12 @@
     {
       "id": "audio--sound-design",
       "name": "Audio & Sound Design",
-      "count": 10
+      "count": 11
     },
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 49
+      "count": 50
     },
     {
       "id": "browser-inspection--automation",
@@ -57,7 +57,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 109
+      "count": 112
     },
     {
       "id": "design--visual-effects",
@@ -67,7 +67,7 @@
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 71
+      "count": 72
     },
     {
       "id": "wordpress-development",
@@ -2068,6 +2068,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#earshot"
     },
     {
+      "id": "firing-order",
+      "name": "Firing Order",
+      "url": "https://github.com/Meenic/firing-order",
+      "kind": "resource",
+      "category": "Audio & Sound Design",
+      "category_id": "audio--sound-design",
+      "type": "C++ sound simulator + CLI",
+      "facets": [
+        "CLI"
+      ],
+      "tags": [
+        "Procedural Generation",
+        "Physics",
+        "Audio"
+      ],
+      "description": "Simulates the sound of 34 combustion engines, from a V8 to a radial aircraft engine, by calculating cylinder pressure, valves, crankshaft and pressure waves in the exhaust. Drive the engines live in the terminal, render them to WAV from outside, the engine bay or the cabin, or include the single source file in a C++ program. New engines are defined with numbers such as firing order and pipe length.",
+      "warning": null,
+      "limits": "Simplified physics that aims for believable sound, not engineering accuracy. No browser version.",
+      "requires": "Windows, macOS or Linux; ready-made programs are provided.",
+      "status": "First released December 2026, v1.5.0, single maintainer; written with Claude. MIT.",
+      "tested": "December 2026 on Windows 10: all 34 engines passed the built-in test, and four were rendered to WAV with clearly different spectra. The sound was measured, not judged by ear.",
+      "added": "2026-12-30",
+      "listed": "2026-12-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#firing-order"
+    },
+    {
       "id": "music-skill",
       "name": "music-skill",
       "url": "https://github.com/owoevan-dev/music-skill",
@@ -2424,6 +2450,38 @@
       "added": "2026-12-25",
       "listed": "2026-12-25",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bloub"
+    },
+    {
+      "id": "canvas-ui",
+      "name": "Canvas UI",
+      "url": "https://github.com/DavidHDev/canvas-ui",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Component collection + MCP server",
+      "facets": [
+        "MCP server"
+      ],
+      "tags": [
+        "JavaScript",
+        "TypeScript",
+        "Three.js",
+        "WebGL",
+        "WebGPU",
+        "Shaders",
+        "React",
+        "Animation",
+        "Visual Effects"
+      ],
+      "description": "About 40 visual effects for websites, such as rain, liquid, cloth, glass and chrome objects. Many run over live HTML, so text and links under the effect keep working. Each comes as source code for React, Vue, Svelte, Solid, Preact or plain JavaScript, in WebGL and WebGPU versions.",
+      "warning": null,
+      "limits": "Effects over live HTML need HTML-in-canvas, on by default from Chrome 157. Other browsers show a simpler overlay or plain HTML.",
+      "requires": "Installed with the shadcn CLI or copied by hand. Object effects need Three.js.",
+      "status": "Developed since July 2026. MIT with Commons Clause: free in commercial projects, but the components may not be sold or redistributed.",
+      "tested": "December 2026 on Windows 10: the plain JavaScript rain and liquid effects ran over a test page in Chrome 159. In an older Chromium the rain was only flat grey shapes.",
+      "added": "2026-12-30",
+      "listed": "2026-12-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#canvas-ui"
     },
     {
       "id": "charai",
@@ -5313,9 +5371,10 @@
         "Three.js",
         "Shaders",
         "Procedural Generation",
+        "Visual Effects",
         "Reference Reconstruction"
       ],
-      "description": "Agent-guided reconstruction of reference images into procedural Three.js geometry, materials, shaders, and animation hierarchies, with multi-view silhouette analysis, render comparisons, and confidence reporting. Generates TypeScript factories.",
+      "description": "Agent-guided reconstruction of reference images into procedural Three.js geometry, materials, shaders, and animation hierarchies, with multi-view silhouette analysis, render comparisons, and confidence reporting. An optional effects library adds lightning, fire, smoke, debris, wind and synchronised sound to an existing Three.js model, with seven ready-made weapon actions (Three.js r160 or later). Generates TypeScript factories.",
       "warning": null,
       "limits": "Not automatic photogrammetry, and hidden geometry cannot be reliably inferred from a single image.",
       "requires": "Complex models may require substantial agent usage.",
@@ -5944,6 +6003,36 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#phoria2"
     },
     {
+      "id": "physika",
+      "name": "Physika",
+      "url": "https://github.com/voyager-so/physika",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Python library + Blender extension + CLI + skill",
+      "facets": [
+        "Skill",
+        "CLI",
+        "Library"
+      ],
+      "tags": [
+        "Python",
+        "Blender",
+        "Animation",
+        "Visual Effects",
+        "Physics"
+      ],
+      "description": "Calculates physics for animation: rigid bodies, joints, breaking objects, cloth, soft bodies, particles, smoke, fire and liquids. Works from Blender or from plain Python without it, and saves the motion as Alembic, USD, glTF or animation textures that a web page or game engine can play back.",
+      "warning": null,
+      "limits": "Cloth, soft bodies and hair need a recent NVIDIA card or an Apple chip; plain Python falls back to the much slower processor. glTF export covers rigid objects only. Hair is a preview.",
+      "requires": "Python 3.10+, or Blender 4.5+ for the extension. Smoke, fire and liquids need Vulkan or Metal.",
+      "status": "First released December 2026, v0.5.0. Engine and Python package are MIT or Apache-2.0; the Blender extension is GPL-3.0-or-later.",
+      "tested": "December 2026 on Windows 10 in plain Python: a breaking wall and a cloth were calculated, exported and played back in Three.js, and the wall's motion matched the simulation. Blender was not tested.",
+      "added": "2026-12-30",
+      "listed": "2026-12-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#physika"
+    },
+    {
       "id": "pixel-worlds",
       "name": "Pixel Worlds",
       "url": "https://github.com/aimrdy/pixel-worlds",
@@ -6243,6 +6332,35 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#smartimposter-webgpu"
     },
     {
+      "id": "solidcraft",
+      "name": "SolidCraft",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "CAD application + CLI + MCP server + Python library",
+      "facets": [
+        "MCP server",
+        "CLI",
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "Python",
+        "Rust",
+        "CAD"
+      ],
+      "description": "Parametric CAD program for the desktop and browser: constrained sketches, an editable timeline, surfaces, sheet metal, assemblies with joints and gears, and dimensioned drawings. Agents use the same commands through MCP, so a person can later change a dimension and the part rebuilds. Reads and writes STEP, IGES, STL, 3MF, glTF and OpenUSD.",
+      "warning": null,
+      "limits": "Young and changing fast; before 0.77.0 some tangent sketches were off by up to 0.77 mm while shown as solved, so check critical dimensions. In 0.77.0, screenshots through MCP failed on Windows.",
+      "requires": "Windows, macOS or Linux, or a browser.",
+      "status": "Developed since October 2026, v0.77.0. MIT or Apache-2.0; name and logo are licensed separately. The app asks before sending anonymous usage statistics.",
+      "tested": "December 2026 on Windows 10 with the command-line version: a plate with holes was built through MCP and changed by parameter, and its volume and exported sizes were correct. The desktop app was not tested.",
+      "added": "2026-12-30",
+      "listed": "2026-12-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#solidcraft"
+    },
+    {
       "id": "splat-walkthrough",
       "name": "Splat Walkthrough",
       "url": "https://github.com/michaelrubloff/splat-walkthrough",
@@ -6487,6 +6605,35 @@
       "added": "2026-12-14",
       "listed": "2026-12-14",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#text-to-cad"
+    },
+    {
+      "id": "three-waterworks",
+      "name": "Three Waterworks",
+      "url": "https://github.com/voyager-so/three-waterworks",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "TypeScript library + skill",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Three.js",
+        "WebGPU",
+        "Shaders",
+        "Physics"
+      ],
+      "description": "Real-time water for Three.js: a coast with breaking waves and wet sand, open ocean, rivers and floods, pools, loose water particles and a scripted surf barrel. The coast takes your own terrain as a mesh or height function, and your code can ask for water height, depth and speed, for example to float a boat. Works in plain Three.js or React Three Fiber.",
+      "warning": null,
+      "limits": "The hollow wave is only visual; collisions follow the simpler simulated surface. The authors have not tested Firefox, desktop Safari or Android.",
+      "requires": "Three.js r188 and WebGPU. A simpler ocean is available for WebGL 2.",
+      "status": "First released December 2026, v0.4.1. MIT or Apache-2.0.",
+      "tested": "December 2026 on Windows 10 in a Chromium-based browser: a coast on our own terrain ran without errors. On Intel Iris Xe at 1280 × 720 a frame took 11 ms on low, 27 ms on medium and 41 ms on high.",
+      "added": "2026-12-30",
+      "listed": "2026-12-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#three-waterworks"
     },
     {
       "id": "three-avbd",
@@ -10127,6 +10274,32 @@
       "added": "2026-12-21",
       "listed": "2026-12-21",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#is-agent-ready"
+    },
+    {
+      "id": "jz",
+      "name": "jz",
+      "url": "https://github.com/dy/jz",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "JavaScript to WebAssembly compiler + CLI",
+      "facets": [
+        "CLI"
+      ],
+      "tags": [
+        "JavaScript",
+        "Audio",
+        "Performance"
+      ],
+      "description": "Compiles ordinary JavaScript to small, fast WebAssembly modules, without type annotations or a second language. Meant for heavy calculation such as audio, image processing, simulation and parsers.",
+      "warning": null,
+      "limits": "Not for interface code or network work. No `eval`, `Proxy` or `Intl`, and some behaviour differs from JavaScript, as listed in the README.",
+      "requires": null,
+      "status": "Developed since November 2024, v1.0.5. MIT.",
+      "tested": "December 2026 on Windows 10 with Node.js 24: a fractal and an audio filter gave the same results as JavaScript and ran almost twice as fast.",
+      "added": "2026-12-30",
+      "listed": "2026-12-30",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#jz"
     },
     {
       "id": "leanrea",

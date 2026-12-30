@@ -1,8 +1,8 @@
 # Software Development & Code Quality
 
-> 71 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
+> 72 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 492 resources, updated 2026-12-29. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 498 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -337,6 +337,21 @@ Shows what an AI agent finds on a website: checks robots rules, sitemap, `llms.t
 **Requires:** Node.js 18+ for the npm package (binaries for macOS, Linux and Windows x64), or Rust.
 
 **Status:** New (1.0.0 on npm, 20 December 2026). MIT.
+
+## jz
+
+- Type: JavaScript to WebAssembly compiler + CLI
+- GitHub: https://github.com/dy/jz
+- Tags: JavaScript, Audio, Performance
+- Added: 2026-12-30
+
+Compiles ordinary JavaScript to small, fast WebAssembly modules, without type annotations or a second language. Meant for heavy calculation such as audio, image processing, simulation and parsers.
+
+**Limits:** Not for interface code or network work. No `eval`, `Proxy` or `Intl`, and some behaviour differs from JavaScript, as listed in the README.
+
+**Status:** Developed since November 2024, v1.0.5. MIT.
+
+**Tested:** December 2026 on Windows 10 with Node.js 24: a fractal and an audio filter gave the same results as JavaScript and ran almost twice as fast.
 
 ## leanrea
 

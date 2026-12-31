@@ -2,7 +2,7 @@
 
 > 65 video & motion production resources for creative developers, each checked against its source: Anatomy Guard, Animate, Animated Diagrams, Animated Shorts, Animation Styles, Awesome Video Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 499 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 509 resources, updated 2026-12-31. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/video-motion-production/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -653,16 +653,20 @@ Creates music-synchronized miniature worlds on rotating vinyl records with Three
 
 ## raea
 
-- Type: Rendering engine + desktop application + CLI + skill collection
+- Type: Rendering engine + CLI + MCP server + skill
 - GitHub: https://github.com/shinyobjectz/raea
-- Tags: TypeScript, React, Animation, Games
+- Tags: TypeScript, Three.js, WebGPU, Animation, Games
 - Added: 2026-11-29
 
-Rust/Bevy GPU rendering engine for video, motion graphics, 3D scenes, and games from React/TypeScript compositions, with editable source and agent-oriented visual feedback.
+Makes videos, motion graphics, 3D scenes and browser games from TypeScript code, written with Solid and Three.js and rendered on your own graphics card. One scene can be rendered in several versions and sizes at once, checked for faults, and reviewed in the browser. An optional ray-traced mode gives more realistic light and removes noise.
 
-**Limits:** Performance claims remain independently unverified.
+**Limits:** Version 0.3 is a complete rewrite: projects made for the earlier React version do not run, and the desktop application, Blender import and playable-ad export exist only in 0.2. Ray tracing is slow without a recent graphics card, and on Linux it does not yet use NVIDIA cards.
 
-**Requires:** Windows and Linux support is unstable.
+**Requires:** Windows 10 or 11, a Mac with Apple silicon, or 64-bit Linux. Cloud and paid AI models are optional and need your own keys.
+
+**Status:** Developed since October 2026, v0.3.1. FSL-1.1: free to use, also commercially, but not to build a competing product; each version becomes Apache 2.0 after two years.
+
+**Tested:** December 2026 on Windows 10 with an older NVIDIA MX450: a sample film of 96 frames took about four and a half seconds after the first start, and four versions of our own scene took twelve. Ray tracing worked at about five seconds per frame. The review page was not tested.
 
 ## reelreader
 

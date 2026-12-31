@@ -1,8 +1,8 @@
 # WordPress Development
 
-> 31 WordPress development resources for creative developers, each checked against its source: blueprint, Plugin Check, Presence API, Query Monitor, Reprint, WordPress DevKit and more.
+> 32 WordPress development resources for creative developers, each checked against its source: blueprint, Plugin Check, Presence API, Query Monitor, Reprint, WordPress Agent Guide and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 499 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/wordpress-development/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 509 resources, updated 2026-12-31. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/wordpress-development/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -78,6 +78,23 @@ Official WordPress.org tool that copies a live WordPress site's files and databa
 **Requires:** Native Windows PHP runs only the step-by-step pull commands; push and the Playground runtime need WSL, macOS or Linux.
 
 **Status:** Pre-1.0, first released in 2026. GPL-2.0-or-later.
+
+## WordPress Agent Guide
+
+- Type: Agent reference + site blueprints
+- GitHub: https://github.com/WordPress/agent-guide
+- Tags: PHP, WordPress
+- Added: 2026-12-31
+
+WordPress.org's own guide for AI agents: short files on choosing WordPress, plugins, blocks and themes, security, performance, testing and launch, plus apps for phones and computers. Includes 26 site types, from restaurant to online course, each with questions to ask and a starter that opens in WordPress Playground.
+
+**Limits:** General guidance rather than a replacement for the developer handbooks. The starters are plain skeletons, not finished designs. They add a line to the page header naming the guide; the guide says to remove it unless the owner agrees.
+
+**Requires:** Node.js 20.18+ for WordPress Playground.
+
+**Status:** Published December 2026 for WordPress 7.2; its planned address on wordpress.org is not live yet. GPL-2.0-or-later.
+
+**Tested:** December 2026 on Windows 10: the restaurant starter opened in Playground with its pages and menu. The other starters were not opened.
 
 ## WordPress DevKit
 

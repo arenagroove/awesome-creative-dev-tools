@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 79 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 82 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 499 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 509 resources, updated 2026-12-31. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -115,6 +115,23 @@ Web component for generative patterns, backgrounds and decorations written as CS
 **Status:** Developed since 2017 and actively released. MPL-2.0: commercial use is allowed, and changes to its own files must stay under the same licence.
 
 **Tested:** December 2026 on Windows 10 with Chrome and Firefox: grid and inline SVG patterns drew without network requests, and equal seeds gave equal patterns. Shader painting was not tested.
+
+## Cute Icon
+
+- Type: SVG library + skill
+- GitHub: https://github.com/nilbuild/cute-icon
+- Tags: CSS, SVG, Animation, Illustration
+- Added: 2026-12-31
+
+1,402 colourful animated icons, 373 of them with a small face, and a skill that draws more in the same style. Each icon is a single SVG that plays its own small movement on hover, with no JavaScript. The skill plans the scene, draws it and checks its own drawing frame by frame, in seven styles.
+
+**Limits:** The SVG must be placed directly in the HTML; as an image file it shows but does not move.
+
+**Requires:** A coding agent for new icons; the ready-made ones need nothing.
+
+**Status:** Published 29 December 2026. MIT.
+
+**Tested:** December 2026 on Windows 10 in Chrome 159: 40 icons picked at random all displayed correctly. The skill was not run.
 
 ## Delineate
 
@@ -671,6 +688,23 @@ Image processing for Node.js and browsers in TypeScript with no runtime dependen
 
 **Status:** Pre-1.0 (0.26), frequent releases. MIT.
 
+## qoolr
+
+- Type: Rust library + CLI + Python and JavaScript packages + web application
+- GitHub: https://github.com/minimaxir/qoolr
+- Tags: JavaScript, Python, Rust, SVG
+- Added: 2026-12-31
+
+Makes and reads colourful codes like QR codes that hold about ten times as much text, or a small file. Codes can use your own colours, take on a shape and be saved as SVG, and stay readable when tilted, blurred, shaded or partly covered.
+
+**Limits:** Phone cameras and ordinary QR readers cannot read them; the reader needs qoolr too. The format may change before version 1.0.
+
+**Requires:** Rust, Python 3.11+, Node.js 22+ or a current browser. No server: everything runs on the device.
+
+**Status:** Published 30 December 2026, v0.1.0, by Max Woolf. MIT.
+
+**Tested:** December 2026 with Node.js 24: a 1,066-byte text was read back exactly from nine altered pictures, including rotation, perspective, blur, shadow, greyscale and a covered area. Real photos were not tested.
+
 ## rekix
 
 - Type: MCP server + SVG animation engine
@@ -971,6 +1005,23 @@ libvips compiled to WebAssembly for browsers, Node.js and Deno: operations are c
 **Requires:** In browsers it needs SharedArrayBuffer, so pages must be cross-origin isolated with COOP and COEP headers.
 
 **Status:** Still described as early development; single maintainer. MIT, with bundled LGPL-3.0 libraries (libvips, GLib, libheif, libexif).
+
+## Wet Pixels
+
+- Type: Skill + Python toolkit
+- GitHub: https://github.com/DeadInternetStudios/wet-pixels
+- Tags: Python, Animation, Pixel Art, Games
+- Added: 2026-12-31
+
+Drawing and correction tools for pixel-art animation. Imports PNG, OpenRaster and sprite sheets with Aseprite timing, keeps layers editable, and exports sprite sheets with frame times and anchor points as JSON for any game engine. Hand corrections are stored separately and applied again after the drawing changes; where both changed the same pixel, it stops and asks.
+
+**Limits:** The lighting, rain and snow need Godot 4.8 and a graphics card. Early version; expect changes.
+
+**Requires:** Python with Pillow. No image model and no network connection.
+
+**Status:** Published 30 December 2026 as an alpha (v0.2.0-alpha.1). Software MIT; the studio's films, pictures and brand art are not included.
+
+**Tested:** December 2026 on Windows 10 without Godot: a six-frame walk with uneven timing was imported and exported with identical pixels and times, and conflicting corrections were refused as documented.
 
 ## xprite-phase
 

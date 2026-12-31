@@ -1,8 +1,8 @@
 # Web Animation & Interactive Experiences
 
-> 51 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
+> 53 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 499 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 509 resources, updated 2026-12-31. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -39,9 +39,15 @@ Collection of 176 interactive animation techniques implemented in native HTML, C
 - Tags: Animation
 - Added: 2026-11-29
 
-Applies the twelve classical animation principles to code-driven motion, including anticipation, arcs, timing, weight, follow-through, and overlapping action.
+Applies the twelve classical animation principles to code-driven motion, including anticipation, arcs, timing, weight, follow-through, and overlapping action. Version 2 adds six skills for web, mobile, video and game motion. One of them, `motion-audit`, plays a web animation frame by frame and reports how far, how long and how evenly things move, and whether reduced motion is respected.
 
-**Limits:** A motion-design critique reference rather than a rendering engine.
+**Limits:** Guidance and checking rather than a rendering engine.
+
+**Requires:** Node.js 22+ and Chrome or Chromium for `motion-audit`.
+
+**Status:** Version 2.0.0, 31 December 2026; the 144 earlier skills are still included. MIT.
+
+**Tested:** December 2026 on Windows 10: `motion-audit` measured a sliding menu correctly, and reported its constant speed and that it ignored reduced motion. The other skills were not run.
 
 ## Animaxxing Skills
 
@@ -580,6 +586,23 @@ Official SolidJS version of React Bits: 217 animated components to copy into a p
 
 **Tested:** December 2026 on Windows 10 with Chrome 159: a page with eight components ran at 60 fps on Intel Iris Xe. All 217 were built and mounted; 214 gave no errors, and the other three needed data that the test did not supply.
 
+## Steerkit
+
+- Type: TypeScript library
+- GitHub: https://github.com/thibautlfr/steerkit
+- Tags: JavaScript, TypeScript, Three.js, Animation, Games
+- Added: 2026-12-31
+
+Ready-made movement behaviours for animated characters and objects: seek, arrive, flee, wander, follow a path, keep a distance, avoid obstacles and move as a flock. Each is a small function that works on any object with x, y and z, so it fits Three.js, Canvas or plain JavaScript without conversion.
+
+**Limits:** Movement only: no drawing, collision physics or route finding.
+
+**Requires:** A project that uses JavaScript modules. No dependencies; the Three.js helpers are optional.
+
+**Status:** Developed since October 2026, v0.4.0, by a single maintainer. MIT.
+
+**Tested:** December 2026 with Node.js 24: 200 characters over 600 steps gave identical results with plain objects and Three.js vectors, and on a second run. No memory was allocated per step.
+
 ## Stick Scene
 
 - Type: Skill + JavaScript runtime
@@ -588,6 +611,23 @@ Official SolidJS version of React Bits: 217 animated components to copy into a p
 - Added: 2026-11-26
 
 Creates animated stick-figure illustrations for explaining processes and product features, using a lightweight Canvas and Web Components runtime with visibility-triggered playback and reduced-motion support.
+
+## Stillglide
+
+- Type: JavaScript library + WordPress plugin
+- GitHub: https://github.com/dan-zakirov/stillglide
+- Tags: JavaScript, TypeScript, CSS, WordPress
+- Added: 2026-12-31
+
+Photo lightbox, touch carousel and zoomable image for websites, usable separately. The lightbox has thumbnails, zoom, a slideshow, captions and full keyboard control. The plugin adds it as a style of the WordPress Gallery block. Includes a guide for moving from Fancybox.
+
+**Limits:** The plugin works only with Gallery blocks whose images link to the media file, not with classic galleries; those need the JavaScript library.
+
+**Requires:** No dependencies. WordPress 6.5+ for the plugin.
+
+**Status:** Published December 2026, v0.1.6, by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10: the lightbox opened, moved, kept the focus inside and closed by keyboard in Chrome 159, on a plain page and in WordPress 7.2. In Firefox only opening was checked.
 
 ## Tegaki
 

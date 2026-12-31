@@ -2,6 +2,12 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 31 December 2026
+
+- 10 new resources, now 509 in 11 categories: bloodpdf, Cute Icon, Gausswerk, PhotoSkin, Procedural Island Skills, qoolr, Steerkit, Stillglide, Wet Pixels and WordPress Agent Guide. 489 resources carry tags (1,676 in all, from 51).
+- raea is rewritten for version 0.3, which replaces React and Bevy with Solid and Three.js and drops the desktop application.
+- Crater now lists its new JavaScript, Python and C# packages, Animation Principles its version 2 skills, and dcc-mcp-core 51 adapters instead of 49.
+
 ## 30 December 2026
 
 - 6 new resources, now 498 in 11 categories: Canvas UI, Firing Order, jz, Physika, SolidCraft and Three Waterworks. 478 resources carry tags (1,625 in all, from 51).

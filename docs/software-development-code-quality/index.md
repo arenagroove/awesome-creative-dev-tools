@@ -1,8 +1,8 @@
 # Software Development & Code Quality
 
-> 72 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
+> 73 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 499 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 509 resources, updated 2026-12-31. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -69,6 +69,23 @@ Syntax-aware CLI tool for structural code search, custom lint rules, and precise
 Collection of 21 skills that take a native macOS app from an idea or screenshots of an existing app through user stories, Swift and SwiftUI code, design, snapshot checks, and tests, without opening the Xcode interface.
 
 **Requires:** macOS 26+ and Xcode 26+; cloning native apps requires computer use (Claude Pro or Max).
+
+## bloodpdf
+
+- Type: JavaScript, Python and .NET library + CLI + browser application
+- GitHub: https://github.com/ilyasakin/bloodpdf
+- Tags: JavaScript, Python, CSS, HTML
+- Added: 2026-12-31
+
+Turns HTML and CSS into PDF without a browser. Supports page numbers, running headers, footnotes, repeated table headings, bookmarks, and the archive and accessibility formats PDF/A and PDF/UA. A 1.8 MB WebAssembly file runs it in Node.js, the browser, Python or .NET.
+
+**Limits:** Does not run JavaScript in the page. Fonts must be supplied as files. The speed and accuracy comparisons are the maintainers' own.
+
+**Requires:** Nothing else to install. The command-line program is offered for macOS and Linux.
+
+**Status:** Published December 2026, v1.7.0; several contributors, changing daily. MIT.
+
+**Tested:** December 2026 on Windows 10 with Node.js 24: a three-page invoice with columns, gradients and a 70-row table looked the same as Chrome's own PDF and took under a tenth of a second. PDF/A and PDF/UA were not tested.
 
 ## Brad Frost Skills
 

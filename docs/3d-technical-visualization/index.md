@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 112 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
+> 115 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 499 resources, updated 2026-12-30. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 509 resources, updated 2026-12-31. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -331,20 +331,20 @@ Creates skies, clouds and ocean from a seed, with a physical atmosphere and ray-
 
 ## Crater
 
-- Type: Rust geometry library
+- Type: Rust, JavaScript, Python and C# geometry library
 - GitHub: https://github.com/UverseLabs/crater
-- Tags: Rust, CAD
+- Tags: JavaScript, Python, Rust, Three.js, CAD
 - Added: 2026-12-27
 
-Joins, cuts and intersects solid triangle meshes on the processor or the graphics card, keeping texture coordinates, colours, material numbers and the origin of every face. Works directly on the surfaces; an approximate field method is available on request. Also documents mesh repair, remeshing and simplification.
+Joins, cuts and intersects solid triangle meshes on the processor or the graphics card, keeping texture coordinates, colours, material numbers and the origin of every face. Works directly on the surfaces; an approximate field method is available on request. Also documents mesh repair, remeshing and simplification. The JavaScript package works directly with Three.js meshes, in the browser and in Node.js.
 
-**Limits:** No JavaScript or Python package. The graphics card is only faster when the result stays there; reading it back is slower than using the processor.
+**Limits:** The graphics card is only faster when the result stays there; reading it back is slower than using the processor.
 
-**Requires:** Rust.
+**Requires:** Rust, Python 3.10+, .NET Core 3.0+, or JavaScript.
 
-**Status:** Version 1.0.0, 23 December 2026, by a single maintainer. MIT.
+**Status:** Version 1.0.0 on 23 December 2026, 1.2.1 on 31 December, by a single maintainer. MIT.
 
-**Tested:** December 2026 on Windows 10: 180 Boolean operations on 60 pairs of shapes all gave closed meshes with Manifold's volumes. Cutting 1.3 million triangles took about 37 ms on the processor. Repair, remeshing and simplification were not tested.
+**Tested:** December 2026 on Windows 10: 180 Boolean operations on 60 pairs of shapes all gave closed meshes with Manifold's volumes. Cutting 1.3 million triangles took about 37 ms on the processor. The Python package cut a cylinder from a box with the right volume. Repair, remeshing, simplification and the JavaScript package were not tested.
 
 ## Cutaway
 
@@ -366,7 +366,7 @@ Agent-guided reconstruction of mechanical reference images as procedural Three.j
 
 Rust and Python runtime that lets an agent or script find and run tools inside creative applications already open, through a local gateway over MCP or REST that tracks each running session; tools run in the session that owns the scene or document. Also serves Agent Skills through the official MCP Skills extension and records multi-step workflows that can be resumed when storage is configured. With two copies of one application open, the caller picks the session.
 
-**Requires:** Each host needs its own adapter, a separate project (49 catalogued, including Maya, Blender, Houdini, Photoshop and Unreal), and the dccmcp CLI is separate too.
+**Requires:** Each host needs its own adapter, a separate project (51 catalogued, including Maya, Blender, Houdini, Photoshop and Unreal), and the dccmcp CLI is separate too.
 
 **Status:** Pre-1.0 and changing quickly, almost entirely by one maintainer. MIT.
 
@@ -414,6 +414,23 @@ Complete source of a photorealistic 46-second single-take film of a village hous
 **Status:** Published December 2026 by a single maintainer. MIT for code; CC BY 4.0 for scenes, textures and documentation.
 
 **Tested:** December 2026 on Windows 10 with Blender 5.2.6: the café scene opened and rendered, and the camera solver ran on its example data. The GLB crashed a Chrome 159 tab on a laptop.
+
+## Gausswerk
+
+- Type: Desktop application + browser application + CLI
+- GitHub: https://github.com/Mistale/gausswerk
+- Tags: WebGPU
+- Added: 2026-12-31
+
+Editor for Gaussian splats, the point-based 3D scans made from photos or video. Select and delete stray parts, crop, level, scale, paint, fill holes, reduce the number of splats, turn them into a mesh, and render images or camera-path videos. Opens and saves PLY, SPZ, SOG, .splat and glTF; the command line converts and reduces files in batches.
+
+**Limits:** Does not create scans from photos. Changing quickly; the plugin interface may change between versions. A browser gives the page 4 GB of memory at most, so large scans need the desktop version.
+
+**Requires:** Windows, macOS with Apple silicon, or Linux. The browser version needs WebGPU.
+
+**Status:** Published December 2026, v0.9.0. MIT.
+
+**Tested:** December 2026 on Windows 10 with the command line: a generated scene of 91,200 splats was converted to SOG and back without losing any, and reduced to 20,000 in six seconds. The editor was opened but not used.
 
 ## GeoLibre
 
@@ -889,6 +906,23 @@ Small 3D library for business visuals such as charts, labelled scenes, diagrams,
 
 **Status:** Started October 2026 as a successor to Phoria, with frequent releases. MIT.
 
+## PhotoSkin
+
+- Type: Skill + Python toolkit + Three.js shader library
+- GitHub: https://github.com/EddizEge/photoskin
+- Tags: JavaScript, Python, Three.js, WebGL, Shaders, Procedural Generation, Reference Reconstruction
+- Added: 2026-12-31
+
+Gives a plain Three.js model a realistic surface without image files on the page. An image model paints views of your model; the tool fits them to its shape and rewrites wood, metal, stone or leather as numbers that a shader draws. The surface can still be changed while it runs.
+
+**Limits:** Experimental. Saves download size, not graphics memory. Changes the surface only, not the shape. The fire, frost and rust of the shield example were written by hand and are not made by the skill. On an Intel Iris Xe the graphics-card step gave a broken surface without an error; the slower --cpu option worked.
+
+**Requires:** Claude Code, Python 3.9+, Node.js 22+, Chrome or Edge, and Three.js r163+ with WebGLRenderer. By default it uses Google's agy tool, for which a paid plan is recommended; pictures from another image tool can be supplied by hand.
+
+**Status:** Published 30 December 2026 by a single maintainer. MIT.
+
+**Tested:** December 2026 on Windows 10 in Chrome 159: a wooden chest with iron straps came out close to its reference pictures as a 508 KB file. The reference pictures were our own renders, not AI images.
+
 ## Physika
 
 - Type: Python library + Blender extension + CLI + skill
@@ -961,6 +995,23 @@ Physically based render pipeline for the three.js WebGPU renderer with shaders i
 Designs and animates folding paper mechanisms for pop-up cards and books; exports layered SVG cut, fold, and assembly sheets.
 
 **Requires:** Blender 5.0+.
+
+## Procedural Island Skills
+
+- Type: Skill + Three.js engine
+- GitHub: https://github.com/proyecto26/procedural-island-skills
+- Tags: JavaScript, Three.js, WebGL, WebGPU, Procedural Generation, Games
+- Added: 2026-12-31
+
+Builds detailed 3D islands from a recipe and a seed: mountains, rivers with waterfalls and bridges, forests, and villages whose houses can be entered and climbed floor by floor. The light follows the hour of the day. The same seed always gives the same world, so it suits games, scenes and film backdrops. No models or image files.
+
+**Limits:** Heavy: medium quality is slow on integrated graphics.
+
+**Requires:** Three.js r188 with WebGPURenderer, which also draws with WebGL 2; Node.js to build.
+
+**Status:** Published 28 December 2026, engine v0.2.0. MIT.
+
+**Tested:** December 2026 on Windows 10 in Chrome 159 with Intel Iris Xe at 1280 × 800: an alpine island ran at about 33 frames per second on low quality with WebGL 2. On medium with WebGPU a village was too slow to use comfortably. Walking was not tested.
 
 ## RallyBench: Trollvei 84
 

@@ -3,16 +3,86 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-30T00:00:00Z</updated>
+<updated>2026-12-31T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-30</id>
-<title>Catalogue updated 30 December 2026</title>
-<updated>2026-12-30T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-31</id>
+<title>Catalogue updated 31 December 2026</title>
+<updated>2026-12-31T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>499 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>509 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#bloodpdf</id>
+<title>bloodpdf — Software Development &amp; Code Quality</title>
+<updated>2026-12-31T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#bloodpdf"/>
+<summary>JavaScript, Python and .NET library + CLI + browser application. Turns HTML and CSS into PDF without a browser. Supports page numbers, running headers, footnotes, repeated table headings, bookmarks, and the archive and accessibility formats PDF/A and PDF/UA. A 1.8 MB WebAssembly file runs it in Node.js, the browser, Python or .NET. Limits: Does not run JavaScript in the page. Fonts must be supplied as files. The speed and accuracy comparisons are the maintainers&#x27; own. Requires: Nothing else to install. The command-line program is offered for macOS and Linux. Status: Published December 2026, v1.7.0; several contributors, changing daily. MIT. Tested: December 2026 on Windows 10 with Node.js 24: a three-page invoice with columns, gradients and a 70-row table looked the same as Chrome&#x27;s own PDF and took under a tenth of a second. PDF/A and PDF/UA were not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#cute-icon</id>
+<title>Cute Icon — Design &amp; Visual Effects</title>
+<updated>2026-12-31T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#cute-icon"/>
+<summary>SVG library + skill. 1,402 colourful animated icons, 373 of them with a small face, and a skill that draws more in the same style. Each icon is a single SVG that plays its own small movement on hover, with no JavaScript. The skill plans the scene, draws it and checks its own drawing frame by frame, in seven styles. Limits: The SVG must be placed directly in the HTML; as an image file it shows but does not move. Requires: A coding agent for new icons; the ready-made ones need nothing. Status: Published 29 December 2026. MIT. Tested: December 2026 on Windows 10 in Chrome 159: 40 icons picked at random all displayed correctly. The skill was not run.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#gausswerk</id>
+<title>Gausswerk — 3D &amp; Technical Visualization</title>
+<updated>2026-12-31T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#gausswerk"/>
+<summary>Desktop application + browser application + CLI. Editor for Gaussian splats, the point-based 3D scans made from photos or video. Select and delete stray parts, crop, level, scale, paint, fill holes, reduce the number of splats, turn them into a mesh, and render images or camera-path videos. Opens and saves PLY, SPZ, SOG, .splat and glTF; the command line converts and reduces files in batches. Limits: Does not create scans from photos. Changing quickly; the plugin interface may change between versions. A browser gives the page 4 GB of memory at most, so large scans need the desktop version. Requires: Windows, macOS with Apple silicon, or Linux. The browser version needs WebGPU. Status: Published December 2026, v0.9.0. MIT. Tested: December 2026 on Windows 10 with the command line: a generated scene of 91,200 splats was converted to SOG and back without losing any, and reduced to 20,000 in six seconds. The editor was opened but not used.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#photoskin</id>
+<title>PhotoSkin — 3D &amp; Technical Visualization</title>
+<updated>2026-12-31T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#photoskin"/>
+<summary>Skill + Python toolkit + Three.js shader library. Gives a plain Three.js model a realistic surface without image files on the page. An image model paints views of your model; the tool fits them to its shape and rewrites wood, metal, stone or leather as numbers that a shader draws. The surface can still be changed while it runs. Limits: Experimental. Saves download size, not graphics memory. Changes the surface only, not the shape. The fire, frost and rust of the shield example were written by hand and are not made by the skill. On an Intel Iris Xe the graphics-card step gave a broken surface without an error; the slower --cpu option worked. Requires: Claude Code, Python 3.9+, Node.js 22+, Chrome or Edge, and Three.js r163+ with WebGLRenderer. By default it uses Google&#x27;s agy tool, for which a paid plan is recommended; pictures from another image tool can be supplied by hand. Status: Published 30 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 in Chrome 159: a wooden chest with iron straps came out close to its reference pictures as a 508 KB file. The reference pictures were our own renders, not AI images.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#procedural-island-skills</id>
+<title>Procedural Island Skills — 3D &amp; Technical Visualization</title>
+<updated>2026-12-31T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#procedural-island-skills"/>
+<summary>Skill + Three.js engine. Builds detailed 3D islands from a recipe and a seed: mountains, rivers with waterfalls and bridges, forests, and villages whose houses can be entered and climbed floor by floor. The light follows the hour of the day. The same seed always gives the same world, so it suits games, scenes and film backdrops. No models or image files. Limits: Heavy: medium quality is slow on integrated graphics. Requires: Three.js r188 with WebGPURenderer, which also draws with WebGL 2; Node.js to build. Status: Published 28 December 2026, engine v0.2.0. MIT. Tested: December 2026 on Windows 10 in Chrome 159 with Intel Iris Xe at 1280 × 800: an alpine island ran at about 33 frames per second on low quality with WebGL 2. On medium with WebGPU a village was too slow to use comfortably. Walking was not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#qoolr</id>
+<title>qoolr — Design &amp; Visual Effects</title>
+<updated>2026-12-31T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#qoolr"/>
+<summary>Rust library + CLI + Python and JavaScript packages + web application. Makes and reads colourful codes like QR codes that hold about ten times as much text, or a small file. Codes can use your own colours, take on a shape and be saved as SVG, and stay readable when tilted, blurred, shaded or partly covered. Limits: Phone cameras and ordinary QR readers cannot read them; the reader needs qoolr too. The format may change before version 1.0. Requires: Rust, Python 3.11+, Node.js 22+ or a current browser. No server: everything runs on the device. Status: Published 30 December 2026, v0.1.0, by Max Woolf. MIT. Tested: December 2026 with Node.js 24: a 1,066-byte text was read back exactly from nine altered pictures, including rotation, perspective, blur, shadow, greyscale and a covered area. Real photos were not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#steerkit</id>
+<title>Steerkit — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-31T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#steerkit"/>
+<summary>TypeScript library. Ready-made movement behaviours for animated characters and objects: seek, arrive, flee, wander, follow a path, keep a distance, avoid obstacles and move as a flock. Each is a small function that works on any object with x, y and z, so it fits Three.js, Canvas or plain JavaScript without conversion. Limits: Movement only: no drawing, collision physics or route finding. Requires: A project that uses JavaScript modules. No dependencies; the Three.js helpers are optional. Status: Developed since October 2026, v0.4.0, by a single maintainer. MIT. Tested: December 2026 with Node.js 24: 200 characters over 600 steps gave identical results with plain objects and Three.js vectors, and on a second run. No memory was allocated per step.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#stillglide</id>
+<title>Stillglide — Web Animation &amp; Interactive Experiences</title>
+<updated>2026-12-31T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#stillglide"/>
+<summary>JavaScript library + WordPress plugin. Photo lightbox, touch carousel and zoomable image for websites, usable separately. The lightbox has thumbnails, zoom, a slideshow, captions and full keyboard control. The plugin adds it as a style of the WordPress Gallery block. Includes a guide for moving from Fancybox. Limits: The plugin works only with Gallery blocks whose images link to the media file, not with classic galleries; those need the JavaScript library. Requires: No dependencies. WordPress 6.5+ for the plugin. Status: Published December 2026, v0.1.6, by a single maintainer. MIT. Tested: December 2026 on Windows 10: the lightbox opened, moved, kept the focus inside and closed by keyboard in Chrome 159, on a plain page and in WordPress 7.2. In Firefox only opening was checked.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wet-pixels</id>
+<title>Wet Pixels — Design &amp; Visual Effects</title>
+<updated>2026-12-31T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wet-pixels"/>
+<summary>Skill + Python toolkit. Drawing and correction tools for pixel-art animation. Imports PNG, OpenRaster and sprite sheets with Aseprite timing, keeps layers editable, and exports sprite sheets with frame times and anchor points as JSON for any game engine. Hand corrections are stored separately and applied again after the drawing changes; where both changed the same pixel, it stops and asks. Limits: The lighting, rain and snow need Godot 4.8 and a graphics card. Early version; expect changes. Requires: Python with Pillow. No image model and no network connection. Status: Published 30 December 2026 as an alpha (v0.2.0-alpha.1). Software MIT; the studio&#x27;s films, pictures and brand art are not included. Tested: December 2026 on Windows 10 without Godot: a six-frame walk with uneven timing was imported and exported with identical pixels and times, and conflicting corrections were refused as documented.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-agent-guide</id>
+<title>WordPress Agent Guide — WordPress Development</title>
+<updated>2026-12-31T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-agent-guide"/>
+<summary>Agent reference + site blueprints. WordPress.org&#x27;s own guide for AI agents: short files on choosing WordPress, plugins, blocks and themes, security, performance, testing and launch, plus apps for phones and computers. Includes 26 site types, from restaurant to online course, each with questions to ask and a starter that opens in WordPress Playground. Limits: General guidance rather than a replacement for the developer handbooks. The starters are plain skeletons, not finished designs. They add a line to the page header naming the guide; the guide says to remove it unless the owner agrees. Requires: Node.js 20.18+ for WordPress Playground. Status: Published December 2026 for WordPress 7.2; its planned address on wordpress.org is not live yet. GPL-2.0-or-later. Tested: December 2026 on Windows 10: the restaurant starter opened in Playground with its pages and menu. The other starters were not opened.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#canvas-ui</id>
@@ -180,7 +250,7 @@
 <title>Crater — 3D &amp; Technical Visualization</title>
 <updated>2026-12-27T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#crater"/>
-<summary>Rust geometry library. Joins, cuts and intersects solid triangle meshes on the processor or the graphics card, keeping texture coordinates, colours, material numbers and the origin of every face. Works directly on the surfaces; an approximate field method is available on request. Also documents mesh repair, remeshing and simplification. Limits: No JavaScript or Python package. The graphics card is only faster when the result stays there; reading it back is slower than using the processor. Requires: Rust. Status: Version 1.0.0, 23 December 2026, by a single maintainer. MIT. Tested: December 2026 on Windows 10: 180 Boolean operations on 60 pairs of shapes all gave closed meshes with Manifold&#x27;s volumes. Cutting 1.3 million triangles took about 37 ms on the processor. Repair, remeshing and simplification were not tested.</summary>
+<summary>Rust, JavaScript, Python and C# geometry library. Joins, cuts and intersects solid triangle meshes on the processor or the graphics card, keeping texture coordinates, colours, material numbers and the origin of every face. Works directly on the surfaces; an approximate field method is available on request. Also documents mesh repair, remeshing and simplification. The JavaScript package works directly with Three.js meshes, in the browser and in Node.js. Limits: The graphics card is only faster when the result stays there; reading it back is slower than using the processor. Requires: Rust, Python 3.10+, .NET Core 3.0+, or JavaScript. Status: Version 1.0.0 on 23 December 2026, 1.2.1 on 31 December, by a single maintainer. MIT. Tested: December 2026 on Windows 10: 180 Boolean operations on 60 pairs of shapes all gave closed meshes with Manifold&#x27;s volumes. Cutting 1.3 million triangles took about 37 ms on the processor. The Python package cut a cylinder from a box with the right volume. Repair, remeshing, simplification and the JavaScript package were not tested.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#fibril-motion</id>
@@ -293,75 +363,5 @@
 <updated>2026-12-25T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#code-animation"/>
 <summary>Skill + browser film examples. Makes short films in which code draws every frame, with no AI image or video model. Ten style recipes cover folk art, oil paint, woodblock, light painting, claymation and others, and the agent has to look at its own frames and fix the weakest points. Four finished browser films come with full source. Limits: The six Blender styles have recipes and a starter scene, but no finished source. Requires: Node.js 20+, Chrome and FFmpeg; Blender and a graphics card for the Blender styles. Status: Published 22 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: frames of the Folk Art film rendered in Chrome 159 and Firefox 162, and of the Living Oil Paint film in Chrome. No new film was made with the skill.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#eteru-threejs-vfx</id>
-<title>Eteru ThreeJS VFX — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-25T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#eteru-threejs-vfx"/>
-<summary>Browser editor + Three.js effects library + MCP server. Browser studio with several thousand procedural effect presets for Three.js: fire, water, magic, impacts and weather. Seeds, colours, timing and camera can be changed, and an effect exports as a live Three.js module, a GIF, WebM or sprite sheet, or a pre-rendered flipbook for Godot, Unity, Unreal or Bevy. A local MCP server lets an agent find, edit and export effects. Limits: Many presets are variations of the same effect. An exported Three.js module is about 1.2 MB. Heavier effects can be slow on integrated graphics. The game-engine exports are baked pictures, not live 3D. The hosted studio counts visits. Requires: WebGL 2; Three.js r187 for exported modules; Node.js 20+ for the MCP server. Status: Published 17 December 2026 by a single maintainer. Apache-2.0; some sounds in the bundled game come from Stable Audio models under the Stability Community License. Tested: December 2026 on Windows 10: three effects exported through the MCP server ran in Chrome 159 and Firefox 162. The game-engine exports were not tested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#mesh-repair-mcp</id>
-<title>Mesh Repair MCP — 3D &amp; Technical Visualization</title>
-<updated>2026-12-25T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#mesh-repair-mcp"/>
-<summary>MCP server + CLI + Python library. Checks an exported STL against the dimensions in a drawing before an agent delivers it: outer size, hole diameter, position and spacing, open edges and separate parts. Automatic mode removes duplicate faces and corrects face direction in a copy, reopens the saved file to check it, and writes a visual report; a part outside tolerance is blocked. More editing tools are available through the MCP server. Limits: Hole checks cover straight round through-holes along Z in a flat plate. Automatic mode does not fill holes or close gaps, and a wrong dimension has to be corrected in the CAD source. Requires: Python 3.10+ and NumPy; Blender only for some repairs. Status: Published November 2026 (v0.7.1), one main maintainer. MIT. Tested: December 2026 on Windows 10 with the command line and one plate carrying 12 planted faults: four were repaired correctly, seven were blocked and an oval hole was marked for review. The MCP server and Blender mode were not run.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#microlighter</id>
-<title>MicroLighter — Software Development &amp; Code Quality</title>
-<updated>2026-12-25T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#microlighter"/>
-<summary>JavaScript library + Web Component. Colours code blocks with the browser&#x27;s CSS Custom Highlight API instead of wrapping every token in an element, so the markup stays clean and the code can remain editable. About 2 KB compressed, with no dependencies, around 40 languages loaded on demand (PHP and SCSS among them) and bundled themes. Limits: Less accurate and with fewer languages than larger highlighters such as Shiki, as its README says. CDN addresses need `/dist/` in the path, which the README leaves out. Requires: A browser with the CSS Custom Highlight API. Status: Version 2.2.0, September 2026, by a single maintainer. MIT. Tested: December 2026 on Windows 10 with Chrome 159 and Firefox 162: PHP, JavaScript, CSS, SCSS, HTML and TypeScript samples were coloured correctly.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#nemo-kit</id>
-<title>Nemo Kit — Video &amp; Motion Production</title>
-<updated>2026-12-25T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#nemo-kit"/>
-<summary>Blender add-on. Turns Blender into a layer-based motion graphics tool in the manner of After Effects, with compositions, layers, text animated by letter, word or line, effects, JavaScript expressions and 2D drawing. Everything is stored as ordinary Blender objects and curves, so files also open and render without the add-on. Limits: After Effects scripts (`.jsx`) are only partly supported. Code comments are in French. Requires: Blender 5.2+ on Windows or Linux (64-bit Intel or AMD), or a Mac with Apple silicon. Status: Version 0.8.1, published December 2026 by a single maintainer. GPL-3.0 or later. Tested: December 2026 on Windows 10 with Blender 5.3.1: a scripted text animation rendered correctly, and one of its frames was rendered again with the add-on removed. The interface was not tested by hand.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#peel</id>
-<title>Peel — Design &amp; Visual Effects</title>
-<updated>2026-12-25T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#peel"/>
-<summary>Browser application. Cuts flat, repeating textures out of ordinary photos. It corrects the perspective, closes the seams, makes normal, roughness, ambient-occlusion and height maps, packs everything into an atlas and can paint the result onto a GLB, OBJ or FBX model. Photos stay on the device. Limits: Strong stains or shadows in the photo remain visible when the texture repeats. The optional AI depth downloads a model from Hugging Face. Status: Published December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10 with Chrome 159: a patch of the sample brick wall was cut, stitched and given a normal map. Export was not tested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#presence-api</id>
-<title>Presence API — WordPress Development</title>
-<updated>2026-12-25T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#presence-api"/>
-<summary>WordPress plugin. Shows who is online in the WordPress admin and who is editing what: faces in the admin bar, an Editors column on post lists, a dashboard widget, and a notice when someone else saves the screen you have open. It keeps this in its own table with entries that expire, and moves post locks there too, so that frequent updates do not clear cached post queries. Other plugins can use its PHP functions, REST routes and WP-CLI commands. Limits: A feature plugin still in development. It does not detect AI agents: they are labelled only when another plugin marks the user as one. Its documentation does not mention ACF. Requires: WordPress 7.0+ and PHP 7.4+. Status: Developed in the WordPress organisation on GitHub since March 2026 (v0.22.0). GPL-2.0-or-later. Tested: December 2026 in the project&#x27;s WordPress Playground demo with simulated users: locks, the Editors column and the online count appeared on the classic Posts list. Not tested with several real users.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#tinyjs</id>
-<title>tinyjs — Software Development &amp; Code Quality</title>
-<updated>2026-12-25T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#tinyjs"/>
-<summary>JavaScript desktop app framework + CLI + skill. Builds small desktop applications from plain HTML, CSS and JavaScript, using the system&#x27;s own browser engine instead of shipping one. A JavaScript backend gives access to files, windows, menus and SQLite. No bundler or front-end framework is needed, and new projects include an agent skill. Limits: The backend has full access to the computer and by default every page in the app can call it; restrict this before loading outside websites. macOS is the main platform, and several native features are missing on Windows. Status: Version 0.83, in development since July 2026 with releases every few days, almost entirely by one maintainer. MIT. Tested: December 2026 on Windows 10: a new app with a SQLite query was built and run. It took 7.5 MB on disk.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#wobble-fx</id>
-<title>wobble FX — 3D &amp; Technical Visualization</title>
-<updated>2026-12-25T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#wobble-fx"/>
-<summary>Interactive Three.js demos + technical reference. Interactive breakdowns of game effects in the browser, one folder per effect. &quot;Realistic water&quot; builds a forest pond from a flat surface in eleven steps, including absorption, reflections, refraction, caustics, foam and spray. &quot;Stylized water&quot; turns the same shader into nine looks, from woodblock print and cel shading to lava and ice, by changing settings only. Written in plain JavaScript and GLSL with no build step. Limits: Worked examples to study, not a packaged library. The assets are close to 100 MB. Requires: A browser with WebGL 2 and floating-point render targets. Status: Published December 2026 by a single maintainer, first as Water Shader Lab. MIT; the scenes use Poly Haven assets. Tested: December 2026 on Windows 10 with integrated graphics. Realistic water: 44 fps at 1080p in Chrome 159 and 48 fps at 720p in Firefox 162. Stylized water: four looks checked in Chrome; 16 fps in Firefox.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#agent-strace</id>
-<title>agent-strace — Agent Systems &amp; Skill Management</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#agent-strace"/>
-<summary>CLI + agent hooks + GitHub Action. Records a coding agent&#x27;s session as local files and reports what the session proved before its pull request is merged: which claims have evidence, whether tests ran after the last edit, and whether files outside the request changed. Works from recorded sessions without calling a model. Unlike AgentTrace, which examines cost, latency and failures, it checks claims against evidence. Limits: Problems do not fail the check by default: sessions with a false test claim still ended in &quot;pass&quot; until stricter options were set. Usage telemetry is on by default. Setup for Codex replaces the existing hooks file. Status: Developed since March 2026 with frequent releases; described by its author as experimental. MIT. The repository is named agent-trace. Tested: December 2026 on Windows 10 with eight made-up Claude Code sessions: it told real test runs from false, stale and failed ones and removed two planted keys. Live hooks were not tested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#browser-sense</id>
-<title>Browser Sense — Browser Inspection &amp; Automation</title>
-<updated>2026-12-24T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#browser-sense"/>
-<summary>Skill + Python CLI. Lets a coding agent wait for something to happen in the browser instead of polling or being told. It sleeps until a watched part of the page changes, then receives the new text, so a person can sign in or decide something and the agent carries on. A small chat in the page lets the person interrupt, and the agent reads it before its next click. Also makes contact sheets of what happened over time. Built on Playwright CLI. Limits: Pairing it with your own Chrome uses Microsoft&#x27;s Playwright Extension, and the agent then acts with your logins. Requires: Google Chrome, Node.js 20+ and Python 3.9+. Checks GitHub once a day for a new version. Status: Published 22 December 2026, with several contributors. Apache-2.0. Tested: December 2026 on Windows 10 in headless Chrome: it ignored unrelated page changes, woke about a second after the watched list changed, and timed out correctly. Pairing and the in-page chat were not run.</summary>
 </entry>
 </feed>

@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 499,
+    "resources": 509,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -47,7 +47,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 51
+      "count": 53
     },
     {
       "id": "browser-inspection--automation",
@@ -57,22 +57,22 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 112
+      "count": 115
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 79
+      "count": 82
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 72
+      "count": 73
     },
     {
       "id": "wordpress-development",
       "name": "WordPress Development",
-      "count": 31
+      "count": 32
     },
     {
       "id": "agent-systems--skill-management",
@@ -1463,25 +1463,26 @@
       "kind": "resource",
       "category": "Video & Motion Production",
       "category_id": "video--motion-production",
-      "type": "Rendering engine + desktop application + CLI + skill collection",
+      "type": "Rendering engine + CLI + MCP server + skill",
       "facets": [
-        "Skill collection",
+        "Skill",
+        "MCP server",
         "CLI",
-        "Application",
         "Toolkit"
       ],
       "tags": [
         "TypeScript",
-        "React",
+        "Three.js",
+        "WebGPU",
         "Animation",
         "Games"
       ],
-      "description": "Rust/Bevy GPU rendering engine for video, motion graphics, 3D scenes, and games from React/TypeScript compositions, with editable source and agent-oriented visual feedback.",
+      "description": "Makes videos, motion graphics, 3D scenes and browser games from TypeScript code, written with Solid and Three.js and rendered on your own graphics card. One scene can be rendered in several versions and sizes at once, checked for faults, and reviewed in the browser. An optional ray-traced mode gives more realistic light and removes noise.",
       "warning": null,
-      "limits": "Performance claims remain independently unverified.",
-      "requires": "Windows and Linux support is unstable.",
-      "status": null,
-      "tested": null,
+      "limits": "Version 0.3 is a complete rewrite: projects made for the earlier React version do not run, and the desktop application, Blender import and playable-ad export exist only in 0.2. Ray tracing is slow without a recent graphics card, and on Linux it does not yet use NVIDIA cards.",
+      "requires": "Windows 10 or 11, a Mac with Apple silicon, or 64-bit Linux. Cloud and paid AI models are optional and need your own keys.",
+      "status": "Developed since October 2026, v0.3.1. FSL-1.1: free to use, also commercially, but not to build a competing product; each version becomes Apache 2.0 after two years.",
+      "tested": "December 2026 on Windows 10 with an older NVIDIA MX450: a sample film of 96 frames took about four and a half seconds after the first start, and four versions of our own scene took twelve. Ray tracing worked at about five seconds per frame. The review page was not tested.",
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#raea"
@@ -2330,12 +2331,12 @@
       "tags": [
         "Animation"
       ],
-      "description": "Applies the twelve classical animation principles to code-driven motion, including anticipation, arcs, timing, weight, follow-through, and overlapping action.",
+      "description": "Applies the twelve classical animation principles to code-driven motion, including anticipation, arcs, timing, weight, follow-through, and overlapping action. Version 2 adds six skills for web, mobile, video and game motion. One of them, `motion-audit`, plays a web animation frame by frame and reports how far, how long and how evenly things move, and whether reduced motion is respected.",
       "warning": null,
-      "limits": "A motion-design critique reference rather than a rendering engine.",
-      "requires": null,
-      "status": null,
-      "tested": null,
+      "limits": "Guidance and checking rather than a rendering engine.",
+      "requires": "Node.js 22+ and Chrome or Chromium for `motion-audit`.",
+      "status": "Version 2.0.0, 31 December 2026; the 144 earlier skills are still included. MIT.",
+      "tested": "December 2026 on Windows 10: `motion-audit` measured a sliding menu correctly, and reported its constant speed and that it ignored reduced motion. The other skills were not run.",
       "added": "2026-11-29",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#animation-principles"
@@ -3495,6 +3496,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#solid-bits"
     },
     {
+      "id": "steerkit",
+      "name": "Steerkit",
+      "url": "https://github.com/thibautlfr/steerkit",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "TypeScript library",
+      "facets": [
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "TypeScript",
+        "Three.js",
+        "Animation",
+        "Games"
+      ],
+      "description": "Ready-made movement behaviours for animated characters and objects: seek, arrive, flee, wander, follow a path, keep a distance, avoid obstacles and move as a flock. Each is a small function that works on any object with x, y and z, so it fits Three.js, Canvas or plain JavaScript without conversion.",
+      "warning": null,
+      "limits": "Movement only: no drawing, collision physics or route finding.",
+      "requires": "A project that uses JavaScript modules. No dependencies; the Three.js helpers are optional.",
+      "status": "Developed since October 2026, v0.4.0, by a single maintainer. MIT.",
+      "tested": "December 2026 with Node.js 24: 200 characters over 600 steps gave identical results with plain objects and Three.js vectors, and on a second run. No memory was allocated per step.",
+      "added": "2026-12-31",
+      "listed": "2026-12-31",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#steerkit"
+    },
+    {
       "id": "stick-scene",
       "name": "Stick Scene",
       "url": "https://github.com/nilbuild/stick-scene",
@@ -3523,6 +3552,34 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stick-scene"
+    },
+    {
+      "id": "stillglide",
+      "name": "Stillglide",
+      "url": "https://github.com/dan-zakirov/stillglide",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "JavaScript library + WordPress plugin",
+      "facets": [
+        "Plugin",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "TypeScript",
+        "CSS",
+        "WordPress"
+      ],
+      "description": "Photo lightbox, touch carousel and zoomable image for websites, usable separately. The lightbox has thumbnails, zoom, a slideshow, captions and full keyboard control. The plugin adds it as a style of the WordPress Gallery block. Includes a guide for moving from Fancybox.",
+      "warning": null,
+      "limits": "The plugin works only with Gallery blocks whose images link to the media file, not with classic galleries; those need the JavaScript library.",
+      "requires": "No dependencies. WordPress 6.5+ for the plugin.",
+      "status": "Published December 2026, v0.1.6, by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10: the lightbox opened, moved, kept the focus inside and closed by keyboard in Chrome 159, on a plain page and in WordPress 7.2. In Firefox only opening was checked.",
+      "added": "2026-12-31",
+      "listed": "2026-12-31",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#stillglide"
     },
     {
       "id": "tegaki",
@@ -4907,20 +4964,23 @@
       "kind": "resource",
       "category": "3D & Technical Visualization",
       "category_id": "3d--technical-visualization",
-      "type": "Rust geometry library",
+      "type": "Rust, JavaScript, Python and C# geometry library",
       "facets": [
         "Library"
       ],
       "tags": [
+        "JavaScript",
+        "Python",
         "Rust",
+        "Three.js",
         "CAD"
       ],
-      "description": "Joins, cuts and intersects solid triangle meshes on the processor or the graphics card, keeping texture coordinates, colours, material numbers and the origin of every face. Works directly on the surfaces; an approximate field method is available on request. Also documents mesh repair, remeshing and simplification.",
+      "description": "Joins, cuts and intersects solid triangle meshes on the processor or the graphics card, keeping texture coordinates, colours, material numbers and the origin of every face. Works directly on the surfaces; an approximate field method is available on request. Also documents mesh repair, remeshing and simplification. The JavaScript package works directly with Three.js meshes, in the browser and in Node.js.",
       "warning": null,
-      "limits": "No JavaScript or Python package. The graphics card is only faster when the result stays there; reading it back is slower than using the processor.",
-      "requires": "Rust.",
-      "status": "Version 1.0.0, 23 December 2026, by a single maintainer. MIT.",
-      "tested": "December 2026 on Windows 10: 180 Boolean operations on 60 pairs of shapes all gave closed meshes with Manifold's volumes. Cutting 1.3 million triangles took about 37 ms on the processor. Repair, remeshing and simplification were not tested.",
+      "limits": "The graphics card is only faster when the result stays there; reading it back is slower than using the processor.",
+      "requires": "Rust, Python 3.10+, .NET Core 3.0+, or JavaScript.",
+      "status": "Version 1.0.0 on 23 December 2026, 1.2.1 on 31 December, by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10: 180 Boolean operations on 60 pairs of shapes all gave closed meshes with Manifold's volumes. Cutting 1.3 million triangles took about 37 ms on the processor. The Python package cut a cylinder from a box with the right volume. Repair, remeshing, simplification and the JavaScript package were not tested.",
       "added": "2026-12-27",
       "listed": "2026-12-27",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#crater"
@@ -4972,7 +5032,7 @@
       "description": "Rust and Python runtime that lets an agent or script find and run tools inside creative applications already open, through a local gateway over MCP or REST that tracks each running session; tools run in the session that owns the scene or document. Also serves Agent Skills through the official MCP Skills extension and records multi-step workflows that can be resumed when storage is configured. With two copies of one application open, the caller picks the session.",
       "warning": null,
       "limits": null,
-      "requires": "Each host needs its own adapter, a separate project (49 catalogued, including Maya, Blender, Houdini, Photoshop and Unreal), and the dccmcp CLI is separate too.",
+      "requires": "Each host needs its own adapter, a separate project (51 catalogued, including Maya, Blender, Houdini, Photoshop and Unreal), and the dccmcp CLI is separate too.",
       "status": "Pre-1.0 and changing quickly, almost entirely by one maintainer. MIT.",
       "tested": null,
       "added": "2026-12-11",
@@ -5061,6 +5121,31 @@
       "added": "2026-12-26",
       "listed": "2026-12-26",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#gary-hometown-3d"
+    },
+    {
+      "id": "gausswerk",
+      "name": "Gausswerk",
+      "url": "https://github.com/Mistale/gausswerk",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Desktop application + browser application + CLI",
+      "facets": [
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "WebGPU"
+      ],
+      "description": "Editor for Gaussian splats, the point-based 3D scans made from photos or video. Select and delete stray parts, crop, level, scale, paint, fill holes, reduce the number of splats, turn them into a mesh, and render images or camera-path videos. Opens and saves PLY, SPZ, SOG, .splat and glTF; the command line converts and reduces files in batches.",
+      "warning": null,
+      "limits": "Does not create scans from photos. Changing quickly; the plugin interface may change between versions. A browser gives the page 4 GB of memory at most, so large scans need the desktop version.",
+      "requires": "Windows, macOS with Apple silicon, or Linux. The browser version needs WebGPU.",
+      "status": "Published December 2026, v0.9.0. MIT.",
+      "tested": "December 2026 on Windows 10 with the command line: a generated scene of 91,200 splats was converted to SOG and back without losing any, and reduced to 20,000 in six seconds. The editor was opened but not used.",
+      "added": "2026-12-31",
+      "listed": "2026-12-31",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#gausswerk"
     },
     {
       "id": "geolibre",
@@ -6032,6 +6117,38 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#phoria2"
     },
     {
+      "id": "photoskin",
+      "name": "PhotoSkin",
+      "url": "https://github.com/EddizEge/photoskin",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Python toolkit + Three.js shader library",
+      "facets": [
+        "Skill",
+        "Library",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Python",
+        "Three.js",
+        "WebGL",
+        "Shaders",
+        "Procedural Generation",
+        "Reference Reconstruction"
+      ],
+      "description": "Gives a plain Three.js model a realistic surface without image files on the page. An image model paints views of your model; the tool fits them to its shape and rewrites wood, metal, stone or leather as numbers that a shader draws. The surface can still be changed while it runs.",
+      "warning": null,
+      "limits": "Experimental. Saves download size, not graphics memory. Changes the surface only, not the shape. The fire, frost and rust of the shield example were written by hand and are not made by the skill. On an Intel Iris Xe the graphics-card step gave a broken surface without an error; the slower --cpu option worked.",
+      "requires": "Claude Code, Python 3.9+, Node.js 22+, Chrome or Edge, and Three.js r163+ with WebGLRenderer. By default it uses Google's agy tool, for which a paid plan is recommended; pictures from another image tool can be supplied by hand.",
+      "status": "Published 30 December 2026 by a single maintainer. MIT.",
+      "tested": "December 2026 on Windows 10 in Chrome 159: a wooden chest with iron straps came out close to its reference pictures as a 508 KB file. The reference pictures were our own renders, not AI images.",
+      "added": "2026-12-31",
+      "listed": "2026-12-31",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#photoskin"
+    },
+    {
       "id": "physika",
       "name": "Physika",
       "url": "https://github.com/voyager-so/physika",
@@ -6171,6 +6288,36 @@
       "added": "2026-11-21",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#pop-up-pro"
+    },
+    {
+      "id": "procedural-island-skills",
+      "name": "Procedural Island Skills",
+      "url": "https://github.com/proyecto26/procedural-island-skills",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill + Three.js engine",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGL",
+        "WebGPU",
+        "Procedural Generation",
+        "Games"
+      ],
+      "description": "Builds detailed 3D islands from a recipe and a seed: mountains, rivers with waterfalls and bridges, forests, and villages whose houses can be entered and climbed floor by floor. The light follows the hour of the day. The same seed always gives the same world, so it suits games, scenes and film backdrops. No models or image files.",
+      "warning": null,
+      "limits": "Heavy: medium quality is slow on integrated graphics.",
+      "requires": "Three.js r188 with WebGPURenderer, which also draws with WebGL 2; Node.js to build.",
+      "status": "Published 28 December 2026, engine v0.2.0. MIT.",
+      "tested": "December 2026 on Windows 10 in Chrome 159 with Intel Iris Xe at 1280 × 800: an alpine island ran at about 33 frames per second on low quality with WebGL 2. On medium with WebGPU a village was too slow to use comfortably. Walking was not tested.",
+      "added": "2026-12-31",
+      "listed": "2026-12-31",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#procedural-island-skills"
     },
     {
       "id": "rallybench-trollvei-84",
@@ -7653,6 +7800,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#css-doodle"
     },
     {
+      "id": "cute-icon",
+      "name": "Cute Icon",
+      "url": "https://github.com/nilbuild/cute-icon",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "SVG library + skill",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "tags": [
+        "CSS",
+        "SVG",
+        "Animation",
+        "Illustration"
+      ],
+      "description": "1,402 colourful animated icons, 373 of them with a small face, and a skill that draws more in the same style. Each icon is a single SVG that plays its own small movement on hover, with no JavaScript. The skill plans the scene, draws it and checks its own drawing frame by frame, in seven styles.",
+      "warning": null,
+      "limits": "The SVG must be placed directly in the HTML; as an image file it shows but does not move.",
+      "requires": "A coding agent for new icons; the ready-made ones need nothing.",
+      "status": "Published 29 December 2026. MIT.",
+      "tested": "December 2026 on Windows 10 in Chrome 159: 40 icons picked at random all displayed correctly. The skill was not run.",
+      "added": "2026-12-31",
+      "listed": "2026-12-31",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#cute-icon"
+    },
+    {
       "id": "delineate",
       "name": "Delineate",
       "url": "https://github.com/appautomaton/delineate",
@@ -8818,6 +8993,35 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#purejsimage"
     },
     {
+      "id": "qoolr",
+      "name": "qoolr",
+      "url": "https://github.com/minimaxir/qoolr",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Rust library + CLI + Python and JavaScript packages + web application",
+      "facets": [
+        "CLI",
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Python",
+        "Rust",
+        "SVG"
+      ],
+      "description": "Makes and reads colourful codes like QR codes that hold about ten times as much text, or a small file. Codes can use your own colours, take on a shape and be saved as SVG, and stay readable when tilted, blurred, shaded or partly covered.",
+      "warning": null,
+      "limits": "Phone cameras and ordinary QR readers cannot read them; the reader needs qoolr too. The format may change before version 1.0.",
+      "requires": "Rust, Python 3.11+, Node.js 22+ or a current browser. No server: everything runs on the device.",
+      "status": "Published 30 December 2026, v0.1.0, by Max Woolf. MIT.",
+      "tested": "December 2026 with Node.js 24: a 1,066-byte text was read back exactly from nine altered pictures, including rotation, perspective, blur, shadow, greyscale and a covered area. Real photos were not tested.",
+      "added": "2026-12-31",
+      "listed": "2026-12-31",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#qoolr"
+    },
+    {
       "id": "rekix",
       "name": "rekix",
       "url": "https://github.com/nadeeshafdo/rekix",
@@ -9497,6 +9701,34 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wasm-vips"
     },
     {
+      "id": "wet-pixels",
+      "name": "Wet Pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Python toolkit",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Animation",
+        "Pixel Art",
+        "Games"
+      ],
+      "description": "Drawing and correction tools for pixel-art animation. Imports PNG, OpenRaster and sprite sheets with Aseprite timing, keeps layers editable, and exports sprite sheets with frame times and anchor points as JSON for any game engine. Hand corrections are stored separately and applied again after the drawing changes; where both changed the same pixel, it stops and asks.",
+      "warning": null,
+      "limits": "The lighting, rain and snow need Godot 4.8 and a graphics card. Early version; expect changes.",
+      "requires": "Python with Pillow. No image model and no network connection.",
+      "status": "Published 30 December 2026 as an alpha (v0.2.0-alpha.1). Software MIT; the studio's films, pictures and brand art are not included.",
+      "tested": "December 2026 on Windows 10 without Godot: a six-frame walk with uneven timing was imported and exported with identical pixels and times, and conflicting corrections were refused as documented.",
+      "added": "2026-12-31",
+      "listed": "2026-12-31",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wet-pixels"
+    },
+    {
       "id": "xprite-phase",
       "name": "xprite-phase",
       "url": "https://github.com/rhinoc/xprite-phase",
@@ -9729,6 +9961,35 @@
       "added": "2026-11-20",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bama"
+    },
+    {
+      "id": "bloodpdf",
+      "name": "bloodpdf",
+      "url": "https://github.com/ilyasakin/bloodpdf",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "JavaScript, Python and .NET library + CLI + browser application",
+      "facets": [
+        "CLI",
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "JavaScript",
+        "Python",
+        "CSS",
+        "HTML"
+      ],
+      "description": "Turns HTML and CSS into PDF without a browser. Supports page numbers, running headers, footnotes, repeated table headings, bookmarks, and the archive and accessibility formats PDF/A and PDF/UA. A 1.8 MB WebAssembly file runs it in Node.js, the browser, Python or .NET.",
+      "warning": null,
+      "limits": "Does not run JavaScript in the page. Fonts must be supplied as files. The speed and accuracy comparisons are the maintainers' own.",
+      "requires": "Nothing else to install. The command-line program is offered for macOS and Linux.",
+      "status": "Published December 2026, v1.7.0; several contributors, changing daily. MIT.",
+      "tested": "December 2026 on Windows 10 with Node.js 24: a three-page invoice with columns, gradients and a 70-row table looked the same as Chrome's own PDF and took under a tenth of a second. PDF/A and PDF/UA were not tested.",
+      "added": "2026-12-31",
+      "listed": "2026-12-31",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bloodpdf"
     },
     {
       "id": "brad-frost-skills",
@@ -11597,6 +11858,31 @@
       "added": "2026-12-11",
       "listed": "2026-12-11",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#reprint"
+    },
+    {
+      "id": "wordpress-agent-guide",
+      "name": "WordPress Agent Guide",
+      "url": "https://github.com/WordPress/agent-guide",
+      "kind": "resource",
+      "category": "WordPress Development",
+      "category_id": "wordpress-development",
+      "type": "Agent reference + site blueprints",
+      "facets": [
+        "Reference"
+      ],
+      "tags": [
+        "PHP",
+        "WordPress"
+      ],
+      "description": "WordPress.org's own guide for AI agents: short files on choosing WordPress, plugins, blocks and themes, security, performance, testing and launch, plus apps for phones and computers. Includes 26 site types, from restaurant to online course, each with questions to ask and a starter that opens in WordPress Playground.",
+      "warning": null,
+      "limits": "General guidance rather than a replacement for the developer handbooks. The starters are plain skeletons, not finished designs. They add a line to the page header naming the guide; the guide says to remove it unless the owner agrees.",
+      "requires": "Node.js 20.18+ for WordPress Playground.",
+      "status": "Published December 2026 for WordPress 7.2; its planned address on wordpress.org is not live yet. GPL-2.0-or-later.",
+      "tested": "December 2026 on Windows 10: the restaurant starter opened in Playground with its pages and menu. The other starters were not opened.",
+      "added": "2026-12-31",
+      "listed": "2026-12-31",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#wordpress-agent-guide"
     },
     {
       "id": "wordpress-devkit",

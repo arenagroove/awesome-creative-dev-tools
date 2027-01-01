@@ -1,8 +1,8 @@
 # Software Development & Code Quality
 
-> 74 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
+> 75 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 518 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 519 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -460,6 +460,23 @@ Modernises PHP within the versions a project must support. It works out the lowe
 **Requires:** Python 3. Docker, Rector and PHPStan are optional.
 
 **Status:** First published December 2026; maintained by Massimiliano Arione. MIT.
+
+## Neo.mjs
+
+- Type: JavaScript application framework + component library
+- GitHub: https://github.com/neomjs/neo
+- Tags: JavaScript
+- Added: 2027-01-01
+
+Runs a web application's logic, data and canvas drawing in background workers, leaving the page itself to display the result. One application can spread over several browser windows that share the same live state, with panels that are pulled out into their own window and docked again. Includes data grids, Gantt charts, calendars, task boards, forms and docking layouts. Interfaces are described as JSON-like component trees, and development needs no build step.
+
+**Limits:** A complete framework with its own component model, not a widget to drop into an existing page. Extra windows need the browser's permission to open pop-ups. Letting a coding agent inspect and change the running application needs the project's separate agent packages.
+
+**Requires:** Node.js 24+ for development. Supported browsers start at Chrome and Edge 120, Firefox 117 and Safari 17.2.
+
+**Status:** In development since November 2019; version 14.3.0, December 2026. Much of the recent code is written by AI agents, with one person approving every merge. MIT.
+
+**Tested:** January 2027 on Windows 10, hosted demos only. In Firefox 162, Gravity Desk opened a star and a black hole in separate windows showing the same running simulation. In a Chromium browser on integrated graphics, its main scene reported 60 fps, and a grid of 20,000 rows and 50 columns scrolled without gaps. Nothing was installed or built.
 
 ## Nudeps
 

@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 83 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 85 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 512 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 518 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -156,6 +156,23 @@ Reads a live website's design system in headless Chromium: the computed styles o
 **Requires:** Node.js 20+ and Playwright's Chromium (about 150 MB) or an installed Chrome. Extraction needs no account or key; the optional `--smart` classification uses your own model API key, and the README promotes sponsored model providers for it. Checking a page against a brand stored on designlang.app sends measurements to the maintainer's service, whose fix suggestions need a paid plan.
 
 **Status:** Single main maintainer since April 2026, with very frequent releases (npm 13.4.1, November 2026). MIT.
+
+## Dotwright
+
+- Type: Skill + Python pixel-art engine
+- GitHub: https://github.com/zaffre001/dotwright
+- Tags: Python, Animation, Pixel Art, Isometric, Games
+- Added: 2027-01-01
+
+Draws pixel art in code from a description, a photo, a sketch or a game screenshot, without an image model: characters, sprite sheets in four or eight directions, animated loops, side-view, top-down, isometric and perspective scenes, particles, interface parts and short sounds. Light, shadow and reflections are computed. The skill makes the agent choose what to keep, drop and exaggerate before drawing, and pick between rough candidates by silhouette. A character style can be measured, saved and reused so that later characters match. Exports PNG, animated PNG, GIF, MP4, sprite sheets and parallax layers with JSON.
+
+**Limits:** The skill, guides, code comments and command output are in Korean; the README is also in English. The built-in pixel font covers Korean, digits and capital English letters. No physics engine.
+
+**Requires:** Python 3.12+ and NumPy. FFmpeg for JPEG, GIF and video.
+
+**Status:** First published December 2026; single maintainer. MIT.
+
+**Tested:** January 2027 on Windows 10: two of the three demo games made with it opened in the browser. The engine and skill were not run.
 
 ## draw.land
 
@@ -983,6 +1000,23 @@ Focused typography guidance derived from established typography books, covering 
 - Added: 2026-11-21
 
 Audits generic AI-looking interfaces and guides targeted improvements to layout, typography, spacing, copy, and motion; supports plain HTML/CSS and can optionally use Playwright for visual capture.
+
+## VectorRabbit
+
+- Type: Browser application + C++ tracing engine in WebAssembly
+- GitHub: https://github.com/off-by-some/VectorRabbit
+- Tags: SVG, Illustration
+- Added: 2027-01-01
+
+Turns PNG, JPG and WebP pictures into editable SVG in the browser, without an account or upload. It rebuilds shapes, outlines and linear or radial gradients from the pixels, and the built-in editor groups and merges shapes, recolours them and adjusts gradients on the picture. Groups are exported as named SVG groups that can be styled with CSS. Also exports PNG, JPG and WebP at larger sizes.
+
+**Limits:** Made for logos and illustrations; a photograph can need well over a thousand shapes and looks drawn. Small lettering is traced as shapes, not text.
+
+**Requires:** A current browser. Node.js to build it from source.
+
+**Status:** First published December 2026; single maintainer. MIT.
+
+**Tested:** January 2027 on Windows 10 with the hosted page: a 400 × 300 test picture with lettering became 26 shapes in under 3 seconds in Chrome and, enlarged four times, was closer to the original than normal enlargement, with slightly uneven letter edges. A sample picture was also traced in Firefox. Photographs were not tested.
 
 ## Vibe Motion Skills
 

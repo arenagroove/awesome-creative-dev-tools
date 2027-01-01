@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 116 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
+> 117 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 512 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 518 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -249,6 +249,23 @@ Procedural Blender modelling and conversion to interactive browser assets, with 
 **Requires:** Linux x86-64, or Docker or WSL; Python 3.8+ for the MCP server. Building from source needs a Rattle checkout and Bazel.
 
 **Status:** New: created 18 December 2026, 607 commits and 14 releases in four days (1.0.3, 21 December), many co-authored by Claude. MIT.
+
+## Burn After Viewing
+
+- Type: Browser application + WebGL source code
+- GitHub: https://github.com/nk412/burn
+- Tags: JavaScript, Three.js, WebGL, Shaders, Animation, Visual Effects, Physics
+- Added: 2027-01-01
+
+Real-time simulation of burning paper: hold the pointer on a print to light it, then turn it, zoom or slow it down while it burns. Flames are a 3D gas simulation computed on the GPU and drawn by marching rays through it. The paper is a sheet of linked particles that buckles, chars, curls and tears, with embers, smoke and firelight on the wall behind. Takes your own picture, which stays in the browser, and records video or stills. Plain JavaScript modules with commented source and no build step.
+
+**Limits:** A finished piece to study or adapt, not a packaged library: there is no API or documentation beyond the README.
+
+**Requires:** WebGL 2. Python 3 to run it locally; any web host can serve the folder.
+
+**Status:** First published 31 December 2026; single maintainer, built with Claude. MIT; the sample pictures are from Unsplash under their own licence.
+
+**Tested:** January 2027 on Windows 10 with Intel Iris Xe graphics, using the hosted page at 1280 × 800: about 35 frames per second while burning in Chrome and 47 in Firefox. Recording and own pictures were not tested.
 
 ## CAD to 3D
 

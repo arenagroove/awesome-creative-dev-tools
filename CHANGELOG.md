@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 1 January 2027
 
 - 3 new resources, now 512 in 11 categories: Knit Hand, orphanwp and Reference Score. 492 resources carry tags (1,683 in all, from 51).
+- 6 new resources, now 518 in 11 categories: Burn After Viewing, Dotwright, modern-php, Moving Math, UX Instinct and VectorRabbit. 498 resources carry tags (1,707 in all, from 51).
 
 ## 31 December 2026
 

@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 512,
+    "resources": 518,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -47,7 +47,7 @@
     {
       "id": "web-animation--interactive-experiences",
       "name": "Web Animation & Interactive Experiences",
-      "count": 53
+      "count": 54
     },
     {
       "id": "browser-inspection--automation",
@@ -57,17 +57,17 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 116
+      "count": 117
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 83
+      "count": 85
     },
     {
       "id": "software-development--code-quality",
       "name": "Software Development & Code Quality",
-      "count": 73
+      "count": 74
     },
     {
       "id": "wordpress-development",
@@ -82,7 +82,7 @@
     {
       "id": "research-learning--communication",
       "name": "Research, Learning & Communication",
-      "count": 25
+      "count": 26
     },
     {
       "id": "skill-collections--creative-workspaces",
@@ -3664,6 +3664,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#textglide"
     },
     {
+      "id": "ux-instinct",
+      "name": "UX Instinct",
+      "url": "https://github.com/Seddik-Turki/ux-instinct",
+      "kind": "resource",
+      "category": "Web Animation & Interactive Experiences",
+      "category_id": "web-animation--interactive-experiences",
+      "type": "Skill + interaction check library + live demos",
+      "facets": [
+        "Skill",
+        "Library"
+      ],
+      "tags": [
+        "Interface Design",
+        "Testing"
+      ],
+      "description": "Checks what people try out of habit in an interface and nobody writes in the brief: undoing a bulk delete without losing newer work, keeping a draft or a search through a reload, Esc closing a drawer and returning focus, a shortcut that stays quiet while you type. The agent keeps the existing design, picks up to three relevant checks from a local library of 108, patches the smallest part and tests the flow. Live before-and-after versions of open-source apps show the difference.",
+      "warning": null,
+      "limits": "The demos show behaviour; they do not measure how often an agent gets it right. Automatic activation is documented mainly for Codex.",
+      "requires": "Python for the check picker; without it the agent reads the library directly.",
+      "status": "First published December 2026; single maintainer. MIT.",
+      "tested": "January 2027 on Windows 10 in Chrome: in the to-do, table and shopping-cart demos, undo, search after a reload and focus after Esc worked in the \"after\" version and not in the \"before\" version. The skill was not run on a project.",
+      "added": "2027-01-01",
+      "listed": "2027-01-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#ux-instinct"
+    },
+    {
       "id": "uxe-skills",
       "name": "UXE Skills",
       "url": "https://github.com/sidhanshumonga/uxe-skills",
@@ -4813,6 +4839,37 @@
       "added": "2026-12-22",
       "listed": "2026-12-22",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bob"
+    },
+    {
+      "id": "burn-after-viewing",
+      "name": "Burn After Viewing",
+      "url": "https://github.com/nk412/burn",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Browser application + WebGL source code",
+      "facets": [
+        "Application",
+        "Toolkit"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGL",
+        "Shaders",
+        "Animation",
+        "Visual Effects",
+        "Physics"
+      ],
+      "description": "Real-time simulation of burning paper: hold the pointer on a print to light it, then turn it, zoom or slow it down while it burns. Flames are a 3D gas simulation computed on the GPU and drawn by marching rays through it. The paper is a sheet of linked particles that buckles, chars, curls and tears, with embers, smoke and firelight on the wall behind. Takes your own picture, which stays in the browser, and records video or stills. Plain JavaScript modules with commented source and no build step.",
+      "warning": null,
+      "limits": "A finished piece to study or adapt, not a packaged library: there is no API or documentation beyond the README.",
+      "requires": "WebGL 2. Python 3 to run it locally; any web host can serve the folder.",
+      "status": "First published 31 December 2026; single maintainer, built with Claude. MIT; the sample pictures are from Unsplash under their own licence.",
+      "tested": "January 2027 on Windows 10 with Intel Iris Xe graphics, using the hosted page at 1280 × 800: about 35 frames per second while burning in Chrome and 47 in Firefox. Recording and own pictures were not tested.",
+      "added": "2027-01-01",
+      "listed": "2027-01-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#burn-after-viewing"
     },
     {
       "id": "cad-to-3d",
@@ -7914,6 +7971,35 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#design-extract-designlang"
     },
     {
+      "id": "dotwright",
+      "name": "Dotwright",
+      "url": "https://github.com/zaffre001/dotwright",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Skill + Python pixel-art engine",
+      "facets": [
+        "Skill",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "Animation",
+        "Pixel Art",
+        "Isometric",
+        "Games"
+      ],
+      "description": "Draws pixel art in code from a description, a photo, a sketch or a game screenshot, without an image model: characters, sprite sheets in four or eight directions, animated loops, side-view, top-down, isometric and perspective scenes, particles, interface parts and short sounds. Light, shadow and reflections are computed. The skill makes the agent choose what to keep, drop and exaggerate before drawing, and pick between rough candidates by silhouette. A character style can be measured, saved and reused so that later characters match. Exports PNG, animated PNG, GIF, MP4, sprite sheets and parallax layers with JSON.",
+      "warning": null,
+      "limits": "The skill, guides, code comments and command output are in Korean; the README is also in English. The built-in pixel font covers Korean, digits and capital English letters. No physics engine.",
+      "requires": "Python 3.12+ and NumPy. FFmpeg for JPEG, GIF and video.",
+      "status": "First published December 2026; single maintainer. MIT.",
+      "tested": "January 2027 on Windows 10: two of the three demo games made with it opened in the browser. The engine and skill were not run.",
+      "added": "2027-01-01",
+      "listed": "2027-01-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#dotwright"
+    },
+    {
       "id": "drawland",
       "name": "draw.land",
       "url": "https://github.com/piLeoni/drawland",
@@ -9672,6 +9758,32 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#unslop"
     },
     {
+      "id": "vectorrabbit",
+      "name": "VectorRabbit",
+      "url": "https://github.com/off-by-some/VectorRabbit",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Browser application + C++ tracing engine in WebAssembly",
+      "facets": [
+        "Application",
+        "Toolkit"
+      ],
+      "tags": [
+        "SVG",
+        "Illustration"
+      ],
+      "description": "Turns PNG, JPG and WebP pictures into editable SVG in the browser, without an account or upload. It rebuilds shapes, outlines and linear or radial gradients from the pixels, and the built-in editor groups and merges shapes, recolours them and adjusts gradients on the picture. Groups are exported as named SVG groups that can be styled with CSS. Also exports PNG, JPG and WebP at larger sizes.",
+      "warning": null,
+      "limits": "Made for logos and illustrations; a photograph can need well over a thousand shapes and looks drawn. Small lettering is traced as shapes, not text.",
+      "requires": "A current browser. Node.js to build it from source.",
+      "status": "First published December 2026; single maintainer. MIT.",
+      "tested": "January 2027 on Windows 10 with the hosted page: a 400 × 300 test picture with lettering became 26 shapes in under 3 seconds in Chrome and, enlarged four times, was closer to the original than normal enlargement, with slightly uneven letter edges. A sample picture was also traced in Firefox. Photographs were not tested.",
+      "added": "2027-01-01",
+      "listed": "2027-01-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#vectorrabbit"
+    },
+    {
       "id": "vibe-motion-skills",
       "name": "Vibe Motion Skills",
       "url": "https://github.com/vibe-motion/skills",
@@ -10800,6 +10912,32 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#modern-web-guidance"
+    },
+    {
+      "id": "modern-php",
+      "name": "modern-php",
+      "url": "https://github.com/garak/modern-php",
+      "kind": "resource",
+      "category": "Software Development & Code Quality",
+      "category_id": "software-development--code-quality",
+      "type": "Skill + Python scanners",
+      "facets": [
+        "Skill",
+        "CLI"
+      ],
+      "tags": [
+        "PHP",
+        "Code Quality"
+      ],
+      "description": "Modernises PHP within the versions a project must support. It works out the lowest and highest PHP version from Composer files, Docker, CI and tool settings, allows new syntax only up to the lowest and fixes deprecations up to the highest. A scanner with about 75 rules lists candidates, and a reference file for each version from PHP 7 to 8.6 says when a change alters behaviour, such as `match` comparing strictly where `switch` does not. Suggests by default, edits on request, and never changes the required PHP version itself.",
+      "warning": null,
+      "limits": "The scanner matches patterns, so every hit has to be read in context. Not for framework upgrades. In the maintainer's own comparisons the skill helped a smaller model more than a larger one, and used 15 to 40% more tokens.",
+      "requires": "Python 3. Docker, Rector and PHPStan are optional.",
+      "status": "First published December 2026; maintained by Massimiliano Arione. MIT.",
+      "tested": null,
+      "added": "2027-01-01",
+      "listed": "2027-01-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#modern-php"
     },
     {
       "id": "nudeps",
@@ -13572,6 +13710,35 @@
       "added": "2026-12-06",
       "listed": "2026-12-06",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#lekhan"
+    },
+    {
+      "id": "moving-math",
+      "name": "Moving Math",
+      "url": "https://github.com/stackloomdev/moving-math",
+      "kind": "resource",
+      "category": "Research, Learning & Communication",
+      "category_id": "research-learning--communication",
+      "type": "Skill + interactive animation gallery",
+      "facets": [
+        "Skill"
+      ],
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "Canvas",
+        "WebGL",
+        "Animation",
+        "Explainers"
+      ],
+      "description": "Turns an idea from mathematics, physics, statistics or computer science into an animation to drag and play with, delivered as one HTML file. The skill has the agent check the numbers first, avoid the textbook figure, look for the setting where the idea breaks, and sketch three different pictures before choosing one by eye. A checker then photographs the page at several moments, while dragging and on a phone. The gallery has about 20 finished pieces, among them the curved slide that beats the straight one, honeycombs, eigenvectors and planetary orbits, which can also be embedded in other pages.",
+      "warning": null,
+      "limits": "The maintainer says smaller models give plainer pictures. Gemini models are untested.",
+      "requires": "Node.js 22+ and Chrome, Chromium or Edge for the skill; the gallery needs only a browser.",
+      "status": "First published December 2026. MIT.",
+      "tested": "January 2027 on Windows 10 with Intel Iris Xe graphics: four gallery pieces ran at about 60 frames per second in Chrome and Firefox and responded to dragging. The skill was not run.",
+      "added": "2027-01-01",
+      "listed": "2027-01-01",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#moving-math"
     },
     {
       "id": "openhop",

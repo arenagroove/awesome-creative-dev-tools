@@ -12,7 +12,21 @@
 <title>Catalogue updated 1 January 2027</title>
 <updated>2027-01-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>512 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>518 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#burn-after-viewing</id>
+<title>Burn After Viewing — 3D &amp; Technical Visualization</title>
+<updated>2027-01-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#burn-after-viewing"/>
+<summary>Browser application + WebGL source code. Real-time simulation of burning paper: hold the pointer on a print to light it, then turn it, zoom or slow it down while it burns. Flames are a 3D gas simulation computed on the GPU and drawn by marching rays through it. The paper is a sheet of linked particles that buckles, chars, curls and tears, with embers, smoke and firelight on the wall behind. Takes your own picture, which stays in the browser, and records video or stills. Plain JavaScript modules with commented source and no build step. Limits: A finished piece to study or adapt, not a packaged library: there is no API or documentation beyond the README. Requires: WebGL 2. Python 3 to run it locally; any web host can serve the folder. Status: First published 31 December 2026; single maintainer, built with Claude. MIT; the sample pictures are from Unsplash under their own licence. Tested: January 2027 on Windows 10 with Intel Iris Xe graphics, using the hosted page at 1280 × 800: about 35 frames per second while burning in Chrome and 47 in Firefox. Recording and own pictures were not tested.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#dotwright</id>
+<title>Dotwright — Design &amp; Visual Effects</title>
+<updated>2027-01-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#dotwright"/>
+<summary>Skill + Python pixel-art engine. Draws pixel art in code from a description, a photo, a sketch or a game screenshot, without an image model: characters, sprite sheets in four or eight directions, animated loops, side-view, top-down, isometric and perspective scenes, particles, interface parts and short sounds. Light, shadow and reflections are computed. The skill makes the agent choose what to keep, drop and exaggerate before drawing, and pick between rough candidates by silhouette. A character style can be measured, saved and reused so that later characters match. Exports PNG, animated PNG, GIF, MP4, sprite sheets and parallax layers with JSON. Limits: The skill, guides, code comments and command output are in Korean; the README is also in English. The built-in pixel font covers Korean, digits and capital English letters. No physics engine. Requires: Python 3.12+ and NumPy. FFmpeg for JPEG, GIF and video. Status: First published December 2026; single maintainer. MIT. Tested: January 2027 on Windows 10: two of the three demo games made with it opened in the browser. The engine and skill were not run.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#knit-hand</id>
@@ -20,6 +34,20 @@
 <updated>2027-01-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#knit-hand"/>
 <summary>Interactive Three.js demo + technical reference. A knitted glove that opens and closes its fingers while the stitches stretch, gape and wrinkle with the movement. A magnifier rebuilds a small patch as real 3D yarn, and separate views show stretch and compression, normals, roughness, shading and stitch pattern. The source shows how to calculate a costly cloth deformation beforehand and play it back in the browser, forwards, backwards or frame by frame. Limits: One fixed gesture of 264 frames on one glove. Another movement means calculating the cloth again, and another shape also needs a new cutting pattern. Contact between single threads is approximated. Some textures come from AI-generated images. Requires: A browser with WebGL 2. Recalculating the cloth needs a C++17 compiler and Python with NumPy and SciPy. Status: Published 30 December 2026 as a single commit, by a single maintainer. MIT. Tested: January 2027 on Windows 10: it looked the same in Chrome 159 and Firefox 162, and ran at about 40 fps in Chrome on integrated graphics at 1280 × 800. The cloth was not recalculated.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#modern-php</id>
+<title>modern-php — Software Development &amp; Code Quality</title>
+<updated>2027-01-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#modern-php"/>
+<summary>Skill + Python scanners. Modernises PHP within the versions a project must support. It works out the lowest and highest PHP version from Composer files, Docker, CI and tool settings, allows new syntax only up to the lowest and fixes deprecations up to the highest. A scanner with about 75 rules lists candidates, and a reference file for each version from PHP 7 to 8.6 says when a change alters behaviour, such as `match` comparing strictly where `switch` does not. Suggests by default, edits on request, and never changes the required PHP version itself. Limits: The scanner matches patterns, so every hit has to be read in context. Not for framework upgrades. In the maintainer&#x27;s own comparisons the skill helped a smaller model more than a larger one, and used 15 to 40% more tokens. Requires: Python 3. Docker, Rector and PHPStan are optional. Status: First published December 2026; maintained by Massimiliano Arione. MIT.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#moving-math</id>
+<title>Moving Math — Research, Learning &amp; Communication</title>
+<updated>2027-01-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#moving-math"/>
+<summary>Skill + interactive animation gallery. Turns an idea from mathematics, physics, statistics or computer science into an animation to drag and play with, delivered as one HTML file. The skill has the agent check the numbers first, avoid the textbook figure, look for the setting where the idea breaks, and sketch three different pictures before choosing one by eye. A checker then photographs the page at several moments, while dragging and on a phone. The gallery has about 20 finished pieces, among them the curved slide that beats the straight one, honeycombs, eigenvectors and planetary orbits, which can also be embedded in other pages. Limits: The maintainer says smaller models give plainer pictures. Gemini models are untested. Requires: Node.js 22+ and Chrome, Chromium or Edge for the skill; the gallery needs only a browser. Status: First published December 2026. MIT. Tested: January 2027 on Windows 10 with Intel Iris Xe graphics: four gallery pieces ran at about 60 frames per second in Chrome and Firefox and responded to dragging. The skill was not run.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#orphanwp</id>
@@ -34,6 +62,20 @@
 <updated>2027-01-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#reference-score"/>
 <summary>CLI + browser application + Blender scripts. Scores a picture against a reference, for anyone rebuilding an image or a 3D character step by step. It divides the reference into areas by colour, gives each one a mark for shape and one for colour, and says what is off, for example &quot;right edge 14 pixels too far right&quot; or &quot;too dark&quot;. The command line also compares each version with the best one so far, can restore the files behind it, and tells a coding agent when to stop and ask. The browser page needs no installation and sends no pictures anywhere. Limits: Interface, messages and documentation are in Japanese only. Both pictures need the same view and framing. A high total can hide a visible fault: a circle moved by 14 pixels still passed, with 97 of 100 overall, so read the marks of the single areas. It measures likeness, not quality. Requires: A current browser, or Python 3.10+ with NumPy and Pillow for the command line. The optional depth check needs PyTorch and a model download; the Blender scripts were made with Blender 5.3. Status: Published 31 December 2026 by a single maintainer. MIT, with parts from Apache-2.0 and MIT projects; the Blender scripts are MIT or GPL-3.0-or-later. Tested: January 2027 on Windows 10 with Python 3.13: shifted, recoloured and faded parts in our own pictures were found in the right place, also in Chrome 159 and Firefox 162. 39 of its 42 tests passed, two were skipped, and one failed only on how Windows paths are quoted in a message. One comparison took about 25 seconds on the command line. Depth check and Blender scripts were not run.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#ux-instinct</id>
+<title>UX Instinct — Web Animation &amp; Interactive Experiences</title>
+<updated>2027-01-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ux-instinct"/>
+<summary>Skill + interaction check library + live demos. Checks what people try out of habit in an interface and nobody writes in the brief: undoing a bulk delete without losing newer work, keeping a draft or a search through a reload, Esc closing a drawer and returning focus, a shortcut that stays quiet while you type. The agent keeps the existing design, picks up to three relevant checks from a local library of 108, patches the smallest part and tests the flow. Live before-and-after versions of open-source apps show the difference. Limits: The demos show behaviour; they do not measure how often an agent gets it right. Automatic activation is documented mainly for Codex. Requires: Python for the check picker; without it the agent reads the library directly. Status: First published December 2026; single maintainer. MIT. Tested: January 2027 on Windows 10 in Chrome: in the to-do, table and shopping-cart demos, undo, search after a reload and focus after Esc worked in the &quot;after&quot; version and not in the &quot;before&quot; version. The skill was not run on a project.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#vectorrabbit</id>
+<title>VectorRabbit — Design &amp; Visual Effects</title>
+<updated>2027-01-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#vectorrabbit"/>
+<summary>Browser application + C++ tracing engine in WebAssembly. Turns PNG, JPG and WebP pictures into editable SVG in the browser, without an account or upload. It rebuilds shapes, outlines and linear or radial gradients from the pixels, and the built-in editor groups and merges shapes, recolours them and adjusts gradients on the picture. Groups are exported as named SVG groups that can be styled with CSS. Also exports PNG, JPG and WebP at larger sizes. Limits: Made for logos and illustrations; a photograph can need well over a thousand shapes and looks drawn. Small lettering is traced as shapes, not text. Requires: A current browser. Node.js to build it from source. Status: First published December 2026; single maintainer. MIT. Tested: January 2027 on Windows 10 with the hosted page: a 400 × 300 test picture with lettering became 26 shapes in under 3 seconds in Chrome and, enlarged four times, was closer to the original than normal enlargement, with slightly uneven letter edges. A sample picture was also traced in Firefox. Photographs were not tested.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#bloodpdf</id>
@@ -321,47 +363,5 @@
 <updated>2026-12-26T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#ajian-motion"/>
 <summary>Skill + Python motion engine + browser viewer. Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance. Limits: 15 of the 18 catalogue motions are stored tracks. The checker does not judge whether a movement looks natural. The AC02 preview character is non-commercial and may not be modified or redistributed. Requires: Python 3.10 or 3.11, NumPy and SciPy; Node.js for pose reconstruction. Status: Version 6.3.1, published December 2026 by a single maintainer. MIT for the engine, motion data and skeleton. Tested: December 2026 on Windows 10: four new motions were exported as BVH and moved to another character. Walking and running transferred well; a composed reach looked awkward.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#gary-hometown-3d</id>
-<title>Gary Hometown 3D — 3D &amp; Technical Visualization</title>
-<updated>2026-12-26T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#gary-hometown-3d"/>
-<summary>Blender scenes + Python production scripts. Complete source of a photorealistic 46-second single-take film of a village house, built with code in Blender: scenes, camera, colour grading, sound and cloud rendering. A second part shows how to rebuild a room from a video, using reference points marked by hand to recover the camera, and supplies a finished internet café as Blender and GLB files. Limits: Documentation and code comments are mostly Chinese. The launch scripts are written for macOS and Linux. The café GLB is too heavy for the web without optimisation, and its lights are a separate file. The sound recordings are downloaded separately. Requires: Blender 5.2 LTS and Python 3.10+. The full film needs 16 GB of memory and about 10 GB of video memory. Status: Published December 2026 by a single maintainer. MIT for code; CC BY 4.0 for scenes, textures and documentation. Tested: December 2026 on Windows 10 with Blender 5.2.6: the café scene opened and rendered, and the camera solver ran on its example data. The GLB crashed a Chrome 159 tab on a laptop.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#illustrate</id>
-<title>Illustrate — 3D &amp; Technical Visualization</title>
-<updated>2026-12-26T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#illustrate"/>
-<summary>Skill + Python build scripts + Three.js runtime. Makes interactive cutaway pages that explain how one machine or organ works. The agent describes parts and connections as data, not code; the build works out how gears, cranks, belts, cams and springs move each other, checks that parts touch and labels are readable, and writes one offline HTML file with steps, close-ups and a cutaway slider. Limits: One machine or organ per page. The source check only confirms that a quote is on the cited page, not that it supports the claim. Mirrored cables fixed to moving parts can be drawn on the wrong side. On phones the page only shrinks. Requires: Python 3 without packages; Chrome or Edge for the picture check. Written for Claude Code. Status: Published 23 December 2026 by a single maintainer; no releases yet. MIT. Tested: December 2026 on Windows 10: a new oil pumpjack was built and shown in Chrome 159 and Firefox 162. Its beam movement matched a separate calculation.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#phenomena</id>
-<title>Phenomena — Design &amp; Visual Effects</title>
-<updated>2026-12-26T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#phenomena"/>
-<summary>WebGPU effect library. 24 visual effects written in plain JavaScript and WebGPU, among them zero-gravity water, soap bubbles, a silk rope, ferrofluid, lava, lightning and a fireball. Most run a real simulation, and each README says which parts are simulated and which are staged. Effects and the shared fluid, cloth, particle and rendering modules can be copied into other projects. Stills and video can be rendered from the command line. Limits: Heavy effects need a good graphics card, up to several gigabytes of video memory and some time to load. The sand and snow module is unfinished. Requires: A browser with WebGPU, and Node.js. Status: Published 22 December 2026 by a single maintainer, without updates since. MIT. Tested: December 2026 on Windows 10 with Chrome 159: five effects ran on a laptop, with loading times between 10 and 26 seconds for the three measured.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#posy</id>
-<title>Posy — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-26T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#posy"/>
-<summary>TypeScript library + protocol specification. Sends the live pose of a humanoid character over a network in very small packets: 115 bytes for an upper body with fingers and face. Every packet stands alone, so a lost one never damages the next. The example receiver smooths playback, continues the movement through short gaps and blends back in. Limits: Transport only: no motion capture, animation or retargeting. The npm package only packs and unpacks; the smoothing receiver is example code to copy. Fast movement jumps visibly on poor connections. Requires: Characters mapped to the VRM humanoid bones, and your own WebRTC or WebSocket connection. Status: Version 1.5.0, November 2026, by a single maintainer. Apache-2.0. Tested: December 2026 on Windows 10 with Node.js 24: all 73 tests passed and two motions were sent through simulated loss. Smooth at 1 % loss with 25 ms jitter; visible jumps in a run at 6 % with 90 ms.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#say-sans</id>
-<title>Say Sans — Design &amp; Visual Effects</title>
-<updated>2026-12-26T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#say-sans"/>
-<summary>Colour font + Python build scripts. A font that shows how English words are pronounced while you read. Small red hints above the letters give the sound, silent letters turn grey and the stressed part is bold. It works through ordinary font rules, without JavaScript, and a setting controls how many hints appear. Limits: General American pronunciation only. Words with two pronunciations often stay without a hint. Needs a line height of about 1.8 and an application that supports colour fonts. Status: Early version, published 25 December 2026 by a single maintainer. OFL-1.1 for the font, Apache-2.0 for the code. Tested: December 2026 on Windows 10: displayed correctly in Chrome 159 and Firefox 162.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#sculta</id>
-<title>Sculta — 3D &amp; Technical Visualization</title>
-<updated>2026-12-26T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#sculta"/>
-<summary>CLI + MCP server + skill. 3D modelling engine for coding agents. A short script builds named parts from solids, lofts, shells, bevels and Boolean cuts, and each run reports whether the parts are closed, how they touch and where a bevel or cut did not work as asked. Exports GLB with materials and other mesh formats, and draws previews, sections and dimensioned blueprints. Limits: Previews are technical rather than photorealistic. Speed and size comparisons are the maintainer&#x27;s own. Status: Version 0.5.1, 25 December 2026; very active, with several contributors. GPL-3.0: this covers the program and its code, not the models made with it. Tested: December 2026 on Windows 10: a moka pot with eight parts exported as a valid GLB with closed parts, and 60 random Boolean models matched Manifold&#x27;s volumes.</summary>
 </entry>
 </feed>

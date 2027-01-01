@@ -1100,6 +1100,16 @@ Tags: TypeScript, Interface Design
 Added: 2026-12-28  
 GitHub: <https://github.com/exezbcz/textglide>
 
+**UX Instinct** · `Skill + interaction check library + live demos`  
+Checks what people try out of habit in an interface and nobody writes in the brief: undoing a bulk delete without losing newer work, keeping a draft or a search through a reload, Esc closing a drawer and returning focus, a shortcut that stays quiet while you type. The agent keeps the existing design, picks up to three relevant checks from a local library of 108, patches the smallest part and tests the flow. Live before-and-after versions of open-source apps show the difference.  
+Limits: The demos show behaviour; they do not measure how often an agent gets it right. Automatic activation is documented mainly for Codex.  
+Requires: Python for the check picker; without it the agent reads the library directly.  
+Status: First published December 2026; single maintainer. MIT.  
+Tested: January 2027 on Windows 10 in Chrome: in the to-do, table and shopping-cart demos, undo, search after a reload and focus after Esc worked in the "after" version and not in the "before" version. The skill was not run on a project.  
+Tags: Interface Design, Testing  
+Added: 2027-01-01  
+GitHub: <https://github.com/Seddik-Turki/ux-instinct>
+
 **UXE Skills** · `Claude plugins + skill collection + snippet library + Node.js checkers`  
 Eight plugins for how an interface feels: motion, loading and empty states, forms, interaction accessibility, optimistic UI, microcopy, haptics and sound, and an audit across them. The motion plugin has 113 framework-free CSS and HTML snippets, 48 with JavaScript. It adds a dependency-free linter, run as an edit hook, that flags layout-triggering animation, `transition: all`, long transitions and missing reduced-motion handling. A measurement script loads a page in headless Chrome with and without motion and reports the difference in layout shift, hidden content, paint timing, dropped frames and layout work.  
 Limits: The linter reads CSS and `element.animate()` only, so layout animated with requestAnimationFrame or GSAP is not flagged. The measurement disables only CSS and Web Animations, so script-driven motion runs in both passes and is not reported. A single run measures the first page load cold and can misreport paint timing; several runs give a median. The README says every snippet shipped in a real product; 84 of 113 credit this repository and the rest name other projects without links.  
@@ -1459,6 +1469,16 @@ Status: New: created 18 December 2026, 607 commits and 14 releases in four days 
 Tags: Procedural Generation, CAD  
 Added: 2026-12-22  
 GitHub: <https://github.com/bndrwe/bob>
+
+**Burn After Viewing** · `Browser application + WebGL source code`  
+Real-time simulation of burning paper: hold the pointer on a print to light it, then turn it, zoom or slow it down while it burns. Flames are a 3D gas simulation computed on the GPU and drawn by marching rays through it. The paper is a sheet of linked particles that buckles, chars, curls and tears, with embers, smoke and firelight on the wall behind. Takes your own picture, which stays in the browser, and records video or stills. Plain JavaScript modules with commented source and no build step.  
+Limits: A finished piece to study or adapt, not a packaged library: there is no API or documentation beyond the README.  
+Requires: WebGL 2. Python 3 to run it locally; any web host can serve the folder.  
+Status: First published 31 December 2026; single maintainer, built with Claude. MIT; the sample pictures are from Unsplash under their own licence.  
+Tested: January 2027 on Windows 10 with Intel Iris Xe graphics, using the hosted page at 1280 × 800: about 35 frames per second while burning in Chrome and 47 in Firefox. Recording and own pictures were not tested.  
+Tags: JavaScript, Three.js, WebGL, Shaders, Animation, Visual Effects, Physics  
+Added: 2027-01-01  
+GitHub: <https://github.com/nk412/burn>
 
 **CAD to 3D** · `Skill + Three.js toolkit`  
 Converts architectural CAD floor plans into interactive monochromatic Three.js building models using vector extraction from PDF/DXF, geometry reconstruction, multistorey layouts, 1:1 floor-plan comparisons, and verification screenshots.  
@@ -2398,6 +2418,16 @@ Tags: Typography, Design Systems, Accessibility
 Added: 2026-11-20  
 GitHub: <https://github.com/Manavarya09/design-extract>
 
+**Dotwright** · `Skill + Python pixel-art engine`  
+Draws pixel art in code from a description, a photo, a sketch or a game screenshot, without an image model: characters, sprite sheets in four or eight directions, animated loops, side-view, top-down, isometric and perspective scenes, particles, interface parts and short sounds. Light, shadow and reflections are computed. The skill makes the agent choose what to keep, drop and exaggerate before drawing, and pick between rough candidates by silhouette. A character style can be measured, saved and reused so that later characters match. Exports PNG, animated PNG, GIF, MP4, sprite sheets and parallax layers with JSON.  
+Limits: The skill, guides, code comments and command output are in Korean; the README is also in English. The built-in pixel font covers Korean, digits and capital English letters. No physics engine.  
+Requires: Python 3.12+ and NumPy. FFmpeg for JPEG, GIF and video.  
+Status: First published December 2026; single maintainer. MIT.  
+Tested: January 2027 on Windows 10: two of the three demo games made with it opened in the browser. The engine and skill were not run.  
+Tags: Python, Animation, Pixel Art, Isometric, Games  
+Added: 2027-01-01  
+GitHub: <https://github.com/zaffre001/dotwright>
+
 **draw.land** · `Rust library + CLI + Python and Node.js packages + remote MCP server`  
 Draws maps of any place from OpenStreetMap data, vector tiles and elevation as plotter-ready SVG in paper millimetres, one group per pen: hatched buildings, stippled parks, waves on water, roads at their real width, contours, depth soundings and single-stroke labels that clear what they cross. A style is a short JavaScript or TypeScript profile, or the same library called from Python, Node or Rust, that builds a graph of data, areas, fills, masks and labels; the Rust engine runs it, so the same style draws the same map everywhere. Projections include web Mercator, UTM, any PROJ string and warps written in the script. Exports one SVG per pen and posters cut into sheets; an experimental mode paints 1-bit bitmaps and terminal text. A remote MCP server lets an agent look up the library, check a style in a sandbox and return a link that the draw.land web editor draws. Pen-and-ink terrain comes from burin-map.  
 Limits: Map data come from public services (OpenFreeMap, Overpass, Nominatim, AWS terrain tiles). Layers that need Overpass can take minutes or fail. The README does not mention the OpenStreetMap attribution maps need. The web editor is not in this repository. Run by Claude on Windows: a tiles-only profile drew a five-pen SVG in under a second; the built-in postcard style, which also queries Overpass, did not finish within five minutes.  
@@ -2907,6 +2937,16 @@ Tags: CSS, HTML, Typography, Interface Design
 Added: 2026-11-21  
 GitHub: <https://github.com/heydamir/unslop>
 
+**VectorRabbit** · `Browser application + C++ tracing engine in WebAssembly`  
+Turns PNG, JPG and WebP pictures into editable SVG in the browser, without an account or upload. It rebuilds shapes, outlines and linear or radial gradients from the pixels, and the built-in editor groups and merges shapes, recolours them and adjusts gradients on the picture. Groups are exported as named SVG groups that can be styled with CSS. Also exports PNG, JPG and WebP at larger sizes.  
+Limits: Made for logos and illustrations; a photograph can need well over a thousand shapes and looks drawn. Small lettering is traced as shapes, not text.  
+Requires: A current browser. Node.js to build it from source.  
+Status: First published December 2026; single maintainer. MIT.  
+Tested: January 2027 on Windows 10 with the hosted page: a 400 × 300 test picture with lettering became 26 shapes in under 3 seconds in Chrome and, enlarged four times, was closer to the original than normal enlargement, with slightly uneven letter edges. A sample picture was also traced in Firefox. Photographs were not tested.  
+Tags: SVG, Illustration  
+Added: 2027-01-01  
+GitHub: <https://github.com/off-by-some/VectorRabbit>
+
 **Vibe Motion Skills** · `Skill collection + creative coding implementations`  
 Specialized procedural visual experiments including woven curtain physics, swimming fish, perspective illusions, animated SVG logo reconstruction, 3D Chladni patterns, and optical distortion.  
 Requires: Some skills require separate repositories.  
@@ -3242,6 +3282,15 @@ Web platform guidance for coding agents covering native CSS, browser APIs, respo
 Tags: CSS, Performance, Accessibility  
 Added: 2026-11-26  
 GitHub: <https://github.com/GoogleChrome/modern-web-guidance>
+
+**modern-php** · `Skill + Python scanners`  
+Modernises PHP within the versions a project must support. It works out the lowest and highest PHP version from Composer files, Docker, CI and tool settings, allows new syntax only up to the lowest and fixes deprecations up to the highest. A scanner with about 75 rules lists candidates, and a reference file for each version from PHP 7 to 8.6 says when a change alters behaviour, such as `match` comparing strictly where `switch` does not. Suggests by default, edits on request, and never changes the required PHP version itself.  
+Limits: The scanner matches patterns, so every hit has to be read in context. Not for framework upgrades. In the maintainer's own comparisons the skill helped a smaller model more than a larger one, and used 15 to 40% more tokens.  
+Requires: Python 3. Docker, Rector and PHPStan are optional.  
+Status: First published December 2026; maintained by Massimiliano Arione. MIT.  
+Tags: PHP, Code Quality  
+Added: 2027-01-01  
+GitHub: <https://github.com/garak/modern-php>
 
 **Nudeps** · `CLI + import map generator + skill`  
 Bundler-free dependency management: copies the client-side part of npm dependencies to a local folder and generates an import map, so plain specifiers like `import x from "x"` work in the browser without a build step. Granular cache busting per module; handles dynamic `import()`, `import.meta.resolve()`, local and Git dependencies and npm aliases. Includes a SKILL.md for coding agents.  
@@ -4086,6 +4135,16 @@ Requires: Python 3.10+, Playwright Chromium, and PDF-processing dependencies. Wi
 Tags: CSS, HTML  
 Added: 2026-12-06  
 GitHub: <https://github.com/nayan-kunwar/lekhan-pdf-skill>
+
+**Moving Math** · `Skill + interactive animation gallery`  
+Turns an idea from mathematics, physics, statistics or computer science into an animation to drag and play with, delivered as one HTML file. The skill has the agent check the numbers first, avoid the textbook figure, look for the setting where the idea breaks, and sketch three different pictures before choosing one by eye. A checker then photographs the page at several moments, while dragging and on a phone. The gallery has about 20 finished pieces, among them the curved slide that beats the straight one, honeycombs, eigenvectors and planetary orbits, which can also be embedded in other pages.  
+Limits: The maintainer says smaller models give plainer pictures. Gemini models are untested.  
+Requires: Node.js 22+ and Chrome, Chromium or Edge for the skill; the gallery needs only a browser.  
+Status: First published December 2026. MIT.  
+Tested: January 2027 on Windows 10 with Intel Iris Xe graphics: four gallery pieces ran at about 60 frames per second in Chrome and Firefox and responded to dragging. The skill was not run.  
+Tags: JavaScript, HTML, Canvas, WebGL, Animation, Explainers  
+Added: 2027-01-01  
+GitHub: <https://github.com/stackloomdev/moving-math>
 
 **OpenHop** · `Skill + CLI + interactive diagram renderer`  
 Creates interactive sequential data-flow diagrams from YAML, with step-by-step playback, nested flows, schema validation, a local rendering server, and a browser playground.  

@@ -1,8 +1,8 @@
 # Research, Learning & Communication
 
-> 25 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Chalk it up, Diagram Design, Diagramsmith, drawio-design, excalictl and more.
+> 26 research, learning & communication resources for creative developers, each checked against its source: Answer Me With HTML, Chalk it up, Diagram Design, Diagramsmith, drawio-design, excalictl and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 512 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 518 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/research-learning-communication/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -186,6 +186,23 @@ Creates designed PDF documents from HTML/CSS or Markdown with Chromium print ren
 **Limits:** Professional prepress features remain unverified.
 
 **Requires:** Python 3.10+, Playwright Chromium, and PDF-processing dependencies. Windows setup is documented.
+
+## Moving Math
+
+- Type: Skill + interactive animation gallery
+- GitHub: https://github.com/stackloomdev/moving-math
+- Tags: JavaScript, HTML, Canvas, WebGL, Animation, Explainers
+- Added: 2027-01-01
+
+Turns an idea from mathematics, physics, statistics or computer science into an animation to drag and play with, delivered as one HTML file. The skill has the agent check the numbers first, avoid the textbook figure, look for the setting where the idea breaks, and sketch three different pictures before choosing one by eye. A checker then photographs the page at several moments, while dragging and on a phone. The gallery has about 20 finished pieces, among them the curved slide that beats the straight one, honeycombs, eigenvectors and planetary orbits, which can also be embedded in other pages.
+
+**Limits:** The maintainer says smaller models give plainer pictures. Gemini models are untested.
+
+**Requires:** Node.js 22+ and Chrome, Chromium or Edge for the skill; the gallery needs only a browser.
+
+**Status:** First published December 2026. MIT.
+
+**Tested:** January 2027 on Windows 10 with Intel Iris Xe graphics: four gallery pieces ran at about 60 frames per second in Chrome and Firefox and responded to dragging. The skill was not run.
 
 ## OpenHop
 

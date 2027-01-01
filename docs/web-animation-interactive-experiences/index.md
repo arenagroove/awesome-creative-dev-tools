@@ -1,8 +1,8 @@
 # Web Animation & Interactive Experiences
 
-> 53 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
+> 54 web animation & interactive experiences resources for creative developers, each checked against its source: Agentic Gamedev Skills, Animation Handbook, Animation Principles, Animaxxing Skills, Aura Clash UI, Awesome Gamedev Agent Skills and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 512 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 518 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -669,6 +669,23 @@ Replaces text selection in PDF.js with one clean outline that stays in its colum
 **Status:** Version 0.1.1, 23 December 2026, by a single maintainer. MIT, no dependencies.
 
 **Tested:** December 2026 on Windows 10 with PDF.js 6.5.438: selection, copied text and zoom were correct on a two-column PDF in Chrome 159 and Firefox 162.
+
+## UX Instinct
+
+- Type: Skill + interaction check library + live demos
+- GitHub: https://github.com/Seddik-Turki/ux-instinct
+- Tags: Interface Design, Testing
+- Added: 2027-01-01
+
+Checks what people try out of habit in an interface and nobody writes in the brief: undoing a bulk delete without losing newer work, keeping a draft or a search through a reload, Esc closing a drawer and returning focus, a shortcut that stays quiet while you type. The agent keeps the existing design, picks up to three relevant checks from a local library of 108, patches the smallest part and tests the flow. Live before-and-after versions of open-source apps show the difference.
+
+**Limits:** The demos show behaviour; they do not measure how often an agent gets it right. Automatic activation is documented mainly for Codex.
+
+**Requires:** Python for the check picker; without it the agent reads the library directly.
+
+**Status:** First published December 2026; single maintainer. MIT.
+
+**Tested:** January 2027 on Windows 10 in Chrome: in the to-do, table and shopping-cart demos, undo, search after a reload and focus after Esc worked in the "after" version and not in the "before" version. The skill was not run on a project.
 
 ## UXE Skills
 

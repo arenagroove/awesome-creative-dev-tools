@@ -1,8 +1,8 @@
 # Software Development & Code Quality
 
-> 73 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
+> 74 software development & code quality resources for creative developers, each checked against its source: Accessibility Audit Skill, Actions Speedup, Addy Osmani Agent Skills, Archify, ast-grep, BAMA and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 512 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 518 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -445,6 +445,21 @@ Intercepting HTTPS proxy for inspecting, modifying, replaying and scripting traf
 - Added: 2026-11-26
 
 Web platform guidance for coding agents covering native CSS, browser APIs, responsive design, accessibility, performance, and compatibility, with browser-based evaluations.
+
+## modern-php
+
+- Type: Skill + Python scanners
+- GitHub: https://github.com/garak/modern-php
+- Tags: PHP, Code Quality
+- Added: 2027-01-01
+
+Modernises PHP within the versions a project must support. It works out the lowest and highest PHP version from Composer files, Docker, CI and tool settings, allows new syntax only up to the lowest and fixes deprecations up to the highest. A scanner with about 75 rules lists candidates, and a reference file for each version from PHP 7 to 8.6 says when a change alters behaviour, such as `match` comparing strictly where `switch` does not. Suggests by default, edits on request, and never changes the required PHP version itself.
+
+**Limits:** The scanner matches patterns, so every hit has to be read in context. Not for framework upgrades. In the maintainer's own comparisons the skill helped a smaller model more than a larger one, and used 15 to 40% more tokens.
+
+**Requires:** Python 3. Docker, Rector and PHPStan are optional.
+
+**Status:** First published December 2026; maintained by Massimiliano Arione. MIT.
 
 ## Nudeps
 

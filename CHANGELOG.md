@@ -2,6 +2,10 @@
 
 Research history of the archive. Dates are when changes were published to this repository.
 
+## 1 January 2027
+
+- 3 new resources, now 512 in 11 categories: Knit Hand, orphanwp and Reference Score. 492 resources carry tags (1,683 in all, from 51).
+
 ## 31 December 2026
 
 - 10 new resources, now 509 in 11 categories: bloodpdf, Cute Icon, Gausswerk, PhotoSkin, Procedural Island Skills, qoolr, Steerkit, Stillglide, Wet Pixels and WordPress Agent Guide. 489 resources carry tags (1,676 in all, from 51).

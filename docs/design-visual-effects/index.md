@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 82 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 83 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 509 resources, updated 2026-12-31. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 512 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -704,6 +704,23 @@ Makes and reads colourful codes like QR codes that hold about ten times as much 
 **Status:** Published 30 December 2026, v0.1.0, by Max Woolf. MIT.
 
 **Tested:** December 2026 with Node.js 24: a 1,066-byte text was read back exactly from nine altered pictures, including rotation, perspective, blur, shadow, greyscale and a covered area. Real photos were not tested.
+
+## Reference Score
+
+- Type: CLI + browser application + Blender scripts
+- GitHub: https://github.com/paseriINU/reference-score
+- Tags: Python, Blender, Reference Reconstruction
+- Added: 2027-01-01
+
+Scores a picture against a reference, for anyone rebuilding an image or a 3D character step by step. It divides the reference into areas by colour, gives each one a mark for shape and one for colour, and says what is off, for example "right edge 14 pixels too far right" or "too dark". The command line also compares each version with the best one so far, can restore the files behind it, and tells a coding agent when to stop and ask. The browser page needs no installation and sends no pictures anywhere.
+
+**Limits:** Interface, messages and documentation are in Japanese only. Both pictures need the same view and framing. A high total can hide a visible fault: a circle moved by 14 pixels still passed, with 97 of 100 overall, so read the marks of the single areas. It measures likeness, not quality.
+
+**Requires:** A current browser, or Python 3.10+ with NumPy and Pillow for the command line. The optional depth check needs PyTorch and a model download; the Blender scripts were made with Blender 5.3.
+
+**Status:** Published 31 December 2026 by a single maintainer. MIT, with parts from Apache-2.0 and MIT projects; the Blender scripts are MIT or GPL-3.0-or-later.
+
+**Tested:** January 2027 on Windows 10 with Python 3.13: shifted, recoloured and faded parts in our own pictures were found in the right place, also in Chrome 159 and Firefox 162. 39 of its 42 tests passed, two were skipped, and one failed only on how Windows paths are quoted in a message. One comparison took about 25 seconds on the command line. Depth check and Blender scripts were not run.
 
 ## rekix
 

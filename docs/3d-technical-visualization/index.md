@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 115 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
+> 116 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 509 resources, updated 2026-12-31. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 512 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -644,6 +644,23 @@ Procedural 3D asset production with editable geometry and material source, previ
 **Requires:** Runs locally; requires Node.js 22 or 24.
 
 **Status:** Individual asset collections have separate licensing conditions.
+
+## Knit Hand
+
+- Type: Interactive Three.js demo + technical reference
+- GitHub: https://github.com/azakhary/knit-hand
+- Tags: Three.js, Shaders, Animation
+- Added: 2027-01-01
+
+A knitted glove that opens and closes its fingers while the stitches stretch, gape and wrinkle with the movement. A magnifier rebuilds a small patch as real 3D yarn, and separate views show stretch and compression, normals, roughness, shading and stitch pattern. The source shows how to calculate a costly cloth deformation beforehand and play it back in the browser, forwards, backwards or frame by frame.
+
+**Limits:** One fixed gesture of 264 frames on one glove. Another movement means calculating the cloth again, and another shape also needs a new cutting pattern. Contact between single threads is approximated. Some textures come from AI-generated images.
+
+**Requires:** A browser with WebGL 2. Recalculating the cloth needs a C++17 compiler and Python with NumPy and SciPy.
+
+**Status:** Published 30 December 2026 as a single commit, by a single maintainer. MIT.
+
+**Tested:** January 2027 on Windows 10: it looked the same in Chrome 159 and Firefox 162, and ran at about 40 fps in Chrome on integrated graphics at 1280 × 800. The cloth was not recalculated.
 
 ## Machine Skill
 

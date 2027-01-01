@@ -3,16 +3,37 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2026-12-31T00:00:00Z</updated>
+<updated>2027-01-01T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2026-12-31</id>
-<title>Catalogue updated 31 December 2026</title>
-<updated>2026-12-31T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2027-01-01</id>
+<title>Catalogue updated 1 January 2027</title>
+<updated>2027-01-01T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>509 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>512 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#knit-hand</id>
+<title>Knit Hand — 3D &amp; Technical Visualization</title>
+<updated>2027-01-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#knit-hand"/>
+<summary>Interactive Three.js demo + technical reference. A knitted glove that opens and closes its fingers while the stitches stretch, gape and wrinkle with the movement. A magnifier rebuilds a small patch as real 3D yarn, and separate views show stretch and compression, normals, roughness, shading and stitch pattern. The source shows how to calculate a costly cloth deformation beforehand and play it back in the browser, forwards, backwards or frame by frame. Limits: One fixed gesture of 264 frames on one glove. Another movement means calculating the cloth again, and another shape also needs a new cutting pattern. Contact between single threads is approximated. Some textures come from AI-generated images. Requires: A browser with WebGL 2. Recalculating the cloth needs a C++17 compiler and Python with NumPy and SciPy. Status: Published 30 December 2026 as a single commit, by a single maintainer. MIT. Tested: January 2027 on Windows 10: it looked the same in Chrome 159 and Firefox 162, and ran at about 40 fps in Chrome on integrated graphics at 1280 × 800. The cloth was not recalculated.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#orphanwp</id>
+<title>orphanwp — WordPress Development</title>
+<updated>2027-01-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#orphanwp"/>
+<summary>Plugin database reference + JSON API. Shows what 6,747 WordPress plugins write to the database and what stays there after they are uninstalled: options, tables, metadata, scheduled tasks, transients, roles and more. Search by plugin, or enter an unknown option or table name to see which plugins create it. Each item says whether it was found in the code, seen in a real installation or left behind, with the file and line. Use the website or the JSON files, without an account or key. Limits: Covers plugins on WordPress.org with at least 1,000 active installations, so no paid versions such as ACF PRO. Nearly always one version per plugin. The same name can belong to several plugins, and names assembled in the code can be listed too generously. Use it to investigate, never to delete automatically. The scanner itself is not published. Status: Published 31 December 2026 by a single maintainer, who also offers other WordPress products; no update schedule is given. CC BY 4.0, commercial use included. Tested: January 2027 on Windows 10 with WordPress 7.2 and PHP 8.2: Polylang, Yoast Duplicate Post, ACF and WP Super Cache were installed and uninstalled. All 37 database items they created were listed, and 35 had the same result after uninstalling; the other two belong to a short-lived redirect.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#reference-score</id>
+<title>Reference Score — Design &amp; Visual Effects</title>
+<updated>2027-01-01T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#reference-score"/>
+<summary>CLI + browser application + Blender scripts. Scores a picture against a reference, for anyone rebuilding an image or a 3D character step by step. It divides the reference into areas by colour, gives each one a mark for shape and one for colour, and says what is off, for example &quot;right edge 14 pixels too far right&quot; or &quot;too dark&quot;. The command line also compares each version with the best one so far, can restore the files behind it, and tells a coding agent when to stop and ask. The browser page needs no installation and sends no pictures anywhere. Limits: Interface, messages and documentation are in Japanese only. Both pictures need the same view and framing. A high total can hide a visible fault: a circle moved by 14 pixels still passed, with 97 of 100 overall, so read the marks of the single areas. It measures likeness, not quality. Requires: A current browser, or Python 3.10+ with NumPy and Pillow for the command line. The optional depth check needs PyTorch and a model download; the Blender scripts were made with Blender 5.3. Status: Published 31 December 2026 by a single maintainer. MIT, with parts from Apache-2.0 and MIT projects; the Blender scripts are MIT or GPL-3.0-or-later. Tested: January 2027 on Windows 10 with Python 3.13: shifted, recoloured and faded parts in our own pictures were found in the right place, also in Chrome 159 and Firefox 162. 39 of its 42 tests passed, two were skipped, and one failed only on how Windows paths are quoted in a message. One comparison took about 25 seconds on the command line. Depth check and Blender scripts were not run.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#bloodpdf</id>
@@ -342,26 +363,5 @@
 <updated>2026-12-26T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#sculta"/>
 <summary>CLI + MCP server + skill. 3D modelling engine for coding agents. A short script builds named parts from solids, lofts, shells, bevels and Boolean cuts, and each run reports whether the parts are closed, how they touch and where a bevel or cut did not work as asked. Exports GLB with materials and other mesh formats, and draws previews, sections and dimensioned blueprints. Limits: Previews are technical rather than photorealistic. Speed and size comparisons are the maintainer&#x27;s own. Status: Version 0.5.1, 25 December 2026; very active, with several contributors. GPL-3.0: this covers the program and its code, not the models made with it. Tested: December 2026 on Windows 10: a moka pot with eight parts exported as a valid GLB with closed parts, and 60 random Boolean models matched Manifold&#x27;s volumes.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#audio-audiojs</id>
-<title>audio (audiojs) — Audio &amp; Sound Design</title>
-<updated>2026-12-25T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#audio-audiojs"/>
-<summary>JavaScript library + CLI + MCP server + skill. Loads, edits, cleans up, analyses and plays sound in browsers and Node.js without FFmpeg. Edits are non-destructive and can be undone, and cover trimming, fades, equalisation, noise and hum removal, time stretching and pitch shifting. It also sets loudness for podcast, Spotify, broadcast or audiobook delivery and checks a file against those specifications. Limits: In version 2.20.0 the command line, and with it the MCP server and the skill, does not start on Windows: it exits without a message. The library itself works there. Key detection and `clip()` can fail unless the file has finished loading first. Requires: Node.js 18+ or a current browser. Status: On GitHub since 2016 and in active development, mainly by one maintainer. The library is MIT, but installing it also brings in GPL decoders for AAC/M4A, AC-3 and DTS, and key and chord detection need further GPL packages; check this before use in closed-source products. Tested: December 2026 on Windows 10 with version 2.20.0 and Node.js 24: podcast loudness, time stretching and pitch shifting were accurate when measured separately, and hiss was reduced by about 15 dB. Loudness, pitch and M4A decoding also worked in Chrome 159 and Firefox 162. The AI-based plugins, recording and live playback were not tested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#bloub</id>
-<title>Bloub — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-25T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#bloub"/>
-<summary>JavaScript library + framework components. Animated SVG characters for chat assistants and interface states, in a flat style and a furry &quot;plush&quot; style. Fourteen shapes take any colour and an expression, follow the pointer, and change state for thinking, alerts or notifications. Works from plain HTML attributes or JavaScript, with packages for React, Vue, Solid and Svelte, and can render on the server. Limits: Version 3 is a release candidate. Plush characters use bundled image textures that have to be served with the page. Status: Published December 2026 (3.0.0-rc.2). MIT. Tested: December 2026 in Chrome 159 and Firefox 162 on Windows 10, with the plain JavaScript package on an HTML page. The framework packages were not tested.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#code-animation</id>
-<title>Code Animation — Video &amp; Motion Production</title>
-<updated>2026-12-25T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#code-animation"/>
-<summary>Skill + browser film examples. Makes short films in which code draws every frame, with no AI image or video model. Ten style recipes cover folk art, oil paint, woodblock, light painting, claymation and others, and the agent has to look at its own frames and fix the weakest points. Four finished browser films come with full source. Limits: The six Blender styles have recipes and a starter scene, but no finished source. Requires: Node.js 20+, Chrome and FFmpeg; Blender and a graphics card for the Blender styles. Status: Published 22 December 2026 by a single maintainer. MIT. Tested: December 2026 on Windows 10: frames of the Folk Art film rendered in Chrome 159 and Firefox 162, and of the Living Oil Paint film in Chrome. No new film was made with the skill.</summary>
 </entry>
 </feed>

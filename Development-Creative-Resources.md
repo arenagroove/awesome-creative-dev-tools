@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement."
-updated: "2026-12-31"
+updated: "2027-01-01"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 31 December 2026
+**Last updated:** 1 January 2027
 
 ## Contents
 
@@ -1698,6 +1698,16 @@ Tags: JavaScript, TypeScript, Procedural Generation
 Added: 2026-11-29  
 GitHub: <https://github.com/instruktlabs/kiln>
 
+**Knit Hand** · `Interactive Three.js demo + technical reference`  
+A knitted glove that opens and closes its fingers while the stitches stretch, gape and wrinkle with the movement. A magnifier rebuilds a small patch as real 3D yarn, and separate views show stretch and compression, normals, roughness, shading and stitch pattern. The source shows how to calculate a costly cloth deformation beforehand and play it back in the browser, forwards, backwards or frame by frame.  
+Limits: One fixed gesture of 264 frames on one glove. Another movement means calculating the cloth again, and another shape also needs a new cutting pattern. Contact between single threads is approximated. Some textures come from AI-generated images.  
+Requires: A browser with WebGL 2. Recalculating the cloth needs a C++17 compiler and Python with NumPy and SciPy.  
+Status: Published 30 December 2026 as a single commit, by a single maintainer. MIT.  
+Tested: January 2027 on Windows 10: it looked the same in Chrome 159 and Firefox 162, and ran at about 40 fps in Chrome on integrated graphics at 1280 × 800. The cloth was not recalculated.  
+Tags: Three.js, Shaders, Animation  
+Added: 2027-01-01  
+GitHub: <https://github.com/azakhary/knit-hand>
+
 **Machine Skill** · `Skill + Three.js toolkit`  
 Creates standalone interactive mechanical simulations with procedural geometry, machine-specific mathematical models, controls, exploded views, and section cuts.  
 Limits: Physical accuracy must be independently validated.  
@@ -2723,6 +2733,16 @@ Tags: JavaScript, Python, Rust, SVG
 Added: 2026-12-31  
 GitHub: <https://github.com/minimaxir/qoolr>
 
+**Reference Score** · `CLI + browser application + Blender scripts`  
+Scores a picture against a reference, for anyone rebuilding an image or a 3D character step by step. It divides the reference into areas by colour, gives each one a mark for shape and one for colour, and says what is off, for example "right edge 14 pixels too far right" or "too dark". The command line also compares each version with the best one so far, can restore the files behind it, and tells a coding agent when to stop and ask. The browser page needs no installation and sends no pictures anywhere.  
+Limits: Interface, messages and documentation are in Japanese only. Both pictures need the same view and framing. A high total can hide a visible fault: a circle moved by 14 pixels still passed, with 97 of 100 overall, so read the marks of the single areas. It measures likeness, not quality.  
+Requires: A current browser, or Python 3.10+ with NumPy and Pillow for the command line. The optional depth check needs PyTorch and a model download; the Blender scripts were made with Blender 5.3.  
+Status: Published 31 December 2026 by a single maintainer. MIT, with parts from Apache-2.0 and MIT projects; the Blender scripts are MIT or GPL-3.0-or-later.  
+Tested: January 2027 on Windows 10 with Python 3.13: shifted, recoloured and faded parts in our own pictures were found in the right place, also in Chrome 159 and Firefox 162. 39 of its 42 tests passed, two were skipped, and one failed only on how Windows paths are quoted in a message. One comparison took about 25 seconds on the command line. Depth check and Blender scripts were not run.  
+Tags: Python, Blender, Reference Reconstruction  
+Added: 2027-01-01  
+GitHub: <https://github.com/paseriINU/reference-score>
+
 **rekix** · `MCP server + SVG animation engine`  
 Local agent-operated 2D vector, animation, and procedural audio studio, formerly Pica, using standalone .rekix.svg files, CSS keyframes, the Web Animations API, animation presets, visual inspection with coordinate grids, live preview, and deterministic frame capture. Exports SVG, raster images, animated WebP, WAV, MP3, and MP4.  
 Requires: Bun, with Chromium and FFmpeg needed for animated, MP3, and video exports.  
@@ -3532,6 +3552,15 @@ Requires: Targets WordPress 7.0+.
 Tags: WordPress  
 Added: 2026-12-02  
 GitHub: <https://github.com/WordPress/agent-skills/blob/trunk/skills/blueprint/SKILL.md>
+
+**orphanwp** · `Plugin database reference + JSON API`  
+Shows what 6,747 WordPress plugins write to the database and what stays there after they are uninstalled: options, tables, metadata, scheduled tasks, transients, roles and more. Search by plugin, or enter an unknown option or table name to see which plugins create it. Each item says whether it was found in the code, seen in a real installation or left behind, with the file and line. Use the website or the JSON files, without an account or key.  
+Limits: Covers plugins on WordPress.org with at least 1,000 active installations, so no paid versions such as ACF PRO. Nearly always one version per plugin. The same name can belong to several plugins, and names assembled in the code can be listed too generously. Use it to investigate, never to delete automatically. The scanner itself is not published.  
+Status: Published 31 December 2026 by a single maintainer, who also offers other WordPress products; no update schedule is given. CC BY 4.0, commercial use included.  
+Tested: January 2027 on Windows 10 with WordPress 7.2 and PHP 8.2: Polylang, Yoast Duplicate Post, ACF and WP Super Cache were installed and uninstalled. All 37 database items they created were listed, and 35 had the same result after uninstalling; the other two belong to a short-lived redirect.  
+Tags: WordPress  
+Added: 2027-01-01  
+GitHub: <https://github.com/hamza-mairaj/orphanwp>
 
 **Plugin Check** · `WordPress plugin + WP-CLI command`  
 Official WordPress.org tool that runs most of the automated checks used to review new plugin submissions, from the admin screen or wp plugin check: directory requirements (readme and headers, prefixing, obfuscation, direct file access, updaters, trademarks, minimum WordPress function versions), security sniffs for late escaping, nonces, database queries and redirects, internationalization, and runtime checks of enqueued scripts and styles.  

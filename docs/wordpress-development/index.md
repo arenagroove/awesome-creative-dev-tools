@@ -1,8 +1,8 @@
 # WordPress Development
 
-> 32 WordPress development resources for creative developers, each checked against its source: blueprint, Plugin Check, Presence API, Query Monitor, Reprint, WordPress Agent Guide and more.
+> 33 WordPress development resources for creative developers, each checked against its source: blueprint, orphanwp, Plugin Check, Presence API, Query Monitor, Reprint and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 509 resources, updated 2026-12-31. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/wordpress-development/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 512 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/wordpress-development/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -16,6 +16,21 @@ Descriptions are based on each project's published documentation and source. The
 Official WordPress skill for creating and validating declarative JSON blueprints for reproducible WordPress Playground environments, including plugin and theme installation, PHP and SQL execution, configuration, and file preparation. Complements wp-playground by defining the environment rather than operating it.
 
 **Requires:** Targets WordPress 7.0+.
+
+## orphanwp
+
+- Type: Plugin database reference + JSON API
+- GitHub: https://github.com/hamza-mairaj/orphanwp
+- Tags: WordPress
+- Added: 2027-01-01
+
+Shows what 6,747 WordPress plugins write to the database and what stays there after they are uninstalled: options, tables, metadata, scheduled tasks, transients, roles and more. Search by plugin, or enter an unknown option or table name to see which plugins create it. Each item says whether it was found in the code, seen in a real installation or left behind, with the file and line. Use the website or the JSON files, without an account or key.
+
+**Limits:** Covers plugins on WordPress.org with at least 1,000 active installations, so no paid versions such as ACF PRO. Nearly always one version per plugin. The same name can belong to several plugins, and names assembled in the code can be listed too generously. Use it to investigate, never to delete automatically. The scanner itself is not published.
+
+**Status:** Published 31 December 2026 by a single maintainer, who also offers other WordPress products; no update schedule is given. CC BY 4.0, commercial use included.
+
+**Tested:** January 2027 on Windows 10 with WordPress 7.2 and PHP 8.2: Polylang, Yoast Duplicate Post, ACF and WP Super Cache were installed and uninstalled. All 37 database items they created were listed, and 35 had the same result after uninstalling; the other two belong to a short-lived redirect.
 
 ## Plugin Check
 

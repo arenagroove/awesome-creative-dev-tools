@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 522,
+    "resources": 523,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -57,7 +57,7 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 118
+      "count": 119
     },
     {
       "id": "design--visual-effects",
@@ -4354,6 +4354,32 @@
       "added": "2026-12-03",
       "listed": "2026-12-03",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#webperf-snippets"
+    },
+    {
+      "id": "3d-printing-skills",
+      "name": "3D Printing Skills",
+      "url": "https://github.com/Yazkard/3d-printing-skills",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "Skill collection + Python scripts",
+      "facets": [
+        "Skill collection",
+        "Toolkit"
+      ],
+      "tags": [
+        "Python",
+        "CAD"
+      ],
+      "description": "Eleven skills that teach a coding agent to design parts for filament 3D printers: gaps between parts that slide, turn or press together, shapes that print without supports, strength, filament choice, magnets, threaded inserts, screws, clips and hinges, and finding why a print failed. Three scripts also work without an agent: one checks a model before printing and compares which side to put down, one makes small test pieces for choosing a fit or hole size, and one puts a logo on a model with a separate STL file per colour. The guidance marks which numbers were proven in print and which are only starting points.",
+      "warning": null,
+      "limits": "Dimensions are for a 0.4 mm nozzle. The model check samples wall thickness at random points and does not replace the slicer preview; it ends without an error code even when it reports a STOP, so an automated step has to read its text. The logo script needs a flat face.",
+      "requires": "Python 3 with NumPy, trimesh, Shapely and a few other packages for the scripts.",
+      "status": "First published January 2027; single maintainer. MIT.",
+      "tested": "January 2027 on Windows 10 with Python 3.13: the model check judged five sample parts correctly, including an unsupported ledge, a wrong unit and an open mesh; the holes of a test piece measured within 0.01 mm of the requested size; and a two-colour logo came out as three watertight files. Nothing was printed.",
+      "added": "2027-01-02",
+      "listed": "2027-01-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#3d-printing-skills"
     },
     {
       "id": "3dviz-pro-max",

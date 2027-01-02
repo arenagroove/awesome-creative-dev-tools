@@ -5,7 +5,7 @@
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
 Curated by **Luis Alberto Martinez Riancho** — Technical Director & Creative Coder · Less Rain GmbH.  
-**522 resources · 11 categories · 16 discovery sources · updated 2 January 2027**
+**523 resources · 11 categories · 16 discovery sources · updated 2 January 2027**
 
 [Searchable catalogue](https://arenagroove.github.io/awesome-creative-dev-tools/) · [resources.json](https://arenagroove.github.io/awesome-creative-dev-tools/resources.json) · [Atom feed](https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml) · [Canonical source](Development-Creative-Resources.md) · [How resources are chosen](ABOUT.md)
 
@@ -17,7 +17,7 @@ Descriptions are based on each project's published documentation and source. The
 - [Audio & Sound Design](#audio--sound-design) (11)
 - [Web Animation & Interactive Experiences](#web-animation--interactive-experiences) (54)
 - [Browser Inspection & Automation](#browser-inspection--automation) (22)
-- [3D & Technical Visualization](#3d--technical-visualization) (118)
+- [3D & Technical Visualization](#3d--technical-visualization) (119)
 - [Design & Visual Effects](#design--visual-effects) (87)
 - [Software Development & Code Quality](#software-development--code-quality) (75)
 - [WordPress Development](#wordpress-development) (33)
@@ -193,6 +193,7 @@ Descriptions are based on each project's published documentation and source. The
 
 ## 3D & Technical Visualization
 
+- [3D Printing Skills](https://github.com/Yazkard/3d-printing-skills) `Skill collection + Python scripts` — Eleven skills that teach a coding agent to design parts for filament 3D printers: gaps between parts that slide, turn or press together, shapes that print without supports, strength, filament choice, magnets, threaded inserts, screws, clips and hinges, and finding why a print failed. Three scripts also work without an agent: one checks a model before printing and compares which side to put down, one makes small test pieces for choosing a fit or hole size, and one puts a logo on a model with a separate STL file per colour. The guidance marks which numbers were proven in print and which are only starting points. Limits: Dimensions are for a 0.4 mm nozzle. The model check samples wall thickness at random points and does not replace the slicer preview; it ends without an error code even when it reports a STOP, so an automated step has to read its text. The logo script needs a flat face. Requires: Python 3 with NumPy, trimesh, Shapely and a few other packages for the scripts. Status: First published January 2027; single maintainer. MIT. Tested: January 2027 on Windows 10 with Python 3.13: the model check judged five sample parts correctly, including an unsupported ledge, a wrong unit and an open mesh; the holes of a test piece measured within 0.01 mm of the requested size; and a two-colour logo came out as three watertight files. Nothing was printed.
 - [3Dviz Pro Max](https://github.com/viettranx/3dviz-pro-max) `Skill + Three.js toolkit` — Agent-guided 3D visualization with 22 reusable scene kits, 37 runnable Three.js studies, Blender workflows, and captured verification examples.
 - [agentcad](https://github.com/jdilla1277/agentcad) `CLI + MCP server + skill` — Local parametric CAD workflow using Python and build123d, with editable modeling scripts, STEP and mesh exports, geometric measurements, version comparisons, validation, and browser previews. Limits: Geometric validation does not establish structural strength or manufacturability. Published effectiveness results are limited to specific model and release configurations. Requires: Python 3.12 recommended.
 - [Ajian Motion](https://github.com/Ajian-Motion/ajian-motion) `Skill + Python motion engine + browser viewer` — Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; stairs, turns, vaults, pickups and everyday actions come from 200 presets whose settings and seed can be changed. Gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance. Limits: 15 of the original 18 motions are stored tracks. Generated motions can still slide a foot, and the checker counts only the floor as support, not stairs, and does not judge whether a movement looks natural. The optional AC02 preview character is non-commercial and may not be modified or redistributed. Requires: Python 3.10 or 3.11, NumPy and SciPy; Node.js for pose reconstruction. Status: Version 6.5.0, published January 2027 by a single maintainer. MIT for the engine, motion data and skeleton. Tested: December 2026 on Windows 10: four new motions were exported as BVH and moved to another character. Walking and running transferred well; a composed reach looked awkward.

@@ -1,10 +1,27 @@
 # 3D & Technical Visualization
 
-> 118 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
+> 119 3D & technical visualization resources for creative developers, each checked against its source: 3D Printing Skills, 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 522 resources, updated 2027-01-02. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 523 resources, updated 2027-01-02. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
+
+## 3D Printing Skills
+
+- Type: Skill collection + Python scripts
+- GitHub: https://github.com/Yazkard/3d-printing-skills
+- Tags: Python, CAD
+- Added: 2027-01-02
+
+Eleven skills that teach a coding agent to design parts for filament 3D printers: gaps between parts that slide, turn or press together, shapes that print without supports, strength, filament choice, magnets, threaded inserts, screws, clips and hinges, and finding why a print failed. Three scripts also work without an agent: one checks a model before printing and compares which side to put down, one makes small test pieces for choosing a fit or hole size, and one puts a logo on a model with a separate STL file per colour. The guidance marks which numbers were proven in print and which are only starting points.
+
+**Limits:** Dimensions are for a 0.4 mm nozzle. The model check samples wall thickness at random points and does not replace the slicer preview; it ends without an error code even when it reports a STOP, so an automated step has to read its text. The logo script needs a flat face.
+
+**Requires:** Python 3 with NumPy, trimesh, Shapely and a few other packages for the scripts.
+
+**Status:** First published January 2027; single maintainer. MIT.
+
+**Tested:** January 2027 on Windows 10 with Python 3.13: the model check judged five sample parts correctly, including an unsupported ledge, a wrong unit and an open mesh; the holes of a test piece measured within 0.01 mm of the requested size; and a two-colour logo came out as three watertight files. Nothing was printed.
 
 ## 3Dviz Pro Max
 

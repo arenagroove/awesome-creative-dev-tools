@@ -12,7 +12,14 @@
 <title>Catalogue updated 2 January 2027</title>
 <updated>2027-01-02T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>522 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>523 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#3d-printing-skills</id>
+<title>3D Printing Skills — 3D &amp; Technical Visualization</title>
+<updated>2027-01-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#3d-printing-skills"/>
+<summary>Skill collection + Python scripts. Eleven skills that teach a coding agent to design parts for filament 3D printers: gaps between parts that slide, turn or press together, shapes that print without supports, strength, filament choice, magnets, threaded inserts, screws, clips and hinges, and finding why a print failed. Three scripts also work without an agent: one checks a model before printing and compares which side to put down, one makes small test pieces for choosing a fit or hole size, and one puts a logo on a model with a separate STL file per colour. The guidance marks which numbers were proven in print and which are only starting points. Limits: Dimensions are for a 0.4 mm nozzle. The model check samples wall thickness at random points and does not replace the slicer preview; it ends without an error code even when it reports a STOP, so an automated step has to read its text. The logo script needs a flat face. Requires: Python 3 with NumPy, trimesh, Shapely and a few other packages for the scripts. Status: First published January 2027; single maintainer. MIT. Tested: January 2027 on Windows 10 with Python 3.13: the model check judged five sample parts correctly, including an unsupported ledge, a wrong unit and an open mesh; the holes of a test piece measured within 0.01 mm of the requested size; and a two-colour logo came out as three watertight files. Nothing was printed.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#peggys-cove</id>
@@ -356,12 +363,5 @@
 <updated>2026-12-27T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#handcraft"/>
 <summary>Hand animation library + browser viewer + retargeting tool. 64 hand actions at 60 fps for the left and right hand, among them gripping, drawing, catching a rope and lifting together. Finger and wrist movement are separate layers, so they can be added to an existing arm animation. Supplied as glTF, Blender files and an Unreal plugin, with a tool that fits the clips to another character. Limits: Objects follow stored movements, not physics. Contact is exact only on the supplied hands and has to be checked again on others. Requires: Blender 5.2 or Unreal Engine 5.9 for the project files; the glTF clips work in Three.js. Status: Published 16 December 2026 by a single maintainer; no releases yet. MIT for code and animations. Tested: December 2026 on Windows 10: the viewer ran at 60 fps in Chrome 159 and Firefox 162, and three clips were moved to a Mixamo-type character and played in Three.js. The Blender and Unreal files were not opened.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#hyper-realistic-3d-game-engine</id>
-<title>Hyper-Realistic 3D Game Engine — 3D &amp; Technical Visualization</title>
-<updated>2026-12-27T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#hyper-realistic-3d-game-engine"/>
-<summary>WebGPU rendering engine + game template. Draws a normal Three.js scene with its own renderer, adding sea, sky, weather, time of day, reflections and a film look. Includes procedural materials such as car paint, wood, metal and wet asphalt, a small hovercraft game as a starting point, and tools for screenshots and films. Built on the graphics core and film look of RallyBench. Limits: Water, weather and materials work only inside this renderer. Three.js sun and ambient lights and custom shaders have no effect, lamps cast no shadows, and there is no physics engine. Edges look rough on weak graphics chips. Requires: A browser with WebGPU and Node.js 22.18+. Status: Version 0.1.0, published 26 December 2026 by a single maintainer. MIT; the film look data is CC BY 4.0. Tested: December 2026 on Windows 10 with integrated graphics: the four demos ran at 24 to 34 fps at 1280×720 in Chrome 159, and a separate Three.js scene with a GLB character was drawn correctly. Firefox 162 showed no picture.</summary>
 </entry>
 </feed>

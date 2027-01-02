@@ -5,6 +5,7 @@ Research history of the archive. Dates are when changes were published to this r
 ## 2 January 2027
 
 - 3 new resources, now 522 in 11 categories: Peggys Cove, Shadertoy Preflight and unphoto. 502 resources carry tags (1,720 in all, from 51).
+- 1 new resource, now 523 in 11 categories: 3D Printing Skills. 503 resources carry tags (1,722 in all, from 51).
 - Ajian Motion is updated for version 6.5.0 and its 200 movement presets, and Graphite for its first beta and desktop application.
 
 ## 1 January 2027

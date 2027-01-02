@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 119 3D & technical visualization resources for creative developers, each checked against its source: 3D Printing Skills, 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine and more.
+> 120 3D & technical visualization resources for creative developers, each checked against its source: 3D Printing Skills, 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 523 resources, updated 2027-01-02. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 526 resources, updated 2027-01-02. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -515,6 +515,21 @@ Builds 3D game assets from Python programs kept in Git. A program declares parts
 **Requires:** Python 3.11+; native wheels for x86-64 Windows and Linux, a portable wheel elsewhere.
 
 **Status:** On GitHub and PyPI since 15 December 2026 (0.1.3, 16 December). Apache-2.0; the Blender add-on is GPL-3.0-or-later; the showcase art is CC0, except fan art of third-party characters.
+
+## GSS
+
+- Type: 3D scene language + JavaScript library + browser editor
+- GitHub: https://github.com/LukyVj/GSS
+- Tags: CSS, WebGL, WebGPU, Shaders, Animation
+- Added: 2027-01-02
+
+GPU Style Sheets: 3D scenes written in CSS syntax. Shapes are declared in a `@scene` block and styled with selectors, the cascade, variables, keyframes, transitions, `:hover` and media queries; the compiler turns the scene into one ray-marched shader for WebGL 2 or WebGPU, without Three.js or meshes. Materials include metal, glass, jelly and iridescence. A scene runs from a single HTML tag, a JavaScript function or a Vite build, and the playground shows the GLSL and WGSL it produces.
+
+**Limits:** Scenes are built from its own shapes; the documentation describes no import of 3D models. Detail drops on slow graphics cards, and the page asks before drawing a scene it judges too heavy. Edges can look jagged; antialiasing costs speed. The canvas is not transparent.
+
+**Status:** Published September 2026; 0.0.8, one main developer. Last change 16 November 2026. Apache-2.0.
+
+**Tested:** January 2027 on Windows 10 in a Chromium browser with integrated graphics: a scene of four shapes written for the test compiled in the playground in 0.7 seconds, looked as written and ran at 60 frames per second.
 
 ## Handcraft
 

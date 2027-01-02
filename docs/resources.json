@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 523,
+    "resources": 526,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -57,12 +57,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 119
+      "count": 120
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 87
+      "count": 89
     },
     {
       "id": "software-development--code-quality",
@@ -5351,6 +5351,35 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#greenware"
     },
     {
+      "id": "gss",
+      "name": "GSS",
+      "url": "https://github.com/LukyVj/GSS",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "3D scene language + JavaScript library + browser editor",
+      "facets": [
+        "Application",
+        "Library"
+      ],
+      "tags": [
+        "CSS",
+        "WebGL",
+        "WebGPU",
+        "Shaders",
+        "Animation"
+      ],
+      "description": "GPU Style Sheets: 3D scenes written in CSS syntax. Shapes are declared in a `@scene` block and styled with selectors, the cascade, variables, keyframes, transitions, `:hover` and media queries; the compiler turns the scene into one ray-marched shader for WebGL 2 or WebGPU, without Three.js or meshes. Materials include metal, glass, jelly and iridescence. A scene runs from a single HTML tag, a JavaScript function or a Vite build, and the playground shows the GLSL and WGSL it produces.",
+      "warning": null,
+      "limits": "Scenes are built from its own shapes; the documentation describes no import of 3D models. Detail drops on slow graphics cards, and the page asks before drawing a scene it judges too heavy. Edges can look jagged; antialiasing costs speed. The canvas is not transparent.",
+      "requires": null,
+      "status": "Published September 2026; 0.0.8, one main developer. Last change 16 November 2026. Apache-2.0.",
+      "tested": "January 2027 on Windows 10 in a Chromium browser with integrated graphics: a scene of four shapes written for the test compiled in the playground in 0.7 seconds, looked as written and ran at 60 frames per second.",
+      "added": "2027-01-02",
+      "listed": "2027-01-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#gss"
+    },
+    {
       "id": "handcraft",
       "name": "Handcraft",
       "url": "https://github.com/kevintngo/handcraft",
@@ -7822,6 +7851,36 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#awwwards-mcp"
     },
     {
+      "id": "bleed",
+      "name": "Bleed",
+      "url": "https://github.com/anomalyco/bleed",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Browser application + desktop application + CLI + MCP server + skill",
+      "facets": [
+        "Skill",
+        "MCP server",
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "WebGPU",
+        "Shaders",
+        "Image Processing",
+        "Interface Design"
+      ],
+      "description": "Design editor that puts page layout, photo editing, live shaders and code on one canvas. It has auto layout and CSS Grid, components, variables, pen tools and prototypes; photo adjustments, masks and background removal; and 14 shader fills plus custom WGSL with sliders. Opens Figma, Photoshop, PDF, Illustrator, EPS, DXF and SVG files, exports most of them, and shows a layer as CSS, HTML, Tailwind, React or SwiftUI. An agent can work in the open file through MCP, with an access level and time limit set by the user.",
+      "warning": null,
+      "limits": "The CSS shown for a shader fill is a single flat colour. If an agent connects through the hosted MCP address, that server can read its requests; the local `bleed mcp` command avoids this. The command line comes with the alpha desktop versions; the build scripts are written for macOS on Apple silicon, with Docker for Linux.",
+      "requires": "A browser with WebGPU, or WebGL 2 as a fallback. No account; files stay in the browser, a folder or a `.bleed` file unless shared.",
+      "status": "First published 29 December 2026 and changing daily; the desktop versions for Windows, macOS and Linux are alpha. One main developer; outside pull requests are not accepted. MIT.",
+      "tested": "January 2027 on Windows 10 in a Chromium browser with integrated graphics: drawing shapes, applying a shader fill and reading a layer's CSS ran at 60 frames per second. File import, photo tools and the MCP connection were not tried.",
+      "added": "2027-01-02",
+      "listed": "2027-01-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#bleed"
+    },
+    {
       "id": "burin-map",
       "name": "burin-map",
       "url": "https://github.com/piLeoni/burin-map",
@@ -8306,6 +8365,32 @@
       "added": "2026-11-30",
       "listed": "2026-11-30",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#hairline"
+    },
+    {
+      "id": "halation",
+      "name": "Halation",
+      "url": "https://github.com/AR13X3/halation",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Browser application",
+      "facets": [
+        "Application"
+      ],
+      "tags": [
+        "WebGL",
+        "Animation",
+        "Visual Effects"
+      ],
+      "description": "Designs animated gradient backgrounds behind glass and screen effects: reeded, frosted and rain-covered glass, crystal, liquid chrome, iridescent film, threads of light, halftone and moiré. The moving colour can also be a fluid painted with the mouse or an image of your own, with glass objects floating in front. Exports PNG up to 16 bits, JPEG, WebP and seamless video loops up to 4K, or shares a look as a link. A separate page makes 3D flowers and bouquets.",
+      "warning": null,
+      "limits": "Video is recorded in real time, so a slow computer can drop frames. The preview lowers its resolution to stay smooth. The official site counts visits and a few anonymous actions, without cookies.",
+      "requires": "A current browser with WebGL 2. No account; images are not uploaded.",
+      "status": "Published October 2026, version 2.0, one main developer. AGPL-3.0; pictures and videos made with it belong to the user, commercial work included, and use in a closed-source product needs the author's permission.",
+      "tested": "January 2027 on Windows 10 in a Chromium browser with integrated graphics: a look ran at 58 to 60 frames per second with the preview at 60% resolution, and painting into the fluid and random looks worked. Nothing was exported.",
+      "added": "2027-01-02",
+      "listed": "2027-01-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#halation"
     },
     {
       "id": "hdrify",

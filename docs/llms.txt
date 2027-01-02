@@ -2,7 +2,7 @@
 
 > A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.
 
-Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 523 resources in 11 categories and 16 discovery sources, updated 2027-01-02.
+Curated by Luis Alberto Martinez Riancho (Technical Director & Creative Coder · Less Rain GmbH). 526 resources in 11 categories and 16 discovery sources, updated 2027-01-02.
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -20,8 +20,8 @@ Descriptions are based on each project's published documentation and source. The
 - [Audio & Sound Design](https://arenagroove.github.io/awesome-creative-dev-tools/audio-sound-design/index.md): 11 entries
 - [Web Animation & Interactive Experiences](https://arenagroove.github.io/awesome-creative-dev-tools/web-animation-interactive-experiences/index.md): 54 entries
 - [Browser Inspection & Automation](https://arenagroove.github.io/awesome-creative-dev-tools/browser-inspection-automation/index.md): 22 entries
-- [3D & Technical Visualization](https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/index.md): 119 entries
-- [Design & Visual Effects](https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/index.md): 87 entries
+- [3D & Technical Visualization](https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/index.md): 120 entries
+- [Design & Visual Effects](https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/index.md): 89 entries
 - [Software Development & Code Quality](https://arenagroove.github.io/awesome-creative-dev-tools/software-development-code-quality/index.md): 75 entries
 - [WordPress Development](https://arenagroove.github.io/awesome-creative-dev-tools/wordpress-development/index.md): 33 entries
 - [Agent Systems & Skill Management](https://arenagroove.github.io/awesome-creative-dev-tools/agent-systems-skill-management/index.md): 23 entries

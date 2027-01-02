@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 87 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 89 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, Bleed and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 523 resources, updated 2027-01-02. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 526 resources, updated 2027-01-02. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -63,6 +63,23 @@ GPU-based ASCII rendering engine for images, video, interactive graphics, and in
 Researches award-winning websites from public awwwards.com pages, read at one request a second and cached locally, with no account. Records and analyses motion on any live site, rebuilds pages as Vite, Astro, or Next.js projects, and scores a build against its reference. Its agent skills are published in a separate repository.
 
 **Status:** Not affiliated with Awwwards. Some data is restricted to personal, non-commercial inspiration; check source terms and creator rights before reuse.
+
+## Bleed
+
+- Type: Browser application + desktop application + CLI + MCP server + skill
+- GitHub: https://github.com/anomalyco/bleed
+- Tags: WebGPU, Shaders, Image Processing, Interface Design
+- Added: 2027-01-02
+
+Design editor that puts page layout, photo editing, live shaders and code on one canvas. It has auto layout and CSS Grid, components, variables, pen tools and prototypes; photo adjustments, masks and background removal; and 14 shader fills plus custom WGSL with sliders. Opens Figma, Photoshop, PDF, Illustrator, EPS, DXF and SVG files, exports most of them, and shows a layer as CSS, HTML, Tailwind, React or SwiftUI. An agent can work in the open file through MCP, with an access level and time limit set by the user.
+
+**Limits:** The CSS shown for a shader fill is a single flat colour. If an agent connects through the hosted MCP address, that server can read its requests; the local `bleed mcp` command avoids this. The command line comes with the alpha desktop versions; the build scripts are written for macOS on Apple silicon, with Docker for Linux.
+
+**Requires:** A browser with WebGPU, or WebGL 2 as a fallback. No account; files stay in the browser, a folder or a `.bleed` file unless shared.
+
+**Status:** First published 29 December 2026 and changing daily; the desktop versions for Windows, macOS and Linux are alpha. One main developer; outside pull requests are not accepted. MIT.
+
+**Tested:** January 2027 on Windows 10 in a Chromium browser with integrated graphics: drawing shapes, applying a shader fill and reading a layer's CSS ran at 60 frames per second. File import, photo tools and the MCP connection were not tried.
 
 ## burin-map
 
@@ -284,6 +301,23 @@ Open-source non-destructive graphics editor combining layer-based design and nod
 Creates minimalist interactive isometric illustrations with consistent line weights, geometric shapes, pointer-responsive spring motion, and CSS customization. Two accompanying skills cover original figures and reinterpretation of existing SVG illustrations or logos.
 
 **Requires:** Supports standalone HTML; React is optional.
+
+## Halation
+
+- Type: Browser application
+- GitHub: https://github.com/AR13X3/halation
+- Tags: WebGL, Animation, Visual Effects
+- Added: 2027-01-02
+
+Designs animated gradient backgrounds behind glass and screen effects: reeded, frosted and rain-covered glass, crystal, liquid chrome, iridescent film, threads of light, halftone and moiré. The moving colour can also be a fluid painted with the mouse or an image of your own, with glass objects floating in front. Exports PNG up to 16 bits, JPEG, WebP and seamless video loops up to 4K, or shares a look as a link. A separate page makes 3D flowers and bouquets.
+
+**Limits:** Video is recorded in real time, so a slow computer can drop frames. The preview lowers its resolution to stay smooth. The official site counts visits and a few anonymous actions, without cookies.
+
+**Requires:** A current browser with WebGL 2. No account; images are not uploaded.
+
+**Status:** Published October 2026, version 2.0, one main developer. AGPL-3.0; pictures and videos made with it belong to the user, commercial work included, and use in a closed-source product needs the author's permission.
+
+**Tested:** January 2027 on Windows 10 in a Chromium browser with integrated graphics: a look ran at 58 to 60 frames per second with the preview at 60% resolution, and painting into the fluid and random looks worked. Nothing was exported.
 
 ## HDRify
 

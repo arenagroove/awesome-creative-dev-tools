@@ -1630,6 +1630,15 @@ Tags: Python, Procedural Generation, Games
 Added: 2026-12-16  
 GitHub: <https://github.com/instruktlabs/greenware>
 
+**GSS** · `3D scene language + JavaScript library + browser editor`  
+GPU Style Sheets: 3D scenes written in CSS syntax. Shapes are declared in a `@scene` block and styled with selectors, the cascade, variables, keyframes, transitions, `:hover` and media queries; the compiler turns the scene into one ray-marched shader for WebGL 2 or WebGPU, without Three.js or meshes. Materials include metal, glass, jelly and iridescence. A scene runs from a single HTML tag, a JavaScript function or a Vite build, and the playground shows the GLSL and WGSL it produces.  
+Limits: Scenes are built from its own shapes; the documentation describes no import of 3D models. Detail drops on slow graphics cards, and the page asks before drawing a scene it judges too heavy. Edges can look jagged; antialiasing costs speed. The canvas is not transparent.  
+Status: Published September 2026; 0.0.8, one main developer. Last change 16 November 2026. Apache-2.0.  
+Tested: January 2027 on Windows 10 in a Chromium browser with integrated graphics: a scene of four shapes written for the test compiled in the playground in 0.7 seconds, looked as written and ran at 60 frames per second.  
+Tags: CSS, WebGL, WebGPU, Shaders, Animation  
+Added: 2027-01-02  
+GitHub: <https://github.com/LukyVj/GSS>
+
 **Handcraft** · `Hand animation library + browser viewer + retargeting tool`  
 64 hand actions at 60 fps for the left and right hand, among them gripping, drawing, catching a rope and lifting together. Finger and wrist movement are separate layers, so they can be added to an existing arm animation. Supplied as glTF, Blender files and an Unreal plugin, with a tool that fits the clips to another character.  
 Limits: Objects follow stored movements, not physics. Contact is exact only on the supplied hands and has to be checked again on others.  
@@ -2381,6 +2390,16 @@ Status: Not affiliated with Awwwards. Some data is restricted to personal, non-c
 Added: 2026-11-26  
 GitHub: <https://github.com/INSANE0777/Awwwards-mcp>
 
+**Bleed** · `Browser application + desktop application + CLI + MCP server + skill`  
+Design editor that puts page layout, photo editing, live shaders and code on one canvas. It has auto layout and CSS Grid, components, variables, pen tools and prototypes; photo adjustments, masks and background removal; and 14 shader fills plus custom WGSL with sliders. Opens Figma, Photoshop, PDF, Illustrator, EPS, DXF and SVG files, exports most of them, and shows a layer as CSS, HTML, Tailwind, React or SwiftUI. An agent can work in the open file through MCP, with an access level and time limit set by the user.  
+Limits: The CSS shown for a shader fill is a single flat colour. If an agent connects through the hosted MCP address, that server can read its requests; the local `bleed mcp` command avoids this. The command line comes with the alpha desktop versions; the build scripts are written for macOS on Apple silicon, with Docker for Linux.  
+Requires: A browser with WebGPU, or WebGL 2 as a fallback. No account; files stay in the browser, a folder or a `.bleed` file unless shared.  
+Status: First published 29 December 2026 and changing daily; the desktop versions for Windows, macOS and Linux are alpha. One main developer; outside pull requests are not accepted. MIT.  
+Tested: January 2027 on Windows 10 in a Chromium browser with integrated graphics: drawing shapes, applying a shader fill and reading a layer's CSS ran at 60 frames per second. File import, photo tools and the MCP connection were not tried.  
+Tags: WebGPU, Shaders, Image Processing, Interface Design  
+Added: 2027-01-02  
+GitHub: <https://github.com/anomalyco/bleed>
+
 **burin-map** · `Rust library + CLI + Python and Node.js packages`  
 Draws pen-and-ink terrain maps from real elevation data: evenly spaced streamlines (Jobard–Lefer) follow the contours of smoothed terrain and break into dashes whose density follows two-scale Lambert shading, so a map reads as hillshading from afar and as line drawing up close. Exports PNG and plotter-ready SVG sized in millimetres, grouped by pen width and ordered to shorten pen-up travel, with freehand and mechanical styles, presets and scriptable documents.  
 Limits: The roughly 30 m source data limits very small areas.  
@@ -2516,6 +2535,16 @@ Requires: Supports standalone HTML; React is optional.
 Tags: JavaScript, SVG, Animation, Illustration, Isometric  
 Added: 2026-11-30  
 GitHub: <https://github.com/lucasmarkes/hairline>
+
+**Halation** · `Browser application`  
+Designs animated gradient backgrounds behind glass and screen effects: reeded, frosted and rain-covered glass, crystal, liquid chrome, iridescent film, threads of light, halftone and moiré. The moving colour can also be a fluid painted with the mouse or an image of your own, with glass objects floating in front. Exports PNG up to 16 bits, JPEG, WebP and seamless video loops up to 4K, or shares a look as a link. A separate page makes 3D flowers and bouquets.  
+Limits: Video is recorded in real time, so a slow computer can drop frames. The preview lowers its resolution to stay smooth. The official site counts visits and a few anonymous actions, without cookies.  
+Requires: A current browser with WebGL 2. No account; images are not uploaded.  
+Status: Published October 2026, version 2.0, one main developer. AGPL-3.0; pictures and videos made with it belong to the user, commercial work included, and use in a closed-source product needs the author's permission.  
+Tested: January 2027 on Windows 10 in a Chromium browser with integrated graphics: a look ran at 58 to 60 frames per second with the preview at 60% resolution, and painting into the fluid and random looks worked. Nothing was exported.  
+Tags: WebGL, Animation, Visual Effects  
+Added: 2027-01-02  
+GitHub: <https://github.com/AR13X3/halation>
 
 **HDRify** · `TypeScript library + CLI + VS Code extension`  
 Reads and writes EXR, Radiance HDR and Ultra HDR / Adobe gain-map JPEG images in pure TypeScript for Node.js, browsers and web workers, with all major EXR compressions and four tone mappers. The CLI converts, inspects and tone-maps to PNG, WebP or JPEG. A React package and a VS Code viewer are included.  

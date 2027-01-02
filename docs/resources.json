@@ -1,7 +1,7 @@
 {
   "title": "Development & Creative Resources",
   "description": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "language": "en",
   "curator": {
     "name": "Luis Alberto Martinez Riancho",
@@ -17,7 +17,7 @@
   "repository": "https://github.com/arenagroove/awesome-creative-dev-tools",
   "source": "Development-Creative-Resources.md",
   "counts": {
-    "resources": 519,
+    "resources": 522,
     "categories": 11,
     "discovery_sources": 16
   },
@@ -57,12 +57,12 @@
     {
       "id": "3d--technical-visualization",
       "name": "3D & Technical Visualization",
-      "count": 117
+      "count": 118
     },
     {
       "id": "design--visual-effects",
       "name": "Design & Visual Effects",
-      "count": 85
+      "count": 87
     },
     {
       "id": "software-development--code-quality",
@@ -4426,11 +4426,11 @@
         "Animation",
         "Procedural Generation"
       ],
-      "description": "Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance.",
+      "description": "Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; stairs, turns, vaults, pickups and everyday actions come from 200 presets whose settings and seed can be changed. Gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance.",
       "warning": null,
-      "limits": "15 of the 18 catalogue motions are stored tracks. The checker does not judge whether a movement looks natural. The AC02 preview character is non-commercial and may not be modified or redistributed.",
+      "limits": "15 of the original 18 motions are stored tracks. Generated motions can still slide a foot, and the checker counts only the floor as support, not stairs, and does not judge whether a movement looks natural. The optional AC02 preview character is non-commercial and may not be modified or redistributed.",
       "requires": "Python 3.10 or 3.11, NumPy and SciPy; Node.js for pose reconstruction.",
-      "status": "Version 6.3.1, published December 2026 by a single maintainer. MIT for the engine, motion data and skeleton.",
+      "status": "Version 6.5.0, published January 2027 by a single maintainer. MIT for the engine, motion data and skeleton.",
       "tested": "December 2026 on Windows 10: four new motions were exported as BVH and moved to another character. Walking and running transferred well; a composed reach looked awkward.",
       "added": "2026-12-26",
       "listed": "2026-12-26",
@@ -6170,6 +6170,36 @@
       "added": "2026-11-26",
       "listed": "2026-11-29",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#papercraft"
+    },
+    {
+      "id": "peggys-cove",
+      "name": "Peggys Cove",
+      "url": "https://github.com/metavert-io/peggys-cove",
+      "kind": "resource",
+      "category": "3D & Technical Visualization",
+      "category_id": "3d--technical-visualization",
+      "type": "WebGPU simulation application + technical reference",
+      "facets": [
+        "Application",
+        "Reference"
+      ],
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "WebGPU",
+        "Shaders",
+        "Physics",
+        "Reference Reconstruction"
+      ],
+      "description": "Walkable reconstruction of the shore at Peggys Cove, Nova Scotia, with surf computed live: a shallow-water solver runs in 25 cm cells among the rocks and 1 m cells farther out, over a surveyed sea bed, and drives the foam, spray and wet rock. Built from an airborne laser survey, map data and photographs, with sliders for the sea, from calm to storm, and for rain. The documentation lists what is measured, computed or made up, and explains how the scene was made.",
+      "warning": null,
+      "limits": "A reference to study, not a library. The pictures and shapes made from the photographs are all rights reserved and cannot be made again from the repository. Not tried by its author in Safari itself or on a real phone.",
+      "requires": "WebGPU and about 147 MB of downloads on a desktop. Running it from source needs Node.js 22.18 or later.",
+      "status": "Published 1 January 2027 in a single commit. MIT for the code; map and survey data keep their own open licences. The water solvers come from Daedala (MIT), by the same company.",
+      "tested": "January 2027 on Windows 10 in Chrome 159: the live page rendered the shore and surf. On Intel Iris Xe at 1280 × 720, three readings gave between 1.3 and 8.8 frames a second, possibly while data was still loading.",
+      "added": "2027-01-02",
+      "listed": "2027-01-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#peggys-cove"
     },
     {
       "id": "phoria2",
@@ -8216,7 +8246,7 @@
       "warning": null,
       "limits": null,
       "requires": null,
-      "status": "Browser editor remains in alpha and primarily targets procedural vector graphics; full raster editing and advanced motion-production capabilities are still under development.",
+      "status": "In beta since version 0.9.0 (1 January 2027), as a web app and a desktop application for Windows, macOS and Linux. Mainly for procedural vector graphics; raster editing is limited and keyframe animation is still planned.",
       "tested": null,
       "added": "2026-12-05",
       "listed": "2026-12-05",
@@ -9319,6 +9349,35 @@
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#shader-skills"
     },
     {
+      "id": "shadertoy-preflight",
+      "name": "Shadertoy Preflight",
+      "url": "https://github.com/lmccandless/shadertoy-preflight",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Browser application + CLI + GitHub Actions workflow",
+      "facets": [
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "WebGL",
+        "Shaders",
+        "Performance",
+        "Testing",
+        "Debugging"
+      ],
+      "description": "Checks Shadertoy-style shaders before they are published. Takes GLSL or a Shadertoy JSON export, compiles each pass, renders simulated frames with buffers and feedback, and reports errors by pass and line. Also compares a shader with an earlier version, pixel by pixel and in time per pass, and shows how the passes are connected. The browser version is a single HTML file that works offline; the command line writes JSON for agents and automated checks.",
+      "warning": null,
+      "limits": "WebGL 2 only, so no WGSL or Three.js TSL. An independent checker: a pass does not guarantee that Shadertoy accepts the shader.",
+      "requires": "A browser with WebGL 2. The command line needs Node.js 22 or later and an installed Chrome or Edge, or a WebDriver session for Firefox and Safari.",
+      "status": "Release candidate 0.1.0-rc.8, published 2 January 2027 by a single maintainer. MIT.",
+      "tested": "January 2027 on Windows 10 with Node.js 24 and Chrome 159: its 24 tests passed. On Intel Iris Xe through Direct3D 11, our own two-pass shader with feedback passed, a deliberate mistake was reported with its pass and line, and a changed version was compared with the original.",
+      "added": "2027-01-02",
+      "listed": "2027-01-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#shadertoy-preflight"
+    },
+    {
       "id": "shift",
       "name": "Shift",
       "url": "https://github.com/shift-editor/shift",
@@ -9728,6 +9787,31 @@
       "added": "2026-12-06",
       "listed": "2026-12-06",
       "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#typography-skills"
+    },
+    {
+      "id": "unphoto",
+      "name": "unphoto",
+      "url": "https://github.com/Noamcelermajer/unphoto",
+      "kind": "resource",
+      "category": "Design & Visual Effects",
+      "category_id": "design--visual-effects",
+      "type": "Browser application + CLI + GitHub Action",
+      "facets": [
+        "CLI",
+        "Application"
+      ],
+      "tags": [
+        "Image Processing"
+      ],
+      "description": "Turns a phone photo of a screen into a straight, clean picture and copies its text. Small neural networks find the screen, remove moiré and noise and even out the light; the perspective is then corrected. Photos are processed on the device. The GitHub Action answers issues that contain such photos with the cleaned picture and its text.",
+      "warning": null,
+      "limits": "Text can contain wrong characters, so codes need checking against the picture. Reads Latin letters, Chinese and Japanese. By the maintainer's figures it finds the screen correctly in 75 % of 124 real photos; in the browser the corners can be moved by hand.",
+      "requires": "A browser, with about 45 MB downloaded on the first visit, or Node.js 20 or later for the command line.",
+      "status": "Version 1.1.0, published January 2027. MIT; the text reader is Apache-2.0.",
+      "tested": "January 2027 on Windows 10 with Node.js 24: the command line read all the text in a simulated photo of an error screen in 39 seconds, but left a border around the screen. A sample photo of a blue screen came out straight and readable, with a few wrong letters in the text.",
+      "added": "2027-01-02",
+      "listed": "2027-01-02",
+      "permalink": "https://arenagroove.github.io/awesome-creative-dev-tools/#unphoto"
     },
     {
       "id": "unslop",

@@ -1,8 +1,8 @@
 # 3D & Technical Visualization
 
-> 117 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
+> 118 3D & technical visualization resources for creative developers, each checked against its source: 3Dviz Pro Max, agentcad, Ajian Motion, Anatomy, AnyMachine, Arachne and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 519 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 522 resources, updated 2027-01-02. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/3d-technical-visualization/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -35,13 +35,13 @@ Local parametric CAD workflow using Python and build123d, with editable modeling
 - Tags: Python, Animation, Procedural Generation
 - Added: 2026-12-26
 
-Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance.
+Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; stairs, turns, vaults, pickups and everyday actions come from 200 presets whose settings and seed can be changed. Gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance.
 
-**Limits:** 15 of the 18 catalogue motions are stored tracks. The checker does not judge whether a movement looks natural. The AC02 preview character is non-commercial and may not be modified or redistributed.
+**Limits:** 15 of the original 18 motions are stored tracks. Generated motions can still slide a foot, and the checker counts only the floor as support, not stairs, and does not judge whether a movement looks natural. The optional AC02 preview character is non-commercial and may not be modified or redistributed.
 
 **Requires:** Python 3.10 or 3.11, NumPy and SciPy; Node.js for pose reconstruction.
 
-**Status:** Version 6.3.1, published December 2026 by a single maintainer. MIT for the engine, motion data and skeleton.
+**Status:** Version 6.5.0, published January 2027 by a single maintainer. MIT for the engine, motion data and skeleton.
 
 **Tested:** December 2026 on Windows 10: four new motions were exported as BVH and moved to another character. Walking and running transferred well; a composed reach looked awkward.
 
@@ -928,6 +928,23 @@ Extracts equipment, valves, sensors, and connections from piping and instrumenta
 Creates interactive digital paper dioramas, games, and pop-up scenes with procedural geometry, folding elements, layered shadows, and paper textures; includes 2D and 3D templates.
 
 **Limits:** Not a physical dieline generator.
+
+## Peggys Cove
+
+- Type: WebGPU simulation application + technical reference
+- GitHub: https://github.com/metavert-io/peggys-cove
+- Tags: JavaScript, Three.js, WebGPU, Shaders, Physics, Reference Reconstruction
+- Added: 2027-01-02
+
+Walkable reconstruction of the shore at Peggys Cove, Nova Scotia, with surf computed live: a shallow-water solver runs in 25 cm cells among the rocks and 1 m cells farther out, over a surveyed sea bed, and drives the foam, spray and wet rock. Built from an airborne laser survey, map data and photographs, with sliders for the sea, from calm to storm, and for rain. The documentation lists what is measured, computed or made up, and explains how the scene was made.
+
+**Limits:** A reference to study, not a library. The pictures and shapes made from the photographs are all rights reserved and cannot be made again from the repository. Not tried by its author in Safari itself or on a real phone.
+
+**Requires:** WebGPU and about 147 MB of downloads on a desktop. Running it from source needs Node.js 22.18 or later.
+
+**Status:** Published 1 January 2027 in a single commit. MIT for the code; map and survey data keep their own open licences. The water solvers come from Daedala (MIT), by the same company.
+
+**Tested:** January 2027 on Windows 10 in Chrome 159: the live page rendered the shore and surf. On Intel Iris Xe at 1280 × 720, three readings gave between 1.3 and 8.8 frames a second, possibly while data was still loading.
 
 ## Phoria2
 

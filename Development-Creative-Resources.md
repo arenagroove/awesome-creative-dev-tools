@@ -11,7 +11,7 @@ license: "CC BY 4.0"
 license_spdx: "CC-BY-4.0"
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 review_note: "Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement."
-updated: "2027-01-01"
+updated: "2027-01-02"
 language: "en"
 tags:
   - agent-skills
@@ -42,7 +42,7 @@ tags:
 # Development & Creative Resources
 
 **Curated by:** Luis Alberto Martinez Riancho  
-**Last updated:** 1 January 2027
+**Last updated:** 2 January 2027
 
 ## Contents
 
@@ -1336,10 +1336,10 @@ Added: 2026-12-01
 GitHub: <https://github.com/jdilla1277/agentcad>
 
 **Ajian Motion** · `Skill + Python motion engine + browser viewer`  
-Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance.  
-Limits: 15 of the 18 catalogue motions are stored tracks. The checker does not judge whether a movement looks natural. The AC02 preview character is non-commercial and may not be modified or redistributed.  
+Generates human movement as editable data and exports it as BVH or JSON. Walking, running and sprinting are calculated from speed and duration; stairs, turns, vaults, pickups and everyday actions come from 200 presets whose settings and seed can be changed. Gestures and scenes are composed from timed events. A checker reports foot sliding, sudden jumps, joint limits and balance.  
+Limits: 15 of the original 18 motions are stored tracks. Generated motions can still slide a foot, and the checker counts only the floor as support, not stairs, and does not judge whether a movement looks natural. The optional AC02 preview character is non-commercial and may not be modified or redistributed.  
 Requires: Python 3.10 or 3.11, NumPy and SciPy; Node.js for pose reconstruction.  
-Status: Version 6.3.1, published December 2026 by a single maintainer. MIT for the engine, motion data and skeleton.  
+Status: Version 6.5.0, published January 2027 by a single maintainer. MIT for the engine, motion data and skeleton.  
 Tested: December 2026 on Windows 10: four new motions were exported as BVH and moved to another character. Walking and running transferred well; a composed reach looked awkward.  
 Tags: Python, Animation, Procedural Generation  
 Added: 2026-12-26  
@@ -1879,6 +1879,16 @@ Limits: Not a physical dieline generator.
 Tags: Procedural Generation, Games  
 Added: 2026-11-26  
 GitHub: <https://github.com/xikhar/papercraft>
+
+**Peggys Cove** · `WebGPU simulation application + technical reference`  
+Walkable reconstruction of the shore at Peggys Cove, Nova Scotia, with surf computed live: a shallow-water solver runs in 25 cm cells among the rocks and 1 m cells farther out, over a surveyed sea bed, and drives the foam, spray and wet rock. Built from an airborne laser survey, map data and photographs, with sliders for the sea, from calm to storm, and for rain. The documentation lists what is measured, computed or made up, and explains how the scene was made.  
+Limits: A reference to study, not a library. The pictures and shapes made from the photographs are all rights reserved and cannot be made again from the repository. Not tried by its author in Safari itself or on a real phone.  
+Requires: WebGPU and about 147 MB of downloads on a desktop. Running it from source needs Node.js 22.18 or later.  
+Status: Published 1 January 2027 in a single commit. MIT for the code; map and survey data keep their own open licences. The water solvers come from Daedala (MIT), by the same company.  
+Tested: January 2027 on Windows 10 in Chrome 159: the live page rendered the shore and surf. On Intel Iris Xe at 1280 × 720, three readings gave between 1.3 and 8.8 frames a second, possibly while data was still loading.  
+Tags: JavaScript, Three.js, WebGPU, Shaders, Physics, Reference Reconstruction  
+Added: 2027-01-02  
+GitHub: <https://github.com/metavert-io/peggys-cove>
 
 **Phoria2** · `WebGL 2 3D library + Web Component + skill`  
 Small 3D library for business visuals such as charts, labelled scenes, diagrams, dashboards, floor plans and product viewers. Its own WebGL 2 renderer has PBR materials, shadows, instancing, labels, picking, particles, glTF, STL, OBJ and Gaussian-splat loading, and short GLSL hooks inside its shaders. Views redraw only when something changes, and many views can share one context. Option checks name the fix. A Claude plugin skill ships a check script and JSON schemas for scenes and charts.  
@@ -2485,7 +2495,7 @@ GitHub: <https://github.com/sliday/google-fonts-skill>
 
 **Graphite** · `Application + procedural graphics engine`  
 Open-source non-destructive graphics editor combining layer-based design and node-based procedural graphics, with editable geometric operations, patterns, parameters, and compositing.  
-Status: Browser editor remains in alpha and primarily targets procedural vector graphics; full raster editing and advanced motion-production capabilities are still under development.  
+Status: In beta since version 0.9.0 (1 January 2027), as a web app and a desktop application for Windows, macOS and Linux. Mainly for procedural vector graphics; raster editing is limited and keyframe animation is still planned.  
 Tags: SVG, Illustration, Procedural Generation, Generative Art  
 Added: 2026-12-05  
 GitHub: <https://github.com/GraphiteEditor/Graphite>
@@ -2816,6 +2826,16 @@ Tags: WebGL, WebGPU, Shaders, Procedural Generation, Generative Art, Visual Effe
 Added: 2026-12-02  
 GitHub: <https://github.com/gokayfem/shader-skills>
 
+**Shadertoy Preflight** · `Browser application + CLI + GitHub Actions workflow`  
+Checks Shadertoy-style shaders before they are published. Takes GLSL or a Shadertoy JSON export, compiles each pass, renders simulated frames with buffers and feedback, and reports errors by pass and line. Also compares a shader with an earlier version, pixel by pixel and in time per pass, and shows how the passes are connected. The browser version is a single HTML file that works offline; the command line writes JSON for agents and automated checks.  
+Limits: WebGL 2 only, so no WGSL or Three.js TSL. An independent checker: a pass does not guarantee that Shadertoy accepts the shader.  
+Requires: A browser with WebGL 2. The command line needs Node.js 22 or later and an installed Chrome or Edge, or a WebDriver session for Firefox and Safari.  
+Status: Release candidate 0.1.0-rc.8, published 2 January 2027 by a single maintainer. MIT.  
+Tested: January 2027 on Windows 10 with Node.js 24 and Chrome 159: its 24 tests passed. On Intel Iris Xe through Direct3D 11, our own two-pass shader with feedback passed, a deliberate mistake was reported with its pass and line, and a changed version was compared with the original.  
+Tags: WebGL, Shaders, Performance, Testing, Debugging  
+Added: 2027-01-02  
+GitHub: <https://github.com/lmccandless/shadertoy-preflight>
+
 **Shift** · `Desktop font editor + CLI + MCP server`  
 Font editor for drawing glyphs and building variable fonts, with a command line that lets agents create glyphs, set kerning, check character coverage, render proofs and compile a TTF. The MCP server is meant for looking at an open font: it reads data, takes pictures and controls the view.  
 Limits: An alpha. Some documented commands, such as import and WOFF2 output, are not in version 0.2.0. Windows builds are unsigned and updated by hand. The MCP server is off by default.  
@@ -2930,6 +2950,16 @@ Limits: Framework-independent instructions rather than an executable validator; 
 Tags: CSS, Typography, Design Systems, Performance, Accessibility  
 Added: 2026-12-06  
 GitHub: <https://github.com/jpoindexter/typography-skills>
+
+**unphoto** · `Browser application + CLI + GitHub Action`  
+Turns a phone photo of a screen into a straight, clean picture and copies its text. Small neural networks find the screen, remove moiré and noise and even out the light; the perspective is then corrected. Photos are processed on the device. The GitHub Action answers issues that contain such photos with the cleaned picture and its text.  
+Limits: Text can contain wrong characters, so codes need checking against the picture. Reads Latin letters, Chinese and Japanese. By the maintainer's figures it finds the screen correctly in 75 % of 124 real photos; in the browser the corners can be moved by hand.  
+Requires: A browser, with about 45 MB downloaded on the first visit, or Node.js 20 or later for the command line.  
+Status: Version 1.1.0, published January 2027. MIT; the text reader is Apache-2.0.  
+Tested: January 2027 on Windows 10 with Node.js 24: the command line read all the text in a simulated photo of an error screen in 39 seconds, but left a border around the screen. A sample photo of a blue screen came out straight and readable, with a few wrong letters in the text.  
+Tags: Image Processing  
+Added: 2027-01-02  
+GitHub: <https://github.com/Noamcelermajer/unphoto>
 
 **Unslop** · `Skill + Claude plugin`  
 Audits generic AI-looking interfaces and guides targeted improvements to layout, typography, spacing, copy, and motion; supports plain HTML/CSS and can optionally use Playwright for visual capture.  

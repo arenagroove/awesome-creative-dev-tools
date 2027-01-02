@@ -3,16 +3,37 @@
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/</id>
 <title>Development &amp; Creative Resources</title>
 <subtitle>A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.</subtitle>
-<updated>2027-01-01T00:00:00Z</updated>
+<updated>2027-01-02T00:00:00Z</updated>
 <link rel="self" href="https://arenagroove.github.io/awesome-creative-dev-tools/feed.xml"/>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
 <author><name>Luis Alberto Martinez Riancho</name></author>
 <entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2027-01-01</id>
-<title>Catalogue updated 1 January 2027</title>
-<updated>2027-01-01T00:00:00Z</updated>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#updated-2027-01-02</id>
+<title>Catalogue updated 2 January 2027</title>
+<updated>2027-01-02T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/"/>
-<summary>519 resources in 11 categories, plus 16 discovery sources.</summary>
+<summary>522 resources in 11 categories, plus 16 discovery sources.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#peggys-cove</id>
+<title>Peggys Cove — 3D &amp; Technical Visualization</title>
+<updated>2027-01-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#peggys-cove"/>
+<summary>WebGPU simulation application + technical reference. Walkable reconstruction of the shore at Peggys Cove, Nova Scotia, with surf computed live: a shallow-water solver runs in 25 cm cells among the rocks and 1 m cells farther out, over a surveyed sea bed, and drives the foam, spray and wet rock. Built from an airborne laser survey, map data and photographs, with sliders for the sea, from calm to storm, and for rain. The documentation lists what is measured, computed or made up, and explains how the scene was made. Limits: A reference to study, not a library. The pictures and shapes made from the photographs are all rights reserved and cannot be made again from the repository. Not tried by its author in Safari itself or on a real phone. Requires: WebGPU and about 147 MB of downloads on a desktop. Running it from source needs Node.js 22.18 or later. Status: Published 1 January 2027 in a single commit. MIT for the code; map and survey data keep their own open licences. The water solvers come from Daedala (MIT), by the same company. Tested: January 2027 on Windows 10 in Chrome 159: the live page rendered the shore and surf. On Intel Iris Xe at 1280 × 720, three readings gave between 1.3 and 8.8 frames a second, possibly while data was still loading.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#shadertoy-preflight</id>
+<title>Shadertoy Preflight — Design &amp; Visual Effects</title>
+<updated>2027-01-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#shadertoy-preflight"/>
+<summary>Browser application + CLI + GitHub Actions workflow. Checks Shadertoy-style shaders before they are published. Takes GLSL or a Shadertoy JSON export, compiles each pass, renders simulated frames with buffers and feedback, and reports errors by pass and line. Also compares a shader with an earlier version, pixel by pixel and in time per pass, and shows how the passes are connected. The browser version is a single HTML file that works offline; the command line writes JSON for agents and automated checks. Limits: WebGL 2 only, so no WGSL or Three.js TSL. An independent checker: a pass does not guarantee that Shadertoy accepts the shader. Requires: A browser with WebGL 2. The command line needs Node.js 22 or later and an installed Chrome or Edge, or a WebDriver session for Firefox and Safari. Status: Release candidate 0.1.0-rc.8, published 2 January 2027 by a single maintainer. MIT. Tested: January 2027 on Windows 10 with Node.js 24 and Chrome 159: its 24 tests passed. On Intel Iris Xe through Direct3D 11, our own two-pass shader with feedback passed, a deliberate mistake was reported with its pass and line, and a changed version was compared with the original.</summary>
+</entry>
+<entry>
+<id>https://arenagroove.github.io/awesome-creative-dev-tools/#unphoto</id>
+<title>unphoto — Design &amp; Visual Effects</title>
+<updated>2027-01-02T00:00:00Z</updated>
+<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#unphoto"/>
+<summary>Browser application + CLI + GitHub Action. Turns a phone photo of a screen into a straight, clean picture and copies its text. Small neural networks find the screen, remove moiré and noise and even out the light; the perspective is then corrected. Photos are processed on the device. The GitHub Action answers issues that contain such photos with the cleaned picture and its text. Limits: Text can contain wrong characters, so codes need checking against the picture. Reads Latin letters, Chinese and Japanese. By the maintainer&#x27;s figures it finds the screen correctly in 75 % of 124 real photos; in the browser the corners can be moved by hand. Requires: A browser, with about 45 MB downloaded on the first visit, or Node.js 20 or later for the command line. Status: Version 1.1.0, published January 2027. MIT; the text reader is Apache-2.0. Tested: January 2027 on Windows 10 with Node.js 24: the command line read all the text in a simulated photo of an error screen in 39 seconds, but left a border around the screen. A sample photo of a blue screen came out straight and readable, with a few wrong letters in the text.</summary>
 </entry>
 <entry>
 <id>https://arenagroove.github.io/awesome-creative-dev-tools/#burn-after-viewing</id>
@@ -342,26 +363,5 @@
 <updated>2026-12-27T00:00:00Z</updated>
 <link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#hyper-realistic-3d-game-engine"/>
 <summary>WebGPU rendering engine + game template. Draws a normal Three.js scene with its own renderer, adding sea, sky, weather, time of day, reflections and a film look. Includes procedural materials such as car paint, wood, metal and wet asphalt, a small hovercraft game as a starting point, and tools for screenshots and films. Built on the graphics core and film look of RallyBench. Limits: Water, weather and materials work only inside this renderer. Three.js sun and ambient lights and custom shaders have no effect, lamps cast no shadows, and there is no physics engine. Edges look rough on weak graphics chips. Requires: A browser with WebGPU and Node.js 22.18+. Status: Version 0.1.0, published 26 December 2026 by a single maintainer. MIT; the film look data is CC BY 4.0. Tested: December 2026 on Windows 10 with integrated graphics: the four demos ran at 24 to 34 fps at 1280×720 in Chrome 159, and a separate Three.js scene with a GLB character was drawn correctly. Firefox 162 showed no picture.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#onyro-tools</id>
-<title>Onyro Tools — 3D &amp; Technical Visualization</title>
-<updated>2026-12-27T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#onyro-tools"/>
-<summary>Browser application + Three.js procedural library. 27 playgrounds that grow corals, anemones, invented sea plants and trees from a seed and a set of controls. One command copies a single plant with only the files it needs into another project, where it becomes an ordinary Three.js mesh with its own material. Written in plain JavaScript. Limits: Many plants have 50,000 to 200,000 triangles, so they suit single showpieces rather than crowds. Requires: A browser with WebGPU and Node.js 20+; the materials need Three.js&#x27;s WebGPU version. Status: Published 24 December 2026 by a single maintainer. MIT; the front page uses GSAP under its own licence. Tested: December 2026 on Windows 10: three variants of one plant ran at 60 fps in a separate Three.js scene in Chrome 159. In Firefox 162 a coral displayed correctly at 11 fps.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#sakuga-vfx</id>
-<title>Sakuga VFX — Web Animation &amp; Interactive Experiences</title>
-<updated>2026-12-27T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#sakuga-vfx"/>
-<summary>Web Components library + skill. Thirty-one interface controls that look plain at rest and react like hand-drawn anime when used, with squash and stretch, smoke, impact bursts, flying debris and Japanese sound-effect lettering. Includes buttons, toggles, sliders, tabs, dialogs, selects and sortable lists. Each control is one plain script without dependencies or a build step, coloured through CSS variables; the skill explains how to make new ones. Limits: Each file is roughly 150 KB before compression. Effects are drawn above the whole page, and reduced-motion settings turn them off. Status: Published November 2026 and expanded to version 2 in December 2026. MIT. Tested: December 2026 on Windows 10: button, toggle, checkbox and dial in a custom form, at 60 fps in Chrome 159 and Firefox 162, with correct form values.</summary>
-</entry>
-<entry>
-<id>https://arenagroove.github.io/awesome-creative-dev-tools/#shift</id>
-<title>Shift — Design &amp; Visual Effects</title>
-<updated>2026-12-27T00:00:00Z</updated>
-<link rel="alternate" href="https://arenagroove.github.io/awesome-creative-dev-tools/#shift"/>
-<summary>Desktop font editor + CLI + MCP server. Font editor for drawing glyphs and building variable fonts, with a command line that lets agents create glyphs, set kerning, check character coverage, render proofs and compile a TTF. The MCP server is meant for looking at an open font: it reads data, takes pictures and controls the view. Limits: An alpha. Some documented commands, such as import and WOFF2 output, are not in version 0.2.0. Windows builds are unsigned and updated by hand. The MCP server is off by default. Status: Version 0.2.0, 10 November 2026, mainly by one maintainer. MIT or Apache-2.0. Tested: December 2026 on Windows 10: a new two-weight variable font with kerning was built from the command line and confirmed in HarfBuzz, and the app opened it. The MCP server and drawing by hand were not tested.</summary>
 </entry>
 </feed>

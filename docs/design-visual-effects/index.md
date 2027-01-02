@@ -1,8 +1,8 @@
 # Design & Visual Effects
 
-> 85 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
+> 87 design & visual effects resources for creative developers, each checked against its source: 32 UI Design Styles, anidoodle, app-design-md, Asciify Engine, Awwwards MCP, burin-map and more.
 
-Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 519 resources, updated 2027-01-01. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
+Part of [Development & Creative Resources](https://arenagroove.github.io/awesome-creative-dev-tools/), curated by Luis Alberto Martinez Riancho: 522 resources, updated 2027-01-02. Web page: https://arenagroove.github.io/awesome-creative-dev-tools/design-visual-effects/
 
 Descriptions are based on each project's published documentation and source. They are not execution tests unless an entry has a Tested line, and inclusion is not a security endorsement.
 
@@ -272,7 +272,7 @@ Typography research toolkit with categorized Google Fonts, font pairings, modula
 
 Open-source non-destructive graphics editor combining layer-based design and node-based procedural graphics, with editable geometric operations, patterns, parameters, and compositing.
 
-**Status:** Browser editor remains in alpha and primarily targets procedural vector graphics; full raster editing and advanced motion-production capabilities are still under development.
+**Status:** In beta since version 0.9.0 (1 January 2027), as a web app and a desktop application for Windows, macOS and Linux. Mainly for procedural vector graphics; raster editing is limited and keyframe animation is still planned.
 
 ## Hairline
 
@@ -807,6 +807,23 @@ Reusable GLSL functions, interactive WebGL2 studies, WebGPU environments, shader
 
 **Limits:** Published performance measurements are hardware-specific; analytical ocean waves do not constitute a full hydrodynamic simulation.
 
+## Shadertoy Preflight
+
+- Type: Browser application + CLI + GitHub Actions workflow
+- GitHub: https://github.com/lmccandless/shadertoy-preflight
+- Tags: WebGL, Shaders, Performance, Testing, Debugging
+- Added: 2027-01-02
+
+Checks Shadertoy-style shaders before they are published. Takes GLSL or a Shadertoy JSON export, compiles each pass, renders simulated frames with buffers and feedback, and reports errors by pass and line. Also compares a shader with an earlier version, pixel by pixel and in time per pass, and shows how the passes are connected. The browser version is a single HTML file that works offline; the command line writes JSON for agents and automated checks.
+
+**Limits:** WebGL 2 only, so no WGSL or Three.js TSL. An independent checker: a pass does not guarantee that Shadertoy accepts the shader.
+
+**Requires:** A browser with WebGL 2. The command line needs Node.js 22 or later and an installed Chrome or Edge, or a WebDriver session for Firefox and Safari.
+
+**Status:** Release candidate 0.1.0-rc.8, published 2 January 2027 by a single maintainer. MIT.
+
+**Tested:** January 2027 on Windows 10 with Node.js 24 and Chrome 159: its 24 tests passed. On Intel Iris Xe through Direct3D 11, our own two-pass shader with feedback passed, a deliberate mistake was reported with its pass and line, and a changed version was compared with the original.
+
 ## Shift
 
 - Type: Desktop font editor + CLI + MCP server
@@ -991,6 +1008,23 @@ Rust-based 3D texture-painting application with layered PBR materials, masks, pr
 Focused typography guidance derived from established typography books, covering microtypography, editorial composition, layout systems, variable fonts, multilingual typesetting, accessibility, design tokens, critique, and font-loading performance.
 
 **Limits:** Framework-independent instructions rather than an executable validator; some recommendations are prescriptive, and agent effectiveness remains unverified.
+
+## unphoto
+
+- Type: Browser application + CLI + GitHub Action
+- GitHub: https://github.com/Noamcelermajer/unphoto
+- Tags: Image Processing
+- Added: 2027-01-02
+
+Turns a phone photo of a screen into a straight, clean picture and copies its text. Small neural networks find the screen, remove moiré and noise and even out the light; the perspective is then corrected. Photos are processed on the device. The GitHub Action answers issues that contain such photos with the cleaned picture and its text.
+
+**Limits:** Text can contain wrong characters, so codes need checking against the picture. Reads Latin letters, Chinese and Japanese. By the maintainer's figures it finds the screen correctly in 75 % of 124 real photos; in the browser the corners can be moved by hand.
+
+**Requires:** A browser, with about 45 MB downloaded on the first visit, or Node.js 20 or later for the command line.
+
+**Status:** Version 1.1.0, published January 2027. MIT; the text reader is Apache-2.0.
+
+**Tested:** January 2027 on Windows 10 with Node.js 24: the command line read all the text in a simulated photo of an error screen in 39 seconds, but left a border around the screen. A sample photo of a blue screen came out straight and readable, with a few wrong letters in the text.
 
 ## Unslop
 
